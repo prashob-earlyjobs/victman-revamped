@@ -1,26 +1,250 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-ink: #0b0b0c;
+  --color-paper: #faf8f3;
+  --color-surface: #ffffff;
+  --color-line: #ebe6dc;
+  --color-muted: #4a4843;
+  --color-accent: #ff9a1f;
+  --color-accent-soft: #ffb54d;
+  --color-accent-tint: #ffecd2;
+  --color-accent-deep: #e07800;
+  --color-sand: #f3ede2;
+  --color-peach: #ffe3c4;
+  --color-mint: #dcf3e6;
+  --color-sky: #dfeeff;
+  --color-lilac: #ebe5ff;
+  --color-butter: #fff3c2;
+  --color-peach-strong: #e07800;
+  --color-mint-strong: #1f9d5c;
+  --color-sky-strong: #2f6fe0;
+  --color-lilac-strong: #6a4ce0;
+  --color-butter-strong: #b58a00;
+  --color-peach-ink: #9a4a00;
+  --color-butter-ink: #6f5400;
+  --color-mint-ink: #146a3a;
+  --color-sky-ink: #1f4fa8;
+  --color-lilac-ink: #4a2fb0;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
 }
+
+/* Vivid media: slight punch without looking processed. */
+.media-vivid {
+  filter: saturate(1.1) contrast(1.05);
+}
+
+/* Hero mosaic: seamless vertical drift (track is duplicated once). */
+@keyframes mosaic-drift {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+.mosaic-track {
+  animation: mosaic-drift var(--mosaic-duration, 50s) linear infinite;
+}
+
+.mosaic-track-reverse {
+  animation-direction: reverse;
+}
+
+.mosaic-fade {
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 12%,
+    #000 88%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 12%,
+    #000 88%,
+    transparent
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mosaic-track {
+    animation: none;
+  }
+}
+
+/* Place marquee: seamless horizontal drift (track is duplicated once). */
+@keyframes place-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.place-marquee-track {
+  animation: place-marquee var(--marquee-duration, 60s) linear infinite;
+}
+
+.place-marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 6%,
+    #000 94%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 6%,
+    #000 94%,
+    transparent
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .place-marquee-track {
+    animation: none;
+  }
+}
+
+@keyframes process-packet-x {
+  from {
+    left: 0%;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+@keyframes process-packet-y {
+  from {
+    top: 0%;
+  }
+  to {
+    top: 100%;
+  }
+}
+
+@keyframes capture-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.capture-fade {
+  animation: capture-fade-in 200ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .capture-fade { animation: none; }
+}
+
+/* Tag marquee: seamless horizontal pill loop (track is duplicated once). */
+@keyframes tag-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.tag-marquee-track {
+  animation: tag-marquee var(--tag-marquee-duration, 40s) linear infinite;
+}
+
+.tag-marquee:hover .tag-marquee-track,
+.tag-marquee:focus-within .tag-marquee-track {
+  animation-play-state: paused;
+}
+
+.tag-marquee-mask,
+.tag-marquee-animated {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 4%,
+    #000 96%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 4%,
+    #000 96%,
+    transparent
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tag-marquee-animated {
+    display: none;
+  }
+  .tag-marquee-static {
+    display: flex;
+  }
+  .tag-marquee-track {
+    animation: none;
+  }
+}
+
+/* Hero media strip: seamless horizontal tile loop (track is duplicated once). */
+@keyframes hero-strip {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.hero-strip-track {
+  animation: hero-strip var(--hero-strip-duration, 48s) linear infinite;
+}
+
+.hero-strip:hover .hero-strip-track,
+.hero-strip:focus-within .hero-strip-track {
+  animation-play-state: paused;
+}
+
+.hero-strip-animated {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 4%,
+    #000 96%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 4%,
+    #000 96%,
+    transparent
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-strip-animated {
+    display: none;
+  }
+  .hero-strip-static {
+    display: flex;
+  }
+  .hero-strip-track {
+    animation: none;
+  }
+}
+

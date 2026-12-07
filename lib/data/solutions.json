@@ -1,0 +1,900 @@
+[
+ {
+  "slug": "ai-research-labs",
+  "name": "Data Collection for AI Research Labs",
+  "buyer": "AI research laboratories",
+  "problem": "need novel, rights-cleared real-world data beyond the open web",
+  "dataMix": [
+   "egocentric video",
+   "speech",
+   "multimodal"
+  ],
+  "relatedCategories": [
+   "everyday-life",
+   "household",
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "foundation-model-developers",
+  "name": "Data Collection for Foundation Model Developers",
+  "buyer": "foundation model teams",
+  "problem": "need diverse non-Western, multilingual and multimodal data at volume",
+  "dataMix": [
+   "video",
+   "speech",
+   "text",
+   "images"
+  ],
+  "relatedCategories": [
+   "speech-audio",
+   "visual-data",
+   "everyday-life"
+  ]
+ },
+ {
+  "slug": "generative-ai-companies",
+  "name": "Data Collection for Generative AI Companies",
+  "buyer": "generative AI product teams",
+  "problem": "need licensed source material and evaluation sets with clear provenance",
+  "dataMix": [
+   "images",
+   "video",
+   "audio"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "robotics-data-collection",
+  "name": "Robotics Data Collection",
+  "buyer": "robotics companies",
+  "problem": "need human demonstrations of real tasks in real environments",
+  "dataMix": [
+   "egocentric video",
+   "demonstrations",
+   "depth"
+  ],
+  "relatedCategories": [
+   "robotics",
+   "hand-object",
+   "manufacturing"
+  ]
+ },
+ {
+  "slug": "humanoid-robot-training-data",
+  "name": "Humanoid Robot Training Data",
+  "buyer": "humanoid robotics companies",
+  "problem": "need whole-body and bimanual task data across homes and workplaces",
+  "dataMix": [
+   "egocentric video",
+   "motion",
+   "demonstrations"
+  ],
+  "relatedCategories": [
+   "household",
+   "robotics",
+   "motion-capture"
+  ]
+ },
+ {
+  "slug": "physical-ai-data-collection",
+  "name": "Physical AI Data Collection",
+  "buyer": "physical AI developers",
+  "problem": "need grounded data on how people act in the physical world",
+  "dataMix": [
+   "egocentric video",
+   "sensor",
+   "multimodal"
+  ],
+  "relatedCategories": [
+   "robotics",
+   "sensor",
+   "hand-object"
+  ]
+ },
+ {
+  "slug": "computer-vision-data-collection",
+  "name": "Computer Vision Data Collection",
+  "buyer": "computer vision companies",
+  "problem": "need images and video of long-tail objects and scenes",
+  "dataMix": [
+   "images",
+   "video"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "retail"
+  ]
+ },
+ {
+  "slug": "autonomous-systems-data",
+  "name": "Data for Autonomous Systems",
+  "buyer": "autonomous systems developers",
+  "problem": "need edge-case footage from unstructured environments",
+  "dataMix": [
+   "dashcam video",
+   "LiDAR",
+   "GPS"
+  ],
+  "relatedCategories": [
+   "transport",
+   "sensor",
+   "drone"
+  ]
+ },
+ {
+  "slug": "machine-learning-teams",
+  "name": "Custom Datasets for Machine Learning Teams",
+  "buyer": "ML companies",
+  "problem": "need task-specific data with measurable acceptance criteria",
+  "dataMix": [
+   "any modality"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "enterprise-ai-teams",
+  "name": "Data Collection for Enterprise AI Teams",
+  "buyer": "enterprise AI teams",
+  "problem": "need domain data from their own industry's workflows",
+  "dataMix": [
+   "video",
+   "documents",
+   "images"
+  ],
+  "relatedCategories": [
+   "office",
+   "manufacturing",
+   "logistics"
+  ]
+ },
+ {
+  "slug": "university-research-data",
+  "name": "Data Collection for Universities and Research Institutions",
+  "buyer": "academic researchers",
+  "problem": "need protocol-driven collection with ethics documentation",
+  "dataMix": [
+   "video",
+   "speech",
+   "sensor"
+  ],
+  "relatedCategories": [
+   "robotics",
+   "speech-audio",
+   "everyday-life"
+  ]
+ },
+ {
+  "slug": "data-company-partnerships",
+  "name": "Collection Capacity for Data Companies",
+  "buyer": "data companies and marketplaces",
+  "problem": "need overflow field capacity in India",
+  "dataMix": [
+   "video",
+   "speech",
+   "images"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "ai-service-providers",
+  "name": "Field Collection for AI Service Providers",
+  "buyer": "AI service and annotation firms",
+  "problem": "need upstream raw-data collection before labelling",
+  "dataMix": [
+   "any modality"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "everyday-life"
+  ]
+ },
+ {
+  "slug": "simulation-reference-data",
+  "name": "Real-World Reference Data for Simulation Teams",
+  "buyer": "simulation and robotics research teams",
+  "problem": "need real footage and measurements to calibrate and validate simulators",
+  "dataMix": [
+   "multi-view video",
+   "object scans",
+   "motion"
+  ],
+  "relatedCategories": [
+   "motion-capture",
+   "hand-object",
+   "robotics"
+  ]
+ },
+ {
+  "slug": "wearables-ar-data",
+  "name": "Data for Smart Glasses and AR Assistants",
+  "buyer": "wearable and AR teams",
+  "problem": "need first-person context, gaze and speech",
+  "dataMix": [
+   "egocentric video",
+   "audio",
+   "eye tracking"
+  ],
+  "relatedCategories": [
+   "everyday-life",
+   "household",
+   "hand-object"
+  ]
+ },
+ {
+  "slug": "vla-model-training-data",
+  "name": "VLA Model Training Data",
+  "buyer": "vision-language-action model teams",
+  "problem": "need demonstrations paired with language instructions",
+  "dataMix": [
+   "egocentric video",
+   "narration",
+   "actions"
+  ],
+  "relatedCategories": [
+   "robotics",
+   "household",
+   "hand-object"
+  ]
+ },
+ {
+  "slug": "world-model-training-data",
+  "name": "World Model Training Data",
+  "buyer": "world model developers",
+  "problem": "need long, diverse, physically rich video",
+  "dataMix": [
+   "long-horizon video",
+   "multi-view"
+  ],
+  "relatedCategories": [
+   "everyday-life",
+   "manufacturing",
+   "transport"
+  ]
+ },
+ {
+  "slug": "egocentric-pretraining-datasets",
+  "name": "Egocentric Pretraining Datasets",
+  "buyer": "robot foundation model teams",
+  "problem": "need hours of first-person manipulation across many settings",
+  "dataMix": [
+   "egocentric video",
+   "hand pose"
+  ],
+  "relatedCategories": [
+   "household",
+   "kitchen",
+   "manufacturing"
+  ]
+ },
+ {
+  "slug": "robot-evaluation-datasets",
+  "name": "Robot Evaluation Datasets and Test Runs",
+  "buyer": "robotics QA teams",
+  "problem": "need repeatable, independent test scenarios",
+  "dataMix": [
+   "evaluation runs",
+   "scored episodes"
+  ],
+  "relatedCategories": [
+   "robotics"
+  ]
+ },
+ {
+  "slug": "teleoperation-data-services",
+  "name": "Teleoperation Data Services",
+  "buyer": "robot learning teams",
+  "problem": "need robot-native trajectories (planned capability)",
+  "dataMix": [
+   "teleop logs",
+   "proprioception"
+  ],
+  "relatedCategories": [
+   "robotics",
+   "sensor"
+  ]
+ },
+ {
+  "slug": "dexterous-manipulation-data",
+  "name": "Dexterous Manipulation Data",
+  "buyer": "dexterous hand researchers",
+  "problem": "need fine finger-level interactions",
+  "dataMix": [
+   "close-range video",
+   "hand pose",
+   "tactile"
+  ],
+  "relatedCategories": [
+   "hand-object",
+   "jewellery",
+   "electronics"
+  ]
+ },
+ {
+  "slug": "mobile-manipulation-data",
+  "name": "Mobile Manipulation and Navigation Data",
+  "buyer": "mobile robot teams",
+  "problem": "need combined walking-and-handling episodes",
+  "dataMix": [
+   "egocentric video",
+   "trajectories"
+  ],
+  "relatedCategories": [
+   "household",
+   "hospitality",
+   "logistics"
+  ]
+ },
+ {
+  "slug": "household-robot-data",
+  "name": "Household Robot Training Data",
+  "buyer": "home robot companies",
+  "problem": "need varied real homes, not lab sets",
+  "dataMix": [
+   "egocentric video",
+   "demonstrations"
+  ],
+  "relatedCategories": [
+   "household",
+   "everyday-life"
+  ]
+ },
+ {
+  "slug": "warehouse-robot-data",
+  "name": "Warehouse Robot Training Data",
+  "buyer": "warehouse automation teams",
+  "problem": "need picking and packing at real SKU diversity",
+  "dataMix": [
+   "egocentric video",
+   "overhead video"
+  ],
+  "relatedCategories": [
+   "logistics"
+  ]
+ },
+ {
+  "slug": "factory-humanoid-data",
+  "name": "Factory Humanoid Task Data",
+  "buyer": "industrial humanoid programmes",
+  "problem": "need line-side tasks from brownfield factories",
+  "dataMix": [
+   "egocentric video",
+   "multi-view"
+  ],
+  "relatedCategories": [
+   "manufacturing",
+   "electronics"
+  ]
+ },
+ {
+  "slug": "kitchen-robot-data",
+  "name": "Kitchen Robot Training Data",
+  "buyer": "cooking and kitchen automation teams",
+  "problem": "need diverse cuisines, utensils and workflows",
+  "dataMix": [
+   "egocentric and overhead video"
+  ],
+  "relatedCategories": [
+   "kitchen",
+   "food-processing"
+  ]
+ },
+ {
+  "slug": "indic-asr-training-data",
+  "name": "Indic ASR Training Data",
+  "buyer": "speech recognition teams",
+  "problem": "need accented, multilingual, noisy speech",
+  "dataMix": [
+   "speech",
+   "transcripts"
+  ],
+  "relatedCategories": [
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "indic-tts-voice-data",
+  "name": "Indic TTS Voice Data",
+  "buyer": "text-to-speech teams",
+  "problem": "need studio-quality single-speaker recordings",
+  "dataMix": [
+   "studio speech"
+  ],
+  "relatedCategories": [
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "code-mixed-speech-data",
+  "name": "Code-Mixed Speech Data",
+  "buyer": "conversational AI teams",
+  "problem": "need natural Hinglish and other mixed speech",
+  "dataMix": [
+   "speech",
+   "tagged transcripts"
+  ],
+  "relatedCategories": [
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "conversational-speech-datasets",
+  "name": "Conversational Speech Datasets",
+  "buyer": "voice agent developers",
+  "problem": "need two-party natural dialogue",
+  "dataMix": [
+   "dual-channel speech"
+  ],
+  "relatedCategories": [
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "wake-word-command-data",
+  "name": "Wake-Word and Voice Command Data",
+  "buyer": "device makers",
+  "problem": "need far-field commands across accents",
+  "dataMix": [
+   "speech at distances"
+  ],
+  "relatedCategories": [
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "multilingual-llm-evaluation",
+  "name": "Multilingual LLM Evaluation Data",
+  "buyer": "LLM evaluation teams",
+  "problem": "need native-written prompts and references in Indian languages",
+  "dataMix": [
+   "text",
+   "speech"
+  ],
+  "relatedCategories": [
+   "speech-audio",
+   "office"
+  ]
+ },
+ {
+  "slug": "ocr-indic-scripts",
+  "name": "OCR Data for Indic Scripts",
+  "buyer": "document AI teams",
+  "problem": "need printed and scene text in many scripts",
+  "dataMix": [
+   "images",
+   "documents"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "office"
+  ]
+ },
+ {
+  "slug": "handwriting-recognition-data",
+  "name": "Handwriting Recognition Data",
+  "buyer": "HTR teams",
+  "problem": "need multi-script handwriting at scale",
+  "dataMix": [
+   "scanned handwriting"
+  ],
+  "relatedCategories": [
+   "office",
+   "visual-data"
+  ]
+ },
+ {
+  "slug": "document-ai-datasets",
+  "name": "Document AI Datasets",
+  "buyer": "document understanding teams",
+  "problem": "need realistic synthetic forms, receipts and layouts",
+  "dataMix": [
+   "document images"
+  ],
+  "relatedCategories": [
+   "office"
+  ]
+ },
+ {
+  "slug": "retail-shelf-recognition",
+  "name": "Retail Shelf Recognition Data",
+  "buyer": "retail CV teams",
+  "problem": "need dense, messy real shelves",
+  "dataMix": [
+   "shelf images",
+   "video"
+  ],
+  "relatedCategories": [
+   "retail"
+  ]
+ },
+ {
+  "slug": "product-image-datasets",
+  "name": "Product Image Datasets",
+  "buyer": "e-commerce and catalogue AI teams",
+  "problem": "need multi-angle SKU imagery",
+  "dataMix": [
+   "product images"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "retail"
+  ]
+ },
+ {
+  "slug": "food-recognition-data",
+  "name": "Food Recognition Data",
+  "buyer": "nutrition and food AI teams",
+  "problem": "need regional dishes photographed consistently",
+  "dataMix": [
+   "food images"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "kitchen"
+  ]
+ },
+ {
+  "slug": "crop-disease-image-data",
+  "name": "Crop Disease Image Data",
+  "buyer": "agri-AI teams",
+  "problem": "need agronomist-verified field images",
+  "dataMix": [
+   "geotagged images"
+  ],
+  "relatedCategories": [
+   "agriculture"
+  ]
+ },
+ {
+  "slug": "livestock-monitoring-data",
+  "name": "Livestock Monitoring Data",
+  "buyer": "animal-health AI teams",
+  "problem": "need farm footage with owner consent",
+  "dataMix": [
+   "video",
+   "images"
+  ],
+  "relatedCategories": [
+   "dairy"
+  ]
+ },
+ {
+  "slug": "adas-indian-roads-data",
+  "name": "ADAS Data for Indian Roads",
+  "buyer": "ADAS developers",
+  "problem": "need mixed-traffic edge cases",
+  "dataMix": [
+   "dashcam video",
+   "GPS"
+  ],
+  "relatedCategories": [
+   "transport"
+  ]
+ },
+ {
+  "slug": "two-wheeler-rider-data",
+  "name": "Two-Wheeler Rider Data",
+  "buyer": "rider-safety and mobility teams",
+  "problem": "need helmet-view riding data",
+  "dataMix": [
+   "helmet video",
+   "IMU",
+   "GPS"
+  ],
+  "relatedCategories": [
+   "transport",
+   "delivery"
+  ]
+ },
+ {
+  "slug": "smart-glasses-assistant-data",
+  "name": "Smart Glasses Assistant Data",
+  "buyer": "AI assistant teams",
+  "problem": "need everyday first-person context with speech",
+  "dataMix": [
+   "egocentric video",
+   "audio"
+  ],
+  "relatedCategories": [
+   "everyday-life"
+  ]
+ },
+ {
+  "slug": "action-recognition-datasets",
+  "name": "Action Recognition Datasets",
+  "buyer": "video understanding teams",
+  "problem": "need labelled human actions in context",
+  "dataMix": [
+   "video",
+   "segments"
+  ],
+  "relatedCategories": [
+   "everyday-life",
+   "manufacturing"
+  ]
+ },
+ {
+  "slug": "procedural-video-datasets",
+  "name": "Procedural and Skill Video Datasets",
+  "buyer": "skill-assessment and tutoring teams",
+  "problem": "need step-by-step expert procedures",
+  "dataMix": [
+   "video",
+   "step labels"
+  ],
+  "relatedCategories": [
+   "automotive",
+   "construction",
+   "kitchen"
+  ]
+ },
+ {
+  "slug": "industrial-safety-ppe-data",
+  "name": "Industrial Safety and PPE Data",
+  "buyer": "EHS AI teams",
+  "problem": "need staged and consented safety scenarios",
+  "dataMix": [
+   "video",
+   "images"
+  ],
+  "relatedCategories": [
+   "construction",
+   "manufacturing"
+  ]
+ },
+ {
+  "slug": "quality-inspection-defect-images",
+  "name": "Quality Inspection Defect Images",
+  "buyer": "visual inspection teams",
+  "problem": "need real defect samples",
+  "dataMix": [
+   "macro images"
+  ],
+  "relatedCategories": [
+   "manufacturing",
+   "electronics"
+  ]
+ },
+ {
+  "slug": "assembly-verification-data",
+  "name": "Assembly Verification Data",
+  "buyer": "manufacturing AI teams",
+  "problem": "need correct and incorrect assembly sequences",
+  "dataMix": [
+   "multi-view video"
+  ],
+  "relatedCategories": [
+   "manufacturing",
+   "electronics"
+  ]
+ },
+ {
+  "slug": "construction-progress-data",
+  "name": "Construction Progress Monitoring Data",
+  "buyer": "construction-tech teams",
+  "problem": "need repeat-pass site imagery",
+  "dataMix": [
+   "drone and ground images"
+  ],
+  "relatedCategories": [
+   "construction",
+   "drone"
+  ]
+ },
+ {
+  "slug": "drone-inspection-imagery",
+  "name": "Drone Inspection Imagery",
+  "buyer": "inspection AI teams",
+  "problem": "need asset imagery under permits",
+  "dataMix": [
+   "aerial images"
+  ],
+  "relatedCategories": [
+   "drone"
+  ]
+ },
+ {
+  "slug": "thermal-inspection-data",
+  "name": "Thermal Inspection Data",
+  "buyer": "energy and maintenance AI teams",
+  "problem": "need thermal anomaly samples (planned)",
+  "dataMix": [
+   "thermal images"
+  ],
+  "relatedCategories": [
+   "energy",
+   "drone"
+  ]
+ },
+ {
+  "slug": "3d-object-scan-datasets",
+  "name": "3D Object Scan Datasets",
+  "buyer": "3D and robotics perception teams",
+  "problem": "need textured meshes of everyday objects",
+  "dataMix": [
+   "3D scans"
+  ],
+  "relatedCategories": [
+   "hand-object",
+   "retail"
+  ]
+ },
+ {
+  "slug": "hand-pose-datasets",
+  "name": "Hand Pose Datasets",
+  "buyer": "hand-tracking teams",
+  "problem": "need diverse hands and grasps",
+  "dataMix": [
+   "multi-view video",
+   "keypoints"
+  ],
+  "relatedCategories": [
+   "hand-object",
+   "motion-capture"
+  ]
+ },
+ {
+  "slug": "full-body-motion-datasets",
+  "name": "Full-Body Motion Datasets",
+  "buyer": "animation and humanoid teams",
+  "problem": "need natural human motion",
+  "dataMix": [
+   "mocap",
+   "pose"
+  ],
+  "relatedCategories": [
+   "motion-capture",
+   "sports"
+  ]
+ },
+ {
+  "slug": "gesture-recognition-data",
+  "name": "Gesture Recognition Data",
+  "buyer": "HCI teams",
+  "problem": "need culturally varied gestures",
+  "dataMix": [
+   "video",
+   "keypoints"
+  ],
+  "relatedCategories": [
+   "everyday-life",
+   "motion-capture"
+  ]
+ },
+ {
+  "slug": "indian-sign-language-data",
+  "name": "Indian Sign Language Data",
+  "buyer": "accessibility AI teams",
+  "problem": "need signer-verified ISL recordings",
+  "dataMix": [
+   "multi-view video"
+  ],
+  "relatedCategories": [
+   "everyday-life",
+   "motion-capture"
+  ]
+ },
+ {
+  "slug": "sim2real-validation-data",
+  "name": "Sim-to-Real Validation Data",
+  "buyer": "sim2real researchers",
+  "problem": "need matched real episodes for simulated tasks",
+  "dataMix": [
+   "demonstrations",
+   "scans"
+  ],
+  "relatedCategories": [
+   "robotics",
+   "hand-object"
+  ]
+ },
+ {
+  "slug": "dataset-diversity-expansion",
+  "name": "Geographic Diversity Expansion for Existing Datasets",
+  "buyer": "teams with Western-skewed data",
+  "problem": "need Indian environments added to existing schemas",
+  "dataMix": [
+   "matches buyer's schema"
+  ],
+  "relatedCategories": [
+   "everyday-life",
+   "household"
+  ]
+ },
+ {
+  "slug": "model-evaluation-test-sets",
+  "name": "Held-Out Evaluation Test Sets",
+  "buyer": "model evaluation teams",
+  "problem": "need fresh, never-published test data",
+  "dataMix": [
+   "any modality"
+  ],
+  "relatedCategories": [
+   "visual-data",
+   "speech-audio"
+  ]
+ },
+ {
+  "slug": "pilot-dataset-programme",
+  "name": "Pilot Dataset Programme",
+  "buyer": "buyers validating a new vendor",
+  "problem": "need a small paid pilot before scale",
+  "dataMix": [
+   "matches brief"
+  ],
+  "relatedCategories": [
+   "everyday-life"
+  ]
+ },
+ {
+  "slug": "custom-dataset-collection",
+  "name": "Custom Dataset Collection in India",
+  "buyer": "any buyer with an unlisted need",
+  "problem": "need something no catalogue lists",
+  "dataMix": [
+   "any legitimate modality"
+  ],
+  "relatedCategories": [
+   "visual-data"
+  ]
+ },
+ {
+  "slug": "dataset-provenance-licensing",
+  "name": "Data Provenance and Licensing Support",
+  "buyer": "legal and data governance teams",
+  "problem": "need consent records and licence chains",
+  "dataMix": [
+   "documentation"
+  ],
+  "relatedCategories": [
+   "office"
+  ]
+ },
+ {
+  "slug": "retail-store-operations-data",
+  "name": "Retail Store Operations Data",
+  "buyer": "retail robotics teams",
+  "problem": "need in-store restocking and handling",
+  "dataMix": [
+   "egocentric video"
+  ],
+  "relatedCategories": [
+   "retail"
+  ]
+ },
+ {
+  "slug": "hospitality-robot-data",
+  "name": "Hospitality Robot Training Data",
+  "buyer": "service robot teams",
+  "problem": "need housekeeping and service workflows",
+  "dataMix": [
+   "egocentric video"
+  ],
+  "relatedCategories": [
+   "hospitality",
+   "laundry"
+  ]
+ },
+ {
+  "slug": "agriculture-robotics-data",
+  "name": "Agricultural Robotics Data",
+  "buyer": "agri-robotics teams",
+  "problem": "need field manipulation and harvesting demos",
+  "dataMix": [
+   "egocentric video",
+   "images"
+  ],
+  "relatedCategories": [
+   "agriculture"
+  ]
+ }
+]

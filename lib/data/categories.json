@@ -1,0 +1,892 @@
+[
+ {
+  "slug": "automotive",
+  "name": "Automotive and Mobility",
+  "recorded": "service, repair, cleaning and inspection of cars, two-wheelers and bicycles",
+  "environments": [
+   "multi-brand workshops",
+   "tyre shops",
+   "two-wheeler service centres",
+   "car wash bays",
+   "roadside bicycle repair stalls"
+  ],
+  "modalities": [
+   "egocentric video",
+   "multi-view video",
+   "hand pose",
+   "audio"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "manufacturing",
+  "name": "Manufacturing and Industrial Operations",
+  "recorded": "assembly, machine tending, packaging and maintenance on production floors",
+  "environments": [
+   "MSME units",
+   "contract manufacturers",
+   "assembly cells",
+   "packaging lines",
+   "maintenance bays"
+  ],
+  "modalities": [
+   "egocentric video",
+   "fixed multi-view video",
+   "depth",
+   "IMU"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "overhead fixed cameras",
+   "RGB-D cameras",
+   "wrist IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "electronics",
+  "name": "Electronics Manufacturing and Repair",
+  "recorded": "harness assembly, PCB handling, soldering, device and laptop repair",
+  "environments": [
+   "EMS lines",
+   "repair counters",
+   "refurbishment centres",
+   "component markets"
+  ],
+  "modalities": [
+   "close-range video",
+   "macro images",
+   "egocentric video"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "top-down macro rig",
+   "ring lighting",
+   "ESD-safe mounts"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "logistics",
+  "name": "Logistics and Warehousing",
+  "recorded": "receiving, putaway, picking, packing, sorting and truck loading",
+  "environments": [
+   "e-commerce fulfilment centres",
+   "dark stores",
+   "3PL warehouses",
+   "cross-docks",
+   "kirana backrooms"
+  ],
+  "modalities": [
+   "egocentric video",
+   "ceiling-mounted video",
+   "barcode/scan event logs"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "overhead cameras",
+   "handheld scanners' event export"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "construction",
+  "name": "Construction and Skilled Trades",
+  "recorded": "electrical, plumbing, HVAC, plastering and site work by trained tradespeople",
+  "environments": [
+   "residential sites",
+   "commercial fit-outs",
+   "apartment maintenance",
+   "MEP contractors"
+  ],
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio narration"
+  ],
+  "equipment": [
+   "helmet-mounted camera",
+   "chest mount",
+   "ruggedised phones"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "kitchen",
+  "name": "Food Preparation and Kitchen",
+  "recorded": "cutting, cooking, baking, dishwashing and kitchen hygiene workflows",
+  "environments": [
+   "restaurant kitchens",
+   "cloud kitchens",
+   "bakeries",
+   "home kitchens",
+   "hotel banquets"
+  ],
+  "modalities": [
+   "egocentric video",
+   "top-down video",
+   "audio",
+   "hand pose"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "food-processing",
+  "name": "Food Processing and Packaging",
+  "recorded": "line operation, hand-made food production and food packing",
+  "environments": [
+   "food processing units",
+   "momo and snack units",
+   "packing centres",
+   "FSSAI-licensed kitchens"
+  ],
+  "modalities": [
+   "egocentric video",
+   "fixed line video",
+   "image sets"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "fixed line cameras",
+   "hygienic mounts"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "agriculture",
+  "name": "Agriculture and Horticulture",
+  "recorded": "field operations, harvesting, sorting, nursery and post-harvest work",
+  "environments": [
+   "smallholder farms",
+   "orchards",
+   "polyhouses",
+   "mandis",
+   "pack-houses",
+   "nurseries"
+  ],
+  "modalities": [
+   "images",
+   "egocentric video",
+   "drone imagery",
+   "geotagged metadata"
+  ],
+  "equipment": [
+   "smartphones with GPS",
+   "head-mounted camera",
+   "drones via licensed operators"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "hospitality",
+  "name": "Hospitality and Housekeeping",
+  "recorded": "room servicing, restocking, bathroom cleaning, pool care and guest luggage",
+  "environments": [
+   "hotels",
+   "serviced apartments",
+   "resorts",
+   "hostels"
+  ],
+  "modalities": [
+   "egocentric video",
+   "third-person video"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "laundry",
+  "name": "Laundry Services",
+  "recorded": "sorting, washing, drying, ironing, folding and dispatch of textiles",
+  "environments": [
+   "commercial laundries",
+   "hotel laundries",
+   "dhobi ghats",
+   "dry cleaners"
+  ],
+  "modalities": [
+   "egocentric video",
+   "overhead video",
+   "hand pose"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "overhead table rig"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "janitorial",
+  "name": "Janitorial and Sanitation",
+  "recorded": "commercial cleaning, floor care, glass cleaning and waste handling",
+  "environments": [
+   "offices",
+   "malls",
+   "hospitals' public areas",
+   "airports",
+   "campuses"
+  ],
+  "modalities": [
+   "egocentric video",
+   "third-person video"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "retail",
+  "name": "Retail and Consumer Goods",
+  "recorded": "shelf arrangement, product handling, sorting and store operations",
+  "environments": [
+   "kirana stores",
+   "supermarkets",
+   "phone stores",
+   "nurseries",
+   "bookstores"
+  ],
+  "modalities": [
+   "images",
+   "egocentric video",
+   "shelf photography"
+  ],
+  "equipment": [
+   "smartphones",
+   "head-mounted camera",
+   "shelf-scan rigs"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "fashion",
+  "name": "Fashion and Garment Manufacturing",
+  "recorded": "garment assembly, ironing, packing, shoemaking and accessory care",
+  "environments": [
+   "garment factories",
+   "tailoring units",
+   "boutiques",
+   "leather workshops"
+  ],
+  "modalities": [
+   "egocentric video",
+   "close-range video",
+   "images"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "printing",
+  "name": "Printing and Design",
+  "recorded": "offset and digital print operation, finishing, binding and signage",
+  "environments": [
+   "print shops",
+   "packaging printers",
+   "flex and signage units"
+  ],
+  "modalities": [
+   "video",
+   "high-resolution images"
+  ],
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera",
+   "colour-calibrated lighting"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "hardware",
+  "name": "Hardware and Building Materials",
+  "recorded": "sorting, counting, packing and dispatch of hardware and building materials",
+  "environments": [
+   "hardware stores",
+   "tile showrooms",
+   "building material depots"
+  ],
+  "modalities": [
+   "egocentric video",
+   "images"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "woodworking",
+  "name": "Woodworking and Fabrication",
+  "recorded": "sawing, planing, carving, sanding, painting and metal fabrication",
+  "environments": [
+   "carpentry workshops",
+   "furniture units",
+   "fabrication shops"
+  ],
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio"
+  ],
+  "equipment": [
+   "head-mounted camera with dust protection",
+   "tripod cameras"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "healthcare",
+  "name": "Healthcare and Life Sciences",
+  "recorded": "non-clinical and simulated workflows such as supply handling, sterilisation prep and training-lab procedures",
+  "environments": [
+   "training labs",
+   "hospital stores",
+   "pharmacies",
+   "simulation centres"
+  ],
+  "modalities": [
+   "video",
+   "images",
+   "audio"
+  ],
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "education",
+  "name": "Education, Training and Libraries",
+  "recorded": "classroom, training-counter and library operations",
+  "environments": [
+   "colleges",
+   "training institutes",
+   "public and academic libraries"
+  ],
+  "modalities": [
+   "third-person video",
+   "egocentric video",
+   "audio"
+  ],
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "sports",
+  "name": "Sports, Fitness and Recreation",
+  "recorded": "equipment handling, exercise form and facility operations",
+  "environments": [
+   "gyms",
+   "sports academies",
+   "recreation centres"
+  ],
+  "modalities": [
+   "multi-view video",
+   "pose data",
+   "IMU"
+  ],
+  "equipment": [
+   "tripod multi-view rigs",
+   "wearable IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "events",
+  "name": "Events and Entertainment",
+  "recorded": "stage, AV, seating setup and event sanitation",
+  "environments": [
+   "banquet halls",
+   "conference venues",
+   "wedding venues",
+   "auditoriums"
+  ],
+  "modalities": [
+   "egocentric video",
+   "time-lapse video"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "time-lapse cameras"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "waste",
+  "name": "Waste Management and Recycling",
+  "recorded": "segregation, hauling and material recovery",
+  "environments": [
+   "material recovery facilities",
+   "scrap dealers",
+   "municipal transfer points"
+  ],
+  "modalities": [
+   "egocentric video",
+   "images"
+  ],
+  "equipment": [
+   "ruggedised head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "energy",
+  "name": "Energy, Utilities and EV Infrastructure",
+  "recorded": "solar installation and cleaning, meter work, EV charging and battery swapping",
+  "environments": [
+   "rooftop solar sites",
+   "EV charging hubs",
+   "battery-swap stations",
+   "substations (permitted areas)"
+  ],
+  "modalities": [
+   "egocentric video",
+   "images",
+   "thermal imagery"
+  ],
+  "equipment": [
+   "helmet camera",
+   "smartphones",
+   "thermal camera (planned)"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "home-services",
+  "name": "Home Services and Repairs",
+  "recorded": "appliance repair, pest control, carpentry and painting in homes",
+  "environments": [
+   "customer homes (with occupant consent)",
+   "service centres"
+  ],
+  "modalities": [
+   "egocentric video",
+   "audio narration"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "transport",
+  "name": "Transportation and Public Infrastructure",
+  "recorded": "driving, two-wheeler riding, transit operations and road scenes",
+  "environments": [
+   "Indian roads",
+   "bus depots",
+   "railway yards (permitted)",
+   "parking facilities"
+  ],
+  "modalities": [
+   "dashcam video",
+   "GPS",
+   "IMU",
+   "images"
+  ],
+  "equipment": [
+   "dashcams",
+   "helmet cameras",
+   "GPS loggers"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "office",
+  "name": "Finance, Office and Document Operations",
+  "recorded": "document handling, scanning, form filling and desk workflows",
+  "environments": [
+   "back offices",
+   "BPO floors",
+   "bank branches (permitted)",
+   "co-working spaces"
+  ],
+  "modalities": [
+   "screen recordings",
+   "document images",
+   "egocentric video"
+  ],
+  "equipment": [
+   "document cameras",
+   "scanners",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "everyday-life",
+  "name": "Human Activities and Everyday Life",
+  "recorded": "daily-life activities outside work: commuting, shopping, socialising, personal routines",
+  "environments": [
+   "homes",
+   "markets",
+   "public spaces (with consent constraints)"
+  ],
+  "modalities": [
+   "egocentric video",
+   "audio",
+   "images"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "speech-audio",
+  "name": "Language, Speech and Audio",
+  "recorded": "read, spontaneous and conversational speech plus environmental audio",
+  "environments": [
+   "homes",
+   "studios",
+   "offices",
+   "streets",
+   "vehicles"
+  ],
+  "modalities": [
+   "speech audio",
+   "transcripts",
+   "ambient audio"
+  ],
+  "equipment": [
+   "smartphones",
+   "USB studio microphones",
+   "lavalier mics"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "visual-data",
+  "name": "Image, Video and Visual Data",
+  "recorded": "custom photographs and video of objects, scenes, products and documents",
+  "environments": [
+   "stores",
+   "streets",
+   "homes",
+   "studios"
+  ],
+  "modalities": [
+   "images",
+   "video"
+  ],
+  "equipment": [
+   "smartphones",
+   "mirrorless cameras",
+   "lighting kits"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "robotics",
+  "name": "Robotics and Physical AI",
+  "recorded": "human demonstrations and robot-side data for manipulation, navigation and evaluation",
+  "environments": [
+   "partner labs",
+   "mock homes",
+   "workstations",
+   "factory cells"
+  ],
+  "modalities": [
+   "egocentric video",
+   "teleoperation logs",
+   "proprioception",
+   "depth"
+  ],
+  "equipment": [
+   "demonstration rigs",
+   "teleoperation setups (planned)",
+   "RGB-D"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "motion-capture",
+  "name": "Motion Capture and Spatial Data",
+  "recorded": "body, hand and object motion with spatial coordinates",
+  "environments": [
+   "mocap studios (partner)",
+   "gyms",
+   "workshops"
+  ],
+  "modalities": [
+   "3D pose",
+   "marker/markerless mocap",
+   "IMU suits"
+  ],
+  "equipment": [
+   "optical mocap via partner studios (planned)",
+   "multi-view markerless rigs"
+  ],
+  "sensitivity": "medium",
+  "capability": "Planned"
+ },
+ {
+  "slug": "sensor",
+  "name": "Sensor and Teleoperation Data",
+  "recorded": "synchronised multi-sensor recordings and teleoperated robot sessions",
+  "environments": [
+   "labs",
+   "vehicles",
+   "factory cells"
+  ],
+  "modalities": [
+   "IMU",
+   "LiDAR",
+   "tactile",
+   "force/torque",
+   "teleop logs"
+  ],
+  "equipment": [
+   "sensor kits (planned)",
+   "time-sync hardware (planned)"
+  ],
+  "sensitivity": "medium",
+  "capability": "Planned"
+ },
+ {
+  "slug": "drone",
+  "name": "Drone, Aerial and Geospatial Data",
+  "recorded": "aerial imagery, mapping and inspection footage",
+  "environments": [
+   "farms",
+   "construction sites",
+   "solar parks",
+   "infrastructure corridors"
+  ],
+  "modalities": [
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS"
+  ],
+  "equipment": [
+   "DGCA-compliant drones via licensed remote pilots"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "household",
+  "name": "Household Chores and Home Activities",
+  "recorded": "cleaning, laundry, cooking, tidying and organising inside real homes",
+  "environments": [
+   "apartments",
+   "independent houses",
+   "shared homes (all with occupant consent)"
+  ],
+  "modalities": [
+   "egocentric video",
+   "hand pose",
+   "audio"
+  ],
+  "equipment": [
+   "head-mounted phone rigs",
+   "chest mounts"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "textiles",
+  "name": "Textiles, Handloom and Handicrafts",
+  "recorded": "weaving, dyeing, embroidery, pottery and craft production",
+  "environments": [
+   "handloom clusters",
+   "craft villages",
+   "dye houses",
+   "artisan workshops"
+  ],
+  "modalities": [
+   "egocentric video",
+   "close-range video",
+   "images"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "jewellery",
+  "name": "Jewellery, Gems and Precision Handwork",
+  "recorded": "polishing, setting, sorting and inspection of jewellery and gems",
+  "environments": [
+   "jewellery workshops",
+   "gem-sorting units",
+   "hallmarking centres (permitted)"
+  ],
+  "modalities": [
+   "macro video",
+   "high-resolution images"
+  ],
+  "equipment": [
+   "macro lenses",
+   "ring lights",
+   "top-down rigs"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ },
+ {
+  "slug": "lab",
+  "name": "Laboratory and Pharmaceutical Operations",
+  "recorded": "bench procedures, sample handling and packaging in permitted, non-confidential settings",
+  "environments": [
+   "teaching labs",
+   "QC labs (permitted)",
+   "pharmaceutical packing units"
+  ],
+  "modalities": [
+   "video",
+   "images"
+  ],
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "beauty",
+  "name": "Beauty, Salon and Grooming",
+  "recorded": "hair, nail and grooming services performed with client consent",
+  "environments": [
+   "salons",
+   "barber shops",
+   "training academies"
+  ],
+  "modalities": [
+   "third-person video",
+   "egocentric video"
+  ],
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "delivery",
+  "name": "Delivery, Last-Mile and Field Service",
+  "recorded": "parcel delivery, food delivery handover and field technician visits",
+  "environments": [
+   "delivery hubs",
+   "doorsteps (consented)",
+   "field sites"
+  ],
+  "modalities": [
+   "helmet video",
+   "egocentric video",
+   "GPS"
+  ],
+  "equipment": [
+   "helmet cameras",
+   "smartphones",
+   "GPS loggers"
+  ],
+  "sensitivity": "high",
+  "capability": "Custom"
+ },
+ {
+  "slug": "hand-object",
+  "name": "Hand-Object Interaction and Dexterous Manipulation",
+  "recorded": "scripted and natural grasping, tool use and fine manipulation tasks",
+  "environments": [
+   "tabletop stations",
+   "workshops",
+   "homes"
+  ],
+  "modalities": [
+   "egocentric video",
+   "hand pose",
+   "depth"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "RGB-D",
+   "hand-tracking rigs"
+  ],
+  "sensitivity": "low",
+  "capability": "Custom"
+ },
+ {
+  "slug": "dairy",
+  "name": "Animal Husbandry and Dairy",
+  "recorded": "milking, feeding, cleaning and dairy processing",
+  "environments": [
+   "dairy farms",
+   "cooperatives' collection centres",
+   "goshalas"
+  ],
+  "modalities": [
+   "egocentric video",
+   "images",
+   "audio"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "capability": "Custom"
+ }
+]

@@ -1,0 +1,1882 @@
+[
+ {
+  "key": "automotive/battery-testing-replacement",
+  "task": "Battery testing and replacement",
+  "category": "automotive",
+  "businessType": "Multi-brand car workshop",
+  "environment": "service bay with open bonnet",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/brake-pad-rotor-service",
+  "task": "Brake pad and rotor service",
+  "category": "automotive",
+  "businessType": "Car service centre",
+  "environment": "vehicle on lift with wheel removed",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/car-hand-drying-buffing",
+  "task": "Car hand drying and buffing",
+  "category": "automotive",
+  "businessType": "Car wash and detailing studio",
+  "environment": "wash bay or detailing booth",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/car-interior-vacuuming",
+  "task": "Car interior vacuuming",
+  "category": "automotive",
+  "businessType": "Car detailing studio",
+  "environment": "vehicle cabin",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/oil-fluid-change",
+  "task": "Oil and fluid change",
+  "category": "automotive",
+  "businessType": "Quick-service workshop",
+  "environment": "service pit or lift",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/tyre-dismount-mount",
+  "task": "Tyre dismount and mount",
+  "category": "automotive",
+  "businessType": "Tyre shop",
+  "environment": "tyre changer station",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/tyre-rotation-pressure-check",
+  "task": "Tyre rotation and pressure check",
+  "category": "automotive",
+  "businessType": "Car service centre",
+  "environment": "vehicle on lift",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/wheel-balancing",
+  "task": "Wheel balancing",
+  "category": "automotive",
+  "businessType": "Tyre and alignment shop",
+  "environment": "wheel balancer station",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/motorcycle-cleaning",
+  "task": "Motorcycle cleaning",
+  "category": "automotive",
+  "businessType": "Two-wheeler service centre",
+  "environment": "wash area",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/engine-cleaning",
+  "task": "Engine cleaning",
+  "category": "automotive",
+  "businessType": "Detailing workshop",
+  "environment": "engine bay",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/car-washing-polishing",
+  "task": "Car washing and polishing",
+  "category": "automotive",
+  "businessType": "Car wash",
+  "environment": "wash bay",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/bicycle-repair",
+  "task": "Bicycle repairing",
+  "category": "automotive",
+  "businessType": "Roadside or shop bicycle mechanic",
+  "environment": "repair stand or roadside stall",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/two-wheeler-general-service",
+  "task": "Two-wheeler periodic service",
+  "category": "automotive",
+  "businessType": "Authorised two-wheeler service centre",
+  "environment": "service bay",
+  "capability": "Custom"
+ },
+ {
+  "key": "automotive/windshield-replacement",
+  "task": "Windshield replacement",
+  "category": "automotive",
+  "businessType": "Auto glass workshop",
+  "environment": "service bay",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/drain-clearing-cleanup",
+  "task": "Drain clearing and cleanup",
+  "category": "construction",
+  "businessType": "Plumbing contractor",
+  "environment": "kitchen or bathroom drain",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/hvac-equipment-installation",
+  "task": "HVAC equipment installation",
+  "category": "construction",
+  "businessType": "HVAC contractor",
+  "environment": "indoor and outdoor unit locations",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/outlet-fixture-wiring",
+  "task": "Outlet and fixture wiring",
+  "category": "construction",
+  "businessType": "Electrical contractor",
+  "environment": "wall boxes and ceiling points",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/plumbing-fixture-installation",
+  "task": "Plumbing fixture installation",
+  "category": "construction",
+  "businessType": "Plumbing contractor",
+  "environment": "bathroom and kitchen",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/plumbing-inspection-repair",
+  "task": "Plumbing inspection and repair",
+  "category": "construction",
+  "businessType": "Plumbing contractor",
+  "environment": "bathrooms; kitchens; utility areas",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/wall-plastering",
+  "task": "Wall plastering",
+  "category": "construction",
+  "businessType": "Masonry contractor",
+  "environment": "building interior walls",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/tile-laying",
+  "task": "Floor and wall tile laying",
+  "category": "construction",
+  "businessType": "Tiling contractor",
+  "environment": "residential floors and bathrooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/rebar-tying",
+  "task": "Rebar tying",
+  "category": "construction",
+  "businessType": "Civil contractor",
+  "environment": "slab and column formwork",
+  "capability": "Custom"
+ },
+ {
+  "key": "construction/wall-painting",
+  "task": "Interior wall painting",
+  "category": "construction",
+  "businessType": "Painting contractor",
+  "environment": "residential rooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/butcher-meat-cutting",
+  "task": "Butcher meat cutting",
+  "category": "kitchen",
+  "businessType": "Butcher shop or meat processing kitchen",
+  "environment": "butcher counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/commercial-line-cooking",
+  "task": "Commercial cooking and line cooking",
+  "category": "kitchen",
+  "businessType": "Restaurant",
+  "environment": "hot line",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/mise-en-place-food-prep",
+  "task": "Food preparation and mise en place",
+  "category": "kitchen",
+  "businessType": "Restaurant or hotel kitchen",
+  "environment": "prep station",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/meal-preparation",
+  "task": "Meal preparation",
+  "category": "kitchen",
+  "businessType": "Home kitchen or tiffin service",
+  "environment": "home kitchen",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/restaurant-dishwashing",
+  "task": "Restaurant dishwashing",
+  "category": "kitchen",
+  "businessType": "Restaurant",
+  "environment": "dish pit",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/kitchen-deep-cleaning",
+  "task": "Restaurant kitchen deep cleaning",
+  "category": "kitchen",
+  "businessType": "Restaurant",
+  "environment": "full kitchen after service",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/line-setup-breakdown",
+  "task": "Restaurant line setup and breakdown",
+  "category": "kitchen",
+  "businessType": "Restaurant",
+  "environment": "hot and cold lines",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/cooking-mixing",
+  "task": "Cooking and mixing food items",
+  "category": "kitchen",
+  "businessType": "Food business kitchen",
+  "environment": "cooking station",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/cake-decoration",
+  "task": "Cake decoration",
+  "category": "kitchen",
+  "businessType": "Bakery",
+  "environment": "decorating table",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/pastry-making",
+  "task": "Pastry making",
+  "category": "kitchen",
+  "businessType": "Bakery or patisserie",
+  "environment": "pastry bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/fruit-peeling-juice",
+  "task": "Fruit peeling and juice preparation",
+  "category": "kitchen",
+  "businessType": "Juice bar",
+  "environment": "juice counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/vegetable-prep-cooking",
+  "task": "Vegetable preparation and cooking",
+  "category": "kitchen",
+  "businessType": "Restaurant or home kitchen",
+  "environment": "prep and cooking stations",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/dough-preparation",
+  "task": "Dough preparation",
+  "category": "kitchen",
+  "businessType": "Bakery or roti kitchen",
+  "environment": "dough station",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/tandoor-roti-making",
+  "task": "Tandoor roti and naan making",
+  "category": "kitchen",
+  "businessType": "Dhaba or restaurant",
+  "environment": "tandoor station",
+  "capability": "Custom"
+ },
+ {
+  "key": "kitchen/dosa-making",
+  "task": "Dosa preparation on tawa",
+  "category": "kitchen",
+  "businessType": "South Indian restaurant",
+  "environment": "griddle station",
+  "capability": "Custom"
+ },
+ {
+  "key": "food-processing/production-line-operation",
+  "task": "Food production line operation",
+  "category": "food-processing",
+  "businessType": "Food processing plant",
+  "environment": "production line",
+  "capability": "Custom"
+ },
+ {
+  "key": "food-processing/momo-dumpling-making",
+  "task": "Dumpling and momo making",
+  "category": "food-processing",
+  "businessType": "Momo store or production kitchen",
+  "environment": "prep table",
+  "capability": "Custom"
+ },
+ {
+  "key": "food-processing/food-item-packing",
+  "task": "Packing food items",
+  "category": "food-processing",
+  "businessType": "Food packing unit",
+  "environment": "packing table",
+  "capability": "Custom"
+ },
+ {
+  "key": "food-processing/snack-frying-packing",
+  "task": "Namkeen frying and packing",
+  "category": "food-processing",
+  "businessType": "Snack manufacturer",
+  "environment": "fryer and packing area",
+  "capability": "Custom"
+ },
+ {
+  "key": "food-processing/spice-grinding-packing",
+  "task": "Spice grinding and packing",
+  "category": "food-processing",
+  "businessType": "Spice processing unit",
+  "environment": "grinding room",
+  "capability": "Custom"
+ },
+ {
+  "key": "food-processing/sweet-shop-production",
+  "task": "Sweet shop production",
+  "category": "food-processing",
+  "businessType": "Mithai manufacturer",
+  "environment": "sweet kitchen",
+  "capability": "Custom"
+ },
+ {
+  "key": "hospitality/room-housekeeping",
+  "task": "Hotel room housekeeping",
+  "category": "hospitality",
+  "businessType": "Hotel",
+  "environment": "guest rooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "hospitality/amenity-restocking",
+  "task": "Hotel amenity restocking",
+  "category": "hospitality",
+  "businessType": "Hotel",
+  "environment": "guest rooms and pantry",
+  "capability": "Custom"
+ },
+ {
+  "key": "hospitality/bathroom-deep-cleaning",
+  "task": "Hotel bathroom deep cleaning",
+  "category": "hospitality",
+  "businessType": "Hotel",
+  "environment": "guest bathrooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "hospitality/pool-spa-maintenance",
+  "task": "Hotel pool and spa maintenance",
+  "category": "hospitality",
+  "businessType": "Resort or hotel",
+  "environment": "pool deck and plant room",
+  "capability": "Custom"
+ },
+ {
+  "key": "hospitality/luggage-handling",
+  "task": "Luggage handling",
+  "category": "hospitality",
+  "businessType": "Hotel",
+  "environment": "lobby and corridors",
+  "capability": "Custom"
+ },
+ {
+  "key": "hospitality/banquet-table-setting",
+  "task": "Banquet table setting",
+  "category": "hospitality",
+  "businessType": "Hotel banquet team",
+  "environment": "banquet hall",
+  "capability": "Custom"
+ },
+ {
+  "key": "laundry/industrial-washer-dryer-operation",
+  "task": "Industrial washer and dryer operation",
+  "category": "laundry",
+  "businessType": "Commercial laundry",
+  "environment": "wash floor",
+  "capability": "Custom"
+ },
+ {
+  "key": "laundry/ironing-folding",
+  "task": "Ironing and folding",
+  "category": "laundry",
+  "businessType": "Laundry or dry cleaner",
+  "environment": "ironing station",
+  "capability": "Custom"
+ },
+ {
+  "key": "laundry/soiled-linen-sorting",
+  "task": "Soiled linen sorting and loading",
+  "category": "laundry",
+  "businessType": "Hotel or hospital laundry",
+  "environment": "sorting area",
+  "capability": "Custom"
+ },
+ {
+  "key": "laundry/dry-cleaning-spotting",
+  "task": "Dry-cleaning stain spotting",
+  "category": "laundry",
+  "businessType": "Dry cleaner",
+  "environment": "spotting board",
+  "capability": "Custom"
+ },
+ {
+  "key": "janitorial/carpet-extraction",
+  "task": "Carpet extraction",
+  "category": "janitorial",
+  "businessType": "Facility management company",
+  "environment": "offices and hotels",
+  "capability": "Custom"
+ },
+ {
+  "key": "janitorial/commercial-cleaning",
+  "task": "Commercial cleaning and janitorial work",
+  "category": "janitorial",
+  "businessType": "Facility management company",
+  "environment": "offices",
+  "capability": "Custom"
+ },
+ {
+  "key": "janitorial/floor-stripping-waxing",
+  "task": "Floor stripping and waxing",
+  "category": "janitorial",
+  "businessType": "Facility management company",
+  "environment": "large floors",
+  "capability": "Custom"
+ },
+ {
+  "key": "janitorial/kitchen-trash-recycling",
+  "task": "Kitchen trash and recycling",
+  "category": "janitorial",
+  "businessType": "Restaurant or office pantry",
+  "environment": "bin area",
+  "capability": "Custom"
+ },
+ {
+  "key": "janitorial/lobby-common-area-cleaning",
+  "task": "Lobby and common-area cleaning",
+  "category": "janitorial",
+  "businessType": "Facility management company",
+  "environment": "lobbies; lifts; corridors",
+  "capability": "Custom"
+ },
+ {
+  "key": "janitorial/site-cleanup",
+  "task": "Site cleanup",
+  "category": "janitorial",
+  "businessType": "Construction or event cleanup crew",
+  "environment": "post-work sites",
+  "capability": "Custom"
+ },
+ {
+  "key": "janitorial/window-glass-cleaning",
+  "task": "Window and glass cleaning",
+  "category": "janitorial",
+  "businessType": "Facility management company",
+  "environment": "windows and partitions",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/filter-component-replacement",
+  "task": "Filter and component replacement",
+  "category": "manufacturing",
+  "businessType": "Plant maintenance team",
+  "environment": "machines and HVAC units",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/hardware-installation",
+  "task": "Hardware installation",
+  "category": "manufacturing",
+  "businessType": "Assembly unit or fit-out contractor",
+  "environment": "assembly bench or site",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/packaging-assembly",
+  "task": "Packaging assembly",
+  "category": "manufacturing",
+  "businessType": "Packaging unit",
+  "environment": "packing tables",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/box-assembly-packing",
+  "task": "Box assembly and packing",
+  "category": "manufacturing",
+  "businessType": "Warehouse or factory",
+  "environment": "packing line",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/machine-tending",
+  "task": "CNC machine tending",
+  "category": "manufacturing",
+  "businessType": "Machine shop",
+  "environment": "CNC cell",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/quality-inspection",
+  "task": "Manual quality inspection",
+  "category": "manufacturing",
+  "businessType": "Manufacturing unit",
+  "environment": "inspection table",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/screw-fastening-assembly",
+  "task": "Screw fastening assembly",
+  "category": "manufacturing",
+  "businessType": "Assembly line",
+  "environment": "workstation",
+  "capability": "Custom"
+ },
+ {
+  "key": "manufacturing/kitting",
+  "task": "Parts kitting",
+  "category": "manufacturing",
+  "businessType": "Manufacturing or MRO unit",
+  "environment": "kitting area",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/cable-harness-assembly",
+  "task": "Cable harness assembly",
+  "category": "electronics",
+  "businessType": "EMS or auto-component maker",
+  "environment": "harness board",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/device-repair",
+  "task": "Device repair",
+  "category": "electronics",
+  "businessType": "Repair shop",
+  "environment": "repair bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/laptop-repair",
+  "task": "Laptop repair",
+  "category": "electronics",
+  "businessType": "Laptop service centre",
+  "environment": "repair bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/smartphone-screen-replacement",
+  "task": "Smartphone screen replacement",
+  "category": "electronics",
+  "businessType": "Mobile repair shop",
+  "environment": "repair bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/soldering-rework",
+  "task": "PCB soldering and rework",
+  "category": "electronics",
+  "businessType": "EMS or repair unit",
+  "environment": "ESD bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/pcb-visual-inspection",
+  "task": "PCB visual inspection",
+  "category": "electronics",
+  "businessType": "EMS line",
+  "environment": "inspection station",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/appliance-repair-bench",
+  "task": "Home appliance bench repair",
+  "category": "electronics",
+  "businessType": "Appliance service centre",
+  "environment": "repair bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "electronics/e-waste-dismantling",
+  "task": "E-waste dismantling",
+  "category": "electronics",
+  "businessType": "Authorised e-waste recycler",
+  "environment": "dismantling line",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/outbound-truck-loading",
+  "task": "Loading outbound trucks",
+  "category": "logistics",
+  "businessType": "Warehouse or 3PL",
+  "environment": "loading dock",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/order-picking",
+  "task": "Order picking",
+  "category": "logistics",
+  "businessType": "E-commerce fulfilment centre",
+  "environment": "racked aisles",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/packing-labelling",
+  "task": "Packing and labelling",
+  "category": "logistics",
+  "businessType": "Fulfilment centre",
+  "environment": "packing station",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/receiving-unloading",
+  "task": "Receiving and unloading",
+  "category": "logistics",
+  "businessType": "Warehouse",
+  "environment": "inbound dock",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/sorting-organising-items",
+  "task": "Sorting and organising items",
+  "category": "logistics",
+  "businessType": "Warehouse or store backroom",
+  "environment": "sorting table",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/dark-store-picking",
+  "task": "Quick-commerce dark store picking",
+  "category": "logistics",
+  "businessType": "Quick-commerce dark store",
+  "environment": "compact dark store aisles",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/returns-processing",
+  "task": "Returns processing",
+  "category": "logistics",
+  "businessType": "Fulfilment centre",
+  "environment": "returns desk",
+  "capability": "Custom"
+ },
+ {
+  "key": "logistics/pallet-wrapping",
+  "task": "Pallet stretch wrapping",
+  "category": "logistics",
+  "businessType": "Warehouse",
+  "environment": "dispatch area",
+  "capability": "Custom"
+ },
+ {
+  "key": "waste/recycling-container-hauling",
+  "task": "Recycling container hauling",
+  "category": "waste",
+  "businessType": "Waste management company",
+  "environment": "collection points",
+  "capability": "Custom"
+ },
+ {
+  "key": "waste/dry-waste-segregation",
+  "task": "Dry waste segregation",
+  "category": "waste",
+  "businessType": "Material recovery facility",
+  "environment": "sorting line",
+  "capability": "Custom"
+ },
+ {
+  "key": "waste/scrap-sorting",
+  "task": "Scrap metal and plastic sorting",
+  "category": "waste",
+  "businessType": "Scrap dealer (kabadiwala)",
+  "environment": "scrap yard",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/shoemaking",
+  "task": "Shoemaking",
+  "category": "fashion",
+  "businessType": "Footwear workshop",
+  "environment": "lasting bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/hanging-ironing-clothes",
+  "task": "Hanging and ironing clothes",
+  "category": "fashion",
+  "businessType": "Boutique or garment store",
+  "environment": "store backroom",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/bridal-dress-jewellery-cleaning",
+  "task": "Cleaning bridal dresses and jewellery",
+  "category": "fashion",
+  "businessType": "Bridal boutique or specialist cleaner",
+  "environment": "cleaning room",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/leather-goods-non-stitch",
+  "task": "Leather goods manufacturing without stitching",
+  "category": "fashion",
+  "businessType": "Leather goods workshop",
+  "environment": "cutting and finishing bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/fabric-assembly",
+  "task": "Fabric assembly",
+  "category": "fashion",
+  "businessType": "Garment factory",
+  "environment": "cutting and assembly tables",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/garment-packing",
+  "task": "Garment packing",
+  "category": "fashion",
+  "businessType": "Garment exporter or warehouse",
+  "environment": "packing tables",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/sewing-machine-operation",
+  "task": "Industrial sewing machine operation",
+  "category": "fashion",
+  "businessType": "Garment factory",
+  "environment": "sewing line",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/tailoring-alterations",
+  "task": "Tailoring and alterations",
+  "category": "fashion",
+  "businessType": "Tailor shop",
+  "environment": "tailor's table",
+  "capability": "Custom"
+ },
+ {
+  "key": "fashion/saree-folding-display",
+  "task": "Saree folding and display",
+  "category": "fashion",
+  "businessType": "Saree retailer",
+  "environment": "store counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/candy-sorting-arranging",
+  "task": "Sorting and arranging candy",
+  "category": "retail",
+  "businessType": "Confectionery retailer",
+  "environment": "store shelves",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/cleaning-supplies-organising",
+  "task": "Organising and cleaning supplies",
+  "category": "retail",
+  "businessType": "Retail store",
+  "environment": "household-goods aisle",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/mobile-phone-organising",
+  "task": "Organising mobile phones",
+  "category": "retail",
+  "businessType": "Mobile phone retailer",
+  "environment": "display counters",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/plant-arrangement",
+  "task": "Plant arrangement",
+  "category": "retail",
+  "businessType": "Plant nursery",
+  "environment": "nursery beds and displays",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/bookstore-stationery-operations",
+  "task": "Bookstore and stationery store operations",
+  "category": "retail",
+  "businessType": "Bookstore or stationery shop",
+  "environment": "aisles and counters",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/kirana-shelf-restocking",
+  "task": "Kirana shelf restocking",
+  "category": "retail",
+  "businessType": "Kirana (neighbourhood) store",
+  "environment": "compact shelves",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/billing-counter-operations",
+  "task": "Billing counter operations",
+  "category": "retail",
+  "businessType": "Supermarket",
+  "environment": "checkout counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "retail/fresh-produce-sorting",
+  "task": "Fresh produce sorting",
+  "category": "retail",
+  "businessType": "Supermarket or mandi",
+  "environment": "produce area",
+  "capability": "Custom"
+ },
+ {
+  "key": "printing/offset-press-operation",
+  "task": "Offset press operation",
+  "category": "printing",
+  "businessType": "Commercial printer",
+  "environment": "press room",
+  "capability": "Custom"
+ },
+ {
+  "key": "printing/print-finishing-binding",
+  "task": "Print finishing and binding",
+  "category": "printing",
+  "businessType": "Print shop",
+  "environment": "finishing area",
+  "capability": "Custom"
+ },
+ {
+  "key": "printing/flex-banner-printing",
+  "task": "Flex banner printing and mounting",
+  "category": "printing",
+  "businessType": "Signage shop",
+  "environment": "large-format printer and frame area",
+  "capability": "Custom"
+ },
+ {
+  "key": "printing/screen-printing",
+  "task": "Screen printing",
+  "category": "printing",
+  "businessType": "Textile or merchandise printer",
+  "environment": "print table",
+  "capability": "Custom"
+ },
+ {
+  "key": "hardware/hardware-sorting",
+  "task": "Sorting and organising hardware items",
+  "category": "hardware",
+  "businessType": "Hardware store",
+  "environment": "stock room",
+  "capability": "Custom"
+ },
+ {
+  "key": "hardware/tile-packaging",
+  "task": "Tile packaging",
+  "category": "hardware",
+  "businessType": "Tile manufacturer or distributor",
+  "environment": "packing area",
+  "capability": "Custom"
+ },
+ {
+  "key": "hardware/paint-tinting",
+  "task": "Paint tinting at dealer counter",
+  "category": "hardware",
+  "businessType": "Paint dealer",
+  "environment": "tinting machine counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "hardware/cement-bag-handling",
+  "task": "Cement bag handling",
+  "category": "hardware",
+  "businessType": "Building material depot",
+  "environment": "stockyard",
+  "capability": "Custom"
+ },
+ {
+  "key": "woodworking/painting-priming",
+  "task": "Painting and priming",
+  "category": "woodworking",
+  "businessType": "Furniture or fabrication workshop",
+  "environment": "finishing booth",
+  "capability": "Custom"
+ },
+ {
+  "key": "woodworking/general-woodworking",
+  "task": "Woodworking",
+  "category": "woodworking",
+  "businessType": "Carpentry workshop",
+  "environment": "workbench",
+  "capability": "Custom"
+ },
+ {
+  "key": "woodworking/wood-carving-sawing",
+  "task": "Wood carving and sawing",
+  "category": "woodworking",
+  "businessType": "Woodcraft workshop",
+  "environment": "carving bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "woodworking/wood-planing-shaping",
+  "task": "Wood planing and shaping",
+  "category": "woodworking",
+  "businessType": "Carpentry workshop",
+  "environment": "workbench",
+  "capability": "Custom"
+ },
+ {
+  "key": "woodworking/furniture-assembly",
+  "task": "Furniture assembly",
+  "category": "woodworking",
+  "businessType": "Furniture maker or installer",
+  "environment": "assembly area",
+  "capability": "Custom"
+ },
+ {
+  "key": "woodworking/metal-welding",
+  "task": "Metal fabrication and welding",
+  "category": "woodworking",
+  "businessType": "Fabrication shop",
+  "environment": "welding bay",
+  "capability": "Custom"
+ },
+ {
+  "key": "healthcare/hospital-supply-restocking",
+  "task": "Hospital supply restocking",
+  "category": "healthcare",
+  "businessType": "Hospital stores (with approval)",
+  "environment": "supply rooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "healthcare/instrument-tray-prep-simulated",
+  "task": "Surgical instrument tray preparation (simulated)",
+  "category": "healthcare",
+  "businessType": "Training lab or CSSD (with approval)",
+  "environment": "sterilisation prep area",
+  "capability": "Custom"
+ },
+ {
+  "key": "healthcare/pharmacy-dispensing",
+  "task": "Pharmacy shelf picking and dispensing",
+  "category": "healthcare",
+  "businessType": "Retail pharmacy",
+  "environment": "pharmacy counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "healthcare/wheelchair-assistance-simulated",
+  "task": "Mobility assistance (simulated)",
+  "category": "healthcare",
+  "businessType": "Care training institute",
+  "environment": "training ward",
+  "capability": "Custom"
+ },
+ {
+  "key": "healthcare/hand-hygiene-ppe-donning",
+  "task": "Hand hygiene and PPE donning",
+  "category": "healthcare",
+  "businessType": "Training institute",
+  "environment": "training room",
+  "capability": "Custom"
+ },
+ {
+  "key": "education/classroom-activities",
+  "task": "Classroom activities",
+  "category": "education",
+  "businessType": "College or training institute",
+  "environment": "classroom",
+  "capability": "Custom"
+ },
+ {
+  "key": "education/training-counters",
+  "task": "Training counters",
+  "category": "education",
+  "businessType": "Training institute",
+  "environment": "demonstration counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "education/library-stacks",
+  "task": "Library stacks",
+  "category": "education",
+  "businessType": "Library",
+  "environment": "stacks area",
+  "capability": "Custom"
+ },
+ {
+  "key": "education/library-shelving",
+  "task": "Library shelving",
+  "category": "education",
+  "businessType": "Library",
+  "environment": "shelves",
+  "capability": "Custom"
+ },
+ {
+  "key": "education/library-circulation",
+  "task": "Library circulation",
+  "category": "education",
+  "businessType": "Library",
+  "environment": "circulation desk",
+  "capability": "Custom"
+ },
+ {
+  "key": "education/lab-practical-demonstration",
+  "task": "Science lab practical demonstration",
+  "category": "education",
+  "businessType": "College lab",
+  "environment": "teaching lab",
+  "capability": "Custom"
+ },
+ {
+  "key": "sports/gym-equipment-setup",
+  "task": "Gym equipment setup and handling",
+  "category": "sports",
+  "businessType": "Gym",
+  "environment": "gym floor",
+  "capability": "Custom"
+ },
+ {
+  "key": "sports/exercise-form-recording",
+  "task": "Exercise form recording",
+  "category": "sports",
+  "businessType": "Gym or fitness studio",
+  "environment": "gym floor",
+  "capability": "Custom"
+ },
+ {
+  "key": "sports/sports-ground-maintenance",
+  "task": "Sports ground maintenance",
+  "category": "sports",
+  "businessType": "Sports academy",
+  "environment": "courts and pitches",
+  "capability": "Custom"
+ },
+ {
+  "key": "events/av-cable-management",
+  "task": "AV and cable management",
+  "category": "events",
+  "businessType": "Event production company",
+  "environment": "stage and FOH",
+  "capability": "Custom"
+ },
+ {
+  "key": "events/event-restroom-sanitation",
+  "task": "Event restroom sanitation",
+  "category": "events",
+  "businessType": "Event services company",
+  "environment": "temporary restrooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "events/table-chair-arrangement",
+  "task": "Event table and chair arrangement",
+  "category": "events",
+  "businessType": "Event venue",
+  "environment": "halls and lawns",
+  "capability": "Custom"
+ },
+ {
+  "key": "events/stage-setup-teardown",
+  "task": "Stage and equipment setup and teardown",
+  "category": "events",
+  "businessType": "Event production company",
+  "environment": "venues",
+  "capability": "Custom"
+ },
+ {
+  "key": "events/wedding-decor-setup",
+  "task": "Wedding decor setup",
+  "category": "events",
+  "businessType": "Decorator",
+  "environment": "wedding venues",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/manual-harvesting",
+  "task": "Manual crop harvesting",
+  "category": "agriculture",
+  "businessType": "Farm",
+  "environment": "fields",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/transplanting-seedlings",
+  "task": "Seedling transplanting",
+  "category": "agriculture",
+  "businessType": "Farm or nursery",
+  "environment": "paddy fields and beds",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/fruit-grading-packhouse",
+  "task": "Fruit grading in pack-house",
+  "category": "agriculture",
+  "businessType": "Pack-house",
+  "environment": "grading tables",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/crop-disease-imaging",
+  "task": "Crop disease field imaging",
+  "category": "agriculture",
+  "businessType": "Agronomy partner farms",
+  "environment": "fields",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/polyhouse-operations",
+  "task": "Polyhouse and greenhouse operations",
+  "category": "agriculture",
+  "businessType": "Polyhouse grower",
+  "environment": "polyhouses",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/tractor-implement-hitching",
+  "task": "Tractor implement hitching",
+  "category": "agriculture",
+  "businessType": "Farm",
+  "environment": "farmyard",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/grain-cleaning-bagging",
+  "task": "Grain cleaning and bagging",
+  "category": "agriculture",
+  "businessType": "Farm or mandi",
+  "environment": "threshing floor",
+  "capability": "Custom"
+ },
+ {
+  "key": "agriculture/nursery-potting",
+  "task": "Nursery potting and propagation",
+  "category": "agriculture",
+  "businessType": "Plant nursery",
+  "environment": "potting area",
+  "capability": "Custom"
+ },
+ {
+  "key": "dairy/milking-operations",
+  "task": "Milking operations",
+  "category": "dairy",
+  "businessType": "Dairy farm",
+  "environment": "milking shed",
+  "capability": "Custom"
+ },
+ {
+  "key": "dairy/fodder-preparation",
+  "task": "Fodder chopping and feeding",
+  "category": "dairy",
+  "businessType": "Dairy farm",
+  "environment": "feed area",
+  "capability": "Custom"
+ },
+ {
+  "key": "dairy/milk-collection-centre",
+  "task": "Milk collection centre operations",
+  "category": "dairy",
+  "businessType": "Dairy cooperative",
+  "environment": "collection centre",
+  "capability": "Custom"
+ },
+ {
+  "key": "dairy/cattle-shed-cleaning",
+  "task": "Cattle shed cleaning",
+  "category": "dairy",
+  "businessType": "Dairy farm",
+  "environment": "cattle shed",
+  "capability": "Custom"
+ },
+ {
+  "key": "hospitality/front-desk-check-in-simulated",
+  "task": "Front desk check-in (simulated)",
+  "category": "hospitality",
+  "businessType": "Hotel training property",
+  "environment": "front desk",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/laundry-folding-home",
+  "task": "Home laundry folding",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "bedrooms and living rooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/dishwashing-home",
+  "task": "Home dishwashing",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "home kitchen sink",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/floor-sweeping-mopping",
+  "task": "Floor sweeping and mopping",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "home floors",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/tidying-decluttering",
+  "task": "Tidying and decluttering",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "living rooms and bedrooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/bed-making-home",
+  "task": "Bed making at home",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "bedrooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/grocery-unpacking",
+  "task": "Grocery unpacking and storage",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "kitchen",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/vegetable-cutting-home",
+  "task": "Vegetable cutting at home",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "home kitchen",
+  "capability": "Custom"
+ },
+ {
+  "key": "household/plant-watering-balcony",
+  "task": "Balcony plant care",
+  "category": "household",
+  "businessType": "Households (consented)",
+  "environment": "balconies",
+  "capability": "Custom"
+ },
+ {
+  "key": "home-services/ac-servicing-at-home",
+  "task": "AC servicing at home",
+  "category": "home-services",
+  "businessType": "Home services provider",
+  "environment": "customer home",
+  "capability": "Custom"
+ },
+ {
+  "key": "home-services/ro-purifier-servicing",
+  "task": "Water purifier servicing",
+  "category": "home-services",
+  "businessType": "Home services provider",
+  "environment": "customer kitchen",
+  "capability": "Custom"
+ },
+ {
+  "key": "home-services/pest-control-treatment",
+  "task": "Pest control treatment",
+  "category": "home-services",
+  "businessType": "Pest control company",
+  "environment": "homes and offices",
+  "capability": "Custom"
+ },
+ {
+  "key": "home-services/home-carpentry-repair",
+  "task": "Home carpentry repair",
+  "category": "home-services",
+  "businessType": "Home services provider",
+  "environment": "customer home",
+  "capability": "Custom"
+ },
+ {
+  "key": "home-services/electrical-fault-repair",
+  "task": "Home electrical fault repair",
+  "category": "home-services",
+  "businessType": "Home services provider",
+  "environment": "customer home",
+  "capability": "Custom"
+ },
+ {
+  "key": "home-services/bathroom-cleaning-service",
+  "task": "Professional bathroom cleaning",
+  "category": "home-services",
+  "businessType": "Home services provider",
+  "environment": "customer bathroom",
+  "capability": "Custom"
+ },
+ {
+  "key": "beauty/haircut-barber",
+  "task": "Haircut at barber shop",
+  "category": "beauty",
+  "businessType": "Barber shop",
+  "environment": "salon chair",
+  "capability": "Custom"
+ },
+ {
+  "key": "beauty/manicure-pedicure",
+  "task": "Manicure and pedicure",
+  "category": "beauty",
+  "businessType": "Salon",
+  "environment": "nail station",
+  "capability": "Custom"
+ },
+ {
+  "key": "beauty/hair-styling-blowdry",
+  "task": "Hair styling and blow-dry",
+  "category": "beauty",
+  "businessType": "Salon",
+  "environment": "styling chair",
+  "capability": "Custom"
+ },
+ {
+  "key": "beauty/mehendi-application",
+  "task": "Mehendi application",
+  "category": "beauty",
+  "businessType": "Mehendi artist",
+  "environment": "client seating",
+  "capability": "Custom"
+ },
+ {
+  "key": "delivery/parcel-delivery-handover",
+  "task": "Parcel delivery and handover",
+  "category": "delivery",
+  "businessType": "Logistics delivery partner",
+  "environment": "doorsteps (consented)",
+  "capability": "Custom"
+ },
+ {
+  "key": "delivery/food-delivery-pickup",
+  "task": "Food order pickup at restaurant",
+  "category": "delivery",
+  "businessType": "Food delivery partner",
+  "environment": "restaurant counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "delivery/two-wheeler-delivery-riding",
+  "task": "Two-wheeler delivery riding",
+  "category": "delivery",
+  "businessType": "Delivery partner",
+  "environment": "city roads",
+  "capability": "Custom"
+ },
+ {
+  "key": "delivery/field-technician-visit",
+  "task": "Field technician installation visit",
+  "category": "delivery",
+  "businessType": "Broadband or DTH provider",
+  "environment": "customer premises",
+  "capability": "Custom"
+ },
+ {
+  "key": "transport/dashcam-urban-driving",
+  "task": "Urban dashcam driving",
+  "category": "transport",
+  "businessType": "Fleet and cab partners",
+  "environment": "city roads",
+  "capability": "Custom"
+ },
+ {
+  "key": "transport/bus-depot-operations",
+  "task": "Bus depot operations",
+  "category": "transport",
+  "businessType": "Transport operator (permitted)",
+  "environment": "bus depot",
+  "capability": "Custom"
+ },
+ {
+  "key": "transport/parking-operations",
+  "task": "Parking facility operations",
+  "category": "transport",
+  "businessType": "Parking operator",
+  "environment": "parking lots",
+  "capability": "Custom"
+ },
+ {
+  "key": "transport/auto-rickshaw-operations",
+  "task": "Auto-rickshaw daily operations",
+  "category": "transport",
+  "businessType": "Auto-rickshaw drivers (consented)",
+  "environment": "city roads and stands",
+  "capability": "Custom"
+ },
+ {
+  "key": "energy/rooftop-solar-installation",
+  "task": "Rooftop solar installation",
+  "category": "energy",
+  "businessType": "Solar EPC installer",
+  "environment": "rooftops",
+  "capability": "Custom"
+ },
+ {
+  "key": "energy/solar-panel-cleaning",
+  "task": "Solar panel cleaning",
+  "category": "energy",
+  "businessType": "Solar O&M provider",
+  "environment": "solar rooftops and parks",
+  "capability": "Custom"
+ },
+ {
+  "key": "energy/ev-battery-swapping",
+  "task": "EV battery swapping",
+  "category": "energy",
+  "businessType": "Battery-swap operator",
+  "environment": "swap station",
+  "capability": "Custom"
+ },
+ {
+  "key": "energy/ev-charger-connection",
+  "task": "EV charger connection",
+  "category": "energy",
+  "businessType": "Charging hub operator",
+  "environment": "charging bays",
+  "capability": "Custom"
+ },
+ {
+  "key": "energy/meter-reading-installation",
+  "task": "Electricity meter installation",
+  "category": "energy",
+  "businessType": "Utility contractor",
+  "environment": "customer premises",
+  "capability": "Custom"
+ },
+ {
+  "key": "office/document-scanning",
+  "task": "Document scanning and digitisation",
+  "category": "office",
+  "businessType": "Back-office or digitisation agency",
+  "environment": "scanning room",
+  "capability": "Custom"
+ },
+ {
+  "key": "office/form-filling-handwritten",
+  "task": "Handwritten form filling",
+  "category": "office",
+  "businessType": "Consented contributors",
+  "environment": "desks",
+  "capability": "Custom"
+ },
+ {
+  "key": "office/mailroom-sorting",
+  "task": "Mailroom sorting",
+  "category": "office",
+  "businessType": "Corporate mailroom",
+  "environment": "mailroom",
+  "capability": "Custom"
+ },
+ {
+  "key": "office/desk-computer-workflows",
+  "task": "Desk computer workflows",
+  "category": "office",
+  "businessType": "Office teams (consented)",
+  "environment": "workstations",
+  "capability": "Custom"
+ },
+ {
+  "key": "office/cash-counting-simulated",
+  "task": "Cash handling (simulated)",
+  "category": "office",
+  "businessType": "Training institute",
+  "environment": "counter",
+  "capability": "Custom"
+ },
+ {
+  "key": "everyday-life/street-market-shopping",
+  "task": "Street market shopping",
+  "category": "everyday-life",
+  "businessType": "Consented contributors",
+  "environment": "local markets",
+  "capability": "Custom"
+ },
+ {
+  "key": "everyday-life/public-transit-commute",
+  "task": "Public transit commute",
+  "category": "everyday-life",
+  "businessType": "Consented contributors",
+  "environment": "metro and bus",
+  "capability": "Custom"
+ },
+ {
+  "key": "everyday-life/personal-grooming-routine",
+  "task": "Personal grooming routine",
+  "category": "everyday-life",
+  "businessType": "Consented contributors",
+  "environment": "homes",
+  "capability": "Custom"
+ },
+ {
+  "key": "everyday-life/cooking-family-meal",
+  "task": "Cooking a family meal",
+  "category": "everyday-life",
+  "businessType": "Consented contributors",
+  "environment": "home kitchens",
+  "capability": "Custom"
+ },
+ {
+  "key": "speech-audio/read-speech-recording",
+  "task": "Scripted read speech recording",
+  "category": "speech-audio",
+  "businessType": "Consented speakers",
+  "environment": "quiet rooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "speech-audio/conversational-speech",
+  "task": "Two-party conversational speech",
+  "category": "speech-audio",
+  "businessType": "Consented speaker pairs",
+  "environment": "homes and offices",
+  "capability": "Custom"
+ },
+ {
+  "key": "speech-audio/scripted-call-roleplay",
+  "task": "Scripted customer-service role-play",
+  "category": "speech-audio",
+  "businessType": "Consented speakers",
+  "environment": "home offices",
+  "capability": "Custom"
+ },
+ {
+  "key": "speech-audio/noisy-environment-speech",
+  "task": "Speech in noisy environments",
+  "category": "speech-audio",
+  "businessType": "Consented speakers",
+  "environment": "markets; traffic; kitchens",
+  "capability": "Custom"
+ },
+ {
+  "key": "speech-audio/wake-word-commands",
+  "task": "Wake-word and command recording",
+  "category": "speech-audio",
+  "businessType": "Consented speakers",
+  "environment": "homes",
+  "capability": "Custom"
+ },
+ {
+  "key": "speech-audio/environmental-sound-capture",
+  "task": "Environmental sound capture",
+  "category": "speech-audio",
+  "businessType": "Field recordists",
+  "environment": "streets; homes; workplaces",
+  "capability": "Custom"
+ },
+ {
+  "key": "visual-data/product-photography",
+  "task": "Product image capture",
+  "category": "visual-data",
+  "businessType": "Retail and studio partners",
+  "environment": "stores and light tents",
+  "capability": "Custom"
+ },
+ {
+  "key": "visual-data/storefront-signage-images",
+  "task": "Storefront and signage imagery",
+  "category": "visual-data",
+  "businessType": "Field photographers",
+  "environment": "streets and markets",
+  "capability": "Custom"
+ },
+ {
+  "key": "visual-data/food-dish-photography",
+  "task": "Food dish photography",
+  "category": "visual-data",
+  "businessType": "Restaurants and home cooks",
+  "environment": "tables",
+  "capability": "Custom"
+ },
+ {
+  "key": "visual-data/indoor-scene-capture",
+  "task": "Indoor scene capture",
+  "category": "visual-data",
+  "businessType": "Consented households and businesses",
+  "environment": "rooms",
+  "capability": "Custom"
+ },
+ {
+  "key": "visual-data/handwriting-samples",
+  "task": "Handwriting sample collection",
+  "category": "visual-data",
+  "businessType": "Consented writers",
+  "environment": "desks",
+  "capability": "Custom"
+ },
+ {
+  "key": "robotics/tabletop-pick-place-demos",
+  "task": "Tabletop pick-and-place demonstrations",
+  "category": "robotics",
+  "businessType": "Demonstration studio or partner lab",
+  "environment": "tabletop station",
+  "capability": "Custom"
+ },
+ {
+  "key": "robotics/mobile-manipulation-demos",
+  "task": "Mobile manipulation demonstrations",
+  "category": "robotics",
+  "businessType": "Partner mock homes",
+  "environment": "apartment-style sets",
+  "capability": "Custom"
+ },
+ {
+  "key": "robotics/umi-gripper-demonstrations",
+  "task": "Handheld gripper (UMI-style) demonstrations",
+  "category": "robotics",
+  "businessType": "Partner lab",
+  "environment": "tabletops and kitchens",
+  "capability": "Planned"
+ },
+ {
+  "key": "robotics/teleoperation-sessions",
+  "task": "Robot teleoperation sessions",
+  "category": "robotics",
+  "businessType": "Partner robotics lab",
+  "environment": "robot cell",
+  "capability": "Planned"
+ },
+ {
+  "key": "robotics/robot-evaluation-runs",
+  "task": "Robot policy evaluation runs",
+  "category": "robotics",
+  "businessType": "Partner robotics lab",
+  "environment": "test scenes",
+  "capability": "Custom"
+ },
+ {
+  "key": "robotics/failure-recovery-demos",
+  "task": "Failure and recovery demonstrations",
+  "category": "robotics",
+  "businessType": "Demonstration studio",
+  "environment": "tabletops",
+  "capability": "Custom"
+ },
+ {
+  "key": "motion-capture/full-body-mocap",
+  "task": "Full-body motion capture",
+  "category": "motion-capture",
+  "businessType": "Partner mocap studio",
+  "environment": "capture volume",
+  "capability": "Planned"
+ },
+ {
+  "key": "motion-capture/markerless-multiview",
+  "task": "Markerless multi-view capture",
+  "category": "motion-capture",
+  "businessType": "Demonstration studio",
+  "environment": "calibrated room",
+  "capability": "Planned"
+ },
+ {
+  "key": "motion-capture/hand-pose-capture",
+  "task": "Hand pose capture",
+  "category": "motion-capture",
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "capability": "Planned"
+ },
+ {
+  "key": "motion-capture/object-6dof-tracking",
+  "task": "Object 6-DoF tracking",
+  "category": "motion-capture",
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "capability": "Planned"
+ },
+ {
+  "key": "sensor/multisensor-sync-recording",
+  "task": "Time-synchronised multi-sensor recording",
+  "category": "sensor",
+  "businessType": "Partner lab",
+  "environment": "varies",
+  "capability": "Planned"
+ },
+ {
+  "key": "sensor/imu-wearable-activity",
+  "task": "Wearable IMU activity recording",
+  "category": "sensor",
+  "businessType": "Consented contributors",
+  "environment": "homes and workplaces",
+  "capability": "Planned"
+ },
+ {
+  "key": "sensor/tactile-glove-recording",
+  "task": "Tactile glove recording",
+  "category": "sensor",
+  "businessType": "Partner lab",
+  "environment": "tabletop",
+  "capability": "Planned"
+ },
+ {
+  "key": "sensor/vehicle-lidar-capture",
+  "task": "Vehicle LiDAR capture",
+  "category": "sensor",
+  "businessType": "Partner fleet",
+  "environment": "roads",
+  "capability": "Planned"
+ },
+ {
+  "key": "drone/agricultural-drone-survey",
+  "task": "Agricultural drone survey",
+  "category": "drone",
+  "businessType": "Licensed drone operator",
+  "environment": "farmland",
+  "capability": "Custom"
+ },
+ {
+  "key": "drone/construction-progress-capture",
+  "task": "Construction progress aerial capture",
+  "category": "drone",
+  "businessType": "Licensed drone operator",
+  "environment": "construction sites",
+  "capability": "Custom"
+ },
+ {
+  "key": "drone/solar-park-inspection",
+  "task": "Solar park drone inspection",
+  "category": "drone",
+  "businessType": "Licensed drone operator",
+  "environment": "solar parks",
+  "capability": "Planned"
+ },
+ {
+  "key": "drone/infrastructure-corridor-mapping",
+  "task": "Infrastructure corridor mapping",
+  "category": "drone",
+  "businessType": "Licensed drone operator",
+  "environment": "roads and power lines",
+  "capability": "Custom"
+ },
+ {
+  "key": "textiles/handloom-weaving",
+  "task": "Handloom weaving",
+  "category": "textiles",
+  "businessType": "Handloom cluster",
+  "environment": "weaver's home or shed",
+  "capability": "Custom"
+ },
+ {
+  "key": "textiles/block-printing",
+  "task": "Hand block printing",
+  "category": "textiles",
+  "businessType": "Block-printing workshop",
+  "environment": "printing tables",
+  "capability": "Custom"
+ },
+ {
+  "key": "textiles/embroidery-zari",
+  "task": "Hand embroidery and zari work",
+  "category": "textiles",
+  "businessType": "Embroidery workshop",
+  "environment": "adda frame",
+  "capability": "Custom"
+ },
+ {
+  "key": "textiles/pottery-wheel",
+  "task": "Pottery wheel throwing",
+  "category": "textiles",
+  "businessType": "Pottery workshop",
+  "environment": "wheel area",
+  "capability": "Custom"
+ },
+ {
+  "key": "textiles/fabric-dyeing",
+  "task": "Fabric dyeing",
+  "category": "textiles",
+  "businessType": "Dye house",
+  "environment": "vats",
+  "capability": "Custom"
+ },
+ {
+  "key": "jewellery/jewellery-polishing",
+  "task": "Jewellery polishing",
+  "category": "jewellery",
+  "businessType": "Jewellery workshop",
+  "environment": "polishing bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "jewellery/gem-sorting",
+  "task": "Gem sorting and grading",
+  "category": "jewellery",
+  "businessType": "Gem sorting unit",
+  "environment": "sorting table",
+  "capability": "Custom"
+ },
+ {
+  "key": "jewellery/stone-setting",
+  "task": "Stone setting",
+  "category": "jewellery",
+  "businessType": "Jewellery workshop",
+  "environment": "bench pin",
+  "capability": "Custom"
+ },
+ {
+  "key": "lab/pipetting-sample-prep",
+  "task": "Pipetting and sample preparation",
+  "category": "lab",
+  "businessType": "Teaching or partner lab",
+  "environment": "lab bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "lab/blister-pack-packing",
+  "task": "Blister pack packing",
+  "category": "lab",
+  "businessType": "Pharma packing unit (permitted)",
+  "environment": "packing line",
+  "capability": "Custom"
+ },
+ {
+  "key": "lab/microscope-slide-prep",
+  "task": "Microscope slide preparation",
+  "category": "lab",
+  "businessType": "Teaching lab",
+  "environment": "lab bench",
+  "capability": "Custom"
+ },
+ {
+  "key": "hand-object/tool-use-sequences",
+  "task": "Everyday tool use sequences",
+  "category": "hand-object",
+  "businessType": "Demonstration studio",
+  "environment": "workbench",
+  "capability": "Custom"
+ },
+ {
+  "key": "hand-object/bimanual-assembly-toys",
+  "task": "Bimanual object assembly",
+  "category": "hand-object",
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "capability": "Custom"
+ },
+ {
+  "key": "hand-object/opening-containers",
+  "task": "Opening and closing containers",
+  "category": "hand-object",
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "capability": "Custom"
+ },
+ {
+  "key": "hand-object/cloth-manipulation",
+  "task": "Cloth and fabric manipulation",
+  "category": "hand-object",
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "capability": "Custom"
+ }
+]

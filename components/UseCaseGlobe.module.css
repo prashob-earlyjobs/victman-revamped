@@ -1,0 +1,93 @@
+.band {
+  /* Exact Ether footer.lp-footer values — wordmark sits low, slightly cropped */
+  --footer-band: 20vh;
+  --footer-mark-size: 0.96;
+  --lp-mark-lift: 8px;
+  position: relative;
+  overflow: hidden;
+  height: var(--footer-band);
+  background: var(--color-paper);
+}
+
+@media (min-width: 768px) {
+  .band {
+    --lp-mark-lift: 18px;
+  }
+}
+
+.globe {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.globe canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 12%,
+    #000 88%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 12%,
+    #000 88%,
+    transparent
+  );
+}
+
+.mark {
+  pointer-events: none;
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  /* Ether: parent lifts slightly; wordmark is then shoved down into the crop */
+  translate: 0 calc(-1 * var(--lp-mark-lift));
+}
+
+.mark::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -20%;
+  width: min(900px, 80vw);
+  height: 120%;
+  translate: -50% 0;
+  background: radial-gradient(
+    ellipse at center,
+    var(--color-paper) 35%,
+    transparent 70%
+  );
+}
+
+.wordmark {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 0.1em;
+  font-size: calc(
+    min(
+        calc(clamp(80px, 11vw, 180px) * var(--footer-mark-size, 1)),
+        calc(var(--footer-band) * 0.45)
+      ) *
+      1.2
+  );
+  line-height: 1;
+  white-space: nowrap;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  user-select: none;
+  background: linear-gradient(180deg, #ff9a1f 0%, #ffd08a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

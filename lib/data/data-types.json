@@ -1,0 +1,452 @@
+[
+ {
+  "slug": "standard-video",
+  "name": "Standard Video",
+  "group": "modality",
+  "spec": "1080p–4K at 30–60 fps, locked exposure where possible, per-episode metadata",
+  "equipment": "smartphones; action cameras; mirrorless cameras",
+  "delivery": "MP4 (H.264/H.265) with JSON or CSV metadata",
+  "capability": "Custom"
+ },
+ {
+  "slug": "egocentric-video",
+  "name": "Egocentric (First-Person) Video",
+  "group": "modality",
+  "spec": "head- or chest-mounted, wide FOV, hands-in-frame rate tracked, 1080p–4K, 30–60 fps",
+  "equipment": "head-mounted phone rigs; action cameras; smart glasses where provided",
+  "delivery": "MP4 plus per-episode JSON; optional IMU sidecar",
+  "capability": "Custom"
+ },
+ {
+  "slug": "image-data",
+  "name": "Image Data",
+  "group": "modality",
+  "spec": "controlled angles, resolution floors, lighting variation, EXIF retention or stripping per spec",
+  "equipment": "smartphones; DSLR/mirrorless; light boxes",
+  "delivery": "JPEG/PNG/HEIC plus CSV/JSON manifest",
+  "capability": "Custom"
+ },
+ {
+  "slug": "audio-recordings",
+  "name": "Audio Recordings",
+  "group": "modality",
+  "spec": "44.1–48 kHz WAV, 16/24-bit, noise-floor checks",
+  "equipment": "field recorders; USB mics; smartphones",
+  "delivery": "WAV/FLAC with metadata",
+  "capability": "Custom"
+ },
+ {
+  "slug": "speech-data",
+  "name": "Speech Data",
+  "group": "modality",
+  "spec": "16–48 kHz, speaker metadata, prompt or spontaneous, transcription optional",
+  "equipment": "smartphones; USB mics; lavaliers",
+  "delivery": "WAV plus transcripts (TXT/JSON) and speaker sheets",
+  "capability": "Custom"
+ },
+ {
+  "slug": "indian-language-speech",
+  "name": "Indian Language Speech Data",
+  "group": "language",
+  "spec": "scheduled languages and dialects, native-speaker verification, code-mixing tags",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV with UTF-8 transcripts in native script and optional romanisation",
+  "capability": "Custom"
+ },
+ {
+  "slug": "text-datasets",
+  "name": "Text Datasets",
+  "group": "modality",
+  "spec": "human-written prompts, translations and instructions in Indian languages",
+  "equipment": "web forms; desktop tools",
+  "delivery": "JSONL/CSV, UTF-8",
+  "capability": "Custom"
+ },
+ {
+  "slug": "handwriting-data",
+  "name": "Handwriting Data",
+  "group": "modality",
+  "spec": "prompted text across scripts, pens and paper types, 300–600 dpi scans",
+  "equipment": "scanners; smartphones",
+  "delivery": "PNG/TIFF with ground-truth text",
+  "capability": "Custom"
+ },
+ {
+  "slug": "ocr-document-data",
+  "name": "OCR and Document Data",
+  "group": "modality",
+  "spec": "synthetic or consented documents, layouts, skew and lighting variation",
+  "equipment": "scanners; document cameras",
+  "delivery": "images or PDFs plus layout annotations on request",
+  "capability": "Custom"
+ },
+ {
+  "slug": "multimodal-data",
+  "name": "Multimodal Audio-Video Data",
+  "group": "modality",
+  "spec": "synchronised video, audio and optional text/sensor streams with common timestamps",
+  "equipment": "cameras with external mics; sync tools",
+  "delivery": "MP4/MKV plus aligned sidecar files",
+  "capability": "Custom"
+ },
+ {
+  "slug": "motion-capture-data",
+  "name": "Human Motion Capture Data",
+  "group": "modality",
+  "spec": "marker or markerless, 100+ Hz optical where available",
+  "equipment": "partner mocap studios; multi-view rigs",
+  "delivery": "BVH/FBX/C3D",
+  "capability": "Planned"
+ },
+ {
+  "slug": "pose-data",
+  "name": "2D and 3D Pose Data",
+  "group": "modality",
+  "spec": "keypoint sets (body, hand, face) from calibrated multi-view video",
+  "equipment": "calibrated multi-camera rigs",
+  "delivery": "JSON/COCO keypoints; 3D NPZ",
+  "capability": "Custom"
+ },
+ {
+  "slug": "spatial-coordinate-data",
+  "name": "Spatial Coordinate Data",
+  "group": "modality",
+  "spec": "camera trajectories, object positions and scene coordinates",
+  "equipment": "visual-inertial rigs; phones with AR tracking",
+  "delivery": "CSV/JSON trajectories; poses per frame",
+  "capability": "Custom"
+ },
+ {
+  "slug": "depth-camera-data",
+  "name": "Depth Camera (RGB-D) Data",
+  "group": "modality",
+  "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded",
+  "equipment": "RGB-D cameras",
+  "delivery": "ROS bags, PNG depth with RGB, or HDF5",
+  "capability": "Planned"
+ },
+ {
+  "slug": "imu-sensor-data",
+  "name": "IMU Sensor Data",
+  "group": "modality",
+  "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video",
+  "equipment": "wearable IMUs; phone sensors",
+  "delivery": "CSV/Parquet with timestamps",
+  "capability": "Custom"
+ },
+ {
+  "slug": "lidar-data",
+  "name": "LiDAR Data",
+  "group": "modality",
+  "spec": "point clouds with calibration and GNSS/INS poses",
+  "equipment": "LiDAR units via partner rigs",
+  "delivery": "PCD/LAS/ROS bags",
+  "capability": "Planned"
+ },
+ {
+  "slug": "tactile-force-data",
+  "name": "Tactile and Force Sensor Data",
+  "group": "modality",
+  "spec": "pressure maps and force/torque streams time-aligned with video",
+  "equipment": "tactile gloves; F/T sensors via partner labs",
+  "delivery": "HDF5/CSV",
+  "capability": "Planned"
+ },
+ {
+  "slug": "teleoperation-recordings",
+  "name": "Teleoperation Recordings",
+  "group": "modality",
+  "spec": "robot joint states, actions and synchronized camera views",
+  "equipment": "buyer- or partner-supplied robots and teleop rigs",
+  "delivery": "RLDS/LeRobot/HDF5",
+  "capability": "Planned"
+ },
+ {
+  "slug": "robot-demonstration-data",
+  "name": "Robotics Demonstration Data",
+  "group": "modality",
+  "spec": "episodic human demonstrations with success labels and resets",
+  "equipment": "demonstration stations; fixed and wrist cameras",
+  "delivery": "episode folders, RLDS or LeRobot formats",
+  "capability": "Custom"
+ },
+ {
+  "slug": "geospatial-data",
+  "name": "Geospatial Data",
+  "group": "modality",
+  "spec": "geotagged observations with accuracy metadata",
+  "equipment": "GNSS phones; survey devices",
+  "delivery": "GeoJSON/KML/CSV",
+  "capability": "Custom"
+ },
+ {
+  "slug": "drone-aerial-imagery",
+  "name": "Drone and Aerial Imagery",
+  "group": "modality",
+  "spec": "nadir and oblique imagery, GSD targets, flight logs",
+  "equipment": "DGCA-compliant drones via licensed pilots",
+  "delivery": "JPEG/TIFF, orthomosaics (GeoTIFF)",
+  "capability": "Custom"
+ },
+ {
+  "slug": "thermal-infrared-imagery",
+  "name": "Thermal and Infrared Imagery",
+  "group": "modality",
+  "spec": "radiometric thermal with emissivity notes",
+  "equipment": "thermal cameras via partners",
+  "delivery": "radiometric JPEG/TIFF",
+  "capability": "Planned"
+ },
+ {
+  "slug": "stereo-video",
+  "name": "Stereo Video",
+  "group": "specialist",
+  "spec": "synchronised stereo pairs with calibration",
+  "equipment": "stereo cameras",
+  "delivery": "paired MP4 plus calibration YAML",
+  "capability": "Planned"
+ },
+ {
+  "slug": "video-360",
+  "name": "360-Degree Video",
+  "group": "specialist",
+  "spec": "equirectangular capture of full scenes",
+  "equipment": "360 cameras",
+  "delivery": "MP4 equirectangular",
+  "capability": "Custom"
+ },
+ {
+  "slug": "eye-tracking-data",
+  "name": "Eye-Tracking Data",
+  "group": "specialist",
+  "spec": "gaze points synchronised with egocentric video",
+  "equipment": "eye-tracking glasses via partners",
+  "delivery": "CSV gaze plus video",
+  "capability": "Planned"
+ },
+ {
+  "slug": "hand-tracking-data",
+  "name": "Hand-Tracking Data",
+  "group": "specialist",
+  "spec": "per-frame 21-keypoint hand estimates with confidence",
+  "equipment": "multi-view rigs; head-mounted cameras",
+  "delivery": "JSON keypoints per frame",
+  "capability": "Custom"
+ },
+ {
+  "slug": "multi-view-video",
+  "name": "Synchronised Multi-View Video",
+  "group": "specialist",
+  "spec": "2–8 cameras, hardware or audio-clap sync, extrinsics recorded",
+  "equipment": "tripod camera arrays",
+  "delivery": "per-view MP4 plus sync offsets",
+  "capability": "Custom"
+ },
+ {
+  "slug": "3d-object-scans",
+  "name": "3D Object Scans",
+  "group": "specialist",
+  "spec": "photogrammetry or depth scans of objects",
+  "equipment": "turntables; phones; scanners",
+  "delivery": "OBJ/GLB/PLY with textures",
+  "capability": "Custom"
+ },
+ {
+  "slug": "screen-recording-data",
+  "name": "Screen Recording Data",
+  "group": "specialist",
+  "spec": "desktop and mobile screen capture of consented workflows with input events, PII redacted",
+  "equipment": "recording software on consented devices",
+  "delivery": "MP4 plus event logs (JSON)",
+  "capability": "Custom"
+ },
+ {
+  "slug": "long-horizon-task-video",
+  "name": "Long-Horizon Task Video",
+  "group": "specialist",
+  "spec": "continuous 30–120 min episodes with step boundaries",
+  "equipment": "head-mounted rigs",
+  "delivery": "MP4 plus step-level segment JSON",
+  "capability": "Custom"
+ },
+ {
+  "slug": "hindi-speech-data",
+  "name": "Hindi Speech Data",
+  "group": "language",
+  "spec": "largest Indian language by speakers; regional accent coverage across states",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Devanagari transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "bengali-speech-data",
+  "name": "Bengali Speech Data",
+  "group": "language",
+  "spec": "West Bengal and Tripura varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Bengali-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "marathi-speech-data",
+  "name": "Marathi Speech Data",
+  "group": "language",
+  "spec": "Pune, Mumbai, Vidarbha and Marathwada varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Devanagari transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "telugu-speech-data",
+  "name": "Telugu Speech Data",
+  "group": "language",
+  "spec": "Telangana and Andhra Pradesh varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Telugu-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "tamil-speech-data",
+  "name": "Tamil Speech Data",
+  "group": "language",
+  "spec": "Chennai, Kongu, Madurai and other regional varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Tamil-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "gujarati-speech-data",
+  "name": "Gujarati Speech Data",
+  "group": "language",
+  "spec": "Saurashtra, Ahmedabad and Surat varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Gujarati-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "urdu-speech-data",
+  "name": "Urdu Speech Data",
+  "group": "language",
+  "spec": "Hyderabad (Dakhini), Lucknow and other varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Nastaliq transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "kannada-speech-data",
+  "name": "Kannada Speech Data",
+  "group": "language",
+  "spec": "Bengaluru, Mysuru and North Karnataka varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Kannada-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "odia-speech-data",
+  "name": "Odia Speech Data",
+  "group": "language",
+  "spec": "coastal and western Odisha varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Odia-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "malayalam-speech-data",
+  "name": "Malayalam Speech Data",
+  "group": "language",
+  "spec": "northern, central and southern Kerala varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Malayalam-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "punjabi-speech-data",
+  "name": "Punjabi Speech Data",
+  "group": "language",
+  "spec": "Majhi, Doabi and Malwai varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Gurmukhi transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "assamese-speech-data",
+  "name": "Assamese Speech Data",
+  "group": "language",
+  "spec": "Upper and Lower Assam varieties",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Assamese-script transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "bhojpuri-speech-data",
+  "name": "Bhojpuri Speech Data",
+  "group": "language",
+  "spec": "eastern Uttar Pradesh and western Bihar",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Devanagari transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "maithili-speech-data",
+  "name": "Maithili Speech Data",
+  "group": "language",
+  "spec": "Mithila region of Bihar",
+  "equipment": "smartphones; USB mics",
+  "delivery": "WAV plus Devanagari transcripts",
+  "capability": "Custom"
+ },
+ {
+  "slug": "hinglish-code-mixed-speech",
+  "name": "Hinglish and Code-Mixed Speech",
+  "group": "language",
+  "spec": "natural Hindi-English switching with per-token language tags",
+  "equipment": "smartphones",
+  "delivery": "WAV plus mixed-script transcripts with language tags",
+  "capability": "Custom"
+ },
+ {
+  "slug": "video-4k-60fps",
+  "name": "4K 60 fps Video Capture",
+  "group": "spec",
+  "spec": "3840×2160 at 60 fps for fast hand motion and fine detail",
+  "equipment": "flagship phones; action cameras",
+  "delivery": "H.265 MP4",
+  "capability": "Custom"
+ },
+ {
+  "slug": "time-synchronised-multisensor",
+  "name": "Time-Synchronised Multi-Sensor Datasets",
+  "group": "spec",
+  "spec": "shared clock across cameras and sensors with drift reports",
+  "equipment": "sync hardware via partners",
+  "delivery": "per-stream files plus sync manifest",
+  "capability": "Planned"
+ },
+ {
+  "slug": "action-segmented-video",
+  "name": "Action-Segmented Video Datasets",
+  "group": "spec",
+  "spec": "step-level start/end timestamps and verb-noun labels",
+  "equipment": "any video rig",
+  "delivery": "video plus segment JSON",
+  "capability": "Custom"
+ },
+ {
+  "slug": "transcribed-speech-corpus",
+  "name": "Transcribed Speech Corpora",
+  "group": "spec",
+  "spec": "verbatim or clean transcripts, timestamps, speaker turns",
+  "equipment": "n/a (post-capture)",
+  "delivery": "WAV plus JSON/TextGrid",
+  "capability": "Custom"
+ },
+ {
+  "slug": "robot-learning-formats",
+  "name": "Robot Learning Data Formats (RLDS, LeRobot, HDF5)",
+  "group": "spec",
+  "spec": "episode structures compatible with common robot-learning pipelines",
+  "equipment": "n/a (packaging)",
+  "delivery": "RLDS, LeRobot or HDF5",
+  "capability": "Custom"
+ }
+]

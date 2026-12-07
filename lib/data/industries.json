@@ -1,0 +1,682 @@
+[
+ {
+  "slug": "automotive-oems",
+  "name": "Automotive OEMs",
+  "buyersBuild": "in-plant assembly assistance, assembly verification and humanoid pilots",
+  "relatedCategories": [
+   "manufacturing",
+   "automotive",
+   "electronics"
+  ],
+  "indiaContext": "Chennai, Pune, Gurugram-Manesar and Sanand host large OEM and supplier clusters"
+ },
+ {
+  "slug": "automotive-aftermarket",
+  "name": "Automotive Aftermarket and Workshops",
+  "buyersBuild": "service-guidance assistants and workshop-robotics research",
+  "relatedCategories": [
+   "automotive"
+  ],
+  "indiaContext": "multi-brand workshops are spread across every Indian city and town"
+ },
+ {
+  "slug": "two-wheelers",
+  "name": "Two-Wheeler Makers and Service Networks",
+  "buyersBuild": "service-procedure recognition and rider-assistance models",
+  "relatedCategories": [
+   "automotive",
+   "transport",
+   "delivery"
+  ],
+  "indiaContext": "India is among the world's largest two-wheeler markets"
+ },
+ {
+  "slug": "electric-vehicles",
+  "name": "Electric Vehicles",
+  "buyersBuild": "battery-swap automation, charging-robot research and EV service models",
+  "relatedCategories": [
+   "energy",
+   "automotive"
+  ],
+  "indiaContext": "EV three-wheelers and battery swapping are distinctive Indian formats"
+ },
+ {
+  "slug": "auto-components",
+  "name": "Auto Component Manufacturing",
+  "buyersBuild": "harness, assembly and inspection automation",
+  "relatedCategories": [
+   "manufacturing",
+   "electronics"
+  ],
+  "indiaContext": "component makers cluster around Pune, Chennai, Hosur and NCR"
+ },
+ {
+  "slug": "heavy-equipment",
+  "name": "Construction and Heavy Equipment",
+  "buyersBuild": "operator-assist and site-monitoring models",
+  "relatedCategories": [
+   "construction",
+   "drone"
+  ],
+  "indiaContext": "India's infrastructure build-out creates abundant site activity"
+ },
+ {
+  "slug": "discrete-manufacturing",
+  "name": "Discrete Manufacturing",
+  "buyersBuild": "machine-tending, kitting and assembly robots",
+  "relatedCategories": [
+   "manufacturing",
+   "hand-object"
+  ],
+  "indiaContext": "MSMEs provide long-tail process diversity"
+ },
+ {
+  "slug": "process-manufacturing",
+  "name": "Process Manufacturing",
+  "buyersBuild": "operator-round and line-monitoring models",
+  "relatedCategories": [
+   "manufacturing",
+   "food-processing"
+  ],
+  "indiaContext": "chemical, food and materials plants run continuous operations"
+ },
+ {
+  "slug": "electronics-ems",
+  "name": "Electronics Manufacturing Services",
+  "buyersBuild": "soldering, harness and inspection automation",
+  "relatedCategories": [
+   "electronics"
+  ],
+  "indiaContext": "EMS capacity has expanded in Noida, Chennai and Sriperumbudur"
+ },
+ {
+  "slug": "consumer-electronics-repair",
+  "name": "Consumer Electronics Repair",
+  "buyersBuild": "repair-guidance and refurbishment automation",
+  "relatedCategories": [
+   "electronics"
+  ],
+  "indiaContext": "dense repair markets exist in most metros"
+ },
+ {
+  "slug": "ecommerce-fulfilment",
+  "name": "E-commerce Fulfilment",
+  "buyersBuild": "picking, packing and returns robots",
+  "relatedCategories": [
+   "logistics"
+  ],
+  "indiaContext": "large fulfilment networks serve national e-commerce"
+ },
+ {
+  "slug": "quick-commerce",
+  "name": "Quick Commerce",
+  "buyersBuild": "dark-store picking and micro-fulfilment automation",
+  "relatedCategories": [
+   "logistics",
+   "retail",
+   "delivery"
+  ],
+  "indiaContext": "10-minute delivery dark stores are a distinctive Indian format"
+ },
+ {
+  "slug": "third-party-logistics",
+  "name": "Third-Party Logistics",
+  "buyersBuild": "dock, loading and yard models",
+  "relatedCategories": [
+   "logistics"
+  ],
+  "indiaContext": "3PL hubs sit along major freight corridors"
+ },
+ {
+  "slug": "cold-chain",
+  "name": "Cold Chain and Perishables",
+  "buyersBuild": "cold-room handling and spoilage detection",
+  "relatedCategories": [
+   "logistics",
+   "agriculture",
+   "dairy"
+  ],
+  "indiaContext": "perishables move through mandis, pack-houses and cold stores"
+ },
+ {
+  "slug": "construction-real-estate",
+  "name": "Construction and Real Estate",
+  "buyersBuild": "progress monitoring, trade-assist and site-safety models",
+  "relatedCategories": [
+   "construction",
+   "drone"
+  ],
+  "indiaContext": "residential and commercial projects run nationwide"
+ },
+ {
+  "slug": "facility-management",
+  "name": "Facility Management",
+  "buyersBuild": "cleaning robots and service-quality monitoring",
+  "relatedCategories": [
+   "janitorial",
+   "hospitality"
+  ],
+  "indiaContext": "large FM providers operate across offices, malls and campuses"
+ },
+ {
+  "slug": "hvac-mep",
+  "name": "HVAC and MEP Services",
+  "buyersBuild": "installation-guidance and service models",
+  "relatedCategories": [
+   "construction",
+   "home-services"
+  ],
+  "indiaContext": "split-AC installation and servicing volumes are very high"
+ },
+ {
+  "slug": "restaurants-qsr",
+  "name": "Restaurants and QSR",
+  "buyersBuild": "kitchen automation and food-safety compliance models",
+  "relatedCategories": [
+   "kitchen"
+  ],
+  "indiaContext": "India's restaurant density supports broad cuisine coverage"
+ },
+ {
+  "slug": "cloud-kitchens",
+  "name": "Cloud Kitchens",
+  "buyersBuild": "cooking-robot and order-assembly models",
+  "relatedCategories": [
+   "kitchen",
+   "food-processing",
+   "delivery"
+  ],
+  "indiaContext": "delivery-only kitchens operate at high order volumes"
+ },
+ {
+  "slug": "packaged-foods",
+  "name": "Packaged Foods",
+  "buyersBuild": "line automation and packaging inspection",
+  "relatedCategories": [
+   "food-processing"
+  ],
+  "indiaContext": "regional snack and spice makers add long-tail diversity"
+ },
+ {
+  "slug": "dairy-industry",
+  "name": "Dairy",
+  "buyersBuild": "milking, collection and processing automation",
+  "relatedCategories": [
+   "dairy",
+   "food-processing"
+  ],
+  "indiaContext": "cooperative dairies run village-level collection networks"
+ },
+ {
+  "slug": "bakery-confectionery",
+  "name": "Bakery and Confectionery",
+  "buyersBuild": "decorating and dough-handling robots",
+  "relatedCategories": [
+   "kitchen",
+   "food-processing"
+  ],
+  "indiaContext": "bakeries and mithai shops are everywhere"
+ },
+ {
+  "slug": "beverages",
+  "name": "Beverages",
+  "buyersBuild": "line monitoring and bar-preparation models",
+  "relatedCategories": [
+   "food-processing",
+   "kitchen"
+  ],
+  "indiaContext": "juice bars and bottling units are widespread"
+ },
+ {
+  "slug": "hotels-hospitality",
+  "name": "Hotels and Hospitality",
+  "buyersBuild": "housekeeping robots and service models",
+  "relatedCategories": [
+   "hospitality",
+   "laundry"
+  ],
+  "indiaContext": "hotel chains and independents offer consistent room layouts"
+ },
+ {
+  "slug": "commercial-laundry",
+  "name": "Commercial Laundry",
+  "buyersBuild": "folding and sorting automation",
+  "relatedCategories": [
+   "laundry"
+  ],
+  "indiaContext": "hotel, hospital and commercial laundries run at scale"
+ },
+ {
+  "slug": "grocery-retail",
+  "name": "Grocery and Kirana Retail",
+  "buyersBuild": "shelf monitoring, restocking and checkout models",
+  "relatedCategories": [
+   "retail"
+  ],
+  "indiaContext": "kirana stores and supermarkets present dense, varied shelves"
+ },
+ {
+  "slug": "fashion-retail",
+  "name": "Fashion Retail",
+  "buyersBuild": "garment handling and visual-merchandising models",
+  "relatedCategories": [
+   "fashion",
+   "retail"
+  ],
+  "indiaContext": "ethnic-wear retail adds unique fabric types"
+ },
+ {
+  "slug": "apparel-manufacturing",
+  "name": "Apparel Manufacturing",
+  "buyersBuild": "sewing-assist and garment-handling robots",
+  "relatedCategories": [
+   "fashion",
+   "textiles"
+  ],
+  "indiaContext": "Tiruppur, Bengaluru, NCR and Ludhiana are major hubs"
+ },
+ {
+  "slug": "home-textiles",
+  "name": "Home Textiles",
+  "buyersBuild": "weaving and finishing automation",
+  "relatedCategories": [
+   "textiles"
+  ],
+  "indiaContext": "Panipat and Karur are known home-textile clusters"
+ },
+ {
+  "slug": "footwear-leather",
+  "name": "Footwear and Leather",
+  "buyersBuild": "lasting and finishing automation",
+  "relatedCategories": [
+   "fashion"
+  ],
+  "indiaContext": "Agra, Kanpur, Chennai and Ambur are leather and footwear centres"
+ },
+ {
+  "slug": "jewellery-gems",
+  "name": "Jewellery and Gems",
+  "buyersBuild": "gem grading and polishing automation",
+  "relatedCategories": [
+   "jewellery"
+  ],
+  "indiaContext": "Surat is a global diamond-cutting centre; Jaipur leads in coloured gems"
+ },
+ {
+  "slug": "furniture",
+  "name": "Furniture",
+  "buyersBuild": "assembly and finishing robots",
+  "relatedCategories": [
+   "woodworking"
+  ],
+  "indiaContext": "Jodhpur and Saharanpur are known furniture and woodcraft hubs"
+ },
+ {
+  "slug": "printing-packaging",
+  "name": "Printing and Packaging",
+  "buyersBuild": "press-assist and finishing automation",
+  "relatedCategories": [
+   "printing",
+   "manufacturing"
+  ],
+  "indiaContext": "packaging printers serve FMCG and pharma"
+ },
+ {
+  "slug": "building-materials",
+  "name": "Building Materials and Ceramics",
+  "buyersBuild": "tile handling and depot logistics",
+  "relatedCategories": [
+   "hardware",
+   "construction"
+  ],
+  "indiaContext": "Morbi is India's ceramic tile hub"
+ },
+ {
+  "slug": "steel-metals",
+  "name": "Steel and Metals",
+  "buyersBuild": "fabrication and inspection models",
+  "relatedCategories": [
+   "woodworking",
+   "manufacturing"
+  ],
+  "indiaContext": "Jamshedpur, Bhilai and Raipur anchor the steel belt"
+ },
+ {
+  "slug": "pharmaceuticals",
+  "name": "Pharmaceuticals",
+  "buyersBuild": "packing-line and lab-automation models",
+  "relatedCategories": [
+   "lab"
+  ],
+  "indiaContext": "Hyderabad, Ahmedabad and Baddi host large pharma clusters"
+ },
+ {
+  "slug": "hospitals",
+  "name": "Hospitals (Non-Clinical Operations)",
+  "buyersBuild": "logistics, supply and sterilisation-prep models",
+  "relatedCategories": [
+   "healthcare"
+  ],
+  "indiaContext": "subject to facility approval and ethics review"
+ },
+ {
+  "slug": "diagnostics-labs",
+  "name": "Diagnostics and Research Labs",
+  "buyersBuild": "sample-handling automation",
+  "relatedCategories": [
+   "lab"
+  ],
+  "indiaContext": "teaching and partner labs offer permitted settings"
+ },
+ {
+  "slug": "care-training",
+  "name": "Care and Nursing Training",
+  "buyersBuild": "assistive-robotics research using simulated care",
+  "relatedCategories": [
+   "healthcare"
+  ],
+  "indiaContext": "training institutes allow actor-based, patient-free scenarios"
+ },
+ {
+  "slug": "agriculture-crops",
+  "name": "Field Crops Agriculture",
+  "buyersBuild": "harvesting robots and crop-health models",
+  "relatedCategories": [
+   "agriculture",
+   "drone"
+  ],
+  "indiaContext": "smallholder farms span many agro-climatic zones"
+ },
+ {
+  "slug": "horticulture",
+  "name": "Horticulture",
+  "buyersBuild": "picking, grading and nursery automation",
+  "relatedCategories": [
+   "agriculture"
+  ],
+  "indiaContext": "Nashik grapes, Himachal apples and Ratnagiri mangoes are notable"
+ },
+ {
+  "slug": "agritech",
+  "name": "Agritech",
+  "buyersBuild": "advisory apps and yield models",
+  "relatedCategories": [
+   "agriculture",
+   "drone"
+  ],
+  "indiaContext": "agritech platforms need field-verified images"
+ },
+ {
+  "slug": "fisheries-aquaculture",
+  "name": "Fisheries and Aquaculture",
+  "buyersBuild": "sorting and processing automation",
+  "relatedCategories": [
+   "food-processing",
+   "agriculture"
+  ],
+  "indiaContext": "coastal processing hubs include Kochi and Visakhapatnam"
+ },
+ {
+  "slug": "poultry-livestock",
+  "name": "Poultry and Livestock",
+  "buyersBuild": "welfare monitoring and handling models",
+  "relatedCategories": [
+   "dairy",
+   "agriculture"
+  ],
+  "indiaContext": "operations range from backyard to integrated farms"
+ },
+ {
+  "slug": "education-edtech",
+  "name": "Education and EdTech",
+  "buyersBuild": "classroom-analytics and tutoring models",
+  "relatedCategories": [
+   "education",
+   "speech-audio"
+  ],
+  "indiaContext": "requires institutional consent; adult learners by default"
+ },
+ {
+  "slug": "libraries",
+  "name": "Libraries and Archives",
+  "buyersBuild": "shelving robots and digitisation",
+  "relatedCategories": [
+   "education",
+   "office"
+  ],
+  "indiaContext": "public and academic libraries hold multi-script collections"
+ },
+ {
+  "slug": "fitness",
+  "name": "Fitness and Wellness",
+  "buyersBuild": "form-correction and rep-counting models",
+  "relatedCategories": [
+   "sports"
+  ],
+  "indiaContext": "gyms and studios in every city"
+ },
+ {
+  "slug": "sports-goods",
+  "name": "Sports Goods",
+  "buyersBuild": "manufacturing and product-use models",
+  "relatedCategories": [
+   "sports",
+   "manufacturing"
+  ],
+  "indiaContext": "Jalandhar and Meerut are sports-goods centres"
+ },
+ {
+  "slug": "events-venues",
+  "name": "Events and Venues",
+  "buyersBuild": "setup automation and crowd-free venue analytics",
+  "relatedCategories": [
+   "events"
+  ],
+  "indiaContext": "the Indian wedding industry provides extremely varied setups"
+ },
+ {
+  "slug": "waste-recycling",
+  "name": "Waste and Recycling",
+  "buyersBuild": "sorting robots and material classification",
+  "relatedCategories": [
+   "waste"
+  ],
+  "indiaContext": "formal MRFs and informal scrap networks coexist"
+ },
+ {
+  "slug": "solar-renewables",
+  "name": "Solar and Renewables",
+  "buyersBuild": "panel-cleaning robots and inspection models",
+  "relatedCategories": [
+   "energy",
+   "drone"
+  ],
+  "indiaContext": "rooftop and utility-scale solar are expanding"
+ },
+ {
+  "slug": "power-utilities",
+  "name": "Power and Utilities",
+  "buyersBuild": "meter, line and substation-assist models",
+  "relatedCategories": [
+   "energy"
+  ],
+  "indiaContext": "work only in permitted areas with licensed staff"
+ },
+ {
+  "slug": "ev-charging",
+  "name": "EV Charging and Battery Swapping",
+  "buyersBuild": "connector-insertion and swap automation",
+  "relatedCategories": [
+   "energy"
+  ],
+  "indiaContext": "swap stations serve e-rickshaws and two-wheelers"
+ },
+ {
+  "slug": "telecom",
+  "name": "Telecom and Broadband",
+  "buyersBuild": "field-installation guidance models",
+  "relatedCategories": [
+   "delivery",
+   "home-services"
+  ],
+  "indiaContext": "fibre rollouts create many field visits"
+ },
+ {
+  "slug": "railways-metro",
+  "name": "Railways and Metro",
+  "buyersBuild": "maintenance-assist and passenger-flow models",
+  "relatedCategories": [
+   "transport"
+  ],
+  "indiaContext": "requires operator permissions"
+ },
+ {
+  "slug": "public-transport",
+  "name": "Public Transport and Mobility",
+  "buyersBuild": "commute-assist and accessibility models",
+  "relatedCategories": [
+   "transport",
+   "everyday-life"
+  ],
+  "indiaContext": "buses, metros and auto-rickshaws carry most commuters"
+ },
+ {
+  "slug": "bfsi-documents",
+  "name": "Banking, Financial Services and Insurance",
+  "buyersBuild": "document AI, KYC-form understanding and claims imaging",
+  "relatedCategories": [
+   "office",
+   "visual-data"
+  ],
+  "indiaContext": "synthetic documents avoid real customer data"
+ },
+ {
+  "slug": "insurance-claims",
+  "name": "Insurance Claims",
+  "buyersBuild": "vehicle and property damage assessment",
+  "relatedCategories": [
+   "visual-data",
+   "automotive"
+  ],
+  "indiaContext": "damage images must be staged or consented"
+ },
+ {
+  "slug": "bpo-back-office",
+  "name": "BPO and Back Office",
+  "buyersBuild": "computer-use agents and document workflows",
+  "relatedCategories": [
+   "office"
+  ],
+  "indiaContext": "large consented workforces suit desk-workflow capture"
+ },
+ {
+  "slug": "government-services",
+  "name": "Government and Public Services",
+  "buyersBuild": "multilingual citizen-service models",
+  "relatedCategories": [
+   "speech-audio",
+   "office"
+  ],
+  "indiaContext": "22 scheduled languages create a large need for multilingual AI"
+ },
+ {
+  "slug": "home-services-platforms",
+  "name": "Home Services Platforms",
+  "buyersBuild": "technician-assist and quality-audit models",
+  "relatedCategories": [
+   "home-services"
+  ],
+  "indiaContext": "consented in-home jobs across categories"
+ },
+ {
+  "slug": "beauty-wellness",
+  "name": "Beauty and Wellness",
+  "buyersBuild": "virtual try-on and service-quality models",
+  "relatedCategories": [
+   "beauty"
+  ],
+  "indiaContext": "client consent is mandatory"
+ },
+ {
+  "slug": "industrial-robotics",
+  "name": "Industrial Robotics and Automation",
+  "buyersBuild": "robot policies for factory and warehouse tasks",
+  "relatedCategories": [
+   "robotics",
+   "manufacturing",
+   "logistics"
+  ],
+  "indiaContext": "India offers diverse brownfield environments"
+ },
+ {
+  "slug": "humanoid-robotics-industry",
+  "name": "Humanoid Robotics",
+  "buyersBuild": "general-purpose humanoid policies",
+  "relatedCategories": [
+   "robotics",
+   "household",
+   "motion-capture"
+  ],
+  "indiaContext": "varied homes and workplaces for diversity"
+ },
+ {
+  "slug": "smart-glasses-wearables",
+  "name": "Smart Glasses and Wearables",
+  "buyersBuild": "egocentric assistants and activity recognition",
+  "relatedCategories": [
+   "everyday-life",
+   "hand-object",
+   "sensor"
+  ],
+  "indiaContext": "first-person capture with consent"
+ },
+ {
+  "slug": "drones-uav",
+  "name": "Drones and UAV",
+  "buyersBuild": "aerial perception and inspection models",
+  "relatedCategories": [
+   "drone"
+  ],
+  "indiaContext": "DGCA's Digital Sky framework governs flights"
+ },
+ {
+  "slug": "mining",
+  "name": "Mining (Permitted Surface Operations)",
+  "buyersBuild": "equipment-assist and safety models",
+  "relatedCategories": [
+   "drone",
+   "sensor"
+  ],
+  "indiaContext": "operator permission and safety clearance required"
+ },
+ {
+  "slug": "chemicals",
+  "name": "Chemicals and Materials",
+  "buyersBuild": "lab and plant-round models",
+  "relatedCategories": [
+   "lab",
+   "manufacturing"
+  ],
+  "indiaContext": "Gujarat's chemical corridor is a major cluster"
+ },
+ {
+  "slug": "gaming-avatars",
+  "name": "Gaming, Animation and Avatars",
+  "buyersBuild": "motion and gesture data for character animation",
+  "relatedCategories": [
+   "motion-capture",
+   "sports"
+  ],
+  "indiaContext": "partner mocap studios available on request"
+ },
+ {
+  "slug": "autonomous-vehicles",
+  "name": "Autonomous and Assisted Driving",
+  "buyersBuild": "perception on unstructured roads",
+  "relatedCategories": [
+   "transport",
+   "sensor"
+  ],
+  "indiaContext": "mixed traffic with two-wheelers, animals and pedestrians"
+ }
+]

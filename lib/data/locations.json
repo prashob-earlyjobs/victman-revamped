@@ -1,0 +1,666 @@
+[
+ {
+  "slug": "india",
+  "name": "India",
+  "type": "country",
+  "parent": null,
+  "clusters": "manufacturing belts, logistics corridors, agriculture, services and 22 scheduled languages",
+  "languages": [
+   "Hindi",
+   "Bengali",
+   "Marathi",
+   "Telugu",
+   "Tamil",
+   "Gujarati",
+   "Urdu",
+   "Kannada",
+   "Odia",
+   "Malayalam",
+   "Punjabi",
+   "Assamese and more"
+  ]
+ },
+ {
+  "slug": "maharashtra",
+  "name": "Maharashtra",
+  "type": "state",
+  "parent": "india",
+  "clusters": "automotive (Pune, Aurangabad), finance (Mumbai), grapes and wine (Nashik), textiles (Bhiwandi)",
+  "languages": [
+   "Marathi",
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "karnataka",
+  "name": "Karnataka",
+  "type": "state",
+  "parent": "india",
+  "clusters": "electronics and software (Bengaluru), aerospace, silk (Ramanagara), coffee (Kodagu)",
+  "languages": [
+   "Kannada",
+   "Tulu",
+   "Konkani"
+  ]
+ },
+ {
+  "slug": "tamil-nadu",
+  "name": "Tamil Nadu",
+  "type": "state",
+  "parent": "india",
+  "clusters": "automotive (Chennai, Hosur), knitwear (Tiruppur), pumps and textiles (Coimbatore), leather (Vellore, Ambur)",
+  "languages": [
+   "Tamil"
+  ]
+ },
+ {
+  "slug": "gujarat",
+  "name": "Gujarat",
+  "type": "state",
+  "parent": "india",
+  "clusters": "diamonds and textiles (Surat), ceramics (Morbi), engineering (Rajkot), chemicals (Vadodara–Bharuch)",
+  "languages": [
+   "Gujarati",
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "telangana",
+  "name": "Telangana",
+  "type": "state",
+  "parent": "india",
+  "clusters": "pharmaceuticals and life sciences (Hyderabad), IT services",
+  "languages": [
+   "Telugu",
+   "Urdu (Dakhini)"
+  ]
+ },
+ {
+  "slug": "andhra-pradesh",
+  "name": "Andhra Pradesh",
+  "type": "state",
+  "parent": "india",
+  "clusters": "electronics and manufacturing (Sri City), aquaculture and port logistics (Visakhapatnam)",
+  "languages": [
+   "Telugu"
+  ]
+ },
+ {
+  "slug": "kerala",
+  "name": "Kerala",
+  "type": "state",
+  "parent": "india",
+  "clusters": "seafood processing (Kochi), spices, coir, hospitality and tourism",
+  "languages": [
+   "Malayalam"
+  ]
+ },
+ {
+  "slug": "west-bengal",
+  "name": "West Bengal",
+  "type": "state",
+  "parent": "india",
+  "clusters": "jute, leather (Kolkata), tea (Darjeeling), logistics via Kolkata port",
+  "languages": [
+   "Bengali",
+   "Nepali"
+  ]
+ },
+ {
+  "slug": "uttar-pradesh",
+  "name": "Uttar Pradesh",
+  "type": "state",
+  "parent": "india",
+  "clusters": "electronics (Noida), leather (Kanpur, Agra), brassware (Moradabad), locks (Aligarh), silk (Varanasi)",
+  "languages": [
+   "Hindi",
+   "Urdu",
+   "Awadhi",
+   "Bhojpuri"
+  ]
+ },
+ {
+  "slug": "haryana",
+  "name": "Haryana",
+  "type": "state",
+  "parent": "india",
+  "clusters": "automotive (Gurugram–Manesar), textile recycling and handloom (Panipat), agriculture",
+  "languages": [
+   "Hindi",
+   "Haryanvi"
+  ]
+ },
+ {
+  "slug": "punjab",
+  "name": "Punjab",
+  "type": "state",
+  "parent": "india",
+  "clusters": "bicycles and hosiery (Ludhiana), sports goods (Jalandhar), wheat and rice farming",
+  "languages": [
+   "Punjabi"
+  ]
+ },
+ {
+  "slug": "rajasthan",
+  "name": "Rajasthan",
+  "type": "state",
+  "parent": "india",
+  "clusters": "gems and jewellery, block printing (Jaipur), furniture (Jodhpur), marble (Kishangarh)",
+  "languages": [
+   "Hindi",
+   "Rajasthani",
+   "Marwari"
+  ]
+ },
+ {
+  "slug": "madhya-pradesh",
+  "name": "Madhya Pradesh",
+  "type": "state",
+  "parent": "india",
+  "clusters": "automotive (Pithampur), soybean and wheat farming, handloom (Chanderi, Maheshwar)",
+  "languages": [
+   "Hindi",
+   "Malvi",
+   "Bundeli"
+  ]
+ },
+ {
+  "slug": "odisha",
+  "name": "Odisha",
+  "type": "state",
+  "parent": "india",
+  "clusters": "steel and aluminium, handloom (Sambalpuri), fisheries",
+  "languages": [
+   "Odia"
+  ]
+ },
+ {
+  "slug": "bihar",
+  "name": "Bihar",
+  "type": "state",
+  "parent": "india",
+  "clusters": "agriculture (makhana, litchi), food processing, rural services",
+  "languages": [
+   "Hindi",
+   "Bhojpuri",
+   "Maithili",
+   "Magahi"
+  ]
+ },
+ {
+  "slug": "jharkhand",
+  "name": "Jharkhand",
+  "type": "state",
+  "parent": "india",
+  "clusters": "steel (Jamshedpur), mining, automotive components",
+  "languages": [
+   "Hindi",
+   "Santali",
+   "Nagpuri"
+  ]
+ },
+ {
+  "slug": "assam",
+  "name": "Assam",
+  "type": "state",
+  "parent": "india",
+  "clusters": "tea plantations, silk (Sualkuchi), oil and gas",
+  "languages": [
+   "Assamese",
+   "Bodo",
+   "Bengali"
+  ]
+ },
+ {
+  "slug": "delhi-ncr",
+  "name": "Delhi NCR",
+  "type": "region",
+  "parent": "india",
+  "clusters": "electronics (Noida), automotive (Manesar), apparel (Okhla), wholesale markets",
+  "languages": [
+   "Hindi",
+   "Punjabi",
+   "Urdu"
+  ]
+ },
+ {
+  "slug": "uttarakhand",
+  "name": "Uttarakhand",
+  "type": "state",
+  "parent": "india",
+  "clusters": "manufacturing (Haridwar, Pantnagar), hospitality and tourism",
+  "languages": [
+   "Hindi",
+   "Garhwali",
+   "Kumaoni"
+  ]
+ },
+ {
+  "slug": "himachal-pradesh",
+  "name": "Himachal Pradesh",
+  "type": "state",
+  "parent": "india",
+  "clusters": "pharmaceuticals (Baddi), apples, hospitality",
+  "languages": [
+   "Hindi",
+   "Pahari"
+  ]
+ },
+ {
+  "slug": "goa",
+  "name": "Goa",
+  "type": "state",
+  "parent": "india",
+  "clusters": "hospitality, pharmaceuticals, fisheries",
+  "languages": [
+   "Konkani",
+   "Marathi"
+  ]
+ },
+ {
+  "slug": "chhattisgarh",
+  "name": "Chhattisgarh",
+  "type": "state",
+  "parent": "india",
+  "clusters": "steel (Bhilai, Raipur), rice farming, minerals",
+  "languages": [
+   "Hindi",
+   "Chhattisgarhi"
+  ]
+ },
+ {
+  "slug": "jammu-kashmir",
+  "name": "Jammu and Kashmir",
+  "type": "union territory",
+  "parent": "india",
+  "clusters": "handicrafts (carpets, papier-mâché), apples and saffron",
+  "languages": [
+   "Kashmiri",
+   "Dogri",
+   "Urdu"
+  ]
+ },
+ {
+  "slug": "bengaluru",
+  "name": "Bengaluru",
+  "type": "city",
+  "parent": "karnataka",
+  "clusters": "electronics, robotics start-ups, apparel factories, research institutions",
+  "languages": [
+   "Kannada",
+   "English",
+   "Tamil",
+   "Telugu",
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "mumbai",
+  "name": "Mumbai",
+  "type": "city",
+  "parent": "maharashtra",
+  "clusters": "BFSI back offices, ports, film and media, wholesale markets",
+  "languages": [
+   "Marathi",
+   "Hindi",
+   "Gujarati"
+  ]
+ },
+ {
+  "slug": "pune",
+  "name": "Pune",
+  "type": "city",
+  "parent": "maharashtra",
+  "clusters": "automotive OEMs and suppliers, engineering, education",
+  "languages": [
+   "Marathi",
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "chennai",
+  "name": "Chennai",
+  "type": "city",
+  "parent": "tamil-nadu",
+  "clusters": "automotive, electronics (Sriperumbudur), leather, port logistics",
+  "languages": [
+   "Tamil"
+  ]
+ },
+ {
+  "slug": "hyderabad",
+  "name": "Hyderabad",
+  "type": "city",
+  "parent": "telangana",
+  "clusters": "pharmaceuticals, life sciences, aerospace components",
+  "languages": [
+   "Telugu",
+   "Urdu"
+  ]
+ },
+ {
+  "slug": "kolkata",
+  "name": "Kolkata",
+  "type": "city",
+  "parent": "west-bengal",
+  "clusters": "leather, jute, port logistics, food and sweets",
+  "languages": [
+   "Bengali",
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "ahmedabad",
+  "name": "Ahmedabad",
+  "type": "city",
+  "parent": "gujarat",
+  "clusters": "textiles, pharmaceuticals, engineering",
+  "languages": [
+   "Gujarati"
+  ]
+ },
+ {
+  "slug": "surat",
+  "name": "Surat",
+  "type": "city",
+  "parent": "gujarat",
+  "clusters": "diamond cutting and polishing, synthetic textiles",
+  "languages": [
+   "Gujarati"
+  ]
+ },
+ {
+  "slug": "jaipur",
+  "name": "Jaipur",
+  "type": "city",
+  "parent": "rajasthan",
+  "clusters": "gem cutting, jewellery, block printing, handicrafts",
+  "languages": [
+   "Hindi",
+   "Rajasthani"
+  ]
+ },
+ {
+  "slug": "coimbatore",
+  "name": "Coimbatore",
+  "type": "city",
+  "parent": "tamil-nadu",
+  "clusters": "pumps and motors, textile machinery, foundries",
+  "languages": [
+   "Tamil"
+  ]
+ },
+ {
+  "slug": "tiruppur",
+  "name": "Tiruppur",
+  "type": "city",
+  "parent": "tamil-nadu",
+  "clusters": "knitwear and garment exports",
+  "languages": [
+   "Tamil"
+  ]
+ },
+ {
+  "slug": "ludhiana",
+  "name": "Ludhiana",
+  "type": "city",
+  "parent": "punjab",
+  "clusters": "bicycles and parts, hosiery, machine tools",
+  "languages": [
+   "Punjabi"
+  ]
+ },
+ {
+  "slug": "jalandhar",
+  "name": "Jalandhar",
+  "type": "city",
+  "parent": "punjab",
+  "clusters": "sports goods, leather tanning, hand tools",
+  "languages": [
+   "Punjabi"
+  ]
+ },
+ {
+  "slug": "kanpur",
+  "name": "Kanpur",
+  "type": "city",
+  "parent": "uttar-pradesh",
+  "clusters": "leather and saddlery, textiles",
+  "languages": [
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "agra",
+  "name": "Agra",
+  "type": "city",
+  "parent": "uttar-pradesh",
+  "clusters": "footwear manufacturing, marble inlay, tourism",
+  "languages": [
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "moradabad",
+  "name": "Moradabad",
+  "type": "city",
+  "parent": "uttar-pradesh",
+  "clusters": "brass and metal handicrafts",
+  "languages": [
+   "Hindi",
+   "Urdu"
+  ]
+ },
+ {
+  "slug": "noida",
+  "name": "Noida",
+  "type": "city",
+  "parent": "uttar-pradesh",
+  "clusters": "mobile phone and electronics assembly, apparel",
+  "languages": [
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "gurugram",
+  "name": "Gurugram",
+  "type": "city",
+  "parent": "haryana",
+  "clusters": "automotive (Manesar), corporate offices, logistics",
+  "languages": [
+   "Hindi",
+   "Haryanvi"
+  ]
+ },
+ {
+  "slug": "indore",
+  "name": "Indore",
+  "type": "city",
+  "parent": "madhya-pradesh",
+  "clusters": "automotive (Pithampur), food processing, textiles",
+  "languages": [
+   "Hindi",
+   "Malvi"
+  ]
+ },
+ {
+  "slug": "kochi",
+  "name": "Kochi",
+  "type": "city",
+  "parent": "kerala",
+  "clusters": "seafood processing, port logistics, spices",
+  "languages": [
+   "Malayalam"
+  ]
+ },
+ {
+  "slug": "visakhapatnam",
+  "name": "Visakhapatnam",
+  "type": "city",
+  "parent": "andhra-pradesh",
+  "clusters": "port logistics, steel, pharmaceuticals, aquaculture",
+  "languages": [
+   "Telugu"
+  ]
+ },
+ {
+  "slug": "nagpur",
+  "name": "Nagpur",
+  "type": "city",
+  "parent": "maharashtra",
+  "clusters": "logistics hub, oranges, MRO",
+  "languages": [
+   "Marathi",
+   "Hindi"
+  ]
+ },
+ {
+  "slug": "lucknow",
+  "name": "Lucknow",
+  "type": "city",
+  "parent": "uttar-pradesh",
+  "clusters": "chikankari embroidery, food, government services",
+  "languages": [
+   "Hindi",
+   "Urdu"
+  ]
+ },
+ {
+  "slug": "patna",
+  "name": "Patna",
+  "type": "city",
+  "parent": "bihar",
+  "clusters": "agriculture trade, services",
+  "languages": [
+   "Hindi",
+   "Magahi",
+   "Bhojpuri"
+  ]
+ },
+ {
+  "slug": "bhubaneswar",
+  "name": "Bhubaneswar",
+  "type": "city",
+  "parent": "odisha",
+  "clusters": "services, handloom, education",
+  "languages": [
+   "Odia"
+  ]
+ },
+ {
+  "slug": "guwahati",
+  "name": "Guwahati",
+  "type": "city",
+  "parent": "assam",
+  "clusters": "tea trade, logistics gateway to the Northeast",
+  "languages": [
+   "Assamese"
+  ]
+ },
+ {
+  "slug": "mysuru",
+  "name": "Mysuru",
+  "type": "city",
+  "parent": "karnataka",
+  "clusters": "silk weaving, sandalwood crafts, electronics",
+  "languages": [
+   "Kannada"
+  ]
+ },
+ {
+  "slug": "hosur",
+  "name": "Hosur",
+  "type": "city",
+  "parent": "tamil-nadu",
+  "clusters": "two-wheelers, EV and auto components",
+  "languages": [
+   "Tamil",
+   "Kannada",
+   "Telugu"
+  ]
+ },
+ {
+  "slug": "rajkot",
+  "name": "Rajkot",
+  "type": "city",
+  "parent": "gujarat",
+  "clusters": "engineering components, diesel engines, jewellery",
+  "languages": [
+   "Gujarati"
+  ]
+ },
+ {
+  "slug": "morbi",
+  "name": "Morbi",
+  "type": "city",
+  "parent": "gujarat",
+  "clusters": "ceramic tiles and sanitaryware, clocks",
+  "languages": [
+   "Gujarati"
+  ]
+ },
+ {
+  "slug": "panipat",
+  "name": "Panipat",
+  "type": "city",
+  "parent": "haryana",
+  "clusters": "textile recycling, handloom and home furnishings",
+  "languages": [
+   "Hindi",
+   "Haryanvi"
+  ]
+ },
+ {
+  "slug": "varanasi",
+  "name": "Varanasi",
+  "type": "city",
+  "parent": "uttar-pradesh",
+  "clusters": "silk saree weaving, handicrafts",
+  "languages": [
+   "Hindi",
+   "Bhojpuri"
+  ]
+ },
+ {
+  "slug": "jamshedpur",
+  "name": "Jamshedpur",
+  "type": "city",
+  "parent": "jharkhand",
+  "clusters": "steel, automotive (commercial vehicles)",
+  "languages": [
+   "Hindi",
+   "Santali"
+  ]
+ },
+ {
+  "slug": "nashik",
+  "name": "Nashik",
+  "type": "city",
+  "parent": "maharashtra",
+  "clusters": "grapes and wine, automotive, aerospace",
+  "languages": [
+   "Marathi"
+  ]
+ },
+ {
+  "slug": "saharanpur",
+  "name": "Saharanpur",
+  "type": "city",
+  "parent": "uttar-pradesh",
+  "clusters": "wood carving and furniture",
+  "languages": [
+   "Hindi",
+   "Urdu"
+  ]
+ },
+ {
+  "slug": "karur",
+  "name": "Karur",
+  "type": "city",
+  "parent": "tamil-nadu",
+  "clusters": "home textiles, bus body building, AI data operations",
+  "languages": [
+   "Tamil"
+  ]
+ }
+]

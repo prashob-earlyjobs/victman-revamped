@@ -1,0 +1,353 @@
+[
+ {
+  "path": "/",
+  "pageName": "Home",
+  "primaryKeyword": "AI data collection India",
+  "secondaryKeywords": [
+   "real-world data collection India",
+   "AI training data collection company",
+   "AI data sourcing India"
+  ],
+  "searchIntent": "commercial",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Victaman | Real-World AI Data Collection in India",
+  "metaDescription": "Victaman is an AI training data collection company in India: egocentric and exocentric video, screen workflows, speech, images, sensor and robotics data, collected with consent.",
+  "h1": "Real-world data collection for the next generation of AI",
+  "sections": [
+   "Direct answer",
+   "FAQs",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [
+   "What does Victaman do?",
+   "Does Victaman sell ready-made datasets?",
+   "Can you collect something that is not listed on the website?",
+   "How do projects usually start?",
+   "How do you handle consent?"
+  ],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/about",
+  "pageName": "About Victaman",
+  "primaryKeyword": "Victaman",
+  "secondaryKeywords": [],
+  "searchIntent": "navigational",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "About Victaman | Real-World Data Collection Partner",
+  "metaDescription": "Victaman is a Bengaluru-based company building India's network for collecting real-world AI training data with consent, quality checks and clear provenance.",
+  "h1": "About Victaman",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/ai-data-collection-india",
+  "pageName": "AI Data Collection in India",
+  "primaryKeyword": "AI data collection in India",
+  "secondaryKeywords": [
+   "India AI training data",
+   "collect training data in India",
+   "AI data vendor India"
+  ],
+  "searchIntent": "commercial",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "AI Data Collection in India | Why and How | Victaman",
+  "metaDescription": "Why AI companies collect training data in India: languages, industrial diversity and a skilled workforce, and how Victaman runs consent-first collection.",
+  "h1": "AI data collection in India",
+  "sections": [
+   "Direct answer",
+   "FAQs",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [
+   "What does Victaman do?",
+   "Does Victaman sell ready-made datasets?",
+   "Can you collect something that is not listed on the website?",
+   "How do projects usually start?",
+   "How do you handle consent?"
+  ],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/collection-partners",
+  "pageName": "Become a Collection Partner",
+  "primaryKeyword": "become a data collection partner India",
+  "secondaryKeywords": [
+   "data collection jobs India",
+   "AI data contributor India",
+   "video data collection partner"
+  ],
+  "searchIntent": "transactional",
+  "targetBuyer": "Collection partners in India",
+  "seoTitle": "Become a Data Collection Partner in India | Victaman",
+  "metaDescription": "Individuals, freelancers, businesses, institutions and field teams in India can register to collect data for Victaman projects. No equipment required to register.",
+  "h1": "Become a collection partner",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/data-collection",
+  "pageName": "Data Collection Services",
+  "primaryKeyword": "real-world data collection services",
+  "secondaryKeywords": [
+   "custom dataset collection India",
+   "field data collection services India"
+  ],
+  "searchIntent": "commercial",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Real-World Data Collection Services | Victaman",
+  "metaDescription": "Browse 40 data collection categories, from automotive workshops and factories to households, speech and robotics demonstrations, collected in India.",
+  "h1": "Real-world data collection services",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/data-operations",
+  "pageName": "Data Operations",
+  "primaryKeyword": "data collection operations",
+  "secondaryKeywords": [
+   "data collection project management",
+   "managed data collection"
+  ],
+  "searchIntent": "informational",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Data Collection Operations | Victaman",
+  "metaDescription": "How Victaman runs collection projects: specification, partner matching, pilot, scaled capture, validation and secure delivery.",
+  "h1": "How our data operations work",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/data-security-privacy",
+  "pageName": "Data Security and Privacy",
+  "primaryKeyword": "AI data collection consent and privacy",
+  "secondaryKeywords": [
+   "DPDP Act AI data",
+   "consent for AI training data"
+  ],
+  "searchIntent": "informational",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Consent, Privacy and Data Security | Victaman",
+  "metaDescription": "How Victaman handles contributor consent, property permissions, personal data, retention, deletion and secure transfer under India's DPDP Act.",
+  "h1": "Consent, privacy and data security",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/data-types",
+  "pageName": "Data Types and Modalities",
+  "primaryKeyword": "AI training data types",
+  "secondaryKeywords": [],
+  "searchIntent": "informational",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "AI Training Data Types and Modalities | Victaman",
+  "metaDescription": "Video, egocentric video, images, speech in Indian languages, depth, IMU, motion capture and robot demonstration formats — specifications and status.",
+  "h1": "Data types and modalities",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/faq",
+  "pageName": "FAQ",
+  "primaryKeyword": "AI data collection FAQ",
+  "secondaryKeywords": [],
+  "searchIntent": "informational",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "AI Data Collection FAQ | Victaman",
+  "metaDescription": "Answers to common questions about collecting AI training data in India with Victaman: pricing, pilots, consent, formats, timelines and partners.",
+  "h1": "Frequently asked questions",
+  "sections": [
+   "Direct answer",
+   "FAQs",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [
+   "What does Victaman do?",
+   "Does Victaman sell ready-made datasets?",
+   "Can you collect something that is not listed on the website?",
+   "How do projects usually start?",
+   "How do you handle consent?",
+   "Do partners need their own camera?",
+   "Does registering as a partner guarantee work?",
+   "Which delivery formats do you support?"
+  ],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/industries",
+  "pageName": "Industries",
+  "primaryKeyword": "AI training data by industry",
+  "secondaryKeywords": [],
+  "searchIntent": "commercial",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "AI Training Data by Industry | Victaman",
+  "metaDescription": "AI training data collection for 70 industries, from automotive and e-commerce to dairy, pharmaceuticals and humanoid robotics, sourced in India.",
+  "h1": "AI training data by industry",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/locations",
+  "pageName": "Collection Locations",
+  "primaryKeyword": "data collection locations India",
+  "secondaryKeywords": [],
+  "searchIntent": "commercial",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Data Collection Locations Across India | Victaman",
+  "metaDescription": "Where Victaman collects data in India: states and cities matched to their industry clusters and languages.",
+  "h1": "Collection locations in India",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/quality-assurance",
+  "pageName": "Quality Assurance",
+  "primaryKeyword": "training data quality assurance",
+  "secondaryKeywords": [
+   "dataset QA",
+   "training data validation"
+  ],
+  "searchIntent": "informational",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Training Data Quality Assurance | Victaman",
+  "metaDescription": "Victaman's quality assurance for real-world data: protocol checks, automated technical validation, human review and acceptance criteria agreed with the buyer.",
+  "h1": "Quality assurance and validation",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/request-data",
+  "pageName": "Request Data Collection",
+  "primaryKeyword": "request custom data collection",
+  "secondaryKeywords": [
+   "custom AI dataset request",
+   "data collection quote"
+  ],
+  "searchIntent": "transactional",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Request Data Collection | Victaman",
+  "metaDescription": "Tell Victaman what data your AI needs. Describe the task, modality, volume and timeline — even if it is not in our catalogue — and get a scoped response.",
+  "h1": "Request data collection",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/solutions",
+  "pageName": "Solutions",
+  "primaryKeyword": "AI data collection solutions",
+  "secondaryKeywords": [],
+  "searchIntent": "commercial",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "AI Data Collection Solutions | Victaman",
+  "metaDescription": "Solutions for AI labs, robotics, physical AI, speech, document AI and computer vision teams that need real-world data collected in India.",
+  "h1": "Solutions by buyer and use case",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ },
+ {
+  "path": "/tasks",
+  "pageName": "Tasks and Activities",
+  "primaryKeyword": "human activity data collection tasks",
+  "secondaryKeywords": [],
+  "searchIntent": "commercial",
+  "targetBuyer": "Global AI data buyers",
+  "seoTitle": "Human Activity Data Collection Tasks | Victaman",
+  "metaDescription": "200 specific tasks Victaman can scope for collection in India — from brake servicing and order picking to momo making and handloom weaving.",
+  "h1": "Tasks and activities we collect",
+  "sections": [
+   "Direct answer",
+   "Related links",
+   "CTAs"
+  ],
+  "faqTopics": [],
+  "buyerCta": "Request Data Collection",
+  "partnerCta": "Become a Collection Partner",
+  "indexing": "index, follow"
+ }
+]
