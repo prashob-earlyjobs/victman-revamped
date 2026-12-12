@@ -54,3 +54,4 @@ scripts/hand-pose/*.task
 /media-originals
 /media-tracked
 .image-pipeline/
+__pycache__/

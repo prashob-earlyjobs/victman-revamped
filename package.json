@@ -4,8 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "seed:pages": "python3 -I scripts/seo/build_seo_pages.py && python3 -I scripts/seo/build_release_schedule.py",
-    "release:schedule": "python3 -I scripts/seo/build_release_schedule.py",
+    "seed:pages": "python3 -I scripts/seo/build_seo_pages.py",
     "release:preview": "node scripts/release-preview.mjs",
     "build": "next build",
     "start": "next start",
