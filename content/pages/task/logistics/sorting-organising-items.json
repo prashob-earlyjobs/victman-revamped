@@ -1,0 +1,142 @@
+{
+ "kind": "task",
+ "path": "/tasks/logistics/sorting-organising-items",
+ "slug": "logistics/sorting-organising-items",
+ "number": 262,
+ "name": "Sorting and organising items",
+ "primaryKeyword": "sorting and organising items video data",
+ "secondaryKeywords": [
+  "sorting and organising items dataset",
+  "sorting and organising items training data",
+  "egocentric sorting and organising items video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Sorting and organising items Data Collection | Victaman",
+ "metaDescription": "Sorting and organising items recorded in real warehouse or store backroom settings in India: identify item, route to bin, label. Scoped per project with…",
+ "h1": "Sorting and organising items data collection",
+ "angle": "Step-level protocol for sorting and organising items: Object categorisation in clutter",
+ "sections": [
+  "Direct answer",
+  "What the sorting and organising items activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "ceiling-mounted video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/tasks/logistics/outbound-truck-loading",
+   "label": "Loading outbound trucks"
+  },
+  {
+   "href": "/tasks/logistics/order-picking",
+   "label": "Order picking"
+  },
+  {
+   "href": "/tasks/logistics/packing-labelling",
+   "label": "Packing and labelling"
+  },
+  {
+   "href": "/tasks/logistics/receiving-unloading",
+   "label": "Receiving and unloading"
+  },
+  {
+   "href": "/industries/ecommerce-fulfilment",
+   "label": "E-commerce Fulfilment"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/third-party-logistics",
+   "label": "Third-Party Logistics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Logistics and Warehousing",
+ "data": {
+  "name": "Sorting and organising items",
+  "category": {
+   "slug": "logistics",
+   "name": "Logistics and Warehousing"
+  },
+  "businessType": "Warehouse or store backroom",
+  "environment": "sorting table",
+  "objects": [
+   "mixed items",
+   "bins",
+   "labels"
+  ],
+  "steps": [
+   "identify item",
+   "route to bin",
+   "label",
+   "tidy"
+  ],
+  "captureNote": "Object categorisation in clutter",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead cameras",
+   "handheld scanners' event export"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Logistics and Warehousing",
+   "task": "Sorting and organising items"
+  }
+ },
+ "directAnswer": "Victaman records sorting and organising items in real warehouse or store backroom settings in India (sorting table): identify item, route to bin, label and tidy.",
+ "faqs": [
+  {
+   "q": "What does one episode of sorting and organising items data look like?",
+   "a": "One episode covers the full activity from start to finish: identify item, route to bin, label and tidy. It is recorded as egocentric video and ceiling-mounted video, with mixed items, bins and labels in frame."
+  },
+  {
+   "q": "Where is sorting and organising items recorded?",
+   "a": "In real warehouse or store backroom settings in India, typically a sorting table."
+  },
+  {
+   "q": "Is sorting and organising items collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 159,
+ "media": {
+  "hero": "/media/seo/seo-task-logistics-sorting-organising-items-hero.jpg",
+  "objects": "/media/seo/seo-task-sorting-organising-items-objects.jpg",
+  "videos": {
+   "main": "seo-task-logistics-sorting-organising-items-video"
+  }
+ }
+}

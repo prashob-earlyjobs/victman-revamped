@@ -1,0 +1,134 @@
+{
+ "kind": "task",
+ "path": "/tasks/textiles/fabric-dyeing",
+ "slug": "textiles/fabric-dyeing",
+ "number": 306,
+ "name": "Fabric dyeing",
+ "primaryKeyword": "fabric dyeing video data",
+ "secondaryKeywords": [
+  "fabric dyeing dataset",
+  "fabric dyeing training data",
+  "egocentric fabric dyeing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Fabric dyeing Data Collection | Victaman",
+ "metaDescription": "Fabric dyeing recorded in real dye house settings in India: prepare dye bath, immerse, agitate. Scoped per project with consent.",
+ "h1": "Fabric dyeing data collection",
+ "angle": "Step-level protocol for fabric dyeing: Liquid handling and colour change",
+ "sections": [
+  "Direct answer",
+  "What the fabric dyeing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/tasks/textiles/handloom-weaving",
+   "label": "Handloom weaving"
+  },
+  {
+   "href": "/tasks/textiles/block-printing",
+   "label": "Hand block printing"
+  },
+  {
+   "href": "/tasks/textiles/embroidery-zari",
+   "label": "Hand embroidery and zari work"
+  },
+  {
+   "href": "/tasks/textiles/pottery-wheel",
+   "label": "Pottery wheel throwing"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/home-textiles",
+   "label": "Home Textiles"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Textiles, Handloom and Handicrafts",
+ "data": {
+  "name": "Fabric dyeing",
+  "category": {
+   "slug": "textiles",
+   "name": "Textiles, Handloom and Handicrafts"
+  },
+  "businessType": "Dye house",
+  "environment": "vats",
+  "objects": [
+   "dyes",
+   "fabric",
+   "gloves"
+  ],
+  "steps": [
+   "prepare dye bath",
+   "immerse",
+   "agitate",
+   "rinse",
+   "dry"
+  ],
+  "captureNote": "Liquid handling and colour change",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records fabric dyeing in real dye house settings in India (vats): prepare dye bath, immerse, agitate, rinse and dry.",
+ "faqs": [
+  {
+   "q": "What does one episode of fabric dyeing data look like?",
+   "a": "One episode covers the full activity from start to finish: prepare dye bath, immerse, agitate, rinse and dry. It is recorded as egocentric video and close-range video, with dyes, fabric and gloves in frame."
+  },
+  {
+   "q": "Where is fabric dyeing recorded?",
+   "a": "In real dye house settings in India, typically a vats."
+  },
+  {
+   "q": "Is fabric dyeing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 179,
+ "media": {
+  "hero": "/media/seo/seo-task-textiles-fabric-dyeing-hero.jpg",
+  "objects": "/media/seo/seo-task-fabric-dyeing-objects.jpg",
+  "videos": {
+   "main": "seo-task-textiles-fabric-dyeing-video"
+  }
+ }
+}

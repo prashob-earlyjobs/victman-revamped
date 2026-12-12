@@ -1,0 +1,134 @@
+{
+ "kind": "task",
+ "path": "/tasks/sensor/multisensor-sync-recording",
+ "slug": "sensor/multisensor-sync-recording",
+ "number": 293,
+ "name": "Time-synchronised multi-sensor recording",
+ "primaryKeyword": "time-synchronised multi-sensor recording video data",
+ "secondaryKeywords": [
+  "time-synchronised multi-sensor recording dataset",
+  "time-synchronised multi-sensor recording training data",
+  "time-synchronised multi-sensor recording image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Time-synchronised multi-sensor recording Data Collection |…",
+ "metaDescription": "Time-synchronised multi-sensor recording recorded in real partner lab settings in India: calibrate, sync clocks, record. Scoped per project with consent.",
+ "h1": "Time-synchronised multi-sensor recording data collection",
+ "angle": "Step-level protocol for time-synchronised multi-sensor recording: Synchronisation quality is the key deliverable",
+ "sections": [
+  "Direct answer",
+  "What the time-synchronised multi-sensor recording activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "IMU",
+  "LiDAR"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/sensor/imu-wearable-activity",
+   "label": "Wearable IMU activity recording"
+  },
+  {
+   "href": "/tasks/sensor/tactile-glove-recording",
+   "label": "Tactile glove recording"
+  },
+  {
+   "href": "/tasks/sensor/vehicle-lidar-capture",
+   "label": "Vehicle LiDAR capture"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/industries/mining",
+   "label": "Mining (Permitted Surface Operations)"
+  },
+  {
+   "href": "/industries/autonomous-vehicles",
+   "label": "Autonomous and Assisted Driving"
+  },
+  {
+   "href": "/data-types/imu-sensor-data",
+   "label": "IMU Sensor Data"
+  },
+  {
+   "href": "/data-types/lidar-data",
+   "label": "LiDAR Data"
+  }
+ ],
+ "parent": "Sensor and Teleoperation Data",
+ "data": {
+  "name": "Time-synchronised multi-sensor recording",
+  "category": {
+   "slug": "sensor",
+   "name": "Sensor and Teleoperation Data"
+  },
+  "businessType": "Partner lab",
+  "environment": "varies",
+  "objects": [
+   "cameras",
+   "IMU",
+   "depth",
+   "sync box"
+  ],
+  "steps": [
+   "calibrate",
+   "sync clocks",
+   "record",
+   "verify drift"
+  ],
+  "captureNote": "Synchronisation quality is the key deliverable",
+  "source": "Expansion",
+  "equipment": [
+   "sensor kits (planned)",
+   "time-sync hardware (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records time-synchronised multi-sensor recording in real partner lab settings in India (varies): calibrate, sync clocks, record and verify drift.",
+ "faqs": [
+  {
+   "q": "What does one episode of time-synchronised multi-sensor recording data look like?",
+   "a": "One episode covers the full activity from start to finish: calibrate, sync clocks, record and verify drift. It is recorded as IMU and LiDAR, with cameras, IMU and depth in frame."
+  },
+  {
+   "q": "Where is time-synchronised multi-sensor recording recorded?",
+   "a": "In real partner lab settings in India, typically a varies."
+  },
+  {
+   "q": "Is time-synchronised multi-sensor recording collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 30,
+ "media": {
+  "hero": "/media/seo/seo-task-sensor-multisensor-sync-recording-hero.jpg",
+  "objects": "/media/seo/seo-task-multisensor-sync-recording-objects.jpg",
+  "videos": {
+   "main": "seo-task-sensor-multisensor-sync-recording-video"
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/car-washing-polishing",
+ "slug": "automotive/car-washing-polishing",
+ "number": 136,
+ "name": "Car washing and polishing",
+ "primaryKeyword": "car washing and polishing video data",
+ "secondaryKeywords": [
+  "car washing and polishing dataset",
+  "car washing and polishing training data",
+  "egocentric car washing and polishing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Car washing and polishing Data Collection | Victaman",
+ "metaDescription": "Car washing and polishing recorded in real car wash settings in India: pre-rinse, foam, two-bucket wash. Scoped per project with consent.",
+ "h1": "Car washing and polishing data collection",
+ "angle": "Step-level protocol for car washing and polishing: Whole-vehicle coverage tasks suit both egocentric and third-person capture",
+ "sections": [
+  "Direct answer",
+  "What the car washing and polishing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Car washing and polishing",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Car wash",
+  "environment": "wash bay",
+  "objects": [
+   "foam cannon",
+   "wash mitts",
+   "buckets",
+   "polish"
+  ],
+  "steps": [
+   "pre-rinse",
+   "foam",
+   "two-bucket wash",
+   "rinse",
+   "polish"
+  ],
+  "captureNote": "Whole-vehicle coverage tasks suit both egocentric and third-person capture",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive and Transport",
+   "task": "Car washing and polishing"
+  }
+ },
+ "directAnswer": "Victaman records car washing and polishing in real car wash settings in India (wash bay): pre-rinse, foam, two-bucket wash, rinse and polish.",
+ "faqs": [
+  {
+   "q": "What does one episode of car washing and polishing data look like?",
+   "a": "One episode covers the full activity from start to finish: pre-rinse, foam, two-bucket wash, rinse and polish. It is recorded as egocentric video and multi-view video, with foam cannon, wash mitts and buckets in frame."
+  },
+  {
+   "q": "Where is car washing and polishing recorded?",
+   "a": "In real car wash settings in India, typically a wash bay."
+  },
+  {
+   "q": "Is car washing and polishing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 195,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-car-washing-polishing-hero.jpg",
+  "objects": "/media/seo/seo-task-car-washing-polishing-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-car-washing-polishing-video"
+  }
+ }
+}

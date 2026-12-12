@@ -1,0 +1,101 @@
+{
+ "kind": "location",
+ "path": "/locations/ahmedabad",
+ "slug": "ahmedabad",
+ "number": 377,
+ "name": "Ahmedabad",
+ "primaryKeyword": "data collection ahmedabad",
+ "secondaryKeywords": [
+  "AI data collection ahmedabad",
+  "video data collection ahmedabad",
+  "gujarati speech data ahmedabad"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Ahmedabad | Victaman",
+ "metaDescription": "Real-world AI data collection in Ahmedabad: textiles, pharmaceuticals; speech in Gujarati.",
+ "h1": "AI data collection in Ahmedabad",
+ "angle": "City page anchored on real clusters: textiles",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Ahmedabad, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/gujarat",
+   "label": "Gujarat"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/data-types/gujarati-speech-data",
+   "label": "Gujarati Speech Data"
+  }
+ ],
+ "parent": "Gujarat",
+ "data": {
+  "name": "Ahmedabad",
+  "type": "city",
+  "parent": {
+   "slug": "gujarat",
+   "name": "Gujarat"
+  },
+  "clusters": [
+   "textiles",
+   "pharmaceuticals",
+   "engineering"
+  ],
+  "languages": [
+   "Gujarati"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Ahmedabad, around textiles, pharmaceuticals, engineering; speech projects can cover Gujarati.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Ahmedabad?",
+   "a": "Partner coverage in Ahmedabad is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Ahmedabad?",
+   "a": "Work linked to textiles, pharmaceuticals, engineering, plus speech in Gujarati."
+  }
+ ],
+ "live": true,
+ "rank": 30,
+ "media": {
+  "hero": "/media/seo/seo-loc-ahmedabad-hero.jpg",
+  "cluster": "/media/seo/seo-loc-ahmedabad-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-ahmedabad-task-0.jpg",
+   "/media/seo/seo-loc-ahmedabad-task-1.jpg",
+   "/media/seo/seo-loc-ahmedabad-task-2.jpg",
+   "/media/seo/seo-loc-ahmedabad-task-3.jpg"
+  ]
+ }
+}

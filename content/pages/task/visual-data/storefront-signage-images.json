@@ -1,0 +1,130 @@
+{
+ "kind": "task",
+ "path": "/tasks/visual-data/storefront-signage-images",
+ "slug": "visual-data/storefront-signage-images",
+ "number": 317,
+ "name": "Storefront and signage imagery",
+ "primaryKeyword": "storefront and signage imagery video data",
+ "secondaryKeywords": [
+  "storefront and signage imagery dataset",
+  "storefront and signage imagery training data",
+  "storefront and signage imagery image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Storefront and signage imagery Data Collection | Victaman",
+ "metaDescription": "Storefront and signage imagery recorded in real field photographers settings in India: photograph signage per grid, geotag. Scoped per project with consent.",
+ "h1": "Storefront and signage imagery data collection",
+ "angle": "Step-level protocol for storefront and signage imagery: Multi-script scene text for OCR",
+ "sections": [
+  "Direct answer",
+  "What the storefront and signage imagery activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/insurance-claims",
+   "label": "Insurance Claims"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Image, Video and Visual Data",
+ "data": {
+  "name": "Storefront and signage imagery",
+  "category": {
+   "slug": "visual-data",
+   "name": "Image, Video and Visual Data"
+  },
+  "businessType": "Field photographers",
+  "environment": "streets and markets",
+  "objects": [
+   "smartphones"
+  ],
+  "steps": [
+   "photograph signage per grid",
+   "geotag"
+  ],
+  "captureNote": "Multi-script scene text for OCR",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "mirrorless cameras",
+   "lighting kits"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records storefront and signage imagery in real field photographers settings in India (streets and markets): photograph signage per grid and geotag.",
+ "faqs": [
+  {
+   "q": "What does one episode of storefront and signage imagery data look like?",
+   "a": "One episode covers the full activity from start to finish: photograph signage per grid and geotag. It is recorded as images and video, with smartphones in frame."
+  },
+  {
+   "q": "Where is storefront and signage imagery recorded?",
+   "a": "In real field photographers settings in India, typically a streets and markets."
+  },
+  {
+   "q": "Is storefront and signage imagery collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 67,
+ "media": {
+  "hero": "/media/seo/seo-task-visual-data-storefront-signage-images-hero.jpg",
+  "objects": "/media/seo/seo-task-storefront-signage-images-objects.jpg",
+  "videos": {
+   "main": "seo-task-visual-data-storefront-signage-images-video"
+  }
+ }
+}

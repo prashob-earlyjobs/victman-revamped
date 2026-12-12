@@ -7,7 +7,8 @@ import { CtaPair } from "@/components/CtaPair";
 import { RequestForms } from "@/components/RequestForms";
 import { SegmentCompare } from "@/components/collection/SegmentCompare";
 import { SplitChecklist } from "@/components/collection/SplitChecklist";
-import { VerticalTimeline } from "@/components/collection/VerticalTimeline";
+import { DataFlywheel } from "@/components/collection/DataFlywheel";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/collection-partners");
 
@@ -60,6 +61,18 @@ const steps = [
   {
     title: "Capture and get paid",
     body: "Paid for accepted work.",
+  },
+];
+
+const flywheelSteps = [
+  ...steps,
+  {
+    title: "Your clips train AI",
+    body: "Accepted, consented clips go to teams building real-world and speech models.",
+  },
+  {
+    title: "More projects open",
+    body: "Better models bring buyers back with new briefs, and the cycle starts again.",
   },
 ];
 
@@ -133,12 +146,15 @@ export default function CollectionPartnersPage() {
         variant="collage"
         images={[
           {
-            src: "/clips/03-kneading-close-pov.jpg",
-            alt: "Close first-person capture",
+            src: mediaUrl("/clips/27-about-briefing.mp4"),
+            poster: mediaUrl("/media/collection-partners-hero.jpg"),
+            kind: "video",
+            alt: "Coordinator fitting a head-mounted camera on a new contributor",
+            annotations: {
+              ratio: 1280 / 720,
+              tag: "Video · device setup",
+            },
           },
-          { src: "https://placehold.co/640x480?text=img", alt: "" },
-          { src: "https://placehold.co/640x520?text=img", alt: "" },
-          { src: "https://placehold.co/640x400?text=img", alt: "" },
         ]}
       />
 
@@ -170,7 +186,11 @@ export default function CollectionPartnersPage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <SectionHead eyebrow="Process" title="How it works" tone="peach" />
           <div className="mt-10">
-            <VerticalTimeline steps={steps} tone="peach" />
+            <DataFlywheel
+              steps={flywheelSteps}
+              centerTitle="Better data, better AI"
+              centerSub="and steady, paid work for partners across India"
+            />
           </div>
         </div>
       </section>
@@ -200,7 +220,7 @@ export default function CollectionPartnersPage() {
             <SplitChecklist
               items={expectations}
               media={{
-                src: "/media/collection-partners-expectations.jpg",
+                src: mediaUrl("/media/collection-partners-expectations.jpg"),
                 alt: "Coordinator fitting a head-mounted camera on a contributor",
                 kind: "img",
               }}
@@ -219,7 +239,7 @@ export default function CollectionPartnersPage() {
               <div className="aspect-[4/3]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/media/collection-partners-related.jpg"
+                  src={mediaUrl("/media/collection-partners-related.jpg")}
                   alt="Field lead checking a checklist while contributors charge camera rigs"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"

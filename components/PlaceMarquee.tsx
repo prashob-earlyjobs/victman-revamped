@@ -1,14 +1,10 @@
 import { places, type Place } from "@/lib/places";
 import { LazyVideo } from "@/components/LazyVideo";
+import { mediaUrl } from "@/lib/media";
 
-const durations = ["60s", "75s", "90s"] as const;
-
-function rotate(items: Place[], offset: number): Place[] {
-  const n = items.length;
-  if (n === 0) return items;
-  const i = ((offset % n) + n) % n;
-  return [...items.slice(i), ...items.slice(0, i)];
-}
+// Shorter rows than before (6 tiles), so durations are scaled to keep the same drift speed.
+const durations = ["26s", "32s", "38s"] as const;
+const PER_ROW = 6;
 
 function PlaceTile({ place }: { place: Place }) {
   const box = place.annotation;
@@ -18,14 +14,14 @@ function PlaceTile({ place }: { place: Place }) {
     <div className="relative aspect-video w-[min(78vw,360px)] shrink-0 overflow-hidden rounded-2xl bg-accent-tint">
       {place.clip && place.image ? (
         <LazyVideo
-          src={place.clip}
-          poster={place.image}
+          src={mediaUrl(place.clip)}
+          poster={mediaUrl(place.image)}
           className="media-vivid h-full w-full object-cover"
         />
       ) : place.image ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={place.image}
+          src={mediaUrl(place.image)}
           alt=""
           className="media-vivid h-full w-full object-cover"
           loading="lazy"
@@ -59,7 +55,8 @@ export function PlaceMarquee() {
   return (
     <div className="mt-10 flex flex-col gap-4" aria-hidden="true">
       {durations.map((duration, row) => {
-        const rowPlaces = rotate(places, row * 4);
+        // Disjoint slice per row, so no tile repeats across rows.
+        const rowPlaces = places.slice(row * PER_ROW, row * PER_ROW + PER_ROW);
         return (
           <div
             key={duration}

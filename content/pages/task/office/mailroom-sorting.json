@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/office/mailroom-sorting",
+ "slug": "office/mailroom-sorting",
+ "number": 276,
+ "name": "Mailroom sorting",
+ "primaryKeyword": "mailroom sorting video data",
+ "secondaryKeywords": [
+  "mailroom sorting dataset",
+  "mailroom sorting training data",
+  "egocentric mailroom sorting video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Mailroom sorting Data Collection | Victaman",
+ "metaDescription": "Mailroom sorting recorded in real corporate mailroom settings in India: receive mail, read address, sort to slots. Scoped per project with consent.",
+ "h1": "Mailroom sorting data collection",
+ "angle": "Step-level protocol for mailroom sorting: Text-reading plus placement",
+ "sections": [
+  "Direct answer",
+  "What the mailroom sorting activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/bpo-back-office",
+   "label": "BPO and Back Office"
+  },
+  {
+   "href": "/data-types/ocr-document-data",
+   "label": "OCR and Document Data"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Finance, Office and Document Operations",
+ "data": {
+  "name": "Mailroom sorting",
+  "category": {
+   "slug": "office",
+   "name": "Finance, Office and Document Operations"
+  },
+  "businessType": "Corporate mailroom",
+  "environment": "mailroom",
+  "objects": [
+   "envelopes",
+   "pigeonholes"
+  ],
+  "steps": [
+   "receive mail",
+   "read address",
+   "sort to slots"
+  ],
+  "captureNote": "Text-reading plus placement",
+  "source": "Expansion",
+  "equipment": [
+   "document cameras",
+   "scanners",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records mailroom sorting in real corporate mailroom settings in India (mailroom): receive mail, read address and sort to slots.",
+ "faqs": [
+  {
+   "q": "What does one episode of mailroom sorting data look like?",
+   "a": "One episode covers the full activity from start to finish: receive mail, read address and sort to slots. It is recorded as screen recordings and document images, with envelopes and pigeonholes in frame."
+  },
+  {
+   "q": "Where is mailroom sorting recorded?",
+   "a": "In real corporate mailroom settings in India, typically a mailroom."
+  },
+  {
+   "q": "Is mailroom sorting collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 104,
+ "media": {
+  "hero": "/media/seo/seo-task-office-mailroom-sorting-hero.jpg",
+  "objects": "/media/seo/seo-task-mailroom-sorting-objects.jpg",
+  "videos": {
+   "main": "seo-task-office-mailroom-sorting-video"
+  }
+ }
+}

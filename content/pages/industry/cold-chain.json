@@ -1,0 +1,250 @@
+{
+ "kind": "industry",
+ "path": "/industries/cold-chain",
+ "slug": "cold-chain",
+ "number": 72,
+ "name": "Cold Chain and Perishables",
+ "primaryKeyword": "cold chain and perishables AI training data",
+ "secondaryKeywords": [
+  "cold chain and perishables data collection",
+  "cold chain and perishables computer vision data",
+  "AI data for cold chain and perishables"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in cold chain and perishables",
+ "seoTitle": "AI Training Data for Cold Chain and Perishables | Victaman",
+ "metaDescription": "Real-world AI training data for cold chain and perishables: cold-room handling and spoilage detection. Collected in India with consent and QA.",
+ "h1": "AI training data for cold chain and perishables",
+ "angle": "Buyer-industry view: cold-room handling and spoilage detection; India context: perishables move through mandis, pack-houses and cold stores",
+ "sections": [
+  "Direct answer",
+  "What Cold Chain and Perishables teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "ceiling-mounted video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/tasks/logistics/outbound-truck-loading",
+   "label": "Loading outbound trucks"
+  },
+  {
+   "href": "/tasks/logistics/order-picking",
+   "label": "Order picking"
+  },
+  {
+   "href": "/tasks/logistics/packing-labelling",
+   "label": "Packing and labelling"
+  },
+  {
+   "href": "/tasks/logistics/receiving-unloading",
+   "label": "Receiving and unloading"
+  },
+  {
+   "href": "/tasks/logistics/sorting-organising-items",
+   "label": "Sorting and organising items"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/mobile-manipulation-data",
+   "label": "Mobile Manipulation and Navigation Data"
+  },
+  {
+   "href": "/solutions/warehouse-robot-data",
+   "label": "Warehouse Robot Training Data"
+  },
+  {
+   "href": "/solutions/crop-disease-image-data",
+   "label": "Crop Disease Image Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Cold Chain and Perishables",
+  "buyersBuild": "cold-room handling and spoilage detection",
+  "goals": [
+   "cold-room handling",
+   "spoilage detection"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "logistics",
+    "name": "Logistics and Warehousing"
+   },
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   },
+   {
+    "slug": "dairy",
+    "name": "Animal Husbandry and Dairy"
+   }
+  ],
+  "indiaContext": "perishables move through mandis, pack-houses and cold stores",
+  "modalities": [
+   "egocentric video",
+   "ceiling-mounted video",
+   "barcode/scan event logs",
+   "images",
+   "drone imagery",
+   "geotagged metadata",
+   "audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "ceiling-mounted video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "barcode/scan event logs",
+    "dataType": null,
+    "spec": null
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "drone imagery",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "geotagged metadata",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "logistics/outbound-truck-loading",
+    "name": "Loading outbound trucks",
+    "businessType": "Warehouse or 3PL"
+   },
+   {
+    "key": "logistics/order-picking",
+    "name": "Order picking",
+    "businessType": "E-commerce fulfilment centre"
+   },
+   {
+    "key": "logistics/packing-labelling",
+    "name": "Packing and labelling",
+    "businessType": "Fulfilment centre"
+   },
+   {
+    "key": "logistics/receiving-unloading",
+    "name": "Receiving and unloading",
+    "businessType": "Warehouse"
+   },
+   {
+    "key": "logistics/sorting-organising-items",
+    "name": "Sorting and organising items",
+    "businessType": "Warehouse or store backroom"
+   },
+   {
+    "key": "agriculture/manual-harvesting",
+    "name": "Manual crop harvesting",
+    "businessType": "Farm"
+   },
+   {
+    "key": "agriculture/transplanting-seedlings",
+    "name": "Seedling transplanting",
+    "businessType": "Farm or nursery"
+   },
+   {
+    "key": "agriculture/fruit-grading-packhouse",
+    "name": "Fruit grading in pack-house",
+    "businessType": "Pack-house"
+   },
+   {
+    "key": "agriculture/crop-disease-imaging",
+    "name": "Crop disease field imaging",
+    "businessType": "Agronomy partner farms"
+   },
+   {
+    "key": "agriculture/polyhouse-operations",
+    "name": "Polyhouse and greenhouse operations",
+    "businessType": "Polyhouse grower"
+   },
+   {
+    "key": "dairy/milking-operations",
+    "name": "Milking operations",
+    "businessType": "Dairy farm"
+   },
+   {
+    "key": "dairy/fodder-preparation",
+    "name": "Fodder chopping and feeding",
+    "businessType": "Dairy farm"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for cold chain and perishables teams building cold-room handling and spoilage detection. Perishables move through mandis, pack-houses and cold stores.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside cold chain and perishables workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Perishables move through mandis, pack-houses and cold stores."
+  },
+  {
+   "q": "What data do cold chain and perishables AI teams usually request?",
+   "a": "Projects are scoped around cold-room handling and spoilage detection, usually as egocentric video, ceiling-mounted video, barcode/scan event logs and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 13,
+ "media": {
+  "hero": "/media/seo/seo-ind-cold-chain-hero.jpg",
+  "image": "/media/seo/seo-ind-cold-chain-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-cold-chain-video"
+  }
+ }
+}

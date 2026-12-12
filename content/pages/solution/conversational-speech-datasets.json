@@ -1,0 +1,99 @@
+{
+ "kind": "solution",
+ "path": "/solutions/conversational-speech-datasets",
+ "slug": "conversational-speech-datasets",
+ "number": 447,
+ "name": "Conversational Speech Datasets",
+ "primaryKeyword": "conversational speech datasets",
+ "secondaryKeywords": [
+  "dual-channel speech for voice agent developers",
+  "voice agent developers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "voice agent developers",
+ "seoTitle": "Conversational Speech Datasets | Victaman",
+ "metaDescription": "Conversational Speech Datasets from India for voice agent developers: dual-channel speech, collected with consent and validated against agreed criteria.",
+ "h1": "Conversational Speech Datasets",
+ "angle": "Problem-first: need two-party natural dialogue",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dual-channel speech"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Conversational Speech Datasets",
+  "buyer": "voice agent developers",
+  "problem": "need two-party natural dialogue",
+  "dataMix": [
+   "dual-channel speech"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For voice agent developers who need two-party natural dialogue, Victaman collects dual-channel speech in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help voice agent developers?",
+   "a": "Voice agent developers need two-party natural dialogue. We scope and collect dual-channel speech in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first conversational speech datasets delivery contain?",
+   "a": "A pilot batch of dual-channel speech with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 29,
+ "media": {
+  "hero": "/media/seo/seo-sol-conversational-speech-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-conversational-speech-datasets-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-conversational-speech-datasets-video",
+   "dataMix": "seo-sol-conversational-speech-datasets-mix"
+  }
+ }
+}

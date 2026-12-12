@@ -1,0 +1,236 @@
+{
+ "kind": "industry",
+ "path": "/industries/insurance-claims",
+ "slug": "insurance-claims",
+ "number": 104,
+ "name": "Insurance Claims",
+ "primaryKeyword": "insurance claims AI training data",
+ "secondaryKeywords": [
+  "insurance claims data collection",
+  "insurance claims computer vision data",
+  "AI data for insurance claims"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in insurance claims",
+ "seoTitle": "AI Training Data for Insurance Claims | Victaman",
+ "metaDescription": "Real-world AI training data for insurance claims: vehicle and property damage assessment. Collected in India with consent and QA.",
+ "h1": "AI training data for insurance claims",
+ "angle": "Buyer-industry view: vehicle and property damage assessment; India context: damage images must be staged or consented",
+ "sections": [
+  "Direct answer",
+  "What Insurance Claims teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/solutions/foundation-model-developers",
+   "label": "Data Collection for Foundation Model Developers"
+  },
+  {
+   "href": "/solutions/generative-ai-companies",
+   "label": "Data Collection for Generative AI Companies"
+  },
+  {
+   "href": "/solutions/computer-vision-data-collection",
+   "label": "Computer Vision Data Collection"
+  },
+  {
+   "href": "/solutions/machine-learning-teams",
+   "label": "Custom Datasets for Machine Learning Teams"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Insurance Claims",
+  "buyersBuild": "vehicle and property damage assessment",
+  "goals": [
+   "vehicle",
+   "property damage assessment"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   }
+  ],
+  "indiaContext": "damage images must be staged or consented",
+  "modalities": [
+   "images",
+   "video",
+   "egocentric video",
+   "multi-view video",
+   "hand pose",
+   "audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "automotive/battery-testing-replacement",
+    "name": "Battery testing and replacement",
+    "businessType": "Multi-brand car workshop"
+   },
+   {
+    "key": "automotive/brake-pad-rotor-service",
+    "name": "Brake pad and rotor service",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/car-hand-drying-buffing",
+    "name": "Car hand drying and buffing",
+    "businessType": "Car wash and detailing studio"
+   },
+   {
+    "key": "automotive/car-interior-vacuuming",
+    "name": "Car interior vacuuming",
+    "businessType": "Car detailing studio"
+   },
+   {
+    "key": "automotive/oil-fluid-change",
+    "name": "Oil and fluid change",
+    "businessType": "Quick-service workshop"
+   },
+   {
+    "key": "automotive/tyre-dismount-mount",
+    "name": "Tyre dismount and mount",
+    "businessType": "Tyre shop"
+   },
+   {
+    "key": "automotive/tyre-rotation-pressure-check",
+    "name": "Tyre rotation and pressure check",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/wheel-balancing",
+    "name": "Wheel balancing",
+    "businessType": "Tyre and alignment shop"
+   },
+   {
+    "key": "automotive/motorcycle-cleaning",
+    "name": "Motorcycle cleaning",
+    "businessType": "Two-wheeler service centre"
+   },
+   {
+    "key": "automotive/engine-cleaning",
+    "name": "Engine cleaning",
+    "businessType": "Detailing workshop"
+   },
+   {
+    "key": "automotive/car-washing-polishing",
+    "name": "Car washing and polishing",
+    "businessType": "Car wash"
+   },
+   {
+    "key": "automotive/bicycle-repair",
+    "name": "Bicycle repairing",
+    "businessType": "Roadside or shop bicycle mechanic"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for insurance claims teams building vehicle and property damage assessment. Damage images must be staged or consented.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside insurance claims workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Damage images must be staged or consented."
+  },
+  {
+   "q": "What data do insurance claims AI teams usually request?",
+   "a": "Projects are scoped around vehicle and property damage assessment, usually as images, video, egocentric video and multi-view video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 57,
+ "media": {
+  "hero": "/media/seo/seo-ind-insurance-claims-hero.jpg",
+  "image": "/media/seo/seo-ind-insurance-claims-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-insurance-claims-video"
+  }
+ }
+}

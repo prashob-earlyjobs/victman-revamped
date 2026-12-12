@@ -1,0 +1,144 @@
+{
+ "kind": "task",
+ "path": "/tasks/electronics/cable-harness-assembly",
+ "slug": "electronics/cable-harness-assembly",
+ "number": 170,
+ "name": "Cable harness assembly",
+ "primaryKeyword": "cable harness assembly video data",
+ "secondaryKeywords": [
+  "cable harness assembly dataset",
+  "cable harness assembly training data",
+  "egocentric cable harness assembly video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Cable harness assembly Data Collection | Victaman",
+ "metaDescription": "Cable harness assembly recorded in real ems or auto-component maker settings in India: route wires on board, crimp terminals, insert connectors. Scoped per…",
+ "h1": "Cable harness assembly data collection",
+ "angle": "Step-level protocol for cable harness assembly: Appears in two PDF categories; merged into one page with both source rows retain",
+ "sections": [
+  "Direct answer",
+  "What the cable harness assembly activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "close-range video",
+  "macro images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/electronics-ems",
+   "label": "Electronics Manufacturing Services"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Electronics Manufacturing and Repair",
+ "data": {
+  "name": "Cable harness assembly",
+  "category": {
+   "slug": "electronics",
+   "name": "Electronics Manufacturing and Repair"
+  },
+  "businessType": "EMS or auto-component maker",
+  "environment": "harness board",
+  "objects": [
+   "wires",
+   "connectors",
+   "crimp tool",
+   "ties"
+  ],
+  "steps": [
+   "route wires on board",
+   "crimp terminals",
+   "insert connectors",
+   "tie bundle"
+  ],
+  "captureNote": "Appears in two PDF categories; merged into one page with both source rows retained",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "top-down macro rig",
+   "ring lighting",
+   "ESD-safe mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Electronics Manufacturing",
+   "task": "Cable harness assembly"
+  }
+ },
+ "directAnswer": "Victaman records cable harness assembly in real ems or auto-component maker settings in India (harness board): route wires on board, crimp terminals, insert connectors and tie bundle.",
+ "faqs": [
+  {
+   "q": "What does one episode of cable harness assembly data look like?",
+   "a": "One episode covers the full activity from start to finish: route wires on board, crimp terminals, insert connectors and tie bundle. It is recorded as close-range video and macro images, with wires, connectors and crimp tool in frame."
+  },
+  {
+   "q": "Where is cable harness assembly recorded?",
+   "a": "In real ems or auto-component maker settings in India, typically a harness board."
+  },
+  {
+   "q": "Is cable harness assembly collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 2,
+ "media": {
+  "hero": "/media/seo/seo-task-cable-harness-assembly-hero.jpg",
+  "videos": {
+   "main": "seo-task-cable-harness-assembly-video"
+  },
+  "objects": "/media/seo/seo-task-cable-harness-assembly-objects.jpg"
+ }
+}

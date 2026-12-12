@@ -1,0 +1,116 @@
+{
+ "kind": "location",
+ "path": "/locations/lucknow",
+ "slug": "lucknow",
+ "number": 408,
+ "name": "Lucknow",
+ "primaryKeyword": "data collection lucknow",
+ "secondaryKeywords": [
+  "AI data collection lucknow",
+  "video data collection lucknow",
+  "hindi speech data lucknow"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Lucknow | Victaman",
+ "metaDescription": "Real-world AI data collection in Lucknow: chikankari embroidery, food; speech in Hindi, Urdu.",
+ "h1": "AI data collection in Lucknow",
+ "angle": "City page anchored on real clusters: chikankari embroidery",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Lucknow, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/uttar-pradesh",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/urdu-speech-data",
+   "label": "Urdu Speech Data"
+  }
+ ],
+ "parent": "Uttar Pradesh",
+ "data": {
+  "name": "Lucknow",
+  "type": "city",
+  "parent": {
+   "slug": "uttar-pradesh",
+   "name": "Uttar Pradesh"
+  },
+  "clusters": [
+   "chikankari embroidery",
+   "food",
+   "government services"
+  ],
+  "languages": [
+   "Hindi",
+   "Urdu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Lucknow, around chikankari embroidery, food, government services; speech projects can cover Hindi and Urdu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Lucknow?",
+   "a": "Partner coverage in Lucknow is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Lucknow?",
+   "a": "Work linked to chikankari embroidery, food, government services, plus speech in Hindi and Urdu."
+  }
+ ],
+ "live": true,
+ "rank": 46,
+ "media": {
+  "hero": "/media/seo/seo-loc-lucknow-hero.jpg",
+  "cluster": "/media/seo/seo-loc-lucknow-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-lucknow-task-0.jpg",
+   "/media/seo/seo-loc-lucknow-task-1.jpg",
+   "/media/seo/seo-loc-lucknow-task-2.jpg",
+   "/media/seo/seo-loc-lucknow-task-3.jpg",
+   "/media/seo/seo-loc-lucknow-task-4.jpg",
+   "/media/seo/seo-loc-lucknow-task-5.jpg"
+  ]
+ }
+}

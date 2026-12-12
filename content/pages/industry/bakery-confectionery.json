@@ -1,0 +1,236 @@
+{
+ "kind": "industry",
+ "path": "/industries/bakery-confectionery",
+ "slug": "bakery-confectionery",
+ "number": 63,
+ "name": "Bakery and Confectionery",
+ "primaryKeyword": "bakery and confectionery AI training data",
+ "secondaryKeywords": [
+  "bakery and confectionery data collection",
+  "bakery and confectionery computer vision data",
+  "AI data for bakery and confectionery"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in bakery and confectionery",
+ "seoTitle": "AI Training Data for Bakery and Confectionery | Victaman",
+ "metaDescription": "Real-world AI training data for bakery and confectionery: decorating and dough-handling robots. Collected in India with consent and QA.",
+ "h1": "AI training data for bakery and confectionery",
+ "angle": "Buyer-industry view: decorating and dough-handling robots; India context: bakeries and mithai shops are everywhere",
+ "sections": [
+  "Direct answer",
+  "What Bakery and Confectionery teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  },
+  {
+   "href": "/solutions/food-recognition-data",
+   "label": "Food Recognition Data"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Bakery and Confectionery",
+  "buyersBuild": "decorating and dough-handling robots",
+  "goals": [
+   "decorating",
+   "dough-handling robots"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   }
+  ],
+  "indiaContext": "bakeries and mithai shops are everywhere",
+  "modalities": [
+   "egocentric video",
+   "top-down video",
+   "audio",
+   "hand pose",
+   "fixed line video",
+   "image sets"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "top-down video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "kitchen/butcher-meat-cutting",
+    "name": "Butcher meat cutting",
+    "businessType": "Butcher shop or meat processing kitchen"
+   },
+   {
+    "key": "kitchen/commercial-line-cooking",
+    "name": "Commercial cooking and line cooking",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/mise-en-place-food-prep",
+    "name": "Food preparation and mise en place",
+    "businessType": "Restaurant or hotel kitchen"
+   },
+   {
+    "key": "kitchen/meal-preparation",
+    "name": "Meal preparation",
+    "businessType": "Home kitchen or tiffin service"
+   },
+   {
+    "key": "kitchen/restaurant-dishwashing",
+    "name": "Restaurant dishwashing",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/kitchen-deep-cleaning",
+    "name": "Restaurant kitchen deep cleaning",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/line-setup-breakdown",
+    "name": "Restaurant line setup and breakdown",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/cooking-mixing",
+    "name": "Cooking and mixing food items",
+    "businessType": "Food business kitchen"
+   },
+   {
+    "key": "kitchen/cake-decoration",
+    "name": "Cake decoration",
+    "businessType": "Bakery"
+   },
+   {
+    "key": "kitchen/pastry-making",
+    "name": "Pastry making",
+    "businessType": "Bakery or patisserie"
+   },
+   {
+    "key": "kitchen/fruit-peeling-juice",
+    "name": "Fruit peeling and juice preparation",
+    "businessType": "Juice bar"
+   },
+   {
+    "key": "kitchen/vegetable-prep-cooking",
+    "name": "Vegetable preparation and cooking",
+    "businessType": "Restaurant or home kitchen"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for bakery and confectionery teams building decorating and dough-handling robots. Bakeries and mithai shops are everywhere.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside bakery and confectionery workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Bakeries and mithai shops are everywhere."
+  },
+  {
+   "q": "What data do bakery and confectionery AI teams usually request?",
+   "a": "Projects are scoped around decorating and dough-handling robots, usually as egocentric video, top-down video, audio and hand pose."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 21,
+ "media": {
+  "hero": "/media/seo/seo-ind-bakery-confectionery-hero.jpg",
+  "image": "/media/seo/seo-ind-bakery-confectionery-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-bakery-confectionery-video"
+  }
+ }
+}

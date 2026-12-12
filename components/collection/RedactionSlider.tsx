@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { mediaUrl } from "@/lib/media";
 
 function clamp(n: number, min: number, max: number) {
   return Math.min(max, Math.max(min, n));
@@ -23,8 +24,8 @@ export function RedactionSlider() {
         <div className="aspect-video overflow-hidden rounded-3xl border border-line bg-paper/60 relative">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://placehold.co/1280x720?text=img"
-            alt="Mock frame placeholder"
+            src={mediaUrl("/media/data-security-privacy-redaction-frame.jpg")}
+            alt="Head-cam frame at a service counter with a face, screen and form in view"
             className="h-full w-full object-cover"
             loading="lazy"
           />

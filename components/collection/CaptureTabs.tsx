@@ -2,7 +2,9 @@
 
 import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { DeskCapture } from "@/components/core/DeskCapture";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
 import { LazyVideo } from "@/components/LazyVideo";
+import { mediaUrl } from "@/lib/media";
 
 type CaptureTabId = "egocentric" | "exocentric" | "physical" | "desk";
 
@@ -26,7 +28,7 @@ const TABS: CaptureTab[] = [
     ],
     sample: [
       { key: "View", value: "Egocentric" },
-      { key: "Task", value: "Kneading dough" },
+      { key: "Task", value: "Wood planing" },
       { key: "Resolution", value: "1080p" },
       { key: "FPS", value: "30 fps" },
     ],
@@ -42,7 +44,7 @@ const TABS: CaptureTab[] = [
     ],
     sample: [
       { key: "View", value: "Exocentric" },
-      { key: "Task", value: "Shelf restock" },
+      { key: "Task", value: "Pottery at the wheel" },
       { key: "Resolution", value: "1080p" },
       { key: "FPS", value: "30 fps" },
     ],
@@ -83,7 +85,7 @@ const TABS: CaptureTab[] = [
 
 function MediaFrame({ children }: { children: ReactNode }) {
   return (
-    <div className="aspect-video overflow-hidden rounded-3xl border border-line bg-ink">
+    <div className="relative aspect-video overflow-hidden rounded-3xl border border-line bg-ink">
       {children}
     </div>
   );
@@ -94,9 +96,13 @@ function TabMedia({ id }: { id: CaptureTabId }) {
     return (
       <MediaFrame>
         <LazyVideo
-          src="/media/data-collection-egocentric.mp4"
-          poster="/media/data-collection-egocentric.jpg"
+          src={mediaUrl("/media/data-collection-egocentric.mp4")}
+          poster={mediaUrl("/media/data-collection-egocentric.jpg")}
           className="media-vivid h-full w-full object-cover"
+        />
+        <MediaAnnotations
+          ratio={16 / 9}
+          tag="Egocentric video · wood planing"
         />
       </MediaFrame>
     );
@@ -107,11 +113,12 @@ function TabMedia({ id }: { id: CaptureTabId }) {
       <MediaFrame>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/media/data-collection-exocentric.jpg"
+          src={mediaUrl("/media/data-collection-exocentric.jpg")}
           alt="Third-person view of a potter at a wheel in a courtyard"
           className="media-vivid h-full w-full object-cover"
           loading="lazy"
         />
+        <MediaAnnotations ratio={16 / 9} tag="Exocentric video · pottery" />
       </MediaFrame>
     );
   }
@@ -120,9 +127,13 @@ function TabMedia({ id }: { id: CaptureTabId }) {
     return (
       <MediaFrame>
         <LazyVideo
-          src="/clips/06-soldering-pov-pose.mp4"
-          poster="/clips/06-soldering-pov-pose.jpg"
+          src={mediaUrl("/clips/06-soldering-pov-pose.mp4")}
+          poster={mediaUrl("/clips/06-soldering-pov-pose.jpg")}
           className="media-vivid h-full w-full object-cover"
+        />
+        <MediaAnnotations
+          ratio={16 / 9}
+          tag="Hand-pose video · soldering"
         />
       </MediaFrame>
     );

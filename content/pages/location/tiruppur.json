@@ -1,0 +1,99 @@
+{
+ "kind": "location",
+ "path": "/locations/tiruppur",
+ "slug": "tiruppur",
+ "number": 430,
+ "name": "Tiruppur",
+ "primaryKeyword": "data collection tiruppur",
+ "secondaryKeywords": [
+  "AI data collection tiruppur",
+  "video data collection tiruppur",
+  "tamil speech data tiruppur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Tiruppur | Victaman",
+ "metaDescription": "Real-world AI data collection in Tiruppur: knitwear and garment exports; speech in Tamil.",
+ "h1": "AI data collection in Tiruppur",
+ "angle": "City page anchored on real clusters: knitwear and garment exports",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Tiruppur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/tamil-nadu",
+   "label": "Tamil Nadu"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-types/tamil-speech-data",
+   "label": "Tamil Speech Data"
+  }
+ ],
+ "parent": "Tamil Nadu",
+ "data": {
+  "name": "Tiruppur",
+  "type": "city",
+  "parent": {
+   "slug": "tamil-nadu",
+   "name": "Tamil Nadu"
+  },
+  "clusters": [
+   "knitwear and garment exports"
+  ],
+  "languages": [
+   "Tamil"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Tiruppur, around knitwear and garment exports; speech projects can cover Tamil.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Tiruppur?",
+   "a": "Partner coverage in Tiruppur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Tiruppur?",
+   "a": "Work linked to knitwear and garment exports, plus speech in Tamil."
+  }
+ ],
+ "live": true,
+ "rank": 34,
+ "media": {
+  "hero": "/media/seo/seo-loc-tiruppur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-tiruppur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-tiruppur-task-0.jpg",
+   "/media/seo/seo-loc-tiruppur-task-1.jpg",
+   "/media/seo/seo-loc-tiruppur-task-2.jpg",
+   "/media/seo/seo-loc-tiruppur-task-3.jpg"
+  ]
+ }
+}

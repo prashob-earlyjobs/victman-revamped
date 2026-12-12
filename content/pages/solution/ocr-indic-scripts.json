@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/ocr-indic-scripts",
+ "slug": "ocr-indic-scripts",
+ "number": 479,
+ "name": "OCR Data for Indic Scripts",
+ "primaryKeyword": "ocr data for indic scripts",
+ "secondaryKeywords": [
+  "images for document AI teams",
+  "document AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "document AI teams",
+ "seoTitle": "OCR Data for Indic Scripts | Victaman",
+ "metaDescription": "OCR Data for Indic Scripts from India for document AI teams: images; documents, collected with consent and validated against agreed criteria.",
+ "h1": "OCR Data for Indic Scripts",
+ "angle": "Problem-first: need printed and scene text in many scripts",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images; documents"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "OCR Data for Indic Scripts",
+  "buyer": "document AI teams",
+  "problem": "need printed and scene text in many scripts",
+  "dataMix": [
+   "images",
+   "documents"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ]
+ },
+ "directAnswer": "For document AI teams who need printed and scene text in many scripts, Victaman collects images and documents in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help document AI teams?",
+   "a": "Document AI teams need printed and scene text in many scripts. We scope and collect images and documents in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first ocr data for indic scripts delivery contain?",
+   "a": "A pilot batch of images and documents with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 32,
+ "media": {
+  "hero": "/media/seo/seo-sol-ocr-indic-scripts-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-ocr-indic-scripts-origin-0.jpg",
+   "/media/seo/seo-sol-ocr-indic-scripts-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-ocr-indic-scripts-video",
+   "dataMix": "seo-sol-ocr-indic-scripts-mix"
+  }
+ }
+}

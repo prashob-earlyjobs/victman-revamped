@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
 import { LazyVideo } from "@/components/LazyVideo";
+import { mediaUrl } from "@/lib/media";
 
 type MediaProp = {
   src: string;
@@ -29,6 +31,48 @@ function CheckIcon() {
   );
 }
 
+function checklistMediaAnnotation(media: MediaProp): {
+  tag: string;
+  hud?: string;
+} {
+  const hay = `${media.src} ${media.alt}`.toLowerCase();
+
+  if (media.kind === "video") {
+    if (hay.includes("egocentric") || hay.includes("pov")) {
+      return { tag: "Video · egocentric" };
+    }
+    return { tag: "Video · scene" };
+  }
+
+  if (
+    hay.includes("laptop") ||
+    hay.includes("screen") ||
+    hay.includes("redacted") ||
+    /\bform\b/.test(hay)
+  ) {
+    return { tag: "Screen · desk task" };
+  }
+  if (
+    hay.includes("checklist") ||
+    hay.includes("reviewer") ||
+    hay.includes("quality-assurance")
+  ) {
+    return { tag: "QA · frame review" };
+  }
+  if (hay.includes("brief") || hay.includes("request-data")) {
+    return { tag: "Brief · capture spec" };
+  }
+  if (
+    hay.includes("camera") ||
+    hay.includes("coordinator") ||
+    hay.includes("collection-partners")
+  ) {
+    return { tag: "Setup · camera rig" };
+  }
+
+  return { tag: "Capture · on site" };
+}
+
 export function SplitChecklist({
   items,
   media,
@@ -40,13 +84,15 @@ export function SplitChecklist({
   children?: ReactNode;
   reverse?: boolean;
 }) {
+  const annotation = media ? checklistMediaAnnotation(media) : null;
+
   const mediaBlock = children ? (
     <div className="overflow-hidden rounded-3xl border border-line bg-ink">
       {children}
     </div>
   ) : media ? (
     <div className="overflow-hidden rounded-3xl border border-line bg-ink">
-      <div className="aspect-[4/3]">
+      <div className="relative aspect-[4/3] overflow-hidden">
         {media.kind === "video" ? (
           <LazyVideo
             src={media.src}
@@ -56,12 +102,18 @@ export function SplitChecklist({
         ) : (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={media.src}
+            src={mediaUrl(media.src)}
             alt={media.alt}
             className="media-vivid h-full w-full object-cover"
             loading="lazy"
           />
         )}
+        {annotation ? (
+          <MediaAnnotations
+            ratio={4 / 3}
+            tag={annotation.tag}
+          />
+        ) : null}
       </div>
     </div>
   ) : null;

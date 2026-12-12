@@ -1,0 +1,76 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/action-segmented-video",
+ "slug": "action-segmented-video",
+ "number": 327,
+ "name": "Action-Segmented Video Datasets",
+ "primaryKeyword": "action-segmented videosets data collection",
+ "secondaryKeywords": [
+  "action-segmented videosets dataset",
+  "action-segmented videosets training data",
+  "action-segmented videosets India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Action-Segmented Video Datasets Collection in India | Victaman",
+ "metaDescription": "Action-Segmented Video Datasets collected in India: step-level start/end timestamps and verb-noun labels. Delivered as video plus segment JSON.",
+ "h1": "Action-Segmented Video Datasets collection",
+ "angle": "Spec specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Action-Segmented Video Datasets"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Action-Segmented Video Datasets",
+  "group": "spec",
+  "spec": [
+   "step-level start/end timestamps and verb-noun labels"
+  ],
+  "specText": "step-level start/end timestamps and verb-noun labels",
+  "equipment": [
+   "any video rig"
+  ],
+  "delivery": "video plus segment JSON",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects Action-Segmented video datasets in India to your specification: step-level start/end timestamps and verb-noun labels. Delivered as video plus segment JSON.",
+ "faqs": [
+  {
+   "q": "What specification do you use for action-segmented video datasets?",
+   "a": "Step-level start/end timestamps and verb-noun labels. Equipment is usually any video rig. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is action-segmented video datasets delivered?",
+   "a": "Video plus segment JSON."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 47,
+ "media": {
+  "hero": "/media/seo/seo-dt-action-segmented-video-hero.jpg",
+  "videos": {
+   "main": "seo-dt-action-segmented-video-video",
+   "rig": "seo-dt-action-segmented-video-rig"
+  }
+ }
+}

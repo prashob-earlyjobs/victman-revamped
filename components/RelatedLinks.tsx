@@ -1,15 +1,20 @@
 import Link from "next/link";
 import { corePaths } from "@/lib/core";
 import { pages } from "@/lib/pages";
+import { hasPage } from "@/lib/seo-pages";
 
 // Only links to pages that exist, so no internal link ever 404s.
-export function RelatedLinks({ links }: { links: { label: string; href: string }[] }) {
-  const live = links.filter(
-    (l) =>
-      l.href === "/" ||
-      pages.some((p) => p.path === l.href) ||
-      corePaths.includes(l.href),
+function isLivePath(href: string) {
+  return (
+    href === "/" ||
+    pages.some((p) => p.path === href) ||
+    corePaths.includes(href) ||
+    hasPage(href)
   );
+}
+
+export function RelatedLinks({ links }: { links: { label: string; href: string }[] }) {
+  const live = links.filter((l) => isLivePath(l.href));
   if (!live.length) return null;
   return (
     <section className="border-b border-line bg-sand py-16">

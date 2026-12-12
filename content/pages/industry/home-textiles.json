@@ -1,0 +1,155 @@
+{
+ "kind": "industry",
+ "path": "/industries/home-textiles",
+ "slug": "home-textiles",
+ "number": 97,
+ "name": "Home Textiles",
+ "primaryKeyword": "home textiles AI training data",
+ "secondaryKeywords": [
+  "home textiles data collection",
+  "home textiles computer vision data",
+  "AI data for home textiles"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in home textiles",
+ "seoTitle": "AI Training Data for Home Textiles | Victaman",
+ "metaDescription": "Real-world AI training data for home textiles: weaving and finishing automation. Collected in India with consent and QA.",
+ "h1": "AI training data for home textiles",
+ "angle": "Buyer-industry view: weaving and finishing automation; India context: Panipat and Karur are known home-textile clusters",
+ "sections": [
+  "Direct answer",
+  "What Home Textiles teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/tasks/textiles/handloom-weaving",
+   "label": "Handloom weaving"
+  },
+  {
+   "href": "/tasks/textiles/block-printing",
+   "label": "Hand block printing"
+  },
+  {
+   "href": "/tasks/textiles/embroidery-zari",
+   "label": "Hand embroidery and zari work"
+  },
+  {
+   "href": "/tasks/textiles/pottery-wheel",
+   "label": "Pottery wheel throwing"
+  },
+  {
+   "href": "/tasks/textiles/fabric-dyeing",
+   "label": "Fabric dyeing"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Home Textiles",
+  "buyersBuild": "weaving and finishing automation",
+  "goals": [
+   "weaving",
+   "finishing automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "textiles",
+    "name": "Textiles, Handloom and Handicrafts"
+   }
+  ],
+  "indiaContext": "Panipat and Karur are known home-textile clusters",
+  "modalities": [
+   "egocentric video",
+   "close-range video",
+   "images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "close-range video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "textiles/handloom-weaving",
+    "name": "Handloom weaving",
+    "businessType": "Handloom cluster"
+   },
+   {
+    "key": "textiles/block-printing",
+    "name": "Hand block printing",
+    "businessType": "Block-printing workshop"
+   },
+   {
+    "key": "textiles/embroidery-zari",
+    "name": "Hand embroidery and zari work",
+    "businessType": "Embroidery workshop"
+   },
+   {
+    "key": "textiles/pottery-wheel",
+    "name": "Pottery wheel throwing",
+    "businessType": "Pottery workshop"
+   },
+   {
+    "key": "textiles/fabric-dyeing",
+    "name": "Fabric dyeing",
+    "businessType": "Dye house"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for home textiles teams building weaving and finishing automation. Panipat and Karur are known home-textile clusters.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside home textiles workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Panipat and Karur are known home-textile clusters."
+  },
+  {
+   "q": "What data do home textiles AI teams usually request?",
+   "a": "Projects are scoped around weaving and finishing automation, usually as egocentric video, close-range video and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 28,
+ "media": {
+  "hero": "/media/seo/seo-ind-home-textiles-hero.jpg",
+  "image": "/media/seo/seo-ind-home-textiles-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-home-textiles-video"
+  }
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/energy/solar-panel-cleaning",
+ "slug": "energy/solar-panel-cleaning",
+ "number": 179,
+ "name": "Solar panel cleaning",
+ "primaryKeyword": "solar panel cleaning video data",
+ "secondaryKeywords": [
+  "solar panel cleaning dataset",
+  "solar panel cleaning training data",
+  "egocentric solar panel cleaning video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Solar panel cleaning Data Collection | Victaman",
+ "metaDescription": "Solar panel cleaning recorded in real solar o&m provider settings in India: inspect, brush dust, rinse. Scoped per project with consent.",
+ "h1": "Solar panel cleaning data collection",
+ "angle": "Step-level protocol for solar panel cleaning: Repetitive large-area cleaning",
+ "sections": [
+  "Direct answer",
+  "What the solar panel cleaning activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/industries/electric-vehicles",
+   "label": "Electric Vehicles"
+  },
+  {
+   "href": "/industries/solar-renewables",
+   "label": "Solar and Renewables"
+  },
+  {
+   "href": "/industries/power-utilities",
+   "label": "Power and Utilities"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Energy, Utilities and EV Infrastructure",
+ "data": {
+  "name": "Solar panel cleaning",
+  "category": {
+   "slug": "energy",
+   "name": "Energy, Utilities and EV Infrastructure"
+  },
+  "businessType": "Solar O&M provider",
+  "environment": "solar rooftops and parks",
+  "objects": [
+   "brushes",
+   "water hoses"
+  ],
+  "steps": [
+   "inspect",
+   "brush dust",
+   "rinse",
+   "record"
+  ],
+  "captureNote": "Repetitive large-area cleaning",
+  "source": "Expansion",
+  "equipment": [
+   "helmet camera",
+   "smartphones",
+   "thermal camera (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records solar panel cleaning in real solar o&m provider settings in India (solar rooftops and parks): inspect, brush dust, rinse and record.",
+ "faqs": [
+  {
+   "q": "What does one episode of solar panel cleaning data look like?",
+   "a": "One episode covers the full activity from start to finish: inspect, brush dust, rinse and record. It is recorded as egocentric video and images, with brushes and water hoses in frame."
+  },
+  {
+   "q": "Where is solar panel cleaning recorded?",
+   "a": "In real solar o&m provider settings in India, typically a solar rooftops and parks."
+  },
+  {
+   "q": "Is solar panel cleaning collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 61,
+ "media": {
+  "hero": "/media/seo/seo-task-energy-solar-panel-cleaning-hero.jpg",
+  "objects": "/media/seo/seo-task-solar-panel-cleaning-objects.jpg",
+  "videos": {
+   "main": "seo-task-energy-solar-panel-cleaning-video"
+  }
+ }
+}

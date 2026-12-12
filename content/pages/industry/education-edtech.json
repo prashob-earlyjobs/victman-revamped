@@ -1,0 +1,226 @@
+{
+ "kind": "industry",
+ "path": "/industries/education-edtech",
+ "slug": "education-edtech",
+ "number": 81,
+ "name": "Education and EdTech",
+ "primaryKeyword": "education and edtech AI training data",
+ "secondaryKeywords": [
+  "education and edtech data collection",
+  "education and edtech computer vision data",
+  "AI data for education and edtech"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in education and edtech",
+ "seoTitle": "AI Training Data for Education and EdTech | Victaman",
+ "metaDescription": "Real-world AI training data for education and edtech: classroom-analytics and tutoring models. Collected in India with consent and QA.",
+ "h1": "AI training data for education and edtech",
+ "angle": "Buyer-industry view: classroom-analytics and tutoring models; India context: requires institutional consent; adult learners by default",
+ "sections": [
+  "Direct answer",
+  "What Education and EdTech teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/education/classroom-activities",
+   "label": "Classroom activities"
+  },
+  {
+   "href": "/tasks/education/training-counters",
+   "label": "Training counters"
+  },
+  {
+   "href": "/tasks/education/library-stacks",
+   "label": "Library stacks"
+  },
+  {
+   "href": "/tasks/education/library-shelving",
+   "label": "Library shelving"
+  },
+  {
+   "href": "/tasks/education/library-circulation",
+   "label": "Library circulation"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/solutions/ai-research-labs",
+   "label": "Data Collection for AI Research Labs"
+  },
+  {
+   "href": "/solutions/foundation-model-developers",
+   "label": "Data Collection for Foundation Model Developers"
+  },
+  {
+   "href": "/solutions/generative-ai-companies",
+   "label": "Data Collection for Generative AI Companies"
+  },
+  {
+   "href": "/solutions/machine-learning-teams",
+   "label": "Custom Datasets for Machine Learning Teams"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Education and EdTech",
+  "buyersBuild": "classroom-analytics and tutoring models",
+  "goals": [
+   "classroom-analytics",
+   "tutoring models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "education",
+    "name": "Education, Training and Libraries"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "indiaContext": "requires institutional consent; adult learners by default",
+  "modalities": [
+   "third-person video",
+   "egocentric video",
+   "audio",
+   "speech audio",
+   "transcripts",
+   "ambient audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "speech audio",
+    "dataType": "speech-data",
+    "spec": "16–48 kHz, speaker metadata"
+   },
+   {
+    "name": "transcripts",
+    "dataType": "transcribed-speech-corpus",
+    "spec": "verbatim or clean transcripts, timestamps"
+   },
+   {
+    "name": "ambient audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "education/classroom-activities",
+    "name": "Classroom activities",
+    "businessType": "College or training institute"
+   },
+   {
+    "key": "education/training-counters",
+    "name": "Training counters",
+    "businessType": "Training institute"
+   },
+   {
+    "key": "education/library-stacks",
+    "name": "Library stacks",
+    "businessType": "Library"
+   },
+   {
+    "key": "education/library-shelving",
+    "name": "Library shelving",
+    "businessType": "Library"
+   },
+   {
+    "key": "education/library-circulation",
+    "name": "Library circulation",
+    "businessType": "Library"
+   },
+   {
+    "key": "speech-audio/read-speech-recording",
+    "name": "Scripted read speech recording",
+    "businessType": "Consented speakers"
+   },
+   {
+    "key": "speech-audio/conversational-speech",
+    "name": "Two-party conversational speech",
+    "businessType": "Consented speaker pairs"
+   },
+   {
+    "key": "speech-audio/scripted-call-roleplay",
+    "name": "Scripted customer-service role-play",
+    "businessType": "Consented speakers"
+   },
+   {
+    "key": "speech-audio/noisy-environment-speech",
+    "name": "Speech in noisy environments",
+    "businessType": "Consented speakers"
+   },
+   {
+    "key": "speech-audio/wake-word-commands",
+    "name": "Wake-word and command recording",
+    "businessType": "Consented speakers"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for education and EdTech teams building classroom-analytics and tutoring models. Requires institutional consent; adult learners by default.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside education and edtech workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Requires institutional consent; adult learners by default."
+  },
+  {
+   "q": "What data do education and edtech AI teams usually request?",
+   "a": "Projects are scoped around classroom-analytics and tutoring models, usually as third-person video, egocentric video, audio and speech audio."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 44,
+ "media": {
+  "hero": "/media/seo/seo-ind-education-edtech-hero.jpg",
+  "image": "/media/seo/seo-ind-education-edtech-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-education-edtech-video"
+  }
+ }
+}

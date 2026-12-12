@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/home-services/ro-purifier-servicing",
+ "slug": "home-services/ro-purifier-servicing",
+ "number": 217,
+ "name": "Water purifier servicing",
+ "primaryKeyword": "water purifier servicing video data",
+ "secondaryKeywords": [
+  "water purifier servicing dataset",
+  "water purifier servicing training data",
+  "egocentric water purifier servicing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Water purifier servicing Data Collection | Victaman",
+ "metaDescription": "Water purifier servicing recorded in real home services provider settings in India: isolate water, replace cartridges, flush. Scoped per project with consent.",
+ "h1": "Water purifier servicing data collection",
+ "angle": "Step-level protocol for water purifier servicing: Common appliance in Indian homes",
+ "sections": [
+  "Direct answer",
+  "What the water purifier servicing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio narration"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/home-services/ac-servicing-at-home",
+   "label": "AC servicing at home"
+  },
+  {
+   "href": "/tasks/home-services/pest-control-treatment",
+   "label": "Pest control treatment"
+  },
+  {
+   "href": "/tasks/home-services/home-carpentry-repair",
+   "label": "Home carpentry repair"
+  },
+  {
+   "href": "/tasks/home-services/electrical-fault-repair",
+   "label": "Home electrical fault repair"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/industries/telecom",
+   "label": "Telecom and Broadband"
+  },
+  {
+   "href": "/industries/home-services-platforms",
+   "label": "Home Services Platforms"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Home Services and Repairs",
+ "data": {
+  "name": "Water purifier servicing",
+  "category": {
+   "slug": "home-services",
+   "name": "Home Services and Repairs"
+  },
+  "businessType": "Home services provider",
+  "environment": "customer kitchen",
+  "objects": [
+   "filter cartridges",
+   "spanners"
+  ],
+  "steps": [
+   "isolate water",
+   "replace cartridges",
+   "flush",
+   "test TDS"
+  ],
+  "captureNote": "Common appliance in Indian homes",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records water purifier servicing in real home services provider settings in India (customer kitchen): isolate water, replace cartridges, flush and test TDS.",
+ "faqs": [
+  {
+   "q": "What does one episode of water purifier servicing data look like?",
+   "a": "One episode covers the full activity from start to finish: isolate water, replace cartridges, flush and test TDS. It is recorded as egocentric video and audio narration, with filter cartridges and spanners in frame."
+  },
+  {
+   "q": "Where is water purifier servicing recorded?",
+   "a": "In real home services provider settings in India, typically a customer kitchen."
+  },
+  {
+   "q": "Is water purifier servicing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 62,
+ "media": {
+  "hero": "/media/seo/seo-task-home-services-ro-purifier-servicing-hero.jpg",
+  "objects": "/media/seo/seo-task-ro-purifier-servicing-objects.jpg",
+  "videos": {
+   "main": "seo-task-home-services-ro-purifier-servicing-video"
+  }
+ }
+}

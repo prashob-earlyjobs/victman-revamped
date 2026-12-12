@@ -1,0 +1,131 @@
+{
+ "kind": "task",
+ "path": "/tasks/visual-data/food-dish-photography",
+ "slug": "visual-data/food-dish-photography",
+ "number": 313,
+ "name": "Food dish photography",
+ "primaryKeyword": "food dish photography video data",
+ "secondaryKeywords": [
+  "food dish photography dataset",
+  "food dish photography training data",
+  "food dish photography image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Food dish photography Data Collection | Victaman",
+ "metaDescription": "Food dish photography recorded in real restaurants and home cooks settings in India: plate dish, shoot from set angles, label dish. Scoped per project with…",
+ "h1": "Food dish photography data collection",
+ "angle": "Step-level protocol for food dish photography: Regional cuisine recognition",
+ "sections": [
+  "Direct answer",
+  "What the food dish photography activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/insurance-claims",
+   "label": "Insurance Claims"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Image, Video and Visual Data",
+ "data": {
+  "name": "Food dish photography",
+  "category": {
+   "slug": "visual-data",
+   "name": "Image, Video and Visual Data"
+  },
+  "businessType": "Restaurants and home cooks",
+  "environment": "tables",
+  "objects": [
+   "smartphones"
+  ],
+  "steps": [
+   "plate dish",
+   "shoot from set angles",
+   "label dish"
+  ],
+  "captureNote": "Regional cuisine recognition",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "mirrorless cameras",
+   "lighting kits"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records food dish photography in real restaurants and home cooks settings in India (tables): plate dish, shoot from set angles and label dish.",
+ "faqs": [
+  {
+   "q": "What does one episode of food dish photography data look like?",
+   "a": "One episode covers the full activity from start to finish: plate dish, shoot from set angles and label dish. It is recorded as images and video, with smartphones in frame."
+  },
+  {
+   "q": "Where is food dish photography recorded?",
+   "a": "In real restaurants and home cooks settings in India, typically a tables."
+  },
+  {
+   "q": "Is food dish photography collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 107,
+ "media": {
+  "hero": "/media/seo/seo-task-visual-data-food-dish-photography-hero.jpg",
+  "objects": "/media/seo/seo-task-food-dish-photography-objects.jpg",
+  "videos": {
+   "main": "seo-task-visual-data-food-dish-photography-video"
+  }
+ }
+}

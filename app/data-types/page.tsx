@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { seoHref } from "@/lib/seo-pages";
 import { coreMetadata, corePage, dataTypes } from "@/lib/core";
 import { BreadcrumbJsonLd } from "@/components/core/BreadcrumbJsonLd";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
 import { PageHero } from "@/components/core/PageHero";
 import { SectionHead } from "@/components/core/SectionHead";
 import { CtaPair } from "@/components/CtaPair";
@@ -8,6 +10,7 @@ import { AnnotatedMockup } from "@/components/collection/AnnotatedMockup";
 import { ChildTiles } from "@/components/collection/ChildTiles";
 import { CompareTable } from "@/components/collection/CompareTable";
 import { TagMarquee } from "@/components/collection/TagMarquee";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/data-types");
 
@@ -18,14 +21,27 @@ const languages = dataTypes.filter((d) => d.group === "language");
 const customTypes = dataTypes.filter((d) => d.capability === "Custom");
 const plannedTypes = dataTypes.filter((d) => d.capability === "Planned");
 
-const dataTypeTiles = dataTypes.slice(0, 8).map((d) => ({
+// Generated tiles in public/media, in data-type order.
+const dataTypeTileImages = [
+  "/media/data-types-tile-standard-video.jpg",
+  "/media/data-types-tile-egocentric-video.jpg",
+  "/media/data-types-tile-image-data.jpg",
+  "/media/data-types-tile-audio.jpg",
+  "/media/data-types-tile-speech.jpg",
+  "/media/data-types-tile-indian-language-speech.jpg",
+  "/media/data-types-tile-text.jpg",
+  "/media/data-types-tile-handwriting.jpg",
+];
+
+const dataTypeTiles = dataTypes.slice(0, 8).map((d, i) => ({
   title: d.name,
-  href: `/${d.slug}`,
+  href: `/data-types/${d.slug}`,
+  image: mediaUrl(dataTypeTileImages[i]),
 }));
 
 const specialistTags = specialists.map((d) => ({
   label: d.name,
-  href: `/${d.slug}`,
+  href: seoHref(`/data-types/${d.slug}`),
 }));
 
 const indianLanguage = languages.find((d) => d.slug === "indian-language-speech");
@@ -127,19 +143,15 @@ export default function DataTypesPage() {
         h1={page.h1}
         lead="From first-person video in a workshop to screen recordings at a desk. Each type lists the spec we capture to, the equipment and how it is delivered."
         tint="sky"
-        variant="strip"
-        items={[
+        variant="collage"
+        images={[
           {
-            src: "/clips/04-sewing-machine-pov-pose.mp4",
-            poster: "/clips/04-sewing-machine-pov-pose.jpg",
+            src: mediaUrl("/clips/04-sewing-machine-pov-pose.mp4"),
+            poster: mediaUrl("/clips/04-sewing-machine-pov-pose.jpg"),
             kind: "video",
-            label: modalities[0]?.name ?? "Standard Video",
+            alt: "First-person video of sewing at a machine",
+            annotations: { ratio: 16 / 9, tag: "Video · egocentric + hand pose" },
           },
-          ...dataTypes.slice(1, 6).map((d, i) => ({
-            src: `https://placehold.co/640x400?text=${i % 2 === 0 ? "video" : "img"}`,
-            kind: "img" as const,
-            label: d.name,
-          })),
         ]}
       />
 
@@ -182,12 +194,20 @@ export default function DataTypesPage() {
           />
           <div className="mt-10 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
             <div className="overflow-hidden rounded-3xl border border-line bg-ink">
-              <div className="aspect-video">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="https://placehold.co/1280x720?text=video"
-                  alt="Video placeholder"
+              <div className="relative aspect-video overflow-hidden">
+                <video
+                  src={mediaUrl("/media/data-types-languages.mp4")}
+                  poster={mediaUrl("/media/data-types-languages.jpg")}
                   className="media-vivid h-full w-full object-cover"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  aria-label="Elderly man on a Varanasi ghat speaking into a field recorder"
+                />
+                <MediaAnnotations
+                  ratio={16 / 9}
+                  tag="Speech · field recording"
                 />
               </div>
             </div>
@@ -266,14 +286,15 @@ export default function DataTypesPage() {
           <SectionHead eyebrow="Explore" title="Related links" tone="butter" />
           <div className="mt-8 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
             <div className="overflow-hidden rounded-3xl border border-line bg-ink">
-              <div className="aspect-[4/3]">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://placehold.co/1024x768?text=img"
-                  alt="Image placeholder"
+                  src={mediaUrl("/media/data-types-related.jpg")}
+                  alt="Photographing handwritten notebook pages in Guwahati"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />
+                <MediaAnnotations ratio={4 / 3} tag="Handwriting · form scans" />
               </div>
             </div>
             <ul className="divide-y divide-line">

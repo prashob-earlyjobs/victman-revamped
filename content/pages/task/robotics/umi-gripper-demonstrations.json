@@ -1,0 +1,135 @@
+{
+ "kind": "task",
+ "path": "/tasks/robotics/umi-gripper-demonstrations",
+ "slug": "robotics/umi-gripper-demonstrations",
+ "number": 291,
+ "name": "Handheld gripper (UMI-style) demonstrations",
+ "primaryKeyword": "handheld gripper (UMI-style) demonstrations video data",
+ "secondaryKeywords": [
+  "handheld gripper (UMI-style) demonstrations dataset",
+  "handheld gripper (UMI-style) demonstrations training data",
+  "egocentric handheld gripper (UMI-style) demonstrations video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Handheld gripper (UMI-style) demonstrations Data Collection |…",
+ "metaDescription": "Handheld gripper (UMI-style) demonstrations recorded in real partner lab settings in India: grasp with handheld gripper, perform task, release. Scoped per…",
+ "h1": "Handheld gripper (UMI-style) demonstrations data collection",
+ "angle": "Step-level protocol for handheld gripper (UMI-style) demonstrations: Embodiment-matched human demos",
+ "sections": [
+  "Direct answer",
+  "What the handheld gripper (UMI-style) demonstrations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "teleoperation logs"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/industries/industrial-robotics",
+   "label": "Industrial Robotics and Automation"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/teleoperation-recordings",
+   "label": "Teleoperation Recordings"
+  }
+ ],
+ "parent": "Robotics and Physical AI",
+ "data": {
+  "name": "Handheld gripper (UMI-style) demonstrations",
+  "category": {
+   "slug": "robotics",
+   "name": "Robotics and Physical AI"
+  },
+  "businessType": "Partner lab",
+  "environment": "tabletops and kitchens",
+  "objects": [
+   "handheld gripper with camera"
+  ],
+  "steps": [
+   "grasp with handheld gripper",
+   "perform task",
+   "release"
+  ],
+  "captureNote": "Embodiment-matched human demos",
+  "source": "Expansion",
+  "equipment": [
+   "demonstration rigs",
+   "teleoperation setups (planned)",
+   "RGB-D"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records handheld gripper (UMI-style) demonstrations in real partner lab settings in India (tabletops and kitchens): grasp with handheld gripper, perform task and release.",
+ "faqs": [
+  {
+   "q": "What does one episode of handheld gripper (UMI-style) demonstrations data look like?",
+   "a": "One episode covers the full activity from start to finish: grasp with handheld gripper, perform task and release. It is recorded as egocentric video and teleoperation logs, with handheld gripper with camera in frame."
+  },
+  {
+   "q": "Where is handheld gripper (UMI-style) demonstrations recorded?",
+   "a": "In real partner lab settings in India, typically a tabletops and kitchens."
+  },
+  {
+   "q": "Is handheld gripper (UMI-style) demonstrations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 108,
+ "media": {
+  "hero": "/media/seo/seo-task-robotics-umi-gripper-demonstrations-hero.jpg",
+  "objects": "/media/seo/seo-task-umi-gripper-demonstrations-objects.jpg",
+  "videos": {
+   "main": "seo-task-robotics-umi-gripper-demonstrations-video"
+  }
+ }
+}

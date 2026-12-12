@@ -1,0 +1,150 @@
+{
+ "kind": "industry",
+ "path": "/industries/commercial-laundry",
+ "slug": "commercial-laundry",
+ "number": 73,
+ "name": "Commercial Laundry",
+ "primaryKeyword": "commercial laundry AI training data",
+ "secondaryKeywords": [
+  "commercial laundry data collection",
+  "commercial laundry computer vision data",
+  "AI data for commercial laundry"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in commercial laundry",
+ "seoTitle": "AI Training Data for Commercial Laundry | Victaman",
+ "metaDescription": "Real-world AI training data for commercial laundry: folding and sorting automation. Collected in India with consent and QA.",
+ "h1": "AI training data for commercial laundry",
+ "angle": "Buyer-industry view: folding and sorting automation; India context: hotel, hospital and commercial laundries run at scale",
+ "sections": [
+  "Direct answer",
+  "What Commercial Laundry teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "overhead video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/tasks/laundry/industrial-washer-dryer-operation",
+   "label": "Industrial washer and dryer operation"
+  },
+  {
+   "href": "/tasks/laundry/ironing-folding",
+   "label": "Ironing and folding"
+  },
+  {
+   "href": "/tasks/laundry/soiled-linen-sorting",
+   "label": "Soiled linen sorting and loading"
+  },
+  {
+   "href": "/tasks/laundry/dry-cleaning-spotting",
+   "label": "Dry-cleaning stain spotting"
+  },
+  {
+   "href": "/solutions/hospitality-robot-data",
+   "label": "Hospitality Robot Training Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Commercial Laundry",
+  "buyersBuild": "folding and sorting automation",
+  "goals": [
+   "folding",
+   "sorting automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "laundry",
+    "name": "Laundry Services"
+   }
+  ],
+  "indiaContext": "hotel, hospital and commercial laundries run at scale",
+  "modalities": [
+   "egocentric video",
+   "overhead video",
+   "hand pose"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "overhead video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "laundry/industrial-washer-dryer-operation",
+    "name": "Industrial washer and dryer operation",
+    "businessType": "Commercial laundry"
+   },
+   {
+    "key": "laundry/ironing-folding",
+    "name": "Ironing and folding",
+    "businessType": "Laundry or dry cleaner"
+   },
+   {
+    "key": "laundry/soiled-linen-sorting",
+    "name": "Soiled linen sorting and loading",
+    "businessType": "Hotel or hospital laundry"
+   },
+   {
+    "key": "laundry/dry-cleaning-spotting",
+    "name": "Dry-cleaning stain spotting",
+    "businessType": "Dry cleaner"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for commercial laundry teams building folding and sorting automation. Hotel, hospital and commercial laundries run at scale.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside commercial laundry workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Hotel, hospital and commercial laundries run at scale."
+  },
+  {
+   "q": "What data do commercial laundry AI teams usually request?",
+   "a": "Projects are scoped around folding and sorting automation, usually as egocentric video, overhead video and hand pose."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 24,
+ "media": {
+  "hero": "/media/seo/seo-ind-commercial-laundry-hero.jpg",
+  "image": "/media/seo/seo-ind-commercial-laundry-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-commercial-laundry-video"
+  }
+ }
+}

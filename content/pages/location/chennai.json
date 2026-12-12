@@ -1,0 +1,112 @@
+{
+ "kind": "location",
+ "path": "/locations/chennai",
+ "slug": "chennai",
+ "number": 383,
+ "name": "Chennai",
+ "primaryKeyword": "data collection chennai",
+ "secondaryKeywords": [
+  "AI data collection chennai",
+  "video data collection chennai",
+  "tamil speech data chennai"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Chennai | Victaman",
+ "metaDescription": "Real-world AI data collection in Chennai: automotive, electronics (Sriperumbudur); speech in Tamil.",
+ "h1": "AI data collection in Chennai",
+ "angle": "City page anchored on real clusters: automotive",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Chennai, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/tamil-nadu",
+   "label": "Tamil Nadu"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-types/tamil-speech-data",
+   "label": "Tamil Speech Data"
+  }
+ ],
+ "parent": "Tamil Nadu",
+ "data": {
+  "name": "Chennai",
+  "type": "city",
+  "parent": {
+   "slug": "tamil-nadu",
+   "name": "Tamil Nadu"
+  },
+  "clusters": [
+   "automotive",
+   "electronics (Sriperumbudur)",
+   "leather",
+   "port logistics"
+  ],
+  "languages": [
+   "Tamil"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Chennai, around automotive, electronics (Sriperumbudur), leather, port logistics; speech projects can cover Tamil.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Chennai?",
+   "a": "Partner coverage in Chennai is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Chennai?",
+   "a": "Work linked to automotive, electronics (Sriperumbudur), leather, port logistics, plus speech in Tamil."
+  }
+ ],
+ "live": true,
+ "rank": 27,
+ "media": {
+  "hero": "/media/seo/seo-loc-chennai-hero.jpg",
+  "cluster": "/media/seo/seo-loc-chennai-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-chennai-task-0.jpg",
+   "/media/seo/seo-loc-chennai-task-1.jpg",
+   "/media/seo/seo-loc-chennai-task-2.jpg",
+   "/media/seo/seo-loc-chennai-task-3.jpg",
+   "/media/seo/seo-loc-chennai-task-4.jpg",
+   "/media/seo/seo-loc-chennai-task-5.jpg"
+  ]
+ }
+}

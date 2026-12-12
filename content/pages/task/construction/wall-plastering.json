@@ -1,0 +1,148 @@
+{
+ "kind": "task",
+ "path": "/tasks/construction/wall-plastering",
+ "slug": "construction/wall-plastering",
+ "number": 152,
+ "name": "Wall plastering",
+ "primaryKeyword": "wall plastering video data",
+ "secondaryKeywords": [
+  "wall plastering dataset",
+  "wall plastering training data",
+  "egocentric wall plastering video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Wall plastering Data Collection | Victaman",
+ "metaDescription": "Wall plastering recorded in real masonry contractor settings in India: mix mortar, dampen wall, apply coat. Scoped per project with consent.",
+ "h1": "Wall plastering data collection",
+ "angle": "Step-level protocol for wall plastering: Repetitive arm motions are useful for tool-use and motion models",
+ "sections": [
+  "Direct answer",
+  "What the wall plastering activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/industries/heavy-equipment",
+   "label": "Construction and Heavy Equipment"
+  },
+  {
+   "href": "/industries/construction-real-estate",
+   "label": "Construction and Real Estate"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Construction and Skilled Trades",
+ "data": {
+  "name": "Wall plastering",
+  "category": {
+   "slug": "construction",
+   "name": "Construction and Skilled Trades"
+  },
+  "businessType": "Masonry contractor",
+  "environment": "building interior walls",
+  "objects": [
+   "trowel",
+   "float",
+   "mortar",
+   "level"
+  ],
+  "steps": [
+   "mix mortar",
+   "dampen wall",
+   "apply coat",
+   "level with straightedge",
+   "float finish"
+  ],
+  "captureNote": "Repetitive arm motions are useful for tool-use and motion models",
+  "source": "PDF",
+  "equipment": [
+   "helmet-mounted camera",
+   "chest mount",
+   "ruggedised phones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Construction and Hardware",
+   "task": "Wall plastering"
+  }
+ },
+ "directAnswer": "Victaman records wall plastering in real masonry contractor settings in India (building interior walls): mix mortar, dampen wall, apply coat, level with straightedge and float finish.",
+ "faqs": [
+  {
+   "q": "What does one episode of wall plastering data look like?",
+   "a": "One episode covers the full activity from start to finish: mix mortar, dampen wall, apply coat, level with straightedge and float finish. It is recorded as egocentric video and third-person video, with trowel, float and mortar in frame."
+  },
+  {
+   "q": "Where is wall plastering recorded?",
+   "a": "In real masonry contractor settings in India, typically a building interior walls."
+  },
+  {
+   "q": "Is wall plastering collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 181,
+ "media": {
+  "hero": "/media/seo/seo-task-construction-wall-plastering-hero.jpg",
+  "objects": "/media/seo/seo-task-wall-plastering-objects.jpg",
+  "videos": {
+   "main": "seo-task-construction-wall-plastering-video"
+  }
+ }
+}

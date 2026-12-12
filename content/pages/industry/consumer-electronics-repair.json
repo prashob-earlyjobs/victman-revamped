@@ -1,0 +1,171 @@
+{
+ "kind": "industry",
+ "path": "/industries/consumer-electronics-repair",
+ "slug": "consumer-electronics-repair",
+ "number": 75,
+ "name": "Consumer Electronics Repair",
+ "primaryKeyword": "consumer electronics repair AI training data",
+ "secondaryKeywords": [
+  "consumer electronics repair data collection",
+  "consumer electronics repair computer vision data",
+  "AI data for consumer electronics repair"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in consumer electronics repair",
+ "seoTitle": "AI Training Data for Consumer Electronics Repair | Victaman",
+ "metaDescription": "Real-world AI training data for consumer electronics repair: repair-guidance and refurbishment automation. Collected in India with consent and QA.",
+ "h1": "AI training data for consumer electronics repair",
+ "angle": "Buyer-industry view: repair-guidance and refurbishment automation; India context: dense repair markets exist in most metros",
+ "sections": [
+  "Direct answer",
+  "What Consumer Electronics Repair teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "close-range video",
+  "macro images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/cable-harness-assembly",
+   "label": "Cable harness assembly"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  },
+  {
+   "href": "/solutions/dexterous-manipulation-data",
+   "label": "Dexterous Manipulation Data"
+  },
+  {
+   "href": "/solutions/factory-humanoid-data",
+   "label": "Factory Humanoid Task Data"
+  },
+  {
+   "href": "/solutions/quality-inspection-defect-images",
+   "label": "Quality Inspection Defect Images"
+  },
+  {
+   "href": "/solutions/assembly-verification-data",
+   "label": "Assembly Verification Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Consumer Electronics Repair",
+  "buyersBuild": "repair-guidance and refurbishment automation",
+  "goals": [
+   "repair-guidance",
+   "refurbishment automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   }
+  ],
+  "indiaContext": "dense repair markets exist in most metros",
+  "modalities": [
+   "close-range video",
+   "macro images",
+   "egocentric video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "close-range video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "macro images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "electronics/cable-harness-assembly",
+    "name": "Cable harness assembly",
+    "businessType": "EMS or auto-component maker"
+   },
+   {
+    "key": "electronics/device-repair",
+    "name": "Device repair",
+    "businessType": "Repair shop"
+   },
+   {
+    "key": "electronics/laptop-repair",
+    "name": "Laptop repair",
+    "businessType": "Laptop service centre"
+   },
+   {
+    "key": "electronics/smartphone-screen-replacement",
+    "name": "Smartphone screen replacement",
+    "businessType": "Mobile repair shop"
+   },
+   {
+    "key": "electronics/soldering-rework",
+    "name": "PCB soldering and rework",
+    "businessType": "EMS or repair unit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for consumer electronics repair teams building repair-guidance and refurbishment automation. Dense repair markets exist in most metros.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside consumer electronics repair workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Dense repair markets exist in most metros."
+  },
+  {
+   "q": "What data do consumer electronics repair AI teams usually request?",
+   "a": "Projects are scoped around repair-guidance and refurbishment automation, usually as close-range video, macro images and egocentric video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 9,
+ "media": {
+  "hero": "/media/seo/seo-ind-consumer-electronics-repair-hero.jpg",
+  "image": "/media/seo/seo-ind-consumer-electronics-repair-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-consumer-electronics-repair-video"
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "kind": "task",
+ "path": "/tasks/everyday-life/public-transit-commute",
+ "slug": "everyday-life/public-transit-commute",
+ "number": 187,
+ "name": "Public transit commute",
+ "primaryKeyword": "public transit commute video data",
+ "secondaryKeywords": [
+  "public transit commute dataset",
+  "public transit commute training data",
+  "egocentric public transit commute video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Public transit commute Data Collection | Victaman",
+ "metaDescription": "Public transit commute recorded in real consented contributors settings in India: enter station, tap card, board. Scoped per project with consent.",
+ "h1": "Public transit commute data collection",
+ "angle": "Step-level protocol for public transit commute: Wayfinding in dense crowds",
+ "sections": [
+  "Direct answer",
+  "What the public transit commute activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Human Activities and Everyday Life",
+ "data": {
+  "name": "Public transit commute",
+  "category": {
+   "slug": "everyday-life",
+   "name": "Human Activities and Everyday Life"
+  },
+  "businessType": "Consented contributors",
+  "environment": "metro and bus",
+  "objects": [
+   "cards",
+   "phone"
+  ],
+  "steps": [
+   "enter station",
+   "tap card",
+   "board",
+   "alight"
+  ],
+  "captureNote": "Wayfinding in dense crowds",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records public transit commute in real consented contributors settings in India (metro and bus): enter station, tap card, board and alight.",
+ "faqs": [
+  {
+   "q": "What does one episode of public transit commute data look like?",
+   "a": "One episode covers the full activity from start to finish: enter station, tap card, board and alight. It is recorded as egocentric video and audio, with cards and phone in frame."
+  },
+  {
+   "q": "Where is public transit commute recorded?",
+   "a": "In real consented contributors settings in India, typically a metro and bus."
+  },
+  {
+   "q": "Is public transit commute collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 65,
+ "media": {
+  "hero": "/media/seo/seo-task-everyday-life-public-transit-commute-hero.jpg",
+  "objects": "/media/seo/seo-task-public-transit-commute-objects.jpg",
+  "videos": {
+   "main": "seo-task-everyday-life-public-transit-commute-video"
+  }
+ }
+}

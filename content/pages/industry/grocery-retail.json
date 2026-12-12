@@ -1,0 +1,172 @@
+{
+ "kind": "industry",
+ "path": "/industries/grocery-retail",
+ "slug": "grocery-retail",
+ "number": 94,
+ "name": "Grocery and Kirana Retail",
+ "primaryKeyword": "grocery and kirana retail AI training data",
+ "secondaryKeywords": [
+  "grocery and kirana retail data collection",
+  "grocery and kirana retail computer vision data",
+  "AI data for grocery and kirana retail"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in grocery and kirana retail",
+ "seoTitle": "AI Training Data for Grocery and Kirana Retail | Victaman",
+ "metaDescription": "Real-world AI training data for grocery and kirana retail: shelf monitoring, restocking and checkout models. Collected in India with consent and QA.",
+ "h1": "AI training data for grocery and kirana retail",
+ "angle": "Buyer-industry view: shelf monitoring, restocking and checkout models; India context: kirana stores and supermarkets present dense, varied shelves",
+ "sections": [
+  "Direct answer",
+  "What Grocery and Kirana Retail teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/solutions/computer-vision-data-collection",
+   "label": "Computer Vision Data Collection"
+  },
+  {
+   "href": "/solutions/retail-shelf-recognition",
+   "label": "Retail Shelf Recognition Data"
+  },
+  {
+   "href": "/solutions/product-image-datasets",
+   "label": "Product Image Datasets"
+  },
+  {
+   "href": "/solutions/3d-object-scan-datasets",
+   "label": "3D Object Scan Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Grocery and Kirana Retail",
+  "buyersBuild": "shelf monitoring, restocking and checkout models",
+  "goals": [
+   "shelf monitoring",
+   "restocking",
+   "checkout models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   }
+  ],
+  "indiaContext": "kirana stores and supermarkets present dense, varied shelves",
+  "modalities": [
+   "images",
+   "egocentric video",
+   "shelf photography"
+  ],
+  "modalityInfo": [
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "shelf photography",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "retail/candy-sorting-arranging",
+    "name": "Sorting and arranging candy",
+    "businessType": "Confectionery retailer"
+   },
+   {
+    "key": "retail/cleaning-supplies-organising",
+    "name": "Organising and cleaning supplies",
+    "businessType": "Retail store"
+   },
+   {
+    "key": "retail/mobile-phone-organising",
+    "name": "Organising mobile phones",
+    "businessType": "Mobile phone retailer"
+   },
+   {
+    "key": "retail/plant-arrangement",
+    "name": "Plant arrangement",
+    "businessType": "Plant nursery"
+   },
+   {
+    "key": "retail/bookstore-stationery-operations",
+    "name": "Bookstore and stationery store operations",
+    "businessType": "Bookstore or stationery shop"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for grocery and kirana retail teams building shelf monitoring, restocking and checkout models. Kirana stores and supermarkets present dense, varied shelves.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside grocery and kirana retail workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Kirana stores and supermarkets present dense, varied shelves."
+  },
+  {
+   "q": "What data do grocery and kirana retail AI teams usually request?",
+   "a": "Projects are scoped around shelf monitoring, restocking and checkout models, usually as images, egocentric video and shelf photography."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 25,
+ "media": {
+  "hero": "/media/seo/seo-ind-grocery-retail-hero.jpg",
+  "image": "/media/seo/seo-ind-grocery-retail-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-grocery-retail-video"
+  }
+ }
+}

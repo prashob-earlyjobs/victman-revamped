@@ -1,6 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
+import { mediaUrl } from "@/lib/media";
 
 const VIDEO_SRC = "/clips/08-forklift-pov-pose.mp4";
 const VIDEO_POSTER = "/clips/08-forklift-pov-pose.jpg";
@@ -148,8 +150,8 @@ export function HeroCapture() {
         >
           <video
             ref={videoRef}
-            src={VIDEO_SRC}
-            poster={VIDEO_POSTER}
+            src={mediaUrl(VIDEO_SRC)}
+            poster={mediaUrl(VIDEO_POSTER)}
             muted
             loop
             playsInline
@@ -164,6 +166,7 @@ export function HeroCapture() {
               <span className="text-muted">○</span> Hand pose (estimated)
             </span>
           </div>
+          <MediaAnnotations ratio={16 / 9} tag="Video · egocentric" />
         </div>
 
         {/* Labelled data panel */}

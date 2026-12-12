@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/education/library-shelving",
+ "slug": "education/library-shelving",
+ "number": 167,
+ "name": "Library shelving",
+ "primaryKeyword": "library shelving video data",
+ "secondaryKeywords": [
+  "library shelving dataset",
+  "library shelving training data",
+  "egocentric library shelving video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Library shelving Data Collection | Victaman",
+ "metaDescription": "Library shelving recorded in real library settings in India: sort trolley, shelve in order, shift and face. Scoped per project with consent.",
+ "h1": "Library shelving data collection",
+ "angle": "Step-level protocol for library shelving: Ordered placement with fine alignment",
+ "sections": [
+  "Direct answer",
+  "What the library shelving activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/tasks/education/classroom-activities",
+   "label": "Classroom activities"
+  },
+  {
+   "href": "/tasks/education/training-counters",
+   "label": "Training counters"
+  },
+  {
+   "href": "/tasks/education/library-stacks",
+   "label": "Library stacks"
+  },
+  {
+   "href": "/tasks/education/library-circulation",
+   "label": "Library circulation"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Education, Training and Libraries",
+ "data": {
+  "name": "Library shelving",
+  "category": {
+   "slug": "education",
+   "name": "Education, Training and Libraries"
+  },
+  "businessType": "Library",
+  "environment": "shelves",
+  "objects": [
+   "books",
+   "trolley",
+   "shelf markers"
+  ],
+  "steps": [
+   "sort trolley",
+   "shelve in order",
+   "shift and face"
+  ],
+  "captureNote": "Ordered placement with fine alignment",
+  "source": "PDF",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": {
+   "category": "Education, Training and Libraries",
+   "task": "Shelving"
+  }
+ },
+ "directAnswer": "Victaman records library shelving in real library settings in India (shelves): sort trolley, shelve in order and shift and face.",
+ "faqs": [
+  {
+   "q": "What does one episode of library shelving data look like?",
+   "a": "One episode covers the full activity from start to finish: sort trolley, shelve in order and shift and face. It is recorded as third-person video and egocentric video, with books, trolley and shelf markers in frame."
+  },
+  {
+   "q": "Where is library shelving recorded?",
+   "a": "In real library settings in India, typically a shelves."
+  },
+  {
+   "q": "Is library shelving collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 137,
+ "media": {
+  "hero": "/media/seo/seo-task-education-library-shelving-hero.jpg",
+  "objects": "/media/seo/seo-task-library-shelving-objects.jpg",
+  "videos": {
+   "main": "seo-task-education-library-shelving-video"
+  }
+ }
+}

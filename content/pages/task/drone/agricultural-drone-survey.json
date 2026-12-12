@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/drone/agricultural-drone-survey",
+ "slug": "drone/agricultural-drone-survey",
+ "number": 161,
+ "name": "Agricultural drone survey",
+ "primaryKeyword": "agricultural drone survey video data",
+ "secondaryKeywords": [
+  "agricultural drone survey dataset",
+  "agricultural drone survey training data",
+  "agricultural drone survey image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Agricultural drone survey Data Collection | Victaman",
+ "metaDescription": "Agricultural drone survey recorded in real licensed drone operator settings in India: plan flight, fly grid, process imagery. Scoped per project with consent.",
+ "h1": "Agricultural drone survey data collection",
+ "angle": "Step-level protocol for agricultural drone survey: DGCA rules and landowner permission apply",
+ "sections": [
+  "Direct answer",
+  "What the agricultural drone survey activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "aerial images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/drone/construction-progress-capture",
+   "label": "Construction progress aerial capture"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  },
+  {
+   "href": "/tasks/drone/infrastructure-corridor-mapping",
+   "label": "Infrastructure corridor mapping"
+  },
+  {
+   "href": "/industries/heavy-equipment",
+   "label": "Construction and Heavy Equipment"
+  },
+  {
+   "href": "/industries/construction-real-estate",
+   "label": "Construction and Real Estate"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Drone, Aerial and Geospatial Data",
+ "data": {
+  "name": "Agricultural drone survey",
+  "category": {
+   "slug": "drone",
+   "name": "Drone, Aerial and Geospatial Data"
+  },
+  "businessType": "Licensed drone operator",
+  "environment": "farmland",
+  "objects": [
+   "multispectral drone"
+  ],
+  "steps": [
+   "plan flight",
+   "fly grid",
+   "process imagery"
+  ],
+  "captureNote": "DGCA rules and landowner permission apply",
+  "source": "Expansion",
+  "equipment": [
+   "DGCA-compliant drones via licensed remote pilots"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records agricultural drone survey in real licensed drone operator settings in India (farmland): plan flight, fly grid and process imagery.",
+ "faqs": [
+  {
+   "q": "What does one episode of agricultural drone survey data look like?",
+   "a": "One episode covers the full activity from start to finish: plan flight, fly grid and process imagery. It is recorded as aerial images and video, with multispectral drone in frame."
+  },
+  {
+   "q": "Where is agricultural drone survey recorded?",
+   "a": "In real licensed drone operator settings in India, typically a farmland."
+  },
+  {
+   "q": "Is agricultural drone survey collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 31,
+ "media": {
+  "hero": "/media/seo/seo-task-drone-agricultural-drone-survey-hero.jpg",
+  "objects": "/media/seo/seo-task-agricultural-drone-survey-objects.jpg",
+  "videos": {
+   "main": "seo-task-drone-agricultural-drone-survey-video"
+  }
+ }
+}

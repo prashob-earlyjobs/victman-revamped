@@ -8,6 +8,7 @@ import { CaptureTabs } from "@/components/collection/CaptureTabs";
 import { ChildTiles } from "@/components/collection/ChildTiles";
 import { CompareTable } from "@/components/collection/CompareTable";
 import { FlowDiagram } from "@/components/collection/FlowDiagram";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/data-collection");
 
@@ -91,8 +92,10 @@ export default function DataCollectionPage() {
   const page = corePage("/data-collection");
   const categoryTiles = categories.slice(0, 8).map((c) => ({
     title: c.name,
-    href: `/${c.slug}`,
-    image: categoryTileImages[c.slug],
+    href: `/data-collection/${c.slug}`,
+    image: categoryTileImages[c.slug]
+      ? mediaUrl(categoryTileImages[c.slug])
+      : undefined,
   }));
 
   return (
@@ -104,12 +107,14 @@ export default function DataCollectionPage() {
         h1={page.h1}
         lead="We collect custom, consented real-world data for AI: egocentric and exocentric video, physical AI demonstrations, and desk and screen work. You set the spec, we run the capture."
         tint="peach"
-        variant="band"
-        media={{
-          src: "/clips/02-kneading-dough-pov-pose.mp4",
-          poster: "/clips/02-kneading-dough-pov-pose.jpg",
-          kind: "video",
-        }}
+        variant="collage"
+        images={[
+          {
+            src: mediaUrl("/hero/19.jpg"),
+            alt: "Metal worker grinding a part in a small workshop",
+            annotations: { ratio: 1920 / 1440, tag: "Egocentric video · grinding" },
+          },
+        ]}
       />
 
       <section className="border-b border-line bg-surface py-20">
@@ -153,7 +158,7 @@ export default function DataCollectionPage() {
         <div className="pointer-events-none absolute inset-0 overflow-hidden opacity-20" aria-hidden="true">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/hero/29.jpg"
+            src={mediaUrl("/hero/29.jpg")}
             alt=""
             className="h-full w-full object-cover"
             loading="lazy"

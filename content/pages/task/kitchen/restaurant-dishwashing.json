@@ -1,0 +1,152 @@
+{
+ "kind": "task",
+ "path": "/tasks/kitchen/restaurant-dishwashing",
+ "slug": "kitchen/restaurant-dishwashing",
+ "number": 249,
+ "name": "Restaurant dishwashing",
+ "primaryKeyword": "restaurant dishwashing video data",
+ "secondaryKeywords": [
+  "restaurant dishwashing dataset",
+  "restaurant dishwashing training data",
+  "egocentric restaurant dishwashing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Restaurant dishwashing Data Collection | Victaman",
+ "metaDescription": "Restaurant dishwashing recorded in real restaurant settings in India: scrape, pre-rinse, load racks. Scoped per project with consent.",
+ "h1": "Restaurant dishwashing data collection",
+ "angle": "Step-level protocol for restaurant dishwashing: Wet environment with repetitive grasps of varied tableware",
+ "sections": [
+  "Direct answer",
+  "What the restaurant dishwashing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/tasks/kitchen/line-setup-breakdown",
+   "label": "Restaurant line setup and breakdown"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Preparation and Kitchen",
+ "data": {
+  "name": "Restaurant dishwashing",
+  "category": {
+   "slug": "kitchen",
+   "name": "Food Preparation and Kitchen"
+  },
+  "businessType": "Restaurant",
+  "environment": "dish pit",
+  "objects": [
+   "sinks",
+   "racks",
+   "scrubbers",
+   "dish machine"
+  ],
+  "steps": [
+   "scrape",
+   "pre-rinse",
+   "load racks",
+   "run machine",
+   "stack"
+  ],
+  "captureNote": "Wet environment with repetitive grasps of varied tableware",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Preparation and Kitchen",
+   "task": "Restaurant dishwashing"
+  }
+ },
+ "directAnswer": "Victaman records restaurant dishwashing in real restaurant settings in India (dish pit): scrape, pre-rinse, load racks, run machine and stack.",
+ "faqs": [
+  {
+   "q": "What does one episode of restaurant dishwashing data look like?",
+   "a": "One episode covers the full activity from start to finish: scrape, pre-rinse, load racks, run machine and stack. It is recorded as egocentric video and top-down video, with sinks, racks and scrubbers in frame."
+  },
+  {
+   "q": "Where is restaurant dishwashing recorded?",
+   "a": "In real restaurant settings in India, typically a dish pit."
+  },
+  {
+   "q": "Is restaurant dishwashing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 161,
+ "media": {
+  "hero": "/media/seo/seo-task-kitchen-restaurant-dishwashing-hero.jpg",
+  "objects": "/media/seo/seo-task-restaurant-dishwashing-objects.jpg",
+  "videos": {
+   "main": "seo-task-kitchen-restaurant-dishwashing-video"
+  }
+ }
+}

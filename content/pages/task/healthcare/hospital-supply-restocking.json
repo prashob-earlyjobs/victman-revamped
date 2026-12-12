@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/healthcare/hospital-supply-restocking",
+ "slug": "healthcare/hospital-supply-restocking",
+ "number": 209,
+ "name": "Hospital supply restocking",
+ "primaryKeyword": "hospital supply restocking video data",
+ "secondaryKeywords": [
+  "hospital supply restocking dataset",
+  "hospital supply restocking training data",
+  "hospital supply restocking image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hospital supply restocking Data Collection | Victaman",
+ "metaDescription": "Hospital supply restocking recorded in real hospital stores (with approval) settings in India: check par levels, pick stock, restock. Scoped per project…",
+ "h1": "Hospital supply restocking data collection",
+ "angle": "Step-level protocol for hospital supply restocking: Non-patient area; facility permission mandatory",
+ "sections": [
+  "Direct answer",
+  "What the hospital supply restocking activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/tasks/healthcare/instrument-tray-prep-simulated",
+   "label": "Surgical instrument tray preparation (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/pharmacy-dispensing",
+   "label": "Pharmacy shelf picking and dispensing"
+  },
+  {
+   "href": "/tasks/healthcare/wheelchair-assistance-simulated",
+   "label": "Mobility assistance (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/hand-hygiene-ppe-donning",
+   "label": "Hand hygiene and PPE donning"
+  },
+  {
+   "href": "/industries/hospitals",
+   "label": "Hospitals (Non-Clinical Operations)"
+  },
+  {
+   "href": "/industries/care-training",
+   "label": "Care and Nursing Training"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Healthcare and Life Sciences",
+ "data": {
+  "name": "Hospital supply restocking",
+  "category": {
+   "slug": "healthcare",
+   "name": "Healthcare and Life Sciences"
+  },
+  "businessType": "Hospital stores (with approval)",
+  "environment": "supply rooms",
+  "objects": [
+   "consumables",
+   "shelves",
+   "checklists"
+  ],
+  "steps": [
+   "check par levels",
+   "pick stock",
+   "restock",
+   "log"
+  ],
+  "captureNote": "Non-patient area; facility permission mandatory",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records hospital supply restocking in real hospital stores (with approval) settings in India (supply rooms): check par levels, pick stock, restock and log.",
+ "faqs": [
+  {
+   "q": "What does one episode of hospital supply restocking data look like?",
+   "a": "One episode covers the full activity from start to finish: check par levels, pick stock, restock and log. It is recorded as video and images, with consumables, shelves and checklists in frame."
+  },
+  {
+   "q": "Where is hospital supply restocking recorded?",
+   "a": "In real hospital stores (with approval) settings in India, typically a supply rooms."
+  },
+  {
+   "q": "Is hospital supply restocking collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 16,
+ "media": {
+  "hero": "/media/seo/seo-task-healthcare-hospital-supply-restocking-hero.jpg",
+  "objects": "/media/seo/seo-task-hospital-supply-restocking-objects.jpg",
+  "videos": {
+   "main": "seo-task-healthcare-hospital-supply-restocking-video"
+  }
+ }
+}

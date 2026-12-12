@@ -1,0 +1,244 @@
+{
+ "kind": "category",
+ "path": "/data-collection/food-processing",
+ "slug": "food-processing",
+ "number": 29,
+ "name": "Food Processing and Packaging Data Collection",
+ "primaryKeyword": "food processing packaging data collection",
+ "secondaryKeywords": [
+  "food processing training data",
+  "food processing video dataset India",
+  "egocentric video food processing"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Food Processing and Packaging Data Collection in India | Victaman",
+ "metaDescription": "Food Processing and Packaging data collection in India: line operation, hand-made food production and food packing. 5 tasks, recorded as egocentric video…",
+ "h1": "Food Processing and Packaging data collection",
+ "angle": "Hub for 5 food processing and packaging tasks with environments, equipment and consent level (low sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What food processing and packaging data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video",
+  "image sets"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/industries/process-manufacturing",
+   "label": "Process Manufacturing"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/packaged-foods",
+   "label": "Packaged Foods"
+  },
+  {
+   "href": "/industries/dairy-industry",
+   "label": "Dairy"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Food Processing and Packaging",
+  "recorded": "line operation, hand-made food production and food packing",
+  "environments": [
+   "food processing units",
+   "momo and snack units",
+   "packing centres",
+   "FSSAI-licensed kitchens"
+  ],
+  "modalities": [
+   "egocentric video",
+   "fixed line video",
+   "image sets"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "fixed line cameras",
+   "hygienic mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "food-processing/production-line-operation",
+    "name": "Food production line operation",
+    "businessType": "Food processing plant",
+    "environment": "production line"
+   },
+   {
+    "key": "food-processing/momo-dumpling-making",
+    "name": "Dumpling and momo making",
+    "businessType": "Momo store or production kitchen",
+    "environment": "prep table"
+   },
+   {
+    "key": "food-processing/food-item-packing",
+    "name": "Packing food items",
+    "businessType": "Food packing unit",
+    "environment": "packing table"
+   },
+   {
+    "key": "food-processing/snack-frying-packing",
+    "name": "Namkeen frying and packing",
+    "businessType": "Snack manufacturer",
+    "environment": "fryer and packing area"
+   },
+   {
+    "key": "food-processing/spice-grinding-packing",
+    "name": "Spice grinding and packing",
+    "businessType": "Spice processing unit",
+    "environment": "grinding room"
+   }
+  ],
+  "where": [
+   {
+    "slug": "kerala",
+    "name": "Kerala",
+    "type": "state",
+    "cluster": "seafood processing (Kochi)"
+   },
+   {
+    "slug": "bihar",
+    "name": "Bihar",
+    "type": "state",
+    "cluster": "food processing"
+   },
+   {
+    "slug": "kolkata",
+    "name": "Kolkata",
+    "type": "city",
+    "cluster": "food and sweets"
+   },
+   {
+    "slug": "indore",
+    "name": "Indore",
+    "type": "city",
+    "cluster": "food processing"
+   },
+   {
+    "slug": "kochi",
+    "name": "Kochi",
+    "type": "city",
+    "cluster": "seafood processing"
+   },
+   {
+    "slug": "lucknow",
+    "name": "Lucknow",
+    "type": "city",
+    "cluster": "food"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects food processing and packaging data in India: line operation, hand-made food production and food packing, recorded as egocentric video, fixed line video and image sets in real food processing units and momo and snack units.",
+ "faqs": [
+  {
+   "q": "What kind of food processing and packaging data can Victaman collect?",
+   "a": "Line operation, hand-made food production and food packing, recorded as egocentric video, fixed line video and image sets."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent from everyone recorded."
+  }
+ ],
+ "live": true,
+ "rank": 6,
+ "media": {
+  "hero": "/media/seo/seo-dc-food-processing-hero.jpg",
+  "videos": {
+   "cover": "seo-dc-food-processing-video",
+   "taskExplorer": "seo-dc-food-processing-task"
+  },
+  "environments": [
+   "/media/seo/seo-dc-food-processing-env-0.jpg",
+   "/media/seo/seo-dc-food-processing-env-1.jpg",
+   "/media/seo/seo-dc-food-processing-env-2.jpg",
+   "/media/seo/seo-dc-food-processing-env-3.jpg"
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/malayalam-speech-data",
+ "slug": "malayalam-speech-data",
+ "number": 349,
+ "name": "Malayalam Speech Data",
+ "primaryKeyword": "malayalam speech data collection",
+ "secondaryKeywords": [
+  "malayalam speech dataset",
+  "malayalam speech training data",
+  "malayalam speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Malayalam Speech Data Collection in India | Victaman",
+ "metaDescription": "Malayalam Speech Data collected in India: northern, central and southern Kerala varieties. Delivered as WAV plus Malayalam-script transcripts.",
+ "h1": "Malayalam Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Malayalam speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Malayalam Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Malayalam Speech Data",
+  "group": "language",
+  "spec": [
+   "northern",
+   "central and southern Kerala varieties"
+  ],
+  "specText": "northern, central and southern Kerala varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Malayalam-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Malayalam",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "kerala",
+    "name": "Kerala",
+    "type": "state"
+   },
+   {
+    "slug": "kochi",
+    "name": "Kochi",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects malayalam speech data in India to your specification: northern, central and southern Kerala varieties. Delivered as WAV plus Malayalam-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for malayalam speech data?",
+   "a": "Northern, central and southern Kerala varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is malayalam speech data delivered?",
+   "a": "WAV plus Malayalam-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 39,
+ "media": {
+  "hero": "/media/seo/seo-dt-malayalam-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-malayalam-speech-data-video",
+   "rig": "seo-dt-malayalam-speech-data-rig"
+  }
+ }
+}

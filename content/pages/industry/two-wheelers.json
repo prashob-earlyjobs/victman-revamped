@@ -1,0 +1,262 @@
+{
+ "kind": "industry",
+ "path": "/industries/two-wheelers",
+ "slug": "two-wheelers",
+ "number": 124,
+ "name": "Two-Wheeler Makers and Service Networks",
+ "primaryKeyword": "two-wheeler makers and service networks AI training data",
+ "secondaryKeywords": [
+  "two-wheeler makers and service networks data collection",
+  "two-wheeler makers and service networks computer vision data",
+  "AI data for two-wheeler makers and service networks"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in two-wheeler makers and service networks",
+ "seoTitle": "AI Training Data for Two-Wheeler Makers and Service Networks |…",
+ "metaDescription": "Real-world AI training data for two-wheeler makers and service networks: service-procedure recognition and rider-assistance models. Collected in India with…",
+ "h1": "AI training data for two-wheeler makers and service networks",
+ "angle": "Buyer-industry view: service-procedure recognition and rider-assistance models; India context: India is among the world's largest two-wheeler markets",
+ "sections": [
+  "Direct answer",
+  "What Two-Wheeler Makers and Service Networks teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/adas-indian-roads-data",
+   "label": "ADAS Data for Indian Roads"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Two-Wheeler Makers and Service Networks",
+  "buyersBuild": "service-procedure recognition and rider-assistance models",
+  "goals": [
+   "service-procedure recognition",
+   "rider-assistance models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "transport",
+    "name": "Transportation and Public Infrastructure"
+   },
+   {
+    "slug": "delivery",
+    "name": "Delivery, Last-Mile and Field Service"
+   }
+  ],
+  "indiaContext": "India is among the world's largest two-wheeler markets",
+  "modalities": [
+   "egocentric video",
+   "multi-view video",
+   "hand pose",
+   "audio",
+   "dashcam video",
+   "GPS",
+   "IMU",
+   "images",
+   "helmet video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "dashcam video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "helmet video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "automotive/battery-testing-replacement",
+    "name": "Battery testing and replacement",
+    "businessType": "Multi-brand car workshop"
+   },
+   {
+    "key": "automotive/brake-pad-rotor-service",
+    "name": "Brake pad and rotor service",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/car-hand-drying-buffing",
+    "name": "Car hand drying and buffing",
+    "businessType": "Car wash and detailing studio"
+   },
+   {
+    "key": "automotive/car-interior-vacuuming",
+    "name": "Car interior vacuuming",
+    "businessType": "Car detailing studio"
+   },
+   {
+    "key": "automotive/oil-fluid-change",
+    "name": "Oil and fluid change",
+    "businessType": "Quick-service workshop"
+   },
+   {
+    "key": "automotive/tyre-dismount-mount",
+    "name": "Tyre dismount and mount",
+    "businessType": "Tyre shop"
+   },
+   {
+    "key": "automotive/tyre-rotation-pressure-check",
+    "name": "Tyre rotation and pressure check",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/wheel-balancing",
+    "name": "Wheel balancing",
+    "businessType": "Tyre and alignment shop"
+   },
+   {
+    "key": "automotive/motorcycle-cleaning",
+    "name": "Motorcycle cleaning",
+    "businessType": "Two-wheeler service centre"
+   },
+   {
+    "key": "automotive/engine-cleaning",
+    "name": "Engine cleaning",
+    "businessType": "Detailing workshop"
+   },
+   {
+    "key": "automotive/car-washing-polishing",
+    "name": "Car washing and polishing",
+    "businessType": "Car wash"
+   },
+   {
+    "key": "automotive/bicycle-repair",
+    "name": "Bicycle repairing",
+    "businessType": "Roadside or shop bicycle mechanic"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for Two-Wheeler makers and service networks teams building service-procedure recognition and rider-assistance models. India is among the world's largest two-wheeler markets.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside two-wheeler makers and service networks workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. India is among the world's largest two-wheeler markets."
+  },
+  {
+   "q": "What data do two-wheeler makers and service networks AI teams usually request?",
+   "a": "Projects are scoped around service-procedure recognition and rider-assistance models, usually as egocentric video, multi-view video, hand pose and audio."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 2,
+ "media": {
+  "hero": "/media/seo/seo-ind-two-wheelers-hero.jpg",
+  "image": "/media/seo/seo-ind-two-wheelers-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-two-wheelers-video"
+  }
+ }
+}

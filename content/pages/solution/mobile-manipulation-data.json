@@ -1,0 +1,118 @@
+{
+ "kind": "solution",
+ "path": "/solutions/mobile-manipulation-data",
+ "slug": "mobile-manipulation-data",
+ "number": 476,
+ "name": "Mobile Manipulation and Navigation Data",
+ "primaryKeyword": "mobile manipulation navigation data",
+ "secondaryKeywords": [
+  "egocentric video for mobile robot teams",
+  "mobile robot teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "mobile robot teams",
+ "seoTitle": "Mobile Manipulation and Navigation Data | Victaman",
+ "metaDescription": "Mobile Manipulation and Navigation Data from India for mobile robot teams: egocentric video; trajectories, collected with consent and validated against…",
+ "h1": "Mobile Manipulation and Navigation Data",
+ "angle": "Problem-first: need combined walking-and-handling episodes",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; trajectories"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/tasks/logistics/sorting-organising-items",
+   "label": "Sorting and organising items"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  },
+  {
+   "href": "/tasks/household/floor-sweeping-mopping",
+   "label": "Floor sweeping and mopping"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Mobile Manipulation and Navigation Data",
+  "buyer": "mobile robot teams",
+  "problem": "need combined walking-and-handling episodes",
+  "dataMix": [
+   "egocentric video",
+   "trajectories"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "hospitality",
+    "name": "Hospitality and Housekeeping"
+   },
+   {
+    "slug": "logistics",
+    "name": "Logistics and Warehousing"
+   }
+  ]
+ },
+ "directAnswer": "For mobile robot teams who need combined walking-and-handling episodes, Victaman collects egocentric video and trajectories in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help mobile robot teams?",
+   "a": "Mobile robot teams need combined walking-and-handling episodes. We scope and collect egocentric video and trajectories in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first mobile manipulation and navigation data delivery contain?",
+   "a": "A pilot batch of egocentric video and trajectories with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 21,
+ "media": {
+  "hero": "/media/seo/seo-sol-mobile-manipulation-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-mobile-manipulation-data-origin-0.jpg",
+   "/media/seo/seo-sol-mobile-manipulation-data-origin-1.jpg",
+   "/media/seo/seo-sol-mobile-manipulation-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-mobile-manipulation-data-video",
+   "dataMix": "seo-sol-mobile-manipulation-data-mix"
+  }
+ }
+}

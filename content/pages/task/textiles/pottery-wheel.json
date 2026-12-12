@@ -1,0 +1,134 @@
+{
+ "kind": "task",
+ "path": "/tasks/textiles/pottery-wheel",
+ "slug": "textiles/pottery-wheel",
+ "number": 308,
+ "name": "Pottery wheel throwing",
+ "primaryKeyword": "pottery wheel throwing video data",
+ "secondaryKeywords": [
+  "pottery wheel throwing dataset",
+  "pottery wheel throwing training data",
+  "egocentric pottery wheel throwing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Pottery wheel throwing Data Collection | Victaman",
+ "metaDescription": "Pottery wheel throwing recorded in real pottery workshop settings in India: centre clay, open, pull walls. Scoped per project with consent.",
+ "h1": "Pottery wheel throwing data collection",
+ "angle": "Step-level protocol for pottery wheel throwing: Deformable shaping with continuous feedback",
+ "sections": [
+  "Direct answer",
+  "What the pottery wheel throwing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/tasks/textiles/handloom-weaving",
+   "label": "Handloom weaving"
+  },
+  {
+   "href": "/tasks/textiles/block-printing",
+   "label": "Hand block printing"
+  },
+  {
+   "href": "/tasks/textiles/embroidery-zari",
+   "label": "Hand embroidery and zari work"
+  },
+  {
+   "href": "/tasks/textiles/fabric-dyeing",
+   "label": "Fabric dyeing"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/home-textiles",
+   "label": "Home Textiles"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Textiles, Handloom and Handicrafts",
+ "data": {
+  "name": "Pottery wheel throwing",
+  "category": {
+   "slug": "textiles",
+   "name": "Textiles, Handloom and Handicrafts"
+  },
+  "businessType": "Pottery workshop",
+  "environment": "wheel area",
+  "objects": [
+   "clay",
+   "wheel",
+   "tools"
+  ],
+  "steps": [
+   "centre clay",
+   "open",
+   "pull walls",
+   "shape",
+   "cut off"
+  ],
+  "captureNote": "Deformable shaping with continuous feedback",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records pottery wheel throwing in real pottery workshop settings in India (wheel area): centre clay, open, pull walls, shape and cut off.",
+ "faqs": [
+  {
+   "q": "What does one episode of pottery wheel throwing data look like?",
+   "a": "One episode covers the full activity from start to finish: centre clay, open, pull walls, shape and cut off. It is recorded as egocentric video and close-range video, with clay, wheel and tools in frame."
+  },
+  {
+   "q": "Where is pottery wheel throwing recorded?",
+   "a": "In real pottery workshop settings in India, typically a wheel area."
+  },
+  {
+   "q": "Is pottery wheel throwing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 151,
+ "media": {
+  "hero": "/media/seo/seo-task-textiles-pottery-wheel-hero.jpg",
+  "objects": "/media/seo/seo-task-pottery-wheel-objects.jpg",
+  "videos": {
+   "main": "seo-task-textiles-pottery-wheel-video"
+  }
+ }
+}

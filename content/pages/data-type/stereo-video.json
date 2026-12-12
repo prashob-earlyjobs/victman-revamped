@@ -1,0 +1,76 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/stereo-video",
+ "slug": "stereo-video",
+ "number": 364,
+ "name": "Stereo Video",
+ "primaryKeyword": "stereo video data collection",
+ "secondaryKeywords": [
+  "stereo video dataset",
+  "stereo video training data",
+  "stereo video India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Stereo Video Collection in India | Victaman",
+ "metaDescription": "Stereo Video collected in India: synchronised stereo pairs with calibration. Delivered as paired MP4 plus calibration YAML.",
+ "h1": "Stereo Video collection",
+ "angle": "Specialist specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Stereo Video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Stereo Video",
+  "group": "specialist",
+  "spec": [
+   "synchronised stereo pairs with calibration"
+  ],
+  "specText": "synchronised stereo pairs with calibration",
+  "equipment": [
+   "stereo cameras"
+  ],
+  "delivery": "paired MP4 plus calibration YAML",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects stereo video in India to your specification: synchronised stereo pairs with calibration. Delivered as paired MP4 plus calibration YAML.",
+ "faqs": [
+  {
+   "q": "What specification do you use for stereo video?",
+   "a": "Synchronised stereo pairs with calibration. Equipment is usually stereo cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is stereo video delivered?",
+   "a": "Paired MP4 plus calibration YAML."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 22,
+ "media": {
+  "hero": "/media/seo/seo-dt-stereo-video-hero.jpg",
+  "videos": {
+   "main": "seo-dt-stereo-video-video",
+   "rig": "seo-dt-stereo-video-rig"
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/kannada-speech-data",
+ "slug": "kannada-speech-data",
+ "number": 345,
+ "name": "Kannada Speech Data",
+ "primaryKeyword": "kannada speech data collection",
+ "secondaryKeywords": [
+  "kannada speech dataset",
+  "kannada speech training data",
+  "kannada speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Kannada Speech Data Collection in India | Victaman",
+ "metaDescription": "Kannada Speech Data collected in India: Bengaluru, Mysuru and North Karnataka varieties. Delivered as WAV plus Kannada-script transcripts.",
+ "h1": "Kannada Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Kannada speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Kannada Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Kannada Speech Data",
+  "group": "language",
+  "spec": [
+   "Bengaluru",
+   "Mysuru and North Karnataka varieties"
+  ],
+  "specText": "Bengaluru, Mysuru and North Karnataka varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Kannada-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Kannada",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "karnataka",
+    "name": "Karnataka",
+    "type": "state"
+   },
+   {
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "type": "city"
+   },
+   {
+    "slug": "mysuru",
+    "name": "Mysuru",
+    "type": "city"
+   },
+   {
+    "slug": "hosur",
+    "name": "Hosur",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects kannada speech data in India to your specification: Bengaluru, Mysuru and North Karnataka varieties. Delivered as WAV plus Kannada-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for kannada speech data?",
+   "a": "Bengaluru, Mysuru and North Karnataka varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is kannada speech data delivered?",
+   "a": "WAV plus Kannada-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 37,
+ "media": {
+  "hero": "/media/seo/seo-dt-kannada-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-kannada-speech-data-video",
+   "rig": "seo-dt-kannada-speech-data-rig"
+  }
+ }
+}

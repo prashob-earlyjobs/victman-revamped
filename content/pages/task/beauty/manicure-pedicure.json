@@ -1,0 +1,125 @@
+{
+ "kind": "task",
+ "path": "/tasks/beauty/manicure-pedicure",
+ "slug": "beauty/manicure-pedicure",
+ "number": 145,
+ "name": "Manicure and pedicure",
+ "primaryKeyword": "manicure and pedicure video data",
+ "secondaryKeywords": [
+  "manicure and pedicure dataset",
+  "manicure and pedicure training data",
+  "egocentric manicure and pedicure video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Manicure and pedicure Data Collection | Victaman",
+ "metaDescription": "Manicure and pedicure recorded in real salon settings in India: soak, shape, cuticle care. Scoped per project with consent.",
+ "h1": "Manicure and pedicure data collection",
+ "angle": "Step-level protocol for manicure and pedicure: Fine hand-on-hand manipulation",
+ "sections": [
+  "Direct answer",
+  "What the manicure and pedicure activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/tasks/beauty/haircut-barber",
+   "label": "Haircut at barber shop"
+  },
+  {
+   "href": "/tasks/beauty/hair-styling-blowdry",
+   "label": "Hair styling and blow-dry"
+  },
+  {
+   "href": "/tasks/beauty/mehendi-application",
+   "label": "Mehendi application"
+  },
+  {
+   "href": "/industries/beauty-wellness",
+   "label": "Beauty and Wellness"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Beauty, Salon and Grooming",
+ "data": {
+  "name": "Manicure and pedicure",
+  "category": {
+   "slug": "beauty",
+   "name": "Beauty, Salon and Grooming"
+  },
+  "businessType": "Salon",
+  "environment": "nail station",
+  "objects": [
+   "files",
+   "polish",
+   "tools"
+  ],
+  "steps": [
+   "soak",
+   "shape",
+   "cuticle care",
+   "polish"
+  ],
+  "captureNote": "Fine hand-on-hand manipulation",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records manicure and pedicure in real salon settings in India (nail station): soak, shape, cuticle care and polish.",
+ "faqs": [
+  {
+   "q": "What does one episode of manicure and pedicure data look like?",
+   "a": "One episode covers the full activity from start to finish: soak, shape, cuticle care and polish. It is recorded as third-person video and egocentric video, with files, polish and tools in frame."
+  },
+  {
+   "q": "Where is manicure and pedicure recorded?",
+   "a": "In real salon settings in India, typically a nail station."
+  },
+  {
+   "q": "Is manicure and pedicure collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 76,
+ "media": {
+  "hero": "/media/seo/seo-task-beauty-manicure-pedicure-hero.jpg",
+  "objects": "/media/seo/seo-task-manicure-pedicure-objects.jpg",
+  "videos": {
+   "main": "seo-task-beauty-manicure-pedicure-video"
+  }
+ }
+}

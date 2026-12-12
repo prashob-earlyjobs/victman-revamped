@@ -1,0 +1,95 @@
+{
+ "kind": "location",
+ "path": "/locations/guwahati",
+ "slug": "guwahati",
+ "number": 390,
+ "name": "Guwahati",
+ "primaryKeyword": "data collection guwahati",
+ "secondaryKeywords": [
+  "AI data collection guwahati",
+  "video data collection guwahati",
+  "assamese speech data guwahati"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Guwahati | Victaman",
+ "metaDescription": "Real-world AI data collection in Guwahati: tea trade, logistics gateway to the Northeast; speech in Assamese.",
+ "h1": "AI data collection in Guwahati",
+ "angle": "City page anchored on real clusters: tea trade",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Guwahati, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/assam",
+   "label": "Assam"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-types/assamese-speech-data",
+   "label": "Assamese Speech Data"
+  }
+ ],
+ "parent": "Assam",
+ "data": {
+  "name": "Guwahati",
+  "type": "city",
+  "parent": {
+   "slug": "assam",
+   "name": "Assam"
+  },
+  "clusters": [
+   "tea trade",
+   "logistics gateway to the Northeast"
+  ],
+  "languages": [
+   "Assamese"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Guwahati, around tea trade, logistics gateway to the Northeast; speech projects can cover Assamese.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Guwahati?",
+   "a": "Partner coverage in Guwahati is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Guwahati?",
+   "a": "Work linked to tea trade, logistics gateway to the Northeast, plus speech in Assamese."
+  }
+ ],
+ "live": true,
+ "rank": 49,
+ "media": {
+  "hero": "/media/seo/seo-loc-guwahati-hero.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-guwahati-task-0.jpg",
+   "/media/seo/seo-loc-guwahati-task-1.jpg",
+   "/media/seo/seo-loc-guwahati-task-2.jpg"
+  ],
+  "cluster": "/media/seo/seo-loc-guwahati-cluster.jpg"
+ }
+}

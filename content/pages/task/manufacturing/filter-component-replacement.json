@@ -1,0 +1,144 @@
+{
+ "kind": "task",
+ "path": "/tasks/manufacturing/filter-component-replacement",
+ "slug": "manufacturing/filter-component-replacement",
+ "number": 264,
+ "name": "Filter and component replacement",
+ "primaryKeyword": "filter and component replacement video data",
+ "secondaryKeywords": [
+  "filter and component replacement dataset",
+  "filter and component replacement training data",
+  "egocentric filter and component replacement video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Filter and component replacement Data Collection | Victaman",
+ "metaDescription": "Filter and component replacement recorded in real plant maintenance team settings in India: isolate machine, open housing, remove filter. Scoped per project…",
+ "h1": "Filter and component replacement data collection",
+ "angle": "Step-level protocol for filter and component replacement: Maintenance procedures with lockout steps",
+ "sections": [
+  "Direct answer",
+  "What the filter and component replacement activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Manufacturing and Industrial Operations",
+ "data": {
+  "name": "Filter and component replacement",
+  "category": {
+   "slug": "manufacturing",
+   "name": "Manufacturing and Industrial Operations"
+  },
+  "businessType": "Plant maintenance team",
+  "environment": "machines and HVAC units",
+  "objects": [
+   "filters",
+   "spare parts",
+   "hand tools"
+  ],
+  "steps": [
+   "isolate machine",
+   "open housing",
+   "remove filter",
+   "fit new",
+   "reset"
+  ],
+  "captureNote": "Maintenance procedures with lockout steps",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead fixed cameras",
+   "RGB-D cameras",
+   "wrist IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Manufacturing and Assembly",
+   "task": "Filter and component replacement"
+  }
+ },
+ "directAnswer": "Victaman records filter and component replacement in real plant maintenance team settings in India (machines and HVAC units): isolate machine, open housing, remove filter, fit new and reset.",
+ "faqs": [
+  {
+   "q": "What does one episode of filter and component replacement data look like?",
+   "a": "One episode covers the full activity from start to finish: isolate machine, open housing, remove filter, fit new and reset. It is recorded as egocentric video and fixed multi-view video, with filters, spare parts and hand tools in frame."
+  },
+  {
+   "q": "Where is filter and component replacement recorded?",
+   "a": "In real plant maintenance team settings in India, typically a machines and HVAC units."
+  },
+  {
+   "q": "Is filter and component replacement collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 1,
+ "media": {
+  "hero": "/media/seo/seo-task-filter-component-replacement-hero.jpg",
+  "videos": {
+   "main": "seo-task-filter-component-replacement-video"
+  },
+  "objects": "/media/seo/seo-task-filter-component-replacement-objects.jpg"
+ }
+}

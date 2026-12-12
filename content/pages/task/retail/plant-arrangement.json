@@ -1,0 +1,142 @@
+{
+ "kind": "task",
+ "path": "/tasks/retail/plant-arrangement",
+ "slug": "retail/plant-arrangement",
+ "number": 285,
+ "name": "Plant arrangement",
+ "primaryKeyword": "plant arrangement video data",
+ "secondaryKeywords": [
+  "plant arrangement dataset",
+  "plant arrangement training data",
+  "egocentric plant arrangement video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Plant arrangement Data Collection | Victaman",
+ "metaDescription": "Plant arrangement recorded in real plant nursery settings in India: sort plants, arrange by size, water. Scoped per project with consent.",
+ "h1": "Plant arrangement data collection",
+ "angle": "Step-level protocol for plant arrangement: Organic, irregular object shapes",
+ "sections": [
+  "Direct answer",
+  "What the plant arrangement activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/grocery-retail",
+   "label": "Grocery and Kirana Retail"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Retail and Consumer Goods",
+ "data": {
+  "name": "Plant arrangement",
+  "category": {
+   "slug": "retail",
+   "name": "Retail and Consumer Goods"
+  },
+  "businessType": "Plant nursery",
+  "environment": "nursery beds and displays",
+  "objects": [
+   "potted plants",
+   "trays",
+   "watering cans"
+  ],
+  "steps": [
+   "sort plants",
+   "arrange by size",
+   "water",
+   "label"
+  ],
+  "captureNote": "Organic, irregular object shapes",
+  "source": "PDF",
+  "equipment": [
+   "smartphones",
+   "head-mounted camera",
+   "shelf-scan rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Retail and Consumer Goods",
+   "task": "Plant arrangement"
+  }
+ },
+ "directAnswer": "Victaman records plant arrangement in real plant nursery settings in India (nursery beds and displays): sort plants, arrange by size, water and label.",
+ "faqs": [
+  {
+   "q": "What does one episode of plant arrangement data look like?",
+   "a": "One episode covers the full activity from start to finish: sort plants, arrange by size, water and label. It is recorded as images and egocentric video, with potted plants, trays and watering cans in frame."
+  },
+  {
+   "q": "Where is plant arrangement recorded?",
+   "a": "In real plant nursery settings in India, typically a nursery beds and displays."
+  },
+  {
+   "q": "Is plant arrangement collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 131,
+ "media": {
+  "hero": "/media/seo/seo-task-retail-plant-arrangement-hero.jpg",
+  "objects": "/media/seo/seo-task-plant-arrangement-objects.jpg",
+  "videos": {
+   "main": "seo-task-retail-plant-arrangement-video"
+  }
+ }
+}

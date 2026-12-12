@@ -1,0 +1,222 @@
+{
+ "kind": "industry",
+ "path": "/industries/fisheries-aquaculture",
+ "slug": "fisheries-aquaculture",
+ "number": 88,
+ "name": "Fisheries and Aquaculture",
+ "primaryKeyword": "fisheries and aquaculture AI training data",
+ "secondaryKeywords": [
+  "fisheries and aquaculture data collection",
+  "fisheries and aquaculture computer vision data",
+  "AI data for fisheries and aquaculture"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in fisheries and aquaculture",
+ "seoTitle": "AI Training Data for Fisheries and Aquaculture | Victaman",
+ "metaDescription": "Real-world AI training data for fisheries and aquaculture: sorting and processing automation. Collected in India with consent and QA.",
+ "h1": "AI training data for fisheries and aquaculture",
+ "angle": "Buyer-industry view: sorting and processing automation; India context: coastal processing hubs include Kochi and Visakhapatnam",
+ "sections": [
+  "Direct answer",
+  "What Fisheries and Aquaculture teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  },
+  {
+   "href": "/solutions/crop-disease-image-data",
+   "label": "Crop Disease Image Data"
+  },
+  {
+   "href": "/solutions/agriculture-robotics-data",
+   "label": "Agricultural Robotics Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Fisheries and Aquaculture",
+  "buyersBuild": "sorting and processing automation",
+  "goals": [
+   "sorting",
+   "processing automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   },
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   }
+  ],
+  "indiaContext": "coastal processing hubs include Kochi and Visakhapatnam",
+  "modalities": [
+   "egocentric video",
+   "fixed line video",
+   "image sets",
+   "images",
+   "drone imagery",
+   "geotagged metadata"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "drone imagery",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "geotagged metadata",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "food-processing/production-line-operation",
+    "name": "Food production line operation",
+    "businessType": "Food processing plant"
+   },
+   {
+    "key": "food-processing/momo-dumpling-making",
+    "name": "Dumpling and momo making",
+    "businessType": "Momo store or production kitchen"
+   },
+   {
+    "key": "food-processing/food-item-packing",
+    "name": "Packing food items",
+    "businessType": "Food packing unit"
+   },
+   {
+    "key": "food-processing/snack-frying-packing",
+    "name": "Namkeen frying and packing",
+    "businessType": "Snack manufacturer"
+   },
+   {
+    "key": "food-processing/spice-grinding-packing",
+    "name": "Spice grinding and packing",
+    "businessType": "Spice processing unit"
+   },
+   {
+    "key": "agriculture/manual-harvesting",
+    "name": "Manual crop harvesting",
+    "businessType": "Farm"
+   },
+   {
+    "key": "agriculture/transplanting-seedlings",
+    "name": "Seedling transplanting",
+    "businessType": "Farm or nursery"
+   },
+   {
+    "key": "agriculture/fruit-grading-packhouse",
+    "name": "Fruit grading in pack-house",
+    "businessType": "Pack-house"
+   },
+   {
+    "key": "agriculture/crop-disease-imaging",
+    "name": "Crop disease field imaging",
+    "businessType": "Agronomy partner farms"
+   },
+   {
+    "key": "agriculture/polyhouse-operations",
+    "name": "Polyhouse and greenhouse operations",
+    "businessType": "Polyhouse grower"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for fisheries and aquaculture teams building sorting and processing automation. Coastal processing hubs include Kochi and Visakhapatnam.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside fisheries and aquaculture workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Coastal processing hubs include Kochi and Visakhapatnam."
+  },
+  {
+   "q": "What data do fisheries and aquaculture AI teams usually request?",
+   "a": "Projects are scoped around sorting and processing automation, usually as egocentric video, fixed line video, image sets and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 42,
+ "media": {
+  "hero": "/media/seo/seo-ind-fisheries-aquaculture-hero.jpg",
+  "image": "/media/seo/seo-ind-fisheries-aquaculture-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-fisheries-aquaculture-video"
+  }
+ }
+}

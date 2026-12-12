@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/kitchen/meal-preparation",
+ "slug": "kitchen/meal-preparation",
+ "number": 246,
+ "name": "Meal preparation",
+ "primaryKeyword": "meal preparation video data",
+ "secondaryKeywords": [
+  "meal preparation dataset",
+  "meal preparation training data",
+  "egocentric meal preparation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Meal preparation Data Collection | Victaman",
+ "metaDescription": "Meal preparation recorded in real home kitchen or tiffin service settings in India: plan meal, prep ingredients, cook dal and sabzi. Scoped per project with…",
+ "h1": "Meal preparation data collection",
+ "angle": "Step-level protocol for meal preparation: Home kitchens across regions add strong cultural and utensil diversity",
+ "sections": [
+  "Direct answer",
+  "What the meal preparation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/tasks/kitchen/line-setup-breakdown",
+   "label": "Restaurant line setup and breakdown"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Preparation and Kitchen",
+ "data": {
+  "name": "Meal preparation",
+  "category": {
+   "slug": "kitchen",
+   "name": "Food Preparation and Kitchen"
+  },
+  "businessType": "Home kitchen or tiffin service",
+  "environment": "home kitchen",
+  "objects": [
+   "pressure cooker",
+   "tawa",
+   "spice box"
+  ],
+  "steps": [
+   "plan meal",
+   "prep ingredients",
+   "cook dal and sabzi",
+   "make rotis",
+   "serve"
+  ],
+  "captureNote": "Home kitchens across regions add strong cultural and utensil diversity",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Preparation and Kitchen",
+   "task": "Meal preparation"
+  }
+ },
+ "directAnswer": "Victaman records meal preparation in real home kitchen or tiffin service settings in India (home kitchen): plan meal, prep ingredients, cook dal and sabzi, make rotis and serve.",
+ "faqs": [
+  {
+   "q": "What does one episode of meal preparation data look like?",
+   "a": "One episode covers the full activity from start to finish: plan meal, prep ingredients, cook dal and sabzi, make rotis and serve. It is recorded as egocentric video and top-down video, with pressure cooker, tawa and spice box in frame."
+  },
+  {
+   "q": "Where is meal preparation recorded?",
+   "a": "In real home kitchen or tiffin service settings in India, typically a home kitchen."
+  },
+  {
+   "q": "Is meal preparation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 125,
+ "media": {
+  "hero": "/media/seo/seo-task-kitchen-meal-preparation-hero.jpg",
+  "objects": "/media/seo/seo-task-meal-preparation-objects.jpg",
+  "videos": {
+   "main": "seo-task-kitchen-meal-preparation-video"
+  }
+ }
+}

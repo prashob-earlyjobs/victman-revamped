@@ -1,0 +1,203 @@
+{
+ "kind": "category",
+ "path": "/data-collection/energy",
+ "slug": "energy",
+ "number": 25,
+ "name": "Energy, Utilities and EV Infrastructure Data Collection",
+ "primaryKeyword": "energy, utilities ev infrastructure data collection",
+ "secondaryKeywords": [
+  "energy, utilities training data",
+  "energy, utilities video dataset India",
+  "egocentric video energy, utilities"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Energy, Utilities and EV Infrastructure Data Collection in…",
+ "metaDescription": "Energy, Utilities and EV Infrastructure data collection in India: solar installation and cleaning, meter work, EV charging and battery swapping. 5 tasks…",
+ "h1": "Energy, Utilities and EV Infrastructure data collection",
+ "angle": "Hub for 5 energy, utilities and ev infrastructure tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What energy, utilities and ev infrastructure data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images",
+  "thermal imagery"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/industries/electric-vehicles",
+   "label": "Electric Vehicles"
+  },
+  {
+   "href": "/industries/solar-renewables",
+   "label": "Solar and Renewables"
+  },
+  {
+   "href": "/industries/power-utilities",
+   "label": "Power and Utilities"
+  },
+  {
+   "href": "/industries/ev-charging",
+   "label": "EV Charging and Battery Swapping"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/thermal-infrared-imagery",
+   "label": "Thermal and Infrared Imagery"
+  },
+  {
+   "href": "/solutions/thermal-inspection-data",
+   "label": "Thermal Inspection Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Energy, Utilities and EV Infrastructure",
+  "recorded": "solar installation and cleaning, meter work, EV charging and battery swapping",
+  "environments": [
+   "rooftop solar sites",
+   "EV charging hubs",
+   "battery-swap stations",
+   "substations (permitted areas)"
+  ],
+  "modalities": [
+   "egocentric video",
+   "images",
+   "thermal imagery"
+  ],
+  "equipment": [
+   "helmet camera",
+   "smartphones",
+   "thermal camera (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "energy/rooftop-solar-installation",
+    "name": "Rooftop solar installation",
+    "businessType": "Solar EPC installer",
+    "environment": "rooftops"
+   },
+   {
+    "key": "energy/solar-panel-cleaning",
+    "name": "Solar panel cleaning",
+    "businessType": "Solar O&M provider",
+    "environment": "solar rooftops and parks"
+   },
+   {
+    "key": "energy/ev-battery-swapping",
+    "name": "EV battery swapping",
+    "businessType": "Battery-swap operator",
+    "environment": "swap station"
+   },
+   {
+    "key": "energy/ev-charger-connection",
+    "name": "EV charger connection",
+    "businessType": "Charging hub operator",
+    "environment": "charging bays"
+   },
+   {
+    "key": "energy/meter-reading-installation",
+    "name": "Electricity meter installation",
+    "businessType": "Utility contractor",
+    "environment": "customer premises"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "thermal imagery",
+    "dataType": "thermal-infrared-imagery",
+    "spec": "radiometric thermal with emissivity notes"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects energy, utilities and EV infrastructure data in India: solar installation and cleaning, meter work, EV charging and battery swapping, recorded as egocentric video, images and thermal imagery in real rooftop solar sites and EV charging hubs.",
+ "faqs": [
+  {
+   "q": "What kind of energy, utilities and ev infrastructure data can Victaman collect?",
+   "a": "Solar installation and cleaning, meter work, EV charging and battery swapping, recorded as egocentric video, images and thermal imagery."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 21,
+ "media": {
+  "hero": "/media/seo/seo-dc-energy-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-energy-env-0.jpg",
+   "/media/seo/seo-dc-energy-env-1.jpg",
+   "/media/seo/seo-dc-energy-env-2.jpg",
+   "/media/seo/seo-dc-energy-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-energy-video",
+   "taskExplorer": "seo-dc-energy-task"
+  }
+ }
+}

@@ -54,30 +54,82 @@ function isHoneypotFilled(formData: FormData): boolean {
   return typeof website === "string" && website.trim().length > 0;
 }
 
-async function deliver(form: "pilot" | "partner", fields: FormFields): Promise<boolean> {
-  const submittedAt = new Date().toISOString();
-  const payload = { form, fields, submittedAt };
-  const webhook = process.env.FORM_WEBHOOK_URL;
-
-  if (!webhook) {
-    console.info("[victaman form]", payload);
-    return true;
-  }
-
-  try {
-    const res = await fetch(webhook, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
-    });
-    return res.ok;
-  } catch {
-    return false;
-  }
+/** Strip spaces/+91 and return 10-digit local number, or "" if empty. */
+function toLocalPhone(raw: string): string {
+  const compact = raw.replace(/\s+/g, "");
+  if (!compact) return "";
+  return compact.replace(/^\+91/, "");
 }
 
 function normalizeIndianMobile(raw: string): string {
   return raw.replace(/\s+/g, "");
+}
+
+async function deliver(form: "pilot" | "partner", fields: FormFields): Promise<boolean> {
+  const name = typeof fields.fullName === "string" ? fields.fullName : "";
+  const email = typeof fields.email === "string" ? fields.email : "";
+  const phoneRaw = typeof fields.phone === "string" ? fields.phone : "";
+  const phone = toLocalPhone(phoneRaw);
+
+  const payload =
+    form === "pilot"
+      ? {
+          name,
+          phoneCode: "+91" as const,
+          phone,
+          email,
+          slug: "request-data",
+          intent: "request-data-pilot",
+          origin: "victaman" as const,
+          meta: {
+            company: fields.company ?? "",
+            role: fields.role ?? "",
+            dataType: fields.dataType ?? "",
+            languages: fields.languages ?? "",
+            volume: fields.volume ?? "",
+            timeline: fields.timeline ?? "",
+            about: fields.about ?? "",
+          },
+        }
+      : {
+          name,
+          phoneCode: "+91" as const,
+          phone,
+          email,
+          slug: "collection-partners",
+          intent: "become-collection-partner",
+          origin: "victaman" as const,
+          meta: {
+            city: fields.city ?? "",
+            languages: fields.languages ?? "",
+            capture: fields.capture ?? [],
+            device: fields.device ?? "",
+          },
+        };
+
+  const url = process.env.LEADS_API_URL;
+  if (!url) {
+    if (process.env.NODE_ENV === "production") return false;
+    console.info("[victaman form]", payload);
+    return true;
+  }
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+      signal: controller.signal,
+    });
+    return res.ok;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 export async function submitPilotRequest(
@@ -87,6 +139,7 @@ export async function submitPilotRequest(
   const fieldKeys = [
     "fullName",
     "email",
+    "phone",
     "company",
     "role",
     "dataType",
@@ -105,6 +158,8 @@ export async function submitPilotRequest(
   const errors: FormFieldErrors = {};
   const fullName = str(formData, "fullName");
   const email = str(formData, "email");
+  const phoneRaw = str(formData, "phone");
+  const phone = normalizeIndianMobile(phoneRaw);
   const company = str(formData, "company");
   const role = str(formData, "role");
   const dataType = str(formData, "dataType");
@@ -117,6 +172,9 @@ export async function submitPilotRequest(
   if (!fullName) errors.fullName = "Enter your full name.";
   if (!email) errors.email = "Enter your work email.";
   else if (!EMAIL_RE.test(email)) errors.email = "Enter a valid email address.";
+  if (phoneRaw && !INDIAN_MOBILE_RE.test(phone)) {
+    errors.phone = "Enter a valid Indian mobile number (10 digits starting 6–9).";
+  }
   if (!company) errors.company = "Enter your company.";
   if (!dataType) errors.dataType = "Select a data type.";
   else if (!(pilotDataTypes as readonly string[]).includes(dataType)) {
@@ -141,6 +199,7 @@ export async function submitPilotRequest(
   const delivered = await deliver("pilot", {
     fullName,
     email,
+    phone,
     company,
     role,
     dataType,

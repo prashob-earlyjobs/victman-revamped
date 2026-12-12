@@ -1,0 +1,106 @@
+{
+ "kind": "location",
+ "path": "/locations/hyderabad",
+ "slug": "hyderabad",
+ "number": 394,
+ "name": "Hyderabad",
+ "primaryKeyword": "data collection hyderabad",
+ "secondaryKeywords": [
+  "AI data collection hyderabad",
+  "video data collection hyderabad",
+  "telugu speech data hyderabad"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Hyderabad | Victaman",
+ "metaDescription": "Real-world AI data collection in Hyderabad: pharmaceuticals, life sciences; speech in Telugu, Urdu.",
+ "h1": "AI data collection in Hyderabad",
+ "angle": "City page anchored on real clusters: pharmaceuticals",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Hyderabad, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/telangana",
+   "label": "Telangana"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/data-types/telugu-speech-data",
+   "label": "Telugu Speech Data"
+  },
+  {
+   "href": "/data-types/urdu-speech-data",
+   "label": "Urdu Speech Data"
+  }
+ ],
+ "parent": "Telangana",
+ "data": {
+  "name": "Hyderabad",
+  "type": "city",
+  "parent": {
+   "slug": "telangana",
+   "name": "Telangana"
+  },
+  "clusters": [
+   "pharmaceuticals",
+   "life sciences",
+   "aerospace components"
+  ],
+  "languages": [
+   "Telugu",
+   "Urdu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Hyderabad, around pharmaceuticals, life sciences, aerospace components; speech projects can cover Telugu and Urdu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Hyderabad?",
+   "a": "Partner coverage in Hyderabad is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Hyderabad?",
+   "a": "Work linked to pharmaceuticals, life sciences, aerospace components, plus speech in Telugu and Urdu."
+  }
+ ],
+ "live": true,
+ "rank": 28,
+ "media": {
+  "hero": "/media/seo/seo-loc-hyderabad-hero.jpg",
+  "cluster": "/media/seo/seo-loc-hyderabad-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-hyderabad-task-0.jpg",
+   "/media/seo/seo-loc-hyderabad-task-1.jpg",
+   "/media/seo/seo-loc-hyderabad-task-2.jpg",
+   "/media/seo/seo-loc-hyderabad-task-3.jpg"
+  ]
+ }
+}

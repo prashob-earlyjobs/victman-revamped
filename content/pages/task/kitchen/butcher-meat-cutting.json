@@ -1,0 +1,152 @@
+{
+ "kind": "task",
+ "path": "/tasks/kitchen/butcher-meat-cutting",
+ "slug": "kitchen/butcher-meat-cutting",
+ "number": 238,
+ "name": "Butcher meat cutting",
+ "primaryKeyword": "butcher meat cutting video data",
+ "secondaryKeywords": [
+  "butcher meat cutting dataset",
+  "butcher meat cutting training data",
+  "egocentric butcher meat cutting video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Butcher meat cutting Data Collection | Victaman",
+ "metaDescription": "Butcher meat cutting recorded in real butcher shop or meat processing kitchen settings in India: trim, portion, debone. Scoped per project with consent.",
+ "h1": "Butcher meat cutting data collection",
+ "angle": "Step-level protocol for butcher meat cutting: Graphic content; buyers must confirm acceptability and sharp-tool safety protoco",
+ "sections": [
+  "Direct answer",
+  "What the butcher meat cutting activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/tasks/kitchen/line-setup-breakdown",
+   "label": "Restaurant line setup and breakdown"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Preparation and Kitchen",
+ "data": {
+  "name": "Butcher meat cutting",
+  "category": {
+   "slug": "kitchen",
+   "name": "Food Preparation and Kitchen"
+  },
+  "businessType": "Butcher shop or meat processing kitchen",
+  "environment": "butcher counter",
+  "objects": [
+   "cleavers",
+   "knives",
+   "chopping block",
+   "scale"
+  ],
+  "steps": [
+   "trim",
+   "portion",
+   "debone",
+   "weigh",
+   "pack"
+  ],
+  "captureNote": "Graphic content; buyers must confirm acceptability and sharp-tool safety protocols apply",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Preparation and Kitchen",
+   "task": "Butcher meat cutting"
+  }
+ },
+ "directAnswer": "Victaman records butcher meat cutting in real butcher shop or meat processing kitchen settings in India (butcher counter): trim, portion, debone, weigh and pack.",
+ "faqs": [
+  {
+   "q": "What does one episode of butcher meat cutting data look like?",
+   "a": "One episode covers the full activity from start to finish: trim, portion, debone, weigh and pack. It is recorded as egocentric video and top-down video, with cleavers, knives and chopping block in frame."
+  },
+  {
+   "q": "Where is butcher meat cutting recorded?",
+   "a": "In real butcher shop or meat processing kitchen settings in India, typically a butcher counter."
+  },
+  {
+   "q": "Is butcher meat cutting collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 5,
+ "media": {
+  "hero": "/media/seo/seo-task-butcher-meat-cutting-hero.jpg",
+  "objects": "/media/seo/seo-task-butcher-meat-cutting-objects.jpg",
+  "videos": {
+   "main": "seo-task-butcher-meat-cutting-video"
+  }
+ }
+}

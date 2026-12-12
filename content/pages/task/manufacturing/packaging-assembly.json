@@ -1,0 +1,143 @@
+{
+ "kind": "task",
+ "path": "/tasks/manufacturing/packaging-assembly",
+ "slug": "manufacturing/packaging-assembly",
+ "number": 267,
+ "name": "Packaging assembly",
+ "primaryKeyword": "packaging assembly video data",
+ "secondaryKeywords": [
+  "packaging assembly dataset",
+  "packaging assembly training data",
+  "egocentric packaging assembly video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Packaging assembly Data Collection | Victaman",
+ "metaDescription": "Packaging assembly recorded in real packaging unit settings in India: form carton, add inserts, place product. Scoped per project with consent.",
+ "h1": "Packaging assembly data collection",
+ "angle": "Step-level protocol for packaging assembly: High-repetition kitting",
+ "sections": [
+  "Direct answer",
+  "What the packaging assembly activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Manufacturing and Industrial Operations",
+ "data": {
+  "name": "Packaging assembly",
+  "category": {
+   "slug": "manufacturing",
+   "name": "Manufacturing and Industrial Operations"
+  },
+  "businessType": "Packaging unit",
+  "environment": "packing tables",
+  "objects": [
+   "cartons",
+   "inserts",
+   "tape"
+  ],
+  "steps": [
+   "form carton",
+   "add inserts",
+   "place product",
+   "seal"
+  ],
+  "captureNote": "High-repetition kitting",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead fixed cameras",
+   "RGB-D cameras",
+   "wrist IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Manufacturing and Assembly",
+   "task": "Packaging assembly"
+  }
+ },
+ "directAnswer": "Victaman records packaging assembly in real packaging unit settings in India (packing tables): form carton, add inserts, place product and seal.",
+ "faqs": [
+  {
+   "q": "What does one episode of packaging assembly data look like?",
+   "a": "One episode covers the full activity from start to finish: form carton, add inserts, place product and seal. It is recorded as egocentric video and fixed multi-view video, with cartons, inserts and tape in frame."
+  },
+  {
+   "q": "Where is packaging assembly recorded?",
+   "a": "In real packaging unit settings in India, typically a packing tables."
+  },
+  {
+   "q": "Is packaging assembly collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 81,
+ "media": {
+  "hero": "/media/seo/seo-task-manufacturing-packaging-assembly-hero.jpg",
+  "objects": "/media/seo/seo-task-packaging-assembly-objects.jpg",
+  "videos": {
+   "main": "seo-task-manufacturing-packaging-assembly-video"
+  }
+ }
+}

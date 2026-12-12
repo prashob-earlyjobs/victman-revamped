@@ -1,0 +1,210 @@
+{
+ "kind": "category",
+ "path": "/data-collection/sensor",
+ "slug": "sensor",
+ "number": 48,
+ "name": "Sensor and Teleoperation Data Data Collection",
+ "primaryKeyword": "sensor teleoperation data data collection",
+ "secondaryKeywords": [
+  "sensor training data",
+  "sensor video dataset India",
+  "IMU sensor"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Sensor and Teleoperation Data Data Collection in India | Victaman",
+ "metaDescription": "Sensor and Teleoperation Data data collection in India: synchronised multi-sensor recordings and teleoperated robot sessions. 4 tasks, recorded as IMU and…",
+ "h1": "Sensor and Teleoperation Data data collection",
+ "angle": "Hub for 4 sensor and teleoperation data tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What sensor and teleoperation data data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "IMU",
+  "LiDAR",
+  "tactile"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/sensor/multisensor-sync-recording",
+   "label": "Time-synchronised multi-sensor recording"
+  },
+  {
+   "href": "/tasks/sensor/imu-wearable-activity",
+   "label": "Wearable IMU activity recording"
+  },
+  {
+   "href": "/tasks/sensor/tactile-glove-recording",
+   "label": "Tactile glove recording"
+  },
+  {
+   "href": "/tasks/sensor/vehicle-lidar-capture",
+   "label": "Vehicle LiDAR capture"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/industries/mining",
+   "label": "Mining (Permitted Surface Operations)"
+  },
+  {
+   "href": "/industries/autonomous-vehicles",
+   "label": "Autonomous and Assisted Driving"
+  },
+  {
+   "href": "/data-types/imu-sensor-data",
+   "label": "IMU Sensor Data"
+  },
+  {
+   "href": "/data-types/lidar-data",
+   "label": "LiDAR Data"
+  },
+  {
+   "href": "/data-types/tactile-force-data",
+   "label": "Tactile and Force Sensor Data"
+  },
+  {
+   "href": "/data-types/teleoperation-recordings",
+   "label": "Teleoperation Recordings"
+  },
+  {
+   "href": "/solutions/physical-ai-data-collection",
+   "label": "Physical AI Data Collection"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/teleoperation-data-services",
+   "label": "Teleoperation Data Services"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Sensor and Teleoperation Data",
+  "recorded": "synchronised multi-sensor recordings and teleoperated robot sessions",
+  "environments": [
+   "labs",
+   "vehicles",
+   "factory cells"
+  ],
+  "modalities": [
+   "IMU",
+   "LiDAR",
+   "tactile",
+   "force/torque",
+   "teleop logs"
+  ],
+  "equipment": [
+   "sensor kits (planned)",
+   "time-sync hardware (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "sensor/multisensor-sync-recording",
+    "name": "Time-synchronised multi-sensor recording",
+    "businessType": "Partner lab",
+    "environment": "varies"
+   },
+   {
+    "key": "sensor/imu-wearable-activity",
+    "name": "Wearable IMU activity recording",
+    "businessType": "Consented contributors",
+    "environment": "homes and workplaces"
+   },
+   {
+    "key": "sensor/tactile-glove-recording",
+    "name": "Tactile glove recording",
+    "businessType": "Partner lab",
+    "environment": "tabletop"
+   },
+   {
+    "key": "sensor/vehicle-lidar-capture",
+    "name": "Vehicle LiDAR capture",
+    "businessType": "Partner fleet",
+    "environment": "roads"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "LiDAR",
+    "dataType": "lidar-data",
+    "spec": "point clouds with calibration and GNSS/INS poses"
+   },
+   {
+    "name": "tactile",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "force/torque",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "teleop logs",
+    "dataType": "teleoperation-recordings",
+    "spec": "robot joint states, actions and synchronized camera views"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects sensor and teleoperation data data in India: synchronised multi-sensor recordings and teleoperated robot sessions, recorded as IMU, LiDAR and tactile in real labs and vehicles.",
+ "faqs": [
+  {
+   "q": "What kind of sensor and teleoperation data data can Victaman collect?",
+   "a": "Synchronised multi-sensor recordings and teleoperated robot sessions, recorded as IMU, LiDAR, tactile, force/torque and teleop logs."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 30,
+ "media": {
+  "hero": "/media/seo/seo-dc-sensor-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-sensor-env-0.jpg",
+   "/media/seo/seo-dc-sensor-env-1.jpg",
+   "/media/seo/seo-dc-sensor-env-2.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-sensor-video",
+   "taskExplorer": "seo-dc-sensor-task"
+  }
+ }
+}

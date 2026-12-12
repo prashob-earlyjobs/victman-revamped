@@ -1,0 +1,142 @@
+{
+ "kind": "task",
+ "path": "/tasks/food-processing/production-line-operation",
+ "slug": "food-processing/production-line-operation",
+ "number": 197,
+ "name": "Food production line operation",
+ "primaryKeyword": "food production line operation video data",
+ "secondaryKeywords": [
+  "food production line operation dataset",
+  "food production line operation training data",
+  "egocentric food production line operation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Food production line operation Data Collection | Victaman",
+ "metaDescription": "Food production line operation recorded in real food processing plant settings in India: load inputs, monitor line, clear jams. Scoped per project with…",
+ "h1": "Food production line operation data collection",
+ "angle": "Step-level protocol for food production line operation: Human-machine collaboration at line speed",
+ "sections": [
+  "Direct answer",
+  "What the food production line operation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/industries/process-manufacturing",
+   "label": "Process Manufacturing"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/packaged-foods",
+   "label": "Packaged Foods"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Processing and Packaging",
+ "data": {
+  "name": "Food production line operation",
+  "category": {
+   "slug": "food-processing",
+   "name": "Food Processing and Packaging"
+  },
+  "businessType": "Food processing plant",
+  "environment": "production line",
+  "objects": [
+   "conveyor",
+   "fillers",
+   "sealers"
+  ],
+  "steps": [
+   "load inputs",
+   "monitor line",
+   "clear jams",
+   "inspect output"
+  ],
+  "captureNote": "Human-machine collaboration at line speed",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "fixed line cameras",
+   "hygienic mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Processing and Packaging",
+   "task": "Food production line operation"
+  }
+ },
+ "directAnswer": "Victaman records food production line operation in real food processing plant settings in India (production line): load inputs, monitor line, clear jams and inspect output.",
+ "faqs": [
+  {
+   "q": "What does one episode of food production line operation data look like?",
+   "a": "One episode covers the full activity from start to finish: load inputs, monitor line, clear jams and inspect output. It is recorded as egocentric video and fixed line video, with conveyor, fillers and sealers in frame."
+  },
+  {
+   "q": "Where is food production line operation recorded?",
+   "a": "In real food processing plant settings in India, typically a production line."
+  },
+  {
+   "q": "Is food production line operation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 6,
+ "media": {
+  "hero": "/media/seo/seo-task-production-line-operation-hero.jpg",
+  "objects": "/media/seo/seo-task-production-line-operation-objects.jpg",
+  "videos": {
+   "main": "seo-task-production-line-operation-video"
+  }
+ }
+}

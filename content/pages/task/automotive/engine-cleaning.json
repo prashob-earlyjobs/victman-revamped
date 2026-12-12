@@ -1,0 +1,152 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/engine-cleaning",
+ "slug": "automotive/engine-cleaning",
+ "number": 137,
+ "name": "Engine cleaning",
+ "primaryKeyword": "engine cleaning video data",
+ "secondaryKeywords": [
+  "engine cleaning dataset",
+  "engine cleaning training data",
+  "egocentric engine cleaning video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Engine cleaning Data Collection | Victaman",
+ "metaDescription": "Engine cleaning recorded in real detailing workshop settings in India: cover sensitive parts, spray degreaser, agitate. Scoped per project with consent.",
+ "h1": "Engine cleaning data collection",
+ "angle": "Step-level protocol for engine cleaning: Precise covering steps show safety-aware manipulation",
+ "sections": [
+  "Direct answer",
+  "What the engine cleaning activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Engine cleaning",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Detailing workshop",
+  "environment": "engine bay",
+  "objects": [
+   "degreaser",
+   "brushes",
+   "covers for electricals"
+  ],
+  "steps": [
+   "cover sensitive parts",
+   "spray degreaser",
+   "agitate",
+   "rinse lightly",
+   "dry"
+  ],
+  "captureNote": "Precise covering steps show safety-aware manipulation",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive and Transport",
+   "task": "Engine cleaning"
+  }
+ },
+ "directAnswer": "Victaman records engine cleaning in real detailing workshop settings in India (engine bay): cover sensitive parts, spray degreaser, agitate, rinse lightly and dry.",
+ "faqs": [
+  {
+   "q": "What does one episode of engine cleaning data look like?",
+   "a": "One episode covers the full activity from start to finish: cover sensitive parts, spray degreaser, agitate, rinse lightly and dry. It is recorded as egocentric video and multi-view video, with degreaser, brushes and covers for electricals in frame."
+  },
+  {
+   "q": "Where is engine cleaning recorded?",
+   "a": "In real detailing workshop settings in India, typically a engine bay."
+  },
+  {
+   "q": "Is engine cleaning collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 193,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-engine-cleaning-hero.jpg",
+  "objects": "/media/seo/seo-task-engine-cleaning-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-engine-cleaning-video"
+  }
+ }
+}

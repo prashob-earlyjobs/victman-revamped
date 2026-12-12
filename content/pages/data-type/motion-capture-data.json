@@ -1,0 +1,84 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/motion-capture-data",
+ "slug": "motion-capture-data",
+ "number": 351,
+ "name": "Human Motion Capture Data",
+ "primaryKeyword": "human motion capture data collection",
+ "secondaryKeywords": [
+  "human motion capture dataset",
+  "human motion capture training data",
+  "human motion capture India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Human Motion Capture Data Collection in India | Victaman",
+ "metaDescription": "Human Motion Capture Data collected in India: marker or markerless, 100+ Hz optical where available. Delivered as BVH/FBX/C3D.",
+ "h1": "Human Motion Capture Data collection",
+ "angle": "Modality specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Human Motion Capture Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Human Motion Capture Data",
+  "group": "modality",
+  "spec": [
+   "marker or markerless",
+   "100+ Hz optical where available"
+  ],
+  "specText": "marker or markerless, 100+ Hz optical where available",
+  "equipment": [
+   "partner mocap studios",
+   "multi-view rigs"
+  ],
+  "delivery": "BVH/FBX/C3D",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects human motion capture data in India to your specification: marker or markerless, 100+ Hz optical where available. Delivered as BVH/FBX/C3D.",
+ "faqs": [
+  {
+   "q": "What specification do you use for human motion capture data?",
+   "a": "Marker or markerless, 100+ Hz optical where available. Equipment is usually partner mocap studios or multi-view rigs. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is human motion capture data delivered?",
+   "a": "BVH/FBX/C3D."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 10,
+ "media": {
+  "hero": "/media/seo/seo-dt-motion-capture-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-motion-capture-data-video",
+   "rig": "seo-dt-motion-capture-data-rig"
+  }
+ }
+}

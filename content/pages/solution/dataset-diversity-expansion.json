@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/dataset-diversity-expansion",
+ "slug": "dataset-diversity-expansion",
+ "number": 451,
+ "name": "Geographic Diversity Expansion for Existing Datasets",
+ "primaryKeyword": "geographic diversity expansion for existing datasets",
+ "secondaryKeywords": [
+  "matches buyer's schema for teams with Western-skewed data",
+  "teams with Western-skewed data data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "teams with Western-skewed data",
+ "seoTitle": "Geographic Diversity Expansion for Existing Datasets",
+ "metaDescription": "Geographic Diversity Expansion for Existing Datasets from India for teams with Western-skewed data: matches buyer's schema, collected with consent and…",
+ "h1": "Geographic Diversity Expansion for Existing Datasets",
+ "angle": "Problem-first: need Indian environments added to existing schemas",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "matches buyer's schema"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Geographic Diversity Expansion for Existing Datasets",
+  "buyer": "teams with Western-skewed data",
+  "problem": "need Indian environments added to existing schemas",
+  "dataMix": [
+   "matches buyer's schema"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   }
+  ]
+ },
+ "directAnswer": "For teams with Western-skewed data who need Indian environments added to existing schemas, Victaman collects matches buyer's schema in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help teams with Western-skewed data?",
+   "a": "Teams with Western-skewed data need Indian environments added to existing schemas. We scope and collect matches buyer's schema in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first geographic diversity expansion for existing datasets delivery contain?",
+   "a": "A pilot batch of matches buyer's schema with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 57,
+ "media": {
+  "hero": "/media/seo/seo-sol-dataset-diversity-expansion-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-dataset-diversity-expansion-origin-0.jpg",
+   "/media/seo/seo-sol-dataset-diversity-expansion-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-dataset-diversity-expansion-video",
+   "dataMix": "seo-sol-dataset-diversity-expansion-mix"
+  }
+ }
+}

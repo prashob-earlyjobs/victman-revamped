@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/textiles/block-printing",
+ "slug": "textiles/block-printing",
+ "number": 304,
+ "name": "Hand block printing",
+ "primaryKeyword": "hand block printing video data",
+ "secondaryKeywords": [
+  "hand block printing dataset",
+  "hand block printing training data",
+  "egocentric hand block printing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hand block printing Data Collection | Victaman",
+ "metaDescription": "Hand block printing recorded in real block-printing workshop settings in India: ink block, align, press. Scoped per project with consent.",
+ "h1": "Hand block printing data collection",
+ "angle": "Step-level protocol for hand block printing: Registration accuracy; Jaipur/Bagru known cluster",
+ "sections": [
+  "Direct answer",
+  "What the hand block printing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/tasks/textiles/handloom-weaving",
+   "label": "Handloom weaving"
+  },
+  {
+   "href": "/tasks/textiles/embroidery-zari",
+   "label": "Hand embroidery and zari work"
+  },
+  {
+   "href": "/tasks/textiles/pottery-wheel",
+   "label": "Pottery wheel throwing"
+  },
+  {
+   "href": "/tasks/textiles/fabric-dyeing",
+   "label": "Fabric dyeing"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/home-textiles",
+   "label": "Home Textiles"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Textiles, Handloom and Handicrafts",
+ "data": {
+  "name": "Hand block printing",
+  "category": {
+   "slug": "textiles",
+   "name": "Textiles, Handloom and Handicrafts"
+  },
+  "businessType": "Block-printing workshop",
+  "environment": "printing tables",
+  "objects": [
+   "wooden blocks",
+   "dyes",
+   "fabric"
+  ],
+  "steps": [
+   "ink block",
+   "align",
+   "press",
+   "repeat"
+  ],
+  "captureNote": "Registration accuracy; Jaipur/Bagru known cluster",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records hand block printing in real block-printing workshop settings in India (printing tables): ink block, align, press and repeat.",
+ "faqs": [
+  {
+   "q": "What does one episode of hand block printing data look like?",
+   "a": "One episode covers the full activity from start to finish: ink block, align, press and repeat. It is recorded as egocentric video and close-range video, with wooden blocks, dyes and fabric in frame."
+  },
+  {
+   "q": "Where is hand block printing recorded?",
+   "a": "In real block-printing workshop settings in India, typically a printing tables."
+  },
+  {
+   "q": "Is hand block printing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 73,
+ "media": {
+  "hero": "/media/seo/seo-task-textiles-block-printing-hero.jpg",
+  "objects": "/media/seo/seo-task-block-printing-objects.jpg",
+  "videos": {
+   "main": "seo-task-textiles-block-printing-video"
+  }
+ }
+}

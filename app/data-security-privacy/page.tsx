@@ -10,6 +10,7 @@ import { LifecycleTrack } from "@/components/collection/LifecycleTrack";
 import { RedactionSlider } from "@/components/collection/RedactionSlider";
 import { SegmentCompare } from "@/components/collection/SegmentCompare";
 import { SplitChecklist } from "@/components/collection/SplitChecklist";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/data-security-privacy");
 
@@ -205,7 +206,7 @@ export default function DataSecurityPrivacyPage() {
             <SplitChecklist
               items={deskCareItems}
               media={{
-                src: "/hero/33.jpg",
+                src: mediaUrl("/hero/33.jpg"),
                 alt: "Laptop screen showing a form with redacted fields",
                 kind: "img",
               }}

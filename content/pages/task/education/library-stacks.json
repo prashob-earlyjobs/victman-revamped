@@ -1,0 +1,135 @@
+{
+ "kind": "task",
+ "path": "/tasks/education/library-stacks",
+ "slug": "education/library-stacks",
+ "number": 168,
+ "name": "Library stacks",
+ "primaryKeyword": "library stacks video data",
+ "secondaryKeywords": [
+  "library stacks dataset",
+  "library stacks training data",
+  "egocentric library stacks video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Library stacks Data Collection | Victaman",
+ "metaDescription": "Library stacks recorded in real library settings in India: locate call number, retrieve book, return to trolley. Scoped per project with consent.",
+ "h1": "Library stacks data collection",
+ "angle": "Step-level protocol for library stacks: Dense text-on-spine recognition",
+ "sections": [
+  "Direct answer",
+  "What the library stacks activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/tasks/education/classroom-activities",
+   "label": "Classroom activities"
+  },
+  {
+   "href": "/tasks/education/training-counters",
+   "label": "Training counters"
+  },
+  {
+   "href": "/tasks/education/library-shelving",
+   "label": "Library shelving"
+  },
+  {
+   "href": "/tasks/education/library-circulation",
+   "label": "Library circulation"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Education, Training and Libraries",
+ "data": {
+  "name": "Library stacks",
+  "category": {
+   "slug": "education",
+   "name": "Education, Training and Libraries"
+  },
+  "businessType": "Library",
+  "environment": "stacks area",
+  "objects": [
+   "books",
+   "trolleys"
+  ],
+  "steps": [
+   "locate call number",
+   "retrieve book",
+   "return to trolley"
+  ],
+  "captureNote": "Dense text-on-spine recognition",
+  "source": "PDF",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": {
+   "category": "Education, Training and Libraries",
+   "task": "Library stacks"
+  }
+ },
+ "directAnswer": "Victaman records library stacks in real library settings in India (stacks area): locate call number, retrieve book and return to trolley.",
+ "faqs": [
+  {
+   "q": "What does one episode of library stacks data look like?",
+   "a": "One episode covers the full activity from start to finish: locate call number, retrieve book and return to trolley. It is recorded as third-person video and egocentric video, with books and trolleys in frame."
+  },
+  {
+   "q": "Where is library stacks recorded?",
+   "a": "In real library settings in India, typically a stacks area."
+  },
+  {
+   "q": "Is library stacks collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 97,
+ "media": {
+  "hero": "/media/seo/seo-task-education-library-stacks-hero.jpg",
+  "objects": "/media/seo/seo-task-library-stacks-objects.jpg",
+  "videos": {
+   "main": "seo-task-education-library-stacks-video"
+  }
+ }
+}

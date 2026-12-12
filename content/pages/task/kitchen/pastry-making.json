@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/kitchen/pastry-making",
+ "slug": "kitchen/pastry-making",
+ "number": 248,
+ "name": "Pastry making",
+ "primaryKeyword": "pastry making video data",
+ "secondaryKeywords": [
+  "pastry making dataset",
+  "pastry making training data",
+  "egocentric pastry making video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Pastry making Data Collection | Victaman",
+ "metaDescription": "Pastry making recorded in real bakery or patisserie settings in India: laminate dough, fold, chill. Scoped per project with consent.",
+ "h1": "Pastry making data collection",
+ "angle": "Step-level protocol for pastry making: Deformable-object handling",
+ "sections": [
+  "Direct answer",
+  "What the pastry making activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Preparation and Kitchen",
+ "data": {
+  "name": "Pastry making",
+  "category": {
+   "slug": "kitchen",
+   "name": "Food Preparation and Kitchen"
+  },
+  "businessType": "Bakery or patisserie",
+  "environment": "pastry bench",
+  "objects": [
+   "rolling pin",
+   "butter block",
+   "cutters"
+  ],
+  "steps": [
+   "laminate dough",
+   "fold",
+   "chill",
+   "cut",
+   "shape"
+  ],
+  "captureNote": "Deformable-object handling",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food and Beverage",
+   "task": "Pastry making"
+  }
+ },
+ "directAnswer": "Victaman records pastry making in real bakery or patisserie settings in India (pastry bench): laminate dough, fold, chill, cut and shape.",
+ "faqs": [
+  {
+   "q": "What does one episode of pastry making data look like?",
+   "a": "One episode covers the full activity from start to finish: laminate dough, fold, chill, cut and shape. It is recorded as egocentric video and top-down video, with rolling pin, butter block and cutters in frame."
+  },
+  {
+   "q": "Where is pastry making recorded?",
+   "a": "In real bakery or patisserie settings in India, typically a pastry bench."
+  },
+  {
+   "q": "Is pastry making collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 194,
+ "media": {
+  "hero": "/media/seo/seo-task-kitchen-pastry-making-hero.jpg",
+  "objects": "/media/seo/seo-task-pastry-making-objects.jpg",
+  "videos": {
+   "main": "seo-task-kitchen-pastry-making-video"
+  }
+ }
+}

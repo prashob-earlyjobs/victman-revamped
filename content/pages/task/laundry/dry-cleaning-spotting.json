@@ -1,0 +1,130 @@
+{
+ "kind": "task",
+ "path": "/tasks/laundry/dry-cleaning-spotting",
+ "slug": "laundry/dry-cleaning-spotting",
+ "number": 254,
+ "name": "Dry-cleaning stain spotting",
+ "primaryKeyword": "dry-cleaning stain spotting video data",
+ "secondaryKeywords": [
+  "dry-cleaning stain spotting dataset",
+  "dry-cleaning stain spotting training data",
+  "egocentric dry-cleaning stain spotting video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Dry-cleaning stain spotting Data Collection | Victaman",
+ "metaDescription": "Dry-cleaning stain spotting recorded in real dry cleaner settings in India: identify stain, apply agent, tamp. Scoped per project with consent.",
+ "h1": "Dry-cleaning stain spotting data collection",
+ "angle": "Step-level protocol for dry-cleaning stain spotting: Fine-grained stain recognition and response",
+ "sections": [
+  "Direct answer",
+  "What the dry-cleaning stain spotting activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "overhead video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/tasks/laundry/industrial-washer-dryer-operation",
+   "label": "Industrial washer and dryer operation"
+  },
+  {
+   "href": "/tasks/laundry/ironing-folding",
+   "label": "Ironing and folding"
+  },
+  {
+   "href": "/tasks/laundry/soiled-linen-sorting",
+   "label": "Soiled linen sorting and loading"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/industries/commercial-laundry",
+   "label": "Commercial Laundry"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Laundry Services",
+ "data": {
+  "name": "Dry-cleaning stain spotting",
+  "category": {
+   "slug": "laundry",
+   "name": "Laundry Services"
+  },
+  "businessType": "Dry cleaner",
+  "environment": "spotting board",
+  "objects": [
+   "spotting chemicals",
+   "brushes",
+   "steam gun"
+  ],
+  "steps": [
+   "identify stain",
+   "apply agent",
+   "tamp",
+   "flush",
+   "dry"
+  ],
+  "captureNote": "Fine-grained stain recognition and response",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "overhead table rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records dry-cleaning stain spotting in real dry cleaner settings in India (spotting board): identify stain, apply agent, tamp, flush and dry.",
+ "faqs": [
+  {
+   "q": "What does one episode of dry-cleaning stain spotting data look like?",
+   "a": "One episode covers the full activity from start to finish: identify stain, apply agent, tamp, flush and dry. It is recorded as egocentric video and overhead video, with spotting chemicals, brushes and steam gun in frame."
+  },
+  {
+   "q": "Where is dry-cleaning stain spotting recorded?",
+   "a": "In real dry cleaner settings in India, typically a spotting board."
+  },
+  {
+   "q": "Is dry-cleaning stain spotting collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 129,
+ "media": {
+  "hero": "/media/seo/seo-task-laundry-dry-cleaning-spotting-hero.jpg",
+  "objects": "/media/seo/seo-task-dry-cleaning-spotting-objects.jpg",
+  "videos": {
+   "main": "seo-task-laundry-dry-cleaning-spotting-video"
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "kind": "task",
+ "path": "/tasks/office/form-filling-handwritten",
+ "slug": "office/form-filling-handwritten",
+ "number": 275,
+ "name": "Handwritten form filling",
+ "primaryKeyword": "handwritten form filling video data",
+ "secondaryKeywords": [
+  "handwritten form filling dataset",
+  "handwritten form filling training data",
+  "egocentric handwritten form filling video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Handwritten form filling Data Collection | Victaman",
+ "metaDescription": "Handwritten form filling recorded in real consented contributors settings in India: fill fields per script with synthetic data, sign with fake identities.…",
+ "h1": "Handwritten form filling data collection",
+ "angle": "Step-level protocol for handwritten form filling: Synthetic personas only; no real personal data",
+ "sections": [
+  "Direct answer",
+  "What the handwritten form filling activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/bpo-back-office",
+   "label": "BPO and Back Office"
+  },
+  {
+   "href": "/data-types/ocr-document-data",
+   "label": "OCR and Document Data"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Finance, Office and Document Operations",
+ "data": {
+  "name": "Handwritten form filling",
+  "category": {
+   "slug": "office",
+   "name": "Finance, Office and Document Operations"
+  },
+  "businessType": "Consented contributors",
+  "environment": "desks",
+  "objects": [
+   "printed forms",
+   "pens"
+  ],
+  "steps": [
+   "fill fields per script with synthetic data",
+   "sign with fake identities"
+  ],
+  "captureNote": "Synthetic personas only; no real personal data",
+  "source": "Expansion",
+  "equipment": [
+   "document cameras",
+   "scanners",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records handwritten form filling in real consented contributors settings in India (desks): fill fields per script with synthetic data and sign with fake identities.",
+ "faqs": [
+  {
+   "q": "What does one episode of handwritten form filling data look like?",
+   "a": "One episode covers the full activity from start to finish: fill fields per script with synthetic data and sign with fake identities. It is recorded as screen recordings and document images, with printed forms and pens in frame."
+  },
+  {
+   "q": "Where is handwritten form filling recorded?",
+   "a": "In real consented contributors settings in India, typically a desks."
+  },
+  {
+   "q": "Is handwritten form filling collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 64,
+ "media": {
+  "hero": "/media/seo/seo-task-office-form-filling-handwritten-hero.jpg",
+  "objects": "/media/seo/seo-task-form-filling-handwritten-objects.jpg",
+  "videos": {
+   "main": "seo-task-office-form-filling-handwritten-video"
+  }
+ }
+}

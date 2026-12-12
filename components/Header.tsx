@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
+import { MobileMenu } from "./MobileMenu";
 import { nav, site } from "@/lib/site";
 
 export function Header() {
@@ -17,12 +18,7 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <Link
-            href={site.ctas.partner.href}
-            className="hidden rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-surface sm:inline-flex"
-          >
-            Partner
-          </Link>
+          {/* Same order as the form and hero buttons: Request Data Collection, then Collection Partner. */}
           <Link
             href={site.ctas.buyer.href}
             className="rounded-full bg-accent px-4 py-2 text-sm font-semibold text-ink hover:bg-accent-deep"
@@ -30,6 +26,13 @@ export function Header() {
             <span className="hidden sm:inline">{site.ctas.buyer.label}</span>
             <span className="sm:hidden">Request data</span>
           </Link>
+          <Link
+            href={site.ctas.partner.href}
+            className="hidden rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-surface sm:inline-flex"
+          >
+            Collection Partner
+          </Link>
+          <MobileMenu />
         </div>
       </div>
     </header>

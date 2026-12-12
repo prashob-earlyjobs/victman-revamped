@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/multilingual-llm-evaluation",
+ "slug": "multilingual-llm-evaluation",
+ "number": 478,
+ "name": "Multilingual LLM Evaluation Data",
+ "primaryKeyword": "multilingual llm evaluation data",
+ "secondaryKeywords": [
+  "text for LLM evaluation teams",
+  "LLM evaluation teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "LLM evaluation teams",
+ "seoTitle": "Multilingual LLM Evaluation Data | Victaman",
+ "metaDescription": "Multilingual LLM Evaluation Data from India for LLM evaluation teams: text; speech, collected with consent and validated against agreed criteria.",
+ "h1": "Multilingual LLM Evaluation Data",
+ "angle": "Problem-first: need native-written prompts and references in Indian languages",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "text; speech"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Multilingual LLM Evaluation Data",
+  "buyer": "LLM evaluation teams",
+  "problem": "need native-written prompts and references in Indian languages",
+  "dataMix": [
+   "text",
+   "speech"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   },
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ]
+ },
+ "directAnswer": "For LLM evaluation teams who need native-written prompts and references in Indian languages, Victaman collects text and speech in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help LLM evaluation teams?",
+   "a": "LLM evaluation teams need native-written prompts and references in Indian languages. We scope and collect text and speech in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first multilingual llm evaluation data delivery contain?",
+   "a": "A pilot batch of text and speech with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 31,
+ "media": {
+  "hero": "/media/seo/seo-sol-multilingual-llm-evaluation-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-multilingual-llm-evaluation-origin-0.jpg",
+   "/media/seo/seo-sol-multilingual-llm-evaluation-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-multilingual-llm-evaluation-video",
+   "dataMix": "seo-sol-multilingual-llm-evaluation-mix"
+  }
+ }
+}

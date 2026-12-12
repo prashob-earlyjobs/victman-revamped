@@ -1,0 +1,100 @@
+{
+ "kind": "solution",
+ "path": "/solutions/robot-evaluation-datasets",
+ "slug": "robot-evaluation-datasets",
+ "number": 487,
+ "name": "Robot Evaluation Datasets and Test Runs",
+ "primaryKeyword": "robot evaluation datasets test runs",
+ "secondaryKeywords": [
+  "evaluation runs for robotics QA teams",
+  "robotics QA teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "robotics QA teams",
+ "seoTitle": "Robot Evaluation Datasets and Test Runs | Victaman",
+ "metaDescription": "Robot Evaluation Datasets and Test Runs from India for robotics QA teams: evaluation runs; scored episodes, collected with consent and validated against…",
+ "h1": "Robot Evaluation Datasets and Test Runs",
+ "angle": "Problem-first: need repeatable, independent test scenarios",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "evaluation runs; scored episodes"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Robot Evaluation Datasets and Test Runs",
+  "buyer": "robotics QA teams",
+  "problem": "need repeatable, independent test scenarios",
+  "dataMix": [
+   "evaluation runs",
+   "scored episodes"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   }
+  ]
+ },
+ "directAnswer": "For robotics QA teams who need repeatable, independent test scenarios, Victaman collects evaluation runs and scored episodes in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help robotics QA teams?",
+   "a": "Robotics QA teams need repeatable, independent test scenarios. We scope and collect evaluation runs and scored episodes in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first robot evaluation datasets and test runs delivery contain?",
+   "a": "A pilot batch of evaluation runs and scored episodes with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 18,
+ "media": {
+  "hero": "/media/seo/seo-sol-robot-evaluation-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-robot-evaluation-datasets-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-robot-evaluation-datasets-video",
+   "dataMix": "seo-sol-robot-evaluation-datasets-mix"
+  }
+ }
+}

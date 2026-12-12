@@ -1,0 +1,106 @@
+{
+ "kind": "location",
+ "path": "/locations/bhubaneswar",
+ "slug": "bhubaneswar",
+ "number": 381,
+ "name": "Bhubaneswar",
+ "primaryKeyword": "data collection bhubaneswar",
+ "secondaryKeywords": [
+  "AI data collection bhubaneswar",
+  "video data collection bhubaneswar",
+  "odia speech data bhubaneswar"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Bhubaneswar | Victaman",
+ "metaDescription": "Real-world AI data collection in Bhubaneswar: services, handloom; speech in Odia.",
+ "h1": "AI data collection in Bhubaneswar",
+ "angle": "City page anchored on real clusters: services",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Bhubaneswar, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/odisha",
+   "label": "Odisha"
+  },
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/data-types/odia-speech-data",
+   "label": "Odia Speech Data"
+  }
+ ],
+ "parent": "Odisha",
+ "data": {
+  "name": "Bhubaneswar",
+  "type": "city",
+  "parent": {
+   "slug": "odisha",
+   "name": "Odisha"
+  },
+  "clusters": [
+   "services",
+   "handloom",
+   "education"
+  ],
+  "languages": [
+   "Odia"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Bhubaneswar, around services, handloom, education; speech projects can cover Odia.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Bhubaneswar?",
+   "a": "Partner coverage in Bhubaneswar is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Bhubaneswar?",
+   "a": "Work linked to services, handloom, education, plus speech in Odia."
+  }
+ ],
+ "live": true,
+ "rank": 48,
+ "media": {
+  "hero": "/media/seo/seo-loc-bhubaneswar-hero.jpg",
+  "cluster": "/media/seo/seo-loc-bhubaneswar-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-bhubaneswar-task-0.jpg",
+   "/media/seo/seo-loc-bhubaneswar-task-1.jpg",
+   "/media/seo/seo-loc-bhubaneswar-task-2.jpg",
+   "/media/seo/seo-loc-bhubaneswar-task-3.jpg",
+   "/media/seo/seo-loc-bhubaneswar-task-4.jpg"
+  ]
+ }
+}

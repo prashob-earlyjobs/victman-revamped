@@ -1,0 +1,183 @@
+{
+ "kind": "category",
+ "path": "/data-collection/laundry",
+ "slug": "laundry",
+ "number": 40,
+ "name": "Laundry Services Data Collection",
+ "primaryKeyword": "laundry services data collection",
+ "secondaryKeywords": [
+  "laundry services training data",
+  "laundry services video dataset India",
+  "egocentric video laundry services"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Laundry Services Data Collection in India | Victaman",
+ "metaDescription": "Laundry Services data collection in India: sorting, washing, drying, ironing, folding and dispatch of textiles. 4 tasks, recorded as egocentric video and…",
+ "h1": "Laundry Services data collection",
+ "angle": "Hub for 4 laundry services tasks with environments, equipment and consent level (low sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What laundry services data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "overhead video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/laundry/industrial-washer-dryer-operation",
+   "label": "Industrial washer and dryer operation"
+  },
+  {
+   "href": "/tasks/laundry/ironing-folding",
+   "label": "Ironing and folding"
+  },
+  {
+   "href": "/tasks/laundry/soiled-linen-sorting",
+   "label": "Soiled linen sorting and loading"
+  },
+  {
+   "href": "/tasks/laundry/dry-cleaning-spotting",
+   "label": "Dry-cleaning stain spotting"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/industries/commercial-laundry",
+   "label": "Commercial Laundry"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  },
+  {
+   "href": "/solutions/hospitality-robot-data",
+   "label": "Hospitality Robot Training Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Laundry Services",
+  "recorded": "sorting, washing, drying, ironing, folding and dispatch of textiles",
+  "environments": [
+   "commercial laundries",
+   "hotel laundries",
+   "dhobi ghats",
+   "dry cleaners"
+  ],
+  "modalities": [
+   "egocentric video",
+   "overhead video",
+   "hand pose"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "overhead table rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "laundry/industrial-washer-dryer-operation",
+    "name": "Industrial washer and dryer operation",
+    "businessType": "Commercial laundry",
+    "environment": "wash floor"
+   },
+   {
+    "key": "laundry/ironing-folding",
+    "name": "Ironing and folding",
+    "businessType": "Laundry or dry cleaner",
+    "environment": "ironing station"
+   },
+   {
+    "key": "laundry/soiled-linen-sorting",
+    "name": "Soiled linen sorting and loading",
+    "businessType": "Hotel or hospital laundry",
+    "environment": "sorting area"
+   },
+   {
+    "key": "laundry/dry-cleaning-spotting",
+    "name": "Dry-cleaning stain spotting",
+    "businessType": "Dry cleaner",
+    "environment": "spotting board"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "overhead video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects laundry services data in India: sorting, washing, drying, ironing, folding and dispatch of textiles, recorded as egocentric video, overhead video and hand pose in real commercial laundries and hotel laundries.",
+ "faqs": [
+  {
+   "q": "What kind of laundry services data can Victaman collect?",
+   "a": "Sorting, washing, drying, ironing, folding and dispatch of textiles, recorded as egocentric video, overhead video and hand pose."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent from everyone recorded."
+  }
+ ],
+ "live": true,
+ "rank": 9,
+ "media": {
+  "hero": "/media/seo/seo-dc-laundry-hero.jpg",
+  "videos": {
+   "cover": "seo-dc-laundry-video",
+   "taskExplorer": "seo-dc-laundry-task"
+  },
+  "environments": [
+   "/media/seo/seo-dc-laundry-env-0.jpg",
+   "/media/seo/seo-dc-laundry-env-1.jpg",
+   "/media/seo/seo-dc-laundry-env-2.jpg",
+   "/media/seo/seo-dc-laundry-env-3.jpg"
+  ]
+ }
+}

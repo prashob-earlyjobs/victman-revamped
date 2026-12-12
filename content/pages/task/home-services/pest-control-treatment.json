@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/home-services/pest-control-treatment",
+ "slug": "home-services/pest-control-treatment",
+ "number": 216,
+ "name": "Pest control treatment",
+ "primaryKeyword": "pest control treatment video data",
+ "secondaryKeywords": [
+  "pest control treatment dataset",
+  "pest control treatment training data",
+  "egocentric pest control treatment video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Pest control treatment Data Collection | Victaman",
+ "metaDescription": "Pest control treatment recorded in real pest control company settings in India: inspect, apply gel, spray. Scoped per project with consent.",
+ "h1": "Pest control treatment data collection",
+ "angle": "Step-level protocol for pest control treatment: Chemical-safety protocols on camera",
+ "sections": [
+  "Direct answer",
+  "What the pest control treatment activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio narration"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/home-services/ac-servicing-at-home",
+   "label": "AC servicing at home"
+  },
+  {
+   "href": "/tasks/home-services/ro-purifier-servicing",
+   "label": "Water purifier servicing"
+  },
+  {
+   "href": "/tasks/home-services/home-carpentry-repair",
+   "label": "Home carpentry repair"
+  },
+  {
+   "href": "/tasks/home-services/electrical-fault-repair",
+   "label": "Home electrical fault repair"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/industries/telecom",
+   "label": "Telecom and Broadband"
+  },
+  {
+   "href": "/industries/home-services-platforms",
+   "label": "Home Services Platforms"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Home Services and Repairs",
+ "data": {
+  "name": "Pest control treatment",
+  "category": {
+   "slug": "home-services",
+   "name": "Home Services and Repairs"
+  },
+  "businessType": "Pest control company",
+  "environment": "homes and offices",
+  "objects": [
+   "sprayers",
+   "gel baits",
+   "PPE"
+  ],
+  "steps": [
+   "inspect",
+   "apply gel",
+   "spray",
+   "advise occupants"
+  ],
+  "captureNote": "Chemical-safety protocols on camera",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records pest control treatment in real pest control company settings in India (homes and offices): inspect, apply gel, spray and advise occupants.",
+ "faqs": [
+  {
+   "q": "What does one episode of pest control treatment data look like?",
+   "a": "One episode covers the full activity from start to finish: inspect, apply gel, spray and advise occupants. It is recorded as egocentric video and audio narration, with sprayers, gel baits and PPE in frame."
+  },
+  {
+   "q": "Where is pest control treatment recorded?",
+   "a": "In real pest control company settings in India, typically a homes and offices."
+  },
+  {
+   "q": "Is pest control treatment collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 102,
+ "media": {
+  "hero": "/media/seo/seo-task-home-services-pest-control-treatment-hero.jpg",
+  "objects": "/media/seo/seo-task-pest-control-treatment-objects.jpg",
+  "videos": {
+   "main": "seo-task-home-services-pest-control-treatment-video"
+  }
+ }
+}

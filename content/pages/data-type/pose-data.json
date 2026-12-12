@@ -1,0 +1,117 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/pose-data",
+ "slug": "pose-data",
+ "number": 356,
+ "name": "2D and 3D Pose Data",
+ "primaryKeyword": "2d and 3d pose data collection",
+ "secondaryKeywords": [
+  "2d and 3d pose dataset",
+  "2d and 3d pose training data",
+  "2d and 3d pose India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "2D and 3D Pose Data Collection in India | Victaman",
+ "metaDescription": "2D and 3D Pose Data collected in India: keypoint sets (body, hand, face) from calibrated multi-view video. Delivered as JSON/COCO keypoints; 3D NPZ.",
+ "h1": "2D and 3D Pose Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "2D and 3D Pose Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "2D and 3D Pose Data",
+  "group": "modality",
+  "spec": [
+   "keypoint sets (body",
+   "hand",
+   "face) from calibrated multi-view video"
+  ],
+  "specText": "keypoint sets (body, hand, face) from calibrated multi-view video",
+  "equipment": [
+   "calibrated multi-camera rigs"
+  ],
+  "delivery": "JSON/COCO keypoints; 3D NPZ",
+  "usedBy": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "laundry",
+    "name": "Laundry Services"
+   },
+   {
+    "slug": "sports",
+    "name": "Sports, Fitness and Recreation"
+   },
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects 2d and 3d pose data in India to your specification: keypoint sets (body, hand, face) from calibrated multi-view video. Delivered as JSON/COCO keypoints; 3D NPZ.",
+ "faqs": [
+  {
+   "q": "What specification do you use for 2d and 3d pose data?",
+   "a": "Keypoint sets (body, hand, face) from calibrated multi-view video. Equipment is usually calibrated multi-camera rigs. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is 2d and 3d pose data delivered?",
+   "a": "JSON/COCO keypoints; 3D NPZ."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 11,
+ "media": {
+  "hero": "/media/seo/seo-dt-pose-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-pose-data-video",
+   "rig": "seo-dt-pose-data-rig"
+  }
+ }
+}

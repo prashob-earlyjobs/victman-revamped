@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/energy/meter-reading-installation",
+ "slug": "energy/meter-reading-installation",
+ "number": 177,
+ "name": "Electricity meter installation",
+ "primaryKeyword": "electricity meter installation video data",
+ "secondaryKeywords": [
+  "electricity meter installation dataset",
+  "electricity meter installation training data",
+  "egocentric electricity meter installation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Electricity meter installation Data Collection | Victaman",
+ "metaDescription": "Electricity meter installation recorded in real utility contractor settings in India: isolate, remove old meter, install new. Scoped per project with consent.",
+ "h1": "Electricity meter installation data collection",
+ "angle": "Step-level protocol for electricity meter installation: Licensed electricians only",
+ "sections": [
+  "Direct answer",
+  "What the electricity meter installation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/industries/electric-vehicles",
+   "label": "Electric Vehicles"
+  },
+  {
+   "href": "/industries/solar-renewables",
+   "label": "Solar and Renewables"
+  },
+  {
+   "href": "/industries/power-utilities",
+   "label": "Power and Utilities"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Energy, Utilities and EV Infrastructure",
+ "data": {
+  "name": "Electricity meter installation",
+  "category": {
+   "slug": "energy",
+   "name": "Energy, Utilities and EV Infrastructure"
+  },
+  "businessType": "Utility contractor",
+  "environment": "customer premises",
+  "objects": [
+   "smart meters",
+   "tools"
+  ],
+  "steps": [
+   "isolate",
+   "remove old meter",
+   "install new",
+   "seal"
+  ],
+  "captureNote": "Licensed electricians only",
+  "source": "Expansion",
+  "equipment": [
+   "helmet camera",
+   "smartphones",
+   "thermal camera (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records electricity meter installation in real utility contractor settings in India (customer premises): isolate, remove old meter, install new and seal.",
+ "faqs": [
+  {
+   "q": "What does one episode of electricity meter installation data look like?",
+   "a": "One episode covers the full activity from start to finish: isolate, remove old meter, install new and seal. It is recorded as egocentric video and images, with smart meters and tools in frame."
+  },
+  {
+   "q": "Where is electricity meter installation recorded?",
+   "a": "In real utility contractor settings in India, typically a customer premises."
+  },
+  {
+   "q": "Is electricity meter installation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 172,
+ "media": {
+  "hero": "/media/seo/seo-task-energy-meter-reading-installation-hero.jpg",
+  "objects": "/media/seo/seo-task-meter-reading-installation-objects.jpg",
+  "videos": {
+   "main": "seo-task-energy-meter-reading-installation-video"
+  }
+ }
+}

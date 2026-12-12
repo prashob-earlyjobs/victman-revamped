@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/visual-data/indoor-scene-capture",
+ "slug": "visual-data/indoor-scene-capture",
+ "number": 315,
+ "name": "Indoor scene capture",
+ "primaryKeyword": "indoor scene capture video data",
+ "secondaryKeywords": [
+  "indoor scene capture dataset",
+  "indoor scene capture training data",
+  "indoor scene capture image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Indoor scene capture Data Collection | Victaman",
+ "metaDescription": "Indoor scene capture recorded in real consented households and businesses settings in India: walk room, capture panorama, label room type. Scoped per…",
+ "h1": "Indoor scene capture data collection",
+ "angle": "Step-level protocol for indoor scene capture: Scene understanding of Indian interiors",
+ "sections": [
+  "Direct answer",
+  "What the indoor scene capture activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/insurance-claims",
+   "label": "Insurance Claims"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Image, Video and Visual Data",
+ "data": {
+  "name": "Indoor scene capture",
+  "category": {
+   "slug": "visual-data",
+   "name": "Image, Video and Visual Data"
+  },
+  "businessType": "Consented households and businesses",
+  "environment": "rooms",
+  "objects": [
+   "smartphones",
+   "360 cameras"
+  ],
+  "steps": [
+   "walk room",
+   "capture panorama",
+   "label room type"
+  ],
+  "captureNote": "Scene understanding of Indian interiors",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "mirrorless cameras",
+   "lighting kits"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records indoor scene capture in real consented households and businesses settings in India (rooms): walk room, capture panorama and label room type.",
+ "faqs": [
+  {
+   "q": "What does one episode of indoor scene capture data look like?",
+   "a": "One episode covers the full activity from start to finish: walk room, capture panorama and label room type. It is recorded as images and video, with smartphones and 360 cameras in frame."
+  },
+  {
+   "q": "Where is indoor scene capture recorded?",
+   "a": "In real consented households and businesses settings in India, typically a rooms."
+  },
+  {
+   "q": "Is indoor scene capture collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 145,
+ "media": {
+  "hero": "/media/seo/seo-task-visual-data-indoor-scene-capture-hero.jpg",
+  "objects": "/media/seo/seo-task-indoor-scene-capture-objects.jpg",
+  "videos": {
+   "main": "seo-task-visual-data-indoor-scene-capture-video"
+  }
+ }
+}

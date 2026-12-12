@@ -1,0 +1,91 @@
+{
+ "kind": "location",
+ "path": "/locations/jamshedpur",
+ "slug": "jamshedpur",
+ "number": 400,
+ "name": "Jamshedpur",
+ "primaryKeyword": "data collection jamshedpur",
+ "secondaryKeywords": [
+  "AI data collection jamshedpur",
+  "video data collection jamshedpur",
+  "hindi speech data jamshedpur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Jamshedpur | Victaman",
+ "metaDescription": "Real-world AI data collection in Jamshedpur: steel, automotive (commercial vehicles); speech in Hindi, Santali.",
+ "h1": "AI data collection in Jamshedpur",
+ "angle": "City page anchored on real clusters: steel",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Jamshedpur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/jharkhand",
+   "label": "Jharkhand"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Jharkhand",
+ "data": {
+  "name": "Jamshedpur",
+  "type": "city",
+  "parent": {
+   "slug": "jharkhand",
+   "name": "Jharkhand"
+  },
+  "clusters": [
+   "steel",
+   "automotive (commercial vehicles)"
+  ],
+  "languages": [
+   "Hindi",
+   "Santali"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Jamshedpur, around steel, automotive (commercial vehicles); speech projects can cover Hindi and Santali.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Jamshedpur?",
+   "a": "Partner coverage in Jamshedpur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Jamshedpur?",
+   "a": "Work linked to steel, automotive (commercial vehicles), plus speech in Hindi and Santali."
+  }
+ ],
+ "live": true,
+ "rank": 56,
+ "media": {
+  "hero": "/media/seo/seo-loc-jamshedpur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-jamshedpur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-jamshedpur-task-0.jpg",
+   "/media/seo/seo-loc-jamshedpur-task-1.jpg"
+  ]
+ }
+}

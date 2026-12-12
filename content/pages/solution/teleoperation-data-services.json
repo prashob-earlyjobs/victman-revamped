@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/teleoperation-data-services",
+ "slug": "teleoperation-data-services",
+ "number": 492,
+ "name": "Teleoperation Data Services",
+ "primaryKeyword": "teleoperation data services",
+ "secondaryKeywords": [
+  "teleop logs for robot learning teams",
+  "robot learning teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "robot learning teams",
+ "seoTitle": "Teleoperation Data Services | Victaman",
+ "metaDescription": "Teleoperation Data Services from India for robot learning teams: teleop logs; proprioception, collected with consent and validated against agreed criteria.",
+ "h1": "Teleoperation Data Services",
+ "angle": "Problem-first: need robot-native trajectories (planned capability)",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "teleop logs; proprioception"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Teleoperation Data Services",
+  "buyer": "robot learning teams",
+  "problem": "need robot-native trajectories (planned capability)",
+  "dataMix": [
+   "teleop logs",
+   "proprioception"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   }
+  ]
+ },
+ "directAnswer": "For robot learning teams who need robot-native trajectories (planned capability), Victaman collects teleop logs and proprioception in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help robot learning teams?",
+   "a": "Robot learning teams need robot-native trajectories (planned capability). We scope and collect teleop logs and proprioception in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first teleoperation data services delivery contain?",
+   "a": "A pilot batch of teleop logs and proprioception with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 19,
+ "media": {
+  "hero": "/media/seo/seo-sol-teleoperation-data-services-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-teleoperation-data-services-origin-0.jpg",
+   "/media/seo/seo-sol-teleoperation-data-services-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-teleoperation-data-services-video",
+   "dataMix": "seo-sol-teleoperation-data-services-mix"
+  }
+ }
+}

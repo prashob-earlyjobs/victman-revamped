@@ -1,0 +1,85 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/hinglish-code-mixed-speech",
+ "slug": "hinglish-code-mixed-speech",
+ "number": 341,
+ "name": "Hinglish and Code-Mixed Speech",
+ "primaryKeyword": "hinglish and code-mixed speech data collection",
+ "secondaryKeywords": [
+  "hinglish and code-mixed speech dataset",
+  "hinglish and code-mixed speech training data",
+  "hinglish and code-mixed speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Hinglish and Code-Mixed Speech Collection in India | Victaman",
+ "metaDescription": "Hinglish and Code-Mixed Speech collected in India: natural Hindi-English switching with per-token language tags. Delivered as WAV plus mixed-script…",
+ "h1": "Hinglish and Code-Mixed Speech collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Language coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Hinglish and Code-Mixed Speech"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Hinglish and Code-Mixed Speech",
+  "group": "language",
+  "spec": [
+   "natural Hindi-English switching with per-token language tags"
+  ],
+  "specText": "natural Hindi-English switching with per-token language tags",
+  "equipment": [
+   "smartphones"
+  ],
+  "delivery": "WAV plus mixed-script transcripts with language tags",
+  "usedBy": [
+   {
+    "slug": "logistics",
+    "name": "Logistics and Warehousing"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects hinglish and Code-Mixed speech in India to your specification: natural Hindi-English switching with per-token language tags. Delivered as WAV plus mixed-script transcripts with language tags.",
+ "faqs": [
+  {
+   "q": "What specification do you use for hinglish and code-mixed speech?",
+   "a": "Natural Hindi-English switching with per-token language tags. Equipment is usually smartphones. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is hinglish and code-mixed speech delivered?",
+   "a": "WAV plus mixed-script transcripts with language tags."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 44,
+ "media": {
+  "hero": "/media/seo/seo-dt-hinglish-code-mixed-speech-hero.jpg",
+  "videos": {
+   "main": "seo-dt-hinglish-code-mixed-speech-video",
+   "rig": "seo-dt-hinglish-code-mixed-speech-rig"
+  }
+ }
+}

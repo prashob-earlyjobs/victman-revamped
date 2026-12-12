@@ -1,0 +1,139 @@
+{
+ "kind": "task",
+ "path": "/tasks/food-processing/spice-grinding-packing",
+ "slug": "food-processing/spice-grinding-packing",
+ "number": 199,
+ "name": "Spice grinding and packing",
+ "primaryKeyword": "spice grinding and packing video data",
+ "secondaryKeywords": [
+  "spice grinding and packing dataset",
+  "spice grinding and packing training data",
+  "egocentric spice grinding and packing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Spice grinding and packing Data Collection | Victaman",
+ "metaDescription": "Spice grinding and packing recorded in real spice processing unit settings in India: clean whole spices, grind, sieve. Scoped per project with consent.",
+ "h1": "Spice grinding and packing data collection",
+ "angle": "Step-level protocol for spice grinding and packing: Dusty environments need protected camera rigs",
+ "sections": [
+  "Direct answer",
+  "What the spice grinding and packing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/industries/process-manufacturing",
+   "label": "Process Manufacturing"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/packaged-foods",
+   "label": "Packaged Foods"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Processing and Packaging",
+ "data": {
+  "name": "Spice grinding and packing",
+  "category": {
+   "slug": "food-processing",
+   "name": "Food Processing and Packaging"
+  },
+  "businessType": "Spice processing unit",
+  "environment": "grinding room",
+  "objects": [
+   "pulverisers",
+   "sieves",
+   "pouches"
+  ],
+  "steps": [
+   "clean whole spices",
+   "grind",
+   "sieve",
+   "fill",
+   "seal"
+  ],
+  "captureNote": "Dusty environments need protected camera rigs",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "fixed line cameras",
+   "hygienic mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records spice grinding and packing in real spice processing unit settings in India (grinding room): clean whole spices, grind, sieve, fill and seal.",
+ "faqs": [
+  {
+   "q": "What does one episode of spice grinding and packing data look like?",
+   "a": "One episode covers the full activity from start to finish: clean whole spices, grind, sieve, fill and seal. It is recorded as egocentric video and fixed line video, with pulverisers, sieves and pouches in frame."
+  },
+  {
+   "q": "Where is spice grinding and packing recorded?",
+   "a": "In real spice processing unit settings in India, typically a grinding room."
+  },
+  {
+   "q": "Is spice grinding and packing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 162,
+ "media": {
+  "hero": "/media/seo/seo-task-food-processing-spice-grinding-packing-hero.jpg",
+  "objects": "/media/seo/seo-task-spice-grinding-packing-objects.jpg",
+  "videos": {
+   "main": "seo-task-food-processing-spice-grinding-packing-video"
+  }
+ }
+}

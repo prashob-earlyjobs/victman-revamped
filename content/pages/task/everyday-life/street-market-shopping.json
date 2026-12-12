@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/everyday-life/street-market-shopping",
+ "slug": "everyday-life/street-market-shopping",
+ "number": 188,
+ "name": "Street market shopping",
+ "primaryKeyword": "street market shopping video data",
+ "secondaryKeywords": [
+  "street market shopping dataset",
+  "street market shopping training data",
+  "egocentric street market shopping video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Street market shopping Data Collection | Victaman",
+ "metaDescription": "Street market shopping recorded in real consented contributors settings in India: browse stalls, select produce, pay. Scoped per project with consent.",
+ "h1": "Street market shopping data collection",
+ "angle": "Step-level protocol for street market shopping: Bystander faces must be blurred",
+ "sections": [
+  "Direct answer",
+  "What the street market shopping activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Human Activities and Everyday Life",
+ "data": {
+  "name": "Street market shopping",
+  "category": {
+   "slug": "everyday-life",
+   "name": "Human Activities and Everyday Life"
+  },
+  "businessType": "Consented contributors",
+  "environment": "local markets",
+  "objects": [
+   "bags",
+   "produce",
+   "cash/UPI"
+  ],
+  "steps": [
+   "browse stalls",
+   "select produce",
+   "pay",
+   "pack"
+  ],
+  "captureNote": "Bystander faces must be blurred",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records street market shopping in real consented contributors settings in India (local markets): browse stalls, select produce, pay and pack.",
+ "faqs": [
+  {
+   "q": "What does one episode of street market shopping data look like?",
+   "a": "One episode covers the full activity from start to finish: browse stalls, select produce, pay and pack. It is recorded as egocentric video and audio, with bags, produce and cash/UPI in frame."
+  },
+  {
+   "q": "Where is street market shopping recorded?",
+   "a": "In real consented contributors settings in India, typically a local markets."
+  },
+  {
+   "q": "Is street market shopping collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 25,
+ "media": {
+  "hero": "/media/seo/seo-task-everyday-life-street-market-shopping-hero.jpg",
+  "objects": "/media/seo/seo-task-street-market-shopping-objects.jpg",
+  "videos": {
+   "main": "seo-task-everyday-life-street-market-shopping-video"
+  }
+ }
+}

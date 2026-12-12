@@ -1,14 +1,29 @@
 import Link from "next/link";
+import { seoHref } from "@/lib/seo-pages";
 import { categories, coreMetadata, corePage, industries } from "@/lib/core";
 import { BreadcrumbJsonLd } from "@/components/core/BreadcrumbJsonLd";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
 import { PageHero } from "@/components/core/PageHero";
 import { SectionHead } from "@/components/core/SectionHead";
 import { CtaPair } from "@/components/CtaPair";
 import { ChildTiles } from "@/components/collection/ChildTiles";
 import { ClusterMap } from "@/components/collection/ClusterMap";
 import { SegmentCompare } from "@/components/collection/SegmentCompare";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/industries");
+
+// Generated tiles in public/media, in industry-list order.
+const industryTileImages = [
+  "/media/industries-tile-automotive-oems.jpg",
+  "/media/industries-tile-aftermarket.jpg",
+  "/media/industries-tile-two-wheeler.jpg",
+  "/media/industries-tile-ev.jpg",
+  "/media/industries-tile-auto-components.jpg",
+  "/media/industries-tile-heavy-equipment.jpg",
+  "/media/industries-tile-discrete-manufacturing.jpg",
+  "/media/industries-tile-process-manufacturing.jpg",
+];
 
 const deskSlugs = new Set([
   "office",
@@ -44,9 +59,10 @@ export default function IndustriesPage() {
     (a, b) => b[1].length - a[1].length,
   );
 
-  const industryTiles = industries.slice(0, 8).map((ind) => ({
+  const industryTiles = industries.slice(0, 8).map((ind, i) => ({
     title: ind.name,
-    href: `/${ind.slug}`,
+    href: `/industries/${ind.slug}`,
+    image: mediaUrl(industryTileImages[i]),
   }));
 
   const deskIndustries = industries.filter((ind) =>
@@ -105,7 +121,7 @@ export default function IndustriesPage() {
     count: list.length,
     chips: list.slice(0, 6).map((ind) => ({
       label: ind.name,
-      href: `/${ind.slug}`,
+      href: seoHref(`/industries/${ind.slug}`) ?? "",
     })),
   }));
 
@@ -116,13 +132,16 @@ export default function IndustriesPage() {
       <PageHero
         eyebrow="Industries"
         h1={page.h1}
-        lead="Factories, kitchens, farms, warehouses and back offices. What teams in each industry build, and why India is a good place to collect it."
+        lead="Real-world AI training data from factories, kitchens, farms, warehouses and back offices: what teams in each industry build, and why India is a good place to collect it."
         tint="peach"
-        variant="band"
-        media={{
-          src: "https://placehold.co/1600x900?text=video",
-          kind: "img",
-        }}
+        variant="collage"
+        images={[
+          {
+            src: mediaUrl("/media/industries-focus.jpg"),
+            alt: "Garment factory floor with rows of sewing operators",
+            annotations: { ratio: 1920 / 1440, tag: "Line-side video · garment sewing" },
+          },
+        ]}
       />
 
       <section className="border-b border-line bg-surface py-20">
@@ -172,14 +191,15 @@ export default function IndustriesPage() {
           <SectionHead eyebrow="Explore" title="Related links" tone="butter" />
           <div className="mt-8 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
             <div className="overflow-hidden rounded-3xl border border-line bg-ink">
-              <div className="aspect-[4/3]">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://placehold.co/1024x768?text=img"
-                  alt="Image placeholder"
+                  src={mediaUrl("/media/industries-related.jpg")}
+                  alt="Engineer checking a pressure gauge in Vadodara"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />
+                <MediaAnnotations ratio={4 / 3} tag="Video · shop-floor tasks" />
               </div>
             </div>
             <ul className="divide-y divide-line">

@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/sports/gym-equipment-setup",
+ "slug": "sports/gym-equipment-setup",
+ "number": 302,
+ "name": "Gym equipment setup and handling",
+ "primaryKeyword": "gym equipment setup and handling video data",
+ "secondaryKeywords": [
+  "gym equipment setup and handling dataset",
+  "gym equipment setup and handling training data",
+  "gym equipment setup and handling image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Gym equipment setup and handling Data Collection | Victaman",
+ "metaDescription": "Gym equipment setup and handling recorded in real gym settings in India: load plates, adjust bench, re-rack. Scoped per project with consent.",
+ "h1": "Gym equipment setup and handling data collection",
+ "angle": "Step-level protocol for gym equipment setup and handling: Heavy, varied-object handling",
+ "sections": [
+  "Direct answer",
+  "What the gym equipment setup and handling activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "multi-view video",
+  "pose data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/tasks/sports/exercise-form-recording",
+   "label": "Exercise form recording"
+  },
+  {
+   "href": "/tasks/sports/sports-ground-maintenance",
+   "label": "Sports ground maintenance"
+  },
+  {
+   "href": "/industries/fitness",
+   "label": "Fitness and Wellness"
+  },
+  {
+   "href": "/industries/sports-goods",
+   "label": "Sports Goods"
+  },
+  {
+   "href": "/industries/gaming-avatars",
+   "label": "Gaming, Animation and Avatars"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  },
+  {
+   "href": "/data-types/pose-data",
+   "label": "2D and 3D Pose Data"
+  }
+ ],
+ "parent": "Sports, Fitness and Recreation",
+ "data": {
+  "name": "Gym equipment setup and handling",
+  "category": {
+   "slug": "sports",
+   "name": "Sports, Fitness and Recreation"
+  },
+  "businessType": "Gym",
+  "environment": "gym floor",
+  "objects": [
+   "plates",
+   "dumbbells",
+   "benches"
+  ],
+  "steps": [
+   "load plates",
+   "adjust bench",
+   "re-rack"
+  ],
+  "captureNote": "Heavy, varied-object handling",
+  "source": "PDF",
+  "equipment": [
+   "tripod multi-view rigs",
+   "wearable IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Sports and Recreation",
+   "task": "Gym equipment setup and handling"
+  }
+ },
+ "directAnswer": "Victaman records gym equipment setup and handling in real gym settings in India (gym floor): load plates, adjust bench and re-rack.",
+ "faqs": [
+  {
+   "q": "What does one episode of gym equipment setup and handling data look like?",
+   "a": "One episode covers the full activity from start to finish: load plates, adjust bench and re-rack. It is recorded as multi-view video and pose data, with plates, dumbbells and benches in frame."
+  },
+  {
+   "q": "Where is gym equipment setup and handling recorded?",
+   "a": "In real gym settings in India, typically a gym floor."
+  },
+  {
+   "q": "Is gym equipment setup and handling collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 18,
+ "media": {
+  "hero": "/media/seo/seo-task-sports-gym-equipment-setup-hero.jpg",
+  "objects": "/media/seo/seo-task-gym-equipment-setup-objects.jpg",
+  "videos": {
+   "main": "seo-task-sports-gym-equipment-setup-video"
+  }
+ }
+}

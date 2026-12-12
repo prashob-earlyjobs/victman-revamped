@@ -1,0 +1,127 @@
+{
+ "kind": "task",
+ "path": "/tasks/motion-capture/hand-pose-capture",
+ "slug": "motion-capture/hand-pose-capture",
+ "number": 269,
+ "name": "Hand pose capture",
+ "primaryKeyword": "hand pose capture video data",
+ "secondaryKeywords": [
+  "hand pose capture dataset",
+  "hand pose capture training data",
+  "hand pose capture image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hand pose capture Data Collection | Victaman",
+ "metaDescription": "Hand pose capture recorded in real demonstration studio settings in India: perform grasps, record, reconstruct. Scoped per project with consent.",
+ "h1": "Hand pose capture data collection",
+ "angle": "Step-level protocol for hand pose capture: High-value dexterity data",
+ "sections": [
+  "Direct answer",
+  "What the hand pose capture activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "3D pose",
+  "marker/markerless mocap"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/motion-capture/full-body-mocap",
+   "label": "Full-body motion capture"
+  },
+  {
+   "href": "/tasks/motion-capture/markerless-multiview",
+   "label": "Markerless multi-view capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/industries/gaming-avatars",
+   "label": "Gaming, Animation and Avatars"
+  },
+  {
+   "href": "/data-types/pose-data",
+   "label": "2D and 3D Pose Data"
+  },
+  {
+   "href": "/data-types/motion-capture-data",
+   "label": "Human Motion Capture Data"
+  }
+ ],
+ "parent": "Motion Capture and Spatial Data",
+ "data": {
+  "name": "Hand pose capture",
+  "category": {
+   "slug": "motion-capture",
+   "name": "Motion Capture and Spatial Data"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "objects": [
+   "multi-camera rig",
+   "gloves (optional)"
+  ],
+  "steps": [
+   "perform grasps",
+   "record",
+   "reconstruct"
+  ],
+  "captureNote": "High-value dexterity data",
+  "source": "Expansion",
+  "equipment": [
+   "optical mocap via partner studios (planned)",
+   "multi-view markerless rigs"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records hand pose capture in real demonstration studio settings in India (tabletop): perform grasps, record and reconstruct.",
+ "faqs": [
+  {
+   "q": "What does one episode of hand pose capture data look like?",
+   "a": "One episode covers the full activity from start to finish: perform grasps, record and reconstruct. It is recorded as 3D pose and marker/markerless mocap, with multi-camera rig and gloves (optional) in frame."
+  },
+  {
+   "q": "Where is hand pose capture recorded?",
+   "a": "In real demonstration studio settings in India, typically a tabletop."
+  },
+  {
+   "q": "Is hand pose capture collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 109,
+ "media": {
+  "hero": "/media/seo/seo-task-motion-capture-hand-pose-capture-hero.jpg",
+  "objects": "/media/seo/seo-task-hand-pose-capture-objects.jpg",
+  "videos": {
+   "main": "seo-task-motion-capture-hand-pose-capture-video"
+  }
+ }
+}

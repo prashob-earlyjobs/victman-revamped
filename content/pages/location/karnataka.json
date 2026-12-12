@@ -1,0 +1,121 @@
+{
+ "kind": "location",
+ "path": "/locations/karnataka",
+ "slug": "karnataka",
+ "number": 403,
+ "name": "Karnataka",
+ "primaryKeyword": "data collection karnataka",
+ "secondaryKeywords": [
+  "AI data collection karnataka",
+  "video data collection karnataka",
+  "kannada speech data karnataka"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Karnataka | Victaman",
+ "metaDescription": "Real-world AI data collection in Karnataka: electronics and software (Bengaluru), aerospace; speech in Kannada, Tulu.",
+ "h1": "AI data collection in Karnataka",
+ "angle": "State page anchored on real clusters: electronics and software (Bengaluru)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Karnataka, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/kannada-speech-data",
+   "label": "Kannada Speech Data"
+  },
+  {
+   "href": "/locations/bengaluru",
+   "label": "Bengaluru"
+  },
+  {
+   "href": "/locations/mysuru",
+   "label": "Mysuru"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Karnataka",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "electronics and software (Bengaluru)",
+   "aerospace",
+   "silk (Ramanagara)",
+   "coffee (Kodagu)"
+  ],
+  "languages": [
+   "Kannada",
+   "Tulu",
+   "Konkani"
+  ],
+  "children": [
+   {
+    "slug": "bengaluru",
+    "name": "Bengaluru"
+   },
+   {
+    "slug": "mysuru",
+    "name": "Mysuru"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Karnataka, around electronics and software (Bengaluru), aerospace, silk (Ramanagara), coffee (Kodagu); speech projects can cover Kannada, Tulu and Konkani.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Karnataka?",
+   "a": "Partner coverage in Karnataka is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Karnataka?",
+   "a": "Work linked to electronics and software (Bengaluru), aerospace, silk (Ramanagara), coffee (Kodagu), plus speech in Kannada, Tulu and Konkani."
+  }
+ ],
+ "live": true,
+ "rank": 2,
+ "media": {
+  "hero": "/media/seo/seo-loc-ka-hero.jpg",
+  "cluster": "/media/seo/seo-loc-ka-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-ka-task-0.jpg",
+   "/media/seo/seo-loc-ka-task-1.jpg",
+   "/media/seo/seo-loc-ka-task-2.jpg",
+   "/media/seo/seo-loc-ka-task-3.jpg"
+  ]
+ }
+}

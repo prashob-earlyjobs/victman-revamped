@@ -1,0 +1,117 @@
+{
+ "kind": "location",
+ "path": "/locations/kolkata",
+ "slug": "kolkata",
+ "number": 407,
+ "name": "Kolkata",
+ "primaryKeyword": "data collection kolkata",
+ "secondaryKeywords": [
+  "AI data collection kolkata",
+  "video data collection kolkata",
+  "bengali speech data kolkata"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Kolkata | Victaman",
+ "metaDescription": "Real-world AI data collection in Kolkata: leather, jute; speech in Bengali, Hindi.",
+ "h1": "AI data collection in Kolkata",
+ "angle": "City page anchored on real clusters: leather",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Kolkata, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/west-bengal",
+   "label": "West Bengal"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/bengali-speech-data",
+   "label": "Bengali Speech Data"
+  }
+ ],
+ "parent": "West Bengal",
+ "data": {
+  "name": "Kolkata",
+  "type": "city",
+  "parent": {
+   "slug": "west-bengal",
+   "name": "West Bengal"
+  },
+  "clusters": [
+   "leather",
+   "jute",
+   "port logistics",
+   "food and sweets"
+  ],
+  "languages": [
+   "Bengali",
+   "Hindi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Kolkata, around leather, jute, port logistics, food and sweets; speech projects can cover Bengali and Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Kolkata?",
+   "a": "Partner coverage in Kolkata is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Kolkata?",
+   "a": "Work linked to leather, jute, port logistics, food and sweets, plus speech in Bengali and Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 29,
+ "media": {
+  "hero": "/media/seo/seo-loc-kolkata-hero.jpg",
+  "cluster": "/media/seo/seo-loc-kolkata-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-kolkata-task-0.jpg",
+   "/media/seo/seo-loc-kolkata-task-1.jpg",
+   "/media/seo/seo-loc-kolkata-task-2.jpg",
+   "/media/seo/seo-loc-kolkata-task-3.jpg",
+   "/media/seo/seo-loc-kolkata-task-4.jpg",
+   "/media/seo/seo-loc-kolkata-task-5.jpg"
+  ]
+ }
+}

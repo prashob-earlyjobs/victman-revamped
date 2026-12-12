@@ -1,0 +1,90 @@
+{
+ "kind": "location",
+ "path": "/locations/kanpur",
+ "slug": "kanpur",
+ "number": 402,
+ "name": "Kanpur",
+ "primaryKeyword": "data collection kanpur",
+ "secondaryKeywords": [
+  "AI data collection kanpur",
+  "video data collection kanpur",
+  "hindi speech data kanpur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Kanpur | Victaman",
+ "metaDescription": "Real-world AI data collection in Kanpur: leather and saddlery, textiles; speech in Hindi.",
+ "h1": "AI data collection in Kanpur",
+ "angle": "City page anchored on real clusters: leather and saddlery",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Kanpur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/uttar-pradesh",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Uttar Pradesh",
+ "data": {
+  "name": "Kanpur",
+  "type": "city",
+  "parent": {
+   "slug": "uttar-pradesh",
+   "name": "Uttar Pradesh"
+  },
+  "clusters": [
+   "leather and saddlery",
+   "textiles"
+  ],
+  "languages": [
+   "Hindi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Kanpur, around leather and saddlery, textiles; speech projects can cover Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Kanpur?",
+   "a": "Partner coverage in Kanpur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Kanpur?",
+   "a": "Work linked to leather and saddlery, textiles, plus speech in Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 37,
+ "media": {
+  "hero": "/media/seo/seo-loc-kanpur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-kanpur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-kanpur-task-0.jpg",
+   "/media/seo/seo-loc-kanpur-task-1.jpg"
+  ]
+ }
+}

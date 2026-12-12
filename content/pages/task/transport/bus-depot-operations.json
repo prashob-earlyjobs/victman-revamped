@@ -1,0 +1,134 @@
+{
+ "kind": "task",
+ "path": "/tasks/transport/bus-depot-operations",
+ "slug": "transport/bus-depot-operations",
+ "number": 310,
+ "name": "Bus depot operations",
+ "primaryKeyword": "bus depot operations video data",
+ "secondaryKeywords": [
+  "bus depot operations dataset",
+  "bus depot operations training data",
+  "bus depot operations image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Bus depot operations Data Collection | Victaman",
+ "metaDescription": "Bus depot operations recorded in real transport operator (permitted) settings in India: inspect bus, refuel, clean. Scoped per project with consent.",
+ "h1": "Bus depot operations data collection",
+ "angle": "Step-level protocol for bus depot operations: Large-vehicle maintenance setting",
+ "sections": [
+  "Direct answer",
+  "What the bus depot operations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video",
+  "GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/tasks/transport/dashcam-urban-driving",
+   "label": "Urban dashcam driving"
+  },
+  {
+   "href": "/tasks/transport/parking-operations",
+   "label": "Parking facility operations"
+  },
+  {
+   "href": "/tasks/transport/auto-rickshaw-operations",
+   "label": "Auto-rickshaw daily operations"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/railways-metro",
+   "label": "Railways and Metro"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/geospatial-data",
+   "label": "Geospatial Data"
+  }
+ ],
+ "parent": "Transportation and Public Infrastructure",
+ "data": {
+  "name": "Bus depot operations",
+  "category": {
+   "slug": "transport",
+   "name": "Transportation and Public Infrastructure"
+  },
+  "businessType": "Transport operator (permitted)",
+  "environment": "bus depot",
+  "objects": [
+   "buses",
+   "tools",
+   "fuel"
+  ],
+  "steps": [
+   "inspect bus",
+   "refuel",
+   "clean",
+   "schedule"
+  ],
+  "captureNote": "Large-vehicle maintenance setting",
+  "source": "Expansion",
+  "equipment": [
+   "dashcams",
+   "helmet cameras",
+   "GPS loggers"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records bus depot operations in real transport operator (permitted) settings in India (bus depot): inspect bus, refuel, clean and schedule.",
+ "faqs": [
+  {
+   "q": "What does one episode of bus depot operations data look like?",
+   "a": "One episode covers the full activity from start to finish: inspect bus, refuel, clean and schedule. It is recorded as dashcam video and GPS, with buses, tools and fuel in frame."
+  },
+  {
+   "q": "Where is bus depot operations recorded?",
+   "a": "In real transport operator (permitted) settings in India, typically a bus depot."
+  },
+  {
+   "q": "Is bus depot operations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 63,
+ "media": {
+  "hero": "/media/seo/seo-task-transport-bus-depot-operations-hero.jpg",
+  "objects": "/media/seo/seo-task-bus-depot-operations-objects.jpg",
+  "videos": {
+   "main": "seo-task-transport-bus-depot-operations-video"
+  }
+ }
+}

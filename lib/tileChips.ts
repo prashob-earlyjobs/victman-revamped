@@ -1,0 +1,50 @@
+// Data-layer chips for browse tiles: name the specific data we'd collect from that scene.
+// Tiles without an entry show no chip (better none than a generic one).
+export const tileChips: Record<string, string> = {
+  // Industries
+  "Automotive OEMs": "Egocentric video · panel fitting",
+  "Automotive Aftermarket and Workshops": "Video · repair steps",
+  "Two-Wheeler Makers and Service Networks": "Hand–tool video · servicing",
+  "Electric Vehicles": "Image · charging port",
+  "Auto Component Manufacturing": "Hand–object video · part inspection",
+  "Construction and Heavy Equipment": "Cab POV · excavator",
+  "Discrete Manufacturing": "Hand–object video · assembly",
+  "Process Manufacturing": "Sensor + video · valve checks",
+  // Data collection (industry groups)
+  "Automotive and Mobility": "Egocentric video · panel fitting",
+  "Manufacturing and Industrial Operations": "Hand–object video · assembly",
+  "Electronics Manufacturing and Repair": "Macro video · soldering",
+  "Logistics and Warehousing": "Egocentric video · order picking",
+  "Construction and Skilled Trades": "Cab POV · heavy equipment",
+  "Food Preparation and Kitchen": "Egocentric video · cooking steps",
+  "Food Processing and Packaging": "Line video · packing",
+  "Agriculture and Horticulture": "Egocentric video · harvesting",
+  // Tasks
+  "Battery testing and replacement": "Hand–tool video · battery swap",
+  "Brake pad and rotor service": "Egocentric video · brake service",
+  "Car hand drying and buffing": "Hand–object video · buffing",
+  "Car interior vacuuming": "Egocentric video · interior clean",
+  "Oil and fluid change": "Hand–tool video · fluid change",
+  "Tyre dismount and mount": "Egocentric video · tyre change",
+  "Tyre rotation and pressure check": "Video · pressure check steps",
+  "Wheel balancing": "Exocentric video · balancing",
+  // Data types
+  "Standard Video": "Video · fixed-camera scene",
+  "Egocentric (First-Person) Video": "Head-cam video · POV",
+  "Image Data": "Images · labelled frames",
+  "Audio Recordings": "Audio · ambient + device",
+  "Speech Data": "Speech · read + spontaneous",
+  "Indian Language Speech Data": "Speech · Indian languages",
+  "Text Datasets": "Text · transcripts + forms",
+  "Handwriting Data": "Scans · handwritten forms",
+  // Locations (by language)
+  Maharashtra: "Marathi speech · local capture",
+  Karnataka: "Kannada speech · local capture",
+  "Tamil Nadu": "Tamil speech · local capture",
+  Gujarat: "Gujarati speech · local capture",
+  Telangana: "Telugu speech · local capture",
+  "Andhra Pradesh": "Telugu speech · field capture",
+  Kerala: "Malayalam speech · local capture",
+  "Delhi NCR": "Hindi speech · street capture",
+  "West Bengal": "Bengali speech · local capture",
+};

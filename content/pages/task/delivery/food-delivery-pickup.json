@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/delivery/food-delivery-pickup",
+ "slug": "delivery/food-delivery-pickup",
+ "number": 158,
+ "name": "Food order pickup at restaurant",
+ "primaryKeyword": "food order pickup at restaurant video data",
+ "secondaryKeywords": [
+  "food order pickup at restaurant dataset",
+  "food order pickup at restaurant training data",
+  "egocentric food order pickup at restaurant video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Food order pickup at restaurant Data Collection | Victaman",
+ "metaDescription": "Food order pickup at restaurant recorded in real food delivery partner settings in India: arrive, verify order, pack into box. Scoped per project with…",
+ "h1": "Food order pickup at restaurant data collection",
+ "angle": "Step-level protocol for food order pickup at restaurant: Short, repeatable episodes across thousands of outlets",
+ "sections": [
+  "Direct answer",
+  "What the food order pickup at restaurant activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "helmet video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/tasks/delivery/parcel-delivery-handover",
+   "label": "Parcel delivery and handover"
+  },
+  {
+   "href": "/tasks/delivery/two-wheeler-delivery-riding",
+   "label": "Two-wheeler delivery riding"
+  },
+  {
+   "href": "/tasks/delivery/field-technician-visit",
+   "label": "Field technician installation visit"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Delivery, Last-Mile and Field Service",
+ "data": {
+  "name": "Food order pickup at restaurant",
+  "category": {
+   "slug": "delivery",
+   "name": "Delivery, Last-Mile and Field Service"
+  },
+  "businessType": "Food delivery partner",
+  "environment": "restaurant counter",
+  "objects": [
+   "order bags",
+   "insulated box"
+  ],
+  "steps": [
+   "arrive",
+   "verify order",
+   "pack into box",
+   "depart"
+  ],
+  "captureNote": "Short, repeatable episodes across thousands of outlets",
+  "source": "Expansion",
+  "equipment": [
+   "helmet cameras",
+   "smartphones",
+   "GPS loggers"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records food order pickup at restaurant in real food delivery partner settings in India (restaurant counter): arrive, verify order, pack into box and depart.",
+ "faqs": [
+  {
+   "q": "What does one episode of food order pickup at restaurant data look like?",
+   "a": "One episode covers the full activity from start to finish: arrive, verify order, pack into box and depart. It is recorded as helmet video and egocentric video, with order bags and insulated box in frame."
+  },
+  {
+   "q": "Where is food order pickup at restaurant recorded?",
+   "a": "In real food delivery partner settings in India, typically a restaurant counter."
+  },
+  {
+   "q": "Is food order pickup at restaurant collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 77,
+ "media": {
+  "hero": "/media/seo/seo-task-delivery-food-delivery-pickup-hero.jpg",
+  "objects": "/media/seo/seo-task-food-delivery-pickup-objects.jpg",
+  "videos": {
+   "main": "seo-task-delivery-food-delivery-pickup-video"
+  }
+ }
+}

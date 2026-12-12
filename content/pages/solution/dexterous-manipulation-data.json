@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/dexterous-manipulation-data",
+ "slug": "dexterous-manipulation-data",
+ "number": 453,
+ "name": "Dexterous Manipulation Data",
+ "primaryKeyword": "dexterous manipulation data",
+ "secondaryKeywords": [
+  "close-range video for dexterous hand researchers",
+  "dexterous hand researchers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "dexterous hand researchers",
+ "seoTitle": "Dexterous Manipulation Data | Victaman",
+ "metaDescription": "Dexterous Manipulation Data from India for dexterous hand researchers: close-range video; hand pose; tactile, collected with consent and validated against…",
+ "h1": "Dexterous Manipulation Data",
+ "angle": "Problem-first: need fine finger-level interactions",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "close-range video; hand pose; tactile"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Dexterous Manipulation Data",
+  "buyer": "dexterous hand researchers",
+  "problem": "need fine finger-level interactions",
+  "dataMix": [
+   "close-range video",
+   "hand pose",
+   "tactile"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   },
+   {
+    "slug": "jewellery",
+    "name": "Jewellery, Gems and Precision Handwork"
+   },
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   }
+  ]
+ },
+ "directAnswer": "For dexterous hand researchers who need fine finger-level interactions, Victaman collects close-range video, hand pose and tactile in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help dexterous hand researchers?",
+   "a": "Dexterous hand researchers need fine finger-level interactions. We scope and collect close-range video, hand pose and tactile in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first dexterous manipulation data delivery contain?",
+   "a": "A pilot batch of close-range video, hand pose and tactile with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 20,
+ "media": {
+  "hero": "/media/seo/seo-sol-dexterous-manipulation-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-dexterous-manipulation-data-origin-0.jpg",
+   "/media/seo/seo-sol-dexterous-manipulation-data-origin-1.jpg",
+   "/media/seo/seo-sol-dexterous-manipulation-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-dexterous-manipulation-data-video",
+   "dataMix": "seo-sol-dexterous-manipulation-data-mix"
+  }
+ }
+}

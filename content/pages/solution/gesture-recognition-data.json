@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/gesture-recognition-data",
+ "slug": "gesture-recognition-data",
+ "number": 463,
+ "name": "Gesture Recognition Data",
+ "primaryKeyword": "gesture recognition data",
+ "secondaryKeywords": [
+  "video for HCI teams",
+  "HCI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "HCI teams",
+ "seoTitle": "Gesture Recognition Data | Victaman",
+ "metaDescription": "Gesture Recognition Data from India for HCI teams: video; keypoints, collected with consent and validated against agreed criteria.",
+ "h1": "Gesture Recognition Data",
+ "angle": "Problem-first: need culturally varied gestures",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; keypoints"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/motion-capture/full-body-mocap",
+   "label": "Full-body motion capture"
+  },
+  {
+   "href": "/tasks/motion-capture/markerless-multiview",
+   "label": "Markerless multi-view capture"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Gesture Recognition Data",
+  "buyer": "HCI teams",
+  "problem": "need culturally varied gestures",
+  "dataMix": [
+   "video",
+   "keypoints"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   }
+  ]
+ },
+ "directAnswer": "For HCI teams who need culturally varied gestures, Victaman collects video and keypoints in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help HCI teams?",
+   "a": "HCI teams need culturally varied gestures. We scope and collect video and keypoints in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first gesture recognition data delivery contain?",
+   "a": "A pilot batch of video and keypoints with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 54,
+ "media": {
+  "hero": "/media/seo/seo-sol-gesture-recognition-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-gesture-recognition-data-origin-0.jpg",
+   "/media/seo/seo-sol-gesture-recognition-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-gesture-recognition-data-video",
+   "dataMix": "seo-sol-gesture-recognition-data-mix"
+  }
+ }
+}

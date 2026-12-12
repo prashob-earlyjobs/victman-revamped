@@ -1,0 +1,122 @@
+{
+ "kind": "task",
+ "path": "/tasks/jewellery/stone-setting",
+ "slug": "jewellery/stone-setting",
+ "number": 237,
+ "name": "Stone setting",
+ "primaryKeyword": "stone setting video data",
+ "secondaryKeywords": [
+  "stone setting dataset",
+  "stone setting training data",
+  "stone setting image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Stone setting Data Collection | Victaman",
+ "metaDescription": "Stone setting recorded in real jewellery workshop settings in India: seat stone, raise prongs, secure. Scoped per project with consent.",
+ "h1": "Stone setting data collection",
+ "angle": "Step-level protocol for stone setting: Microscopic manipulation",
+ "sections": [
+  "Direct answer",
+  "What the stone setting activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "macro video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/tasks/jewellery/jewellery-polishing",
+   "label": "Jewellery polishing"
+  },
+  {
+   "href": "/tasks/jewellery/gem-sorting",
+   "label": "Gem sorting and grading"
+  },
+  {
+   "href": "/industries/jewellery-gems",
+   "label": "Jewellery and Gems"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Jewellery, Gems and Precision Handwork",
+ "data": {
+  "name": "Stone setting",
+  "category": {
+   "slug": "jewellery",
+   "name": "Jewellery, Gems and Precision Handwork"
+  },
+  "businessType": "Jewellery workshop",
+  "environment": "bench pin",
+  "objects": [
+   "gravers",
+   "pushers",
+   "settings"
+  ],
+  "steps": [
+   "seat stone",
+   "raise prongs",
+   "secure",
+   "finish"
+  ],
+  "captureNote": "Microscopic manipulation",
+  "source": "Expansion",
+  "equipment": [
+   "macro lenses",
+   "ring lights",
+   "top-down rigs"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records stone setting in real jewellery workshop settings in India (bench pin): seat stone, raise prongs, secure and finish.",
+ "faqs": [
+  {
+   "q": "What does one episode of stone setting data look like?",
+   "a": "One episode covers the full activity from start to finish: seat stone, raise prongs, secure and finish. It is recorded as macro video and high-resolution images, with gravers, pushers and settings in frame."
+  },
+  {
+   "q": "Where is stone setting recorded?",
+   "a": "In real jewellery workshop settings in India, typically a bench pin."
+  },
+  {
+   "q": "Is stone setting collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 114,
+ "media": {
+  "hero": "/media/seo/seo-task-jewellery-stone-setting-hero.jpg",
+  "objects": "/media/seo/seo-task-stone-setting-objects.jpg",
+  "videos": {
+   "main": "seo-task-jewellery-stone-setting-video"
+  }
+ }
+}

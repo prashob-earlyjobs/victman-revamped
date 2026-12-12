@@ -1,0 +1,154 @@
+{
+ "kind": "industry",
+ "path": "/industries/care-training",
+ "slug": "care-training",
+ "number": 69,
+ "name": "Care and Nursing Training",
+ "primaryKeyword": "care and nursing training AI training data",
+ "secondaryKeywords": [
+  "care and nursing training data collection",
+  "care and nursing training computer vision data",
+  "AI data for care and nursing training"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in care and nursing training",
+ "seoTitle": "AI Training Data for Care and Nursing Training | Victaman",
+ "metaDescription": "Real-world AI training data for care and nursing training: assistive-robotics research using simulated care. Collected in India with consent and QA.",
+ "h1": "AI training data for care and nursing training",
+ "angle": "Buyer-industry view: assistive-robotics research using simulated care; India context: training institutes allow actor-based, patient-free scenarios",
+ "sections": [
+  "Direct answer",
+  "What Care and Nursing Training teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/tasks/healthcare/hospital-supply-restocking",
+   "label": "Hospital supply restocking"
+  },
+  {
+   "href": "/tasks/healthcare/instrument-tray-prep-simulated",
+   "label": "Surgical instrument tray preparation (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/pharmacy-dispensing",
+   "label": "Pharmacy shelf picking and dispensing"
+  },
+  {
+   "href": "/tasks/healthcare/wheelchair-assistance-simulated",
+   "label": "Mobility assistance (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/hand-hygiene-ppe-donning",
+   "label": "Hand hygiene and PPE donning"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Care and Nursing Training",
+  "buyersBuild": "assistive-robotics research using simulated care",
+  "goals": [
+   "assistive-robotics research using simulated care"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "healthcare",
+    "name": "Healthcare and Life Sciences"
+   }
+  ],
+  "indiaContext": "training institutes allow actor-based, patient-free scenarios",
+  "modalities": [
+   "video",
+   "images",
+   "audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "healthcare/hospital-supply-restocking",
+    "name": "Hospital supply restocking",
+    "businessType": "Hospital stores (with approval)"
+   },
+   {
+    "key": "healthcare/instrument-tray-prep-simulated",
+    "name": "Surgical instrument tray preparation (simulated)",
+    "businessType": "Training lab or CSSD (with approval)"
+   },
+   {
+    "key": "healthcare/pharmacy-dispensing",
+    "name": "Pharmacy shelf picking and dispensing",
+    "businessType": "Retail pharmacy"
+   },
+   {
+    "key": "healthcare/wheelchair-assistance-simulated",
+    "name": "Mobility assistance (simulated)",
+    "businessType": "Care training institute"
+   },
+   {
+    "key": "healthcare/hand-hygiene-ppe-donning",
+    "name": "Hand hygiene and PPE donning",
+    "businessType": "Training institute"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for care and nursing training teams building assistive-robotics research using simulated care. Training institutes allow actor-based, patient-free scenarios.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside care and nursing training workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Training institutes allow actor-based, patient-free scenarios."
+  },
+  {
+   "q": "What data do care and nursing training AI teams usually request?",
+   "a": "Projects are scoped around assistive-robotics research using simulated care, usually as video, images and audio."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 38,
+ "media": {
+  "hero": "/media/seo/seo-ind-care-training-hero.jpg",
+  "image": "/media/seo/seo-ind-care-training-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-care-training-video"
+  }
+ }
+}

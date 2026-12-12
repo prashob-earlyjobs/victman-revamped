@@ -1,0 +1,106 @@
+{
+ "kind": "location",
+ "path": "/locations/jalandhar",
+ "slug": "jalandhar",
+ "number": 398,
+ "name": "Jalandhar",
+ "primaryKeyword": "data collection jalandhar",
+ "secondaryKeywords": [
+  "AI data collection jalandhar",
+  "video data collection jalandhar",
+  "punjabi speech data jalandhar"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Jalandhar | Victaman",
+ "metaDescription": "Real-world AI data collection in Jalandhar: sports goods, leather tanning; speech in Punjabi.",
+ "h1": "AI data collection in Jalandhar",
+ "angle": "City page anchored on real clusters: sports goods",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Jalandhar, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/punjab",
+   "label": "Punjab"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-types/punjabi-speech-data",
+   "label": "Punjabi Speech Data"
+  }
+ ],
+ "parent": "Punjab",
+ "data": {
+  "name": "Jalandhar",
+  "type": "city",
+  "parent": {
+   "slug": "punjab",
+   "name": "Punjab"
+  },
+  "clusters": [
+   "sports goods",
+   "leather tanning",
+   "hand tools"
+  ],
+  "languages": [
+   "Punjabi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Jalandhar, around sports goods, leather tanning, hand tools; speech projects can cover Punjabi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Jalandhar?",
+   "a": "Partner coverage in Jalandhar is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Jalandhar?",
+   "a": "Work linked to sports goods, leather tanning, hand tools, plus speech in Punjabi."
+  }
+ ],
+ "live": true,
+ "rank": 36,
+ "media": {
+  "hero": "/media/seo/seo-loc-jalandhar-hero.jpg",
+  "cluster": "/media/seo/seo-loc-jalandhar-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-jalandhar-task-0.jpg",
+   "/media/seo/seo-loc-jalandhar-task-1.jpg",
+   "/media/seo/seo-loc-jalandhar-task-2.jpg",
+   "/media/seo/seo-loc-jalandhar-task-3.jpg",
+   "/media/seo/seo-loc-jalandhar-task-4.jpg"
+  ]
+ }
+}

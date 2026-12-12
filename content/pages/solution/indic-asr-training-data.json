@@ -1,0 +1,100 @@
+{
+ "kind": "solution",
+ "path": "/solutions/indic-asr-training-data",
+ "slug": "indic-asr-training-data",
+ "number": 470,
+ "name": "Indic ASR Training Data",
+ "primaryKeyword": "indic asr training data",
+ "secondaryKeywords": [
+  "speech for speech recognition teams",
+  "speech recognition teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "speech recognition teams",
+ "seoTitle": "Indic ASR Training Data | Victaman",
+ "metaDescription": "Indic ASR Training Data from India for speech recognition teams: speech; transcripts, collected with consent and validated against agreed criteria.",
+ "h1": "Indic ASR Training Data",
+ "angle": "Problem-first: need accented, multilingual, noisy speech",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech; transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Indic ASR Training Data",
+  "buyer": "speech recognition teams",
+  "problem": "need accented, multilingual, noisy speech",
+  "dataMix": [
+   "speech",
+   "transcripts"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For speech recognition teams who need accented, multilingual, noisy speech, Victaman collects speech and transcripts in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help speech recognition teams?",
+   "a": "Speech recognition teams need accented, multilingual, noisy speech. We scope and collect speech and transcripts in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first indic asr training data delivery contain?",
+   "a": "A pilot batch of speech and transcripts with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 26,
+ "media": {
+  "hero": "/media/seo/seo-sol-indic-asr-training-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-indic-asr-training-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-indic-asr-training-data-video",
+   "dataMix": "seo-sol-indic-asr-training-data-mix"
+  }
+ }
+}

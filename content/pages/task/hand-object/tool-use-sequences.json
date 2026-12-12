@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/hand-object/tool-use-sequences",
+ "slug": "hand-object/tool-use-sequences",
+ "number": 203,
+ "name": "Everyday tool use sequences",
+ "primaryKeyword": "everyday tool use sequences video data",
+ "secondaryKeywords": [
+  "everyday tool use sequences dataset",
+  "everyday tool use sequences training data",
+  "egocentric everyday tool use sequences video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Everyday tool use sequences Data Collection | Victaman",
+ "metaDescription": "Everyday tool use sequences recorded in real demonstration studio settings in India: select tool, use on fixture, return. Scoped per project with consent.",
+ "h1": "Everyday tool use sequences data collection",
+ "angle": "Step-level protocol for everyday tool use sequences: Tool affordance learning",
+ "sections": [
+  "Direct answer",
+  "What the everyday tool use sequences activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Hand-Object Interaction and Dexterous Manipulation",
+ "data": {
+  "name": "Everyday tool use sequences",
+  "category": {
+   "slug": "hand-object",
+   "name": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "workbench",
+  "objects": [
+   "hammers",
+   "screwdrivers",
+   "pliers"
+  ],
+  "steps": [
+   "select tool",
+   "use on fixture",
+   "return"
+  ],
+  "captureNote": "Tool affordance learning",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "RGB-D",
+   "hand-tracking rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records everyday tool use sequences in real demonstration studio settings in India (workbench): select tool, use on fixture and return.",
+ "faqs": [
+  {
+   "q": "What does one episode of everyday tool use sequences data look like?",
+   "a": "One episode covers the full activity from start to finish: select tool, use on fixture and return. It is recorded as egocentric video and hand pose, with hammers, screwdrivers and pliers in frame."
+  },
+  {
+   "q": "Where is everyday tool use sequences recorded?",
+   "a": "In real demonstration studio settings in India, typically a workbench."
+  },
+  {
+   "q": "Is everyday tool use sequences collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 38,
+ "media": {
+  "hero": "/media/seo/seo-task-hand-object-tool-use-sequences-hero.jpg",
+  "objects": "/media/seo/seo-task-tool-use-sequences-objects.jpg",
+  "videos": {
+   "main": "seo-task-hand-object-tool-use-sequences-video"
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "kind": "industry",
+ "path": "/industries/ecommerce-fulfilment",
+ "slug": "ecommerce-fulfilment",
+ "number": 80,
+ "name": "E-commerce Fulfilment",
+ "primaryKeyword": "e-commerce fulfilment AI training data",
+ "secondaryKeywords": [
+  "e-commerce fulfilment data collection",
+  "e-commerce fulfilment computer vision data",
+  "AI data for e-commerce fulfilment"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in e-commerce fulfilment",
+ "seoTitle": "AI Training Data for E-commerce Fulfilment | Victaman",
+ "metaDescription": "Real-world AI training data for e-commerce fulfilment: picking, packing and returns robots. Collected in India with consent and QA.",
+ "h1": "AI training data for e-commerce fulfilment",
+ "angle": "Buyer-industry view: picking, packing and returns robots; India context: large fulfilment networks serve national e-commerce",
+ "sections": [
+  "Direct answer",
+  "What E-commerce Fulfilment teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "ceiling-mounted video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/tasks/logistics/outbound-truck-loading",
+   "label": "Loading outbound trucks"
+  },
+  {
+   "href": "/tasks/logistics/order-picking",
+   "label": "Order picking"
+  },
+  {
+   "href": "/tasks/logistics/packing-labelling",
+   "label": "Packing and labelling"
+  },
+  {
+   "href": "/tasks/logistics/receiving-unloading",
+   "label": "Receiving and unloading"
+  },
+  {
+   "href": "/tasks/logistics/sorting-organising-items",
+   "label": "Sorting and organising items"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/mobile-manipulation-data",
+   "label": "Mobile Manipulation and Navigation Data"
+  },
+  {
+   "href": "/solutions/warehouse-robot-data",
+   "label": "Warehouse Robot Training Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "E-commerce Fulfilment",
+  "buyersBuild": "picking, packing and returns robots",
+  "goals": [
+   "picking",
+   "packing",
+   "returns robots"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "logistics",
+    "name": "Logistics and Warehousing"
+   }
+  ],
+  "indiaContext": "large fulfilment networks serve national e-commerce",
+  "modalities": [
+   "egocentric video",
+   "ceiling-mounted video",
+   "barcode/scan event logs"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "ceiling-mounted video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "barcode/scan event logs",
+    "dataType": null,
+    "spec": null
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "logistics/outbound-truck-loading",
+    "name": "Loading outbound trucks",
+    "businessType": "Warehouse or 3PL"
+   },
+   {
+    "key": "logistics/order-picking",
+    "name": "Order picking",
+    "businessType": "E-commerce fulfilment centre"
+   },
+   {
+    "key": "logistics/packing-labelling",
+    "name": "Packing and labelling",
+    "businessType": "Fulfilment centre"
+   },
+   {
+    "key": "logistics/receiving-unloading",
+    "name": "Receiving and unloading",
+    "businessType": "Warehouse"
+   },
+   {
+    "key": "logistics/sorting-organising-items",
+    "name": "Sorting and organising items",
+    "businessType": "Warehouse or store backroom"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for e-commerce fulfilment teams building picking, packing and returns robots. Large fulfilment networks serve national e-commerce.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside e-commerce fulfilment workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Large fulfilment networks serve national e-commerce."
+  },
+  {
+   "q": "What data do e-commerce fulfilment AI teams usually request?",
+   "a": "Projects are scoped around picking, packing and returns robots, usually as egocentric video, ceiling-mounted video and barcode/scan event logs."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 10,
+ "media": {
+  "hero": "/media/seo/seo-ind-ecommerce-fulfilment-hero.jpg",
+  "image": "/media/seo/seo-ind-ecommerce-fulfilment-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-ecommerce-fulfilment-video"
+  }
+ }
+}

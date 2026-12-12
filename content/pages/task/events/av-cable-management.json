@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/events/av-cable-management",
+ "slug": "events/av-cable-management",
+ "number": 180,
+ "name": "AV and cable management",
+ "primaryKeyword": "aV and cable management video data",
+ "secondaryKeywords": [
+  "aV and cable management dataset",
+  "aV and cable management training data",
+  "egocentric aV and cable management video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "AV and cable management Data Collection | Victaman",
+ "metaDescription": "AV and cable management recorded in real event production company settings in India: run cables, label, tape down. Scoped per project with consent.",
+ "h1": "AV and cable management data collection",
+ "angle": "Step-level protocol for aV and cable management: Cable manipulation is a hard deformable task",
+ "sections": [
+  "Direct answer",
+  "What the aV and cable management activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "time-lapse video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/tasks/events/event-restroom-sanitation",
+   "label": "Event restroom sanitation"
+  },
+  {
+   "href": "/tasks/events/table-chair-arrangement",
+   "label": "Event table and chair arrangement"
+  },
+  {
+   "href": "/tasks/events/stage-setup-teardown",
+   "label": "Stage and equipment setup and teardown"
+  },
+  {
+   "href": "/tasks/events/wedding-decor-setup",
+   "label": "Wedding decor setup"
+  },
+  {
+   "href": "/industries/events-venues",
+   "label": "Events and Venues"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Events and Entertainment",
+ "data": {
+  "name": "AV and cable management",
+  "category": {
+   "slug": "events",
+   "name": "Events and Entertainment"
+  },
+  "businessType": "Event production company",
+  "environment": "stage and FOH",
+  "objects": [
+   "cables",
+   "mixers",
+   "gaffer tape"
+  ],
+  "steps": [
+   "run cables",
+   "label",
+   "tape down",
+   "test signals"
+  ],
+  "captureNote": "Cable manipulation is a hard deformable task",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "time-lapse cameras"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Events and Entertainment",
+   "task": "AV and cable management"
+  }
+ },
+ "directAnswer": "Victaman records AV and cable management in real event production company settings in India (stage and FOH): run cables, label, tape down and test signals.",
+ "faqs": [
+  {
+   "q": "What does one episode of aV and cable management data look like?",
+   "a": "One episode covers the full activity from start to finish: run cables, label, tape down and test signals. It is recorded as egocentric video and time-lapse video, with cables, mixers and gaffer tape in frame."
+  },
+  {
+   "q": "Where is aV and cable management recorded?",
+   "a": "In real event production company settings in India, typically a stage and FOH."
+  },
+  {
+   "q": "Is aV and cable management collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 19,
+ "media": {
+  "hero": "/media/seo/seo-task-events-av-cable-management-hero.jpg",
+  "objects": "/media/seo/seo-task-av-cable-management-objects.jpg",
+  "videos": {
+   "main": "seo-task-events-av-cable-management-video"
+  }
+ }
+}

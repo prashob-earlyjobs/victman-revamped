@@ -1,0 +1,78 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/3d-object-scans",
+ "slug": "3d-object-scans",
+ "number": 326,
+ "name": "3D Object Scans",
+ "primaryKeyword": "3d object scans data collection",
+ "secondaryKeywords": [
+  "3d object scans dataset",
+  "3d object scans training data",
+  "3d object scans India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "3D Object Scans Collection in India | Victaman",
+ "metaDescription": "3D Object Scans collected in India: photogrammetry or depth scans of objects. Delivered as OBJ/GLB/PLY with textures.",
+ "h1": "3D Object Scans collection",
+ "angle": "Specialist specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "3D Object Scans"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "3D Object Scans",
+  "group": "specialist",
+  "spec": [
+   "photogrammetry or depth scans of objects"
+  ],
+  "specText": "photogrammetry or depth scans of objects",
+  "equipment": [
+   "turntables",
+   "phones",
+   "scanners"
+  ],
+  "delivery": "OBJ/GLB/PLY with textures",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects 3d object scans in India to your specification: photogrammetry or depth scans of objects. Delivered as OBJ/GLB/PLY with textures.",
+ "faqs": [
+  {
+   "q": "What specification do you use for 3d object scans?",
+   "a": "Photogrammetry or depth scans of objects. Equipment is usually turntables, phones or scanners. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is 3d object scans delivered?",
+   "a": "OBJ/GLB/PLY with textures."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 27,
+ "media": {
+  "hero": "/media/seo/seo-dt-3d-object-scans-hero.jpg",
+  "videos": {
+   "main": "seo-dt-3d-object-scans-video",
+   "rig": "seo-dt-3d-object-scans-rig"
+  }
+ }
+}

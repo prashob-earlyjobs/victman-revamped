@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/woodworking/wood-carving-sawing",
+ "slug": "woodworking/wood-carving-sawing",
+ "number": 324,
+ "name": "Wood carving and sawing",
+ "primaryKeyword": "wood carving and sawing video data",
+ "secondaryKeywords": [
+  "wood carving and sawing dataset",
+  "wood carving and sawing training data",
+  "egocentric wood carving and sawing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Wood carving and sawing Data Collection | Victaman",
+ "metaDescription": "Wood carving and sawing recorded in real woodcraft workshop settings in India: mark design, saw blanks, carve. Scoped per project with consent.",
+ "h1": "Wood carving and sawing data collection",
+ "angle": "Step-level protocol for wood carving and sawing: Artisanal dexterity; Saharanpur woodcraft is a known cluster",
+ "sections": [
+  "Direct answer",
+  "What the wood carving and sawing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/tasks/woodworking/painting-priming",
+   "label": "Painting and priming"
+  },
+  {
+   "href": "/tasks/woodworking/general-woodworking",
+   "label": "Woodworking"
+  },
+  {
+   "href": "/tasks/woodworking/wood-planing-shaping",
+   "label": "Wood planing and shaping"
+  },
+  {
+   "href": "/tasks/woodworking/furniture-assembly",
+   "label": "Furniture assembly"
+  },
+  {
+   "href": "/industries/furniture",
+   "label": "Furniture"
+  },
+  {
+   "href": "/industries/steel-metals",
+   "label": "Steel and Metals"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Woodworking and Fabrication",
+ "data": {
+  "name": "Wood carving and sawing",
+  "category": {
+   "slug": "woodworking",
+   "name": "Woodworking and Fabrication"
+  },
+  "businessType": "Woodcraft workshop",
+  "environment": "carving bench",
+  "objects": [
+   "chisels",
+   "mallet",
+   "hand saw"
+  ],
+  "steps": [
+   "mark design",
+   "saw blanks",
+   "carve",
+   "refine"
+  ],
+  "captureNote": "Artisanal dexterity; Saharanpur woodcraft is a known cluster",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera with dust protection",
+   "tripod cameras"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Fabrication and Woodworking",
+   "task": "Wood carving and sawing"
+  }
+ },
+ "directAnswer": "Victaman records wood carving and sawing in real woodcraft workshop settings in India (carving bench): mark design, saw blanks, carve and refine.",
+ "faqs": [
+  {
+   "q": "What does one episode of wood carving and sawing data look like?",
+   "a": "One episode covers the full activity from start to finish: mark design, saw blanks, carve and refine. It is recorded as egocentric video and third-person video, with chisels, mallet and hand saw in frame."
+  },
+  {
+   "q": "Where is wood carving and sawing recorded?",
+   "a": "In real woodcraft workshop settings in India, typically a carving bench."
+  },
+  {
+   "q": "Is wood carving and sawing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 95,
+ "media": {
+  "hero": "/media/seo/seo-task-woodworking-wood-carving-sawing-hero.jpg",
+  "objects": "/media/seo/seo-task-wood-carving-sawing-objects.jpg",
+  "videos": {
+   "main": "seo-task-woodworking-wood-carving-sawing-video"
+  }
+ }
+}

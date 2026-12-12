@@ -1,0 +1,256 @@
+{
+ "kind": "industry",
+ "path": "/industries/industrial-robotics",
+ "slug": "industrial-robotics",
+ "number": 103,
+ "name": "Industrial Robotics and Automation",
+ "primaryKeyword": "industrial robotics and automation AI training data",
+ "secondaryKeywords": [
+  "industrial robotics and automation data collection",
+  "industrial robotics and automation computer vision data",
+  "AI data for industrial robotics and automation"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in industrial robotics and automation",
+ "seoTitle": "AI Training Data for Industrial Robotics and Automation |…",
+ "metaDescription": "Real-world AI training data for industrial robotics and automation: robot policies for factory and warehouse tasks. Collected in India with consent and QA.",
+ "h1": "AI training data for industrial robotics and automation",
+ "angle": "Buyer-industry view: robot policies for factory and warehouse tasks; India context: India offers diverse brownfield environments",
+ "sections": [
+  "Direct answer",
+  "What Industrial Robotics and Automation teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "teleoperation logs"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/humanoid-robot-training-data",
+   "label": "Humanoid Robot Training Data"
+  },
+  {
+   "href": "/solutions/physical-ai-data-collection",
+   "label": "Physical AI Data Collection"
+  },
+  {
+   "href": "/solutions/university-research-data",
+   "label": "Data Collection for Universities and Research Institutions"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Industrial Robotics and Automation",
+  "buyersBuild": "robot policies for factory and warehouse tasks",
+  "goals": [
+   "robot policies for factory",
+   "warehouse tasks"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "logistics",
+    "name": "Logistics and Warehousing"
+   }
+  ],
+  "indiaContext": "India offers diverse brownfield environments",
+  "modalities": [
+   "egocentric video",
+   "teleoperation logs",
+   "proprioception",
+   "depth",
+   "fixed multi-view video",
+   "IMU",
+   "ceiling-mounted video",
+   "barcode/scan event logs"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "teleoperation logs",
+    "dataType": "teleoperation-recordings",
+    "spec": "robot joint states, actions and synchronized camera views"
+   },
+   {
+    "name": "proprioception",
+    "dataType": null,
+    "spec": null
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "ceiling-mounted video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "barcode/scan event logs",
+    "dataType": null,
+    "spec": null
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop"
+   },
+   {
+    "key": "logistics/outbound-truck-loading",
+    "name": "Loading outbound trucks",
+    "businessType": "Warehouse or 3PL"
+   },
+   {
+    "key": "logistics/order-picking",
+    "name": "Order picking",
+    "businessType": "E-commerce fulfilment centre"
+   },
+   {
+    "key": "logistics/packing-labelling",
+    "name": "Packing and labelling",
+    "businessType": "Fulfilment centre"
+   },
+   {
+    "key": "logistics/receiving-unloading",
+    "name": "Receiving and unloading",
+    "businessType": "Warehouse"
+   },
+   {
+    "key": "logistics/sorting-organising-items",
+    "name": "Sorting and organising items",
+    "businessType": "Warehouse or store backroom"
+   },
+   {
+    "key": "robotics/tabletop-pick-place-demos",
+    "name": "Tabletop pick-and-place demonstrations",
+    "businessType": "Demonstration studio or partner lab"
+   },
+   {
+    "key": "robotics/mobile-manipulation-demos",
+    "name": "Mobile manipulation demonstrations",
+    "businessType": "Partner mock homes"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for industrial robotics and automation teams building robot policies for factory and warehouse tasks. India offers diverse brownfield environments.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside industrial robotics and automation workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. India offers diverse brownfield environments."
+  },
+  {
+   "q": "What data do industrial robotics and automation AI teams usually request?",
+   "a": "Projects are scoped around robot policies for factory and warehouse tasks, usually as egocentric video, teleoperation logs, proprioception and depth."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 62,
+ "media": {
+  "hero": "/media/seo/seo-ind-industrial-robotics-hero.jpg",
+  "image": "/media/seo/seo-ind-industrial-robotics-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-industrial-robotics-video"
+  }
+ }
+}

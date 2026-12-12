@@ -1,0 +1,217 @@
+{
+ "kind": "location",
+ "path": "/locations/india",
+ "slug": "india",
+ "number": 395,
+ "name": "India",
+ "primaryKeyword": "data collection services India",
+ "secondaryKeywords": [
+  "AI data collection india",
+  "video data collection india",
+  "hindi speech data india"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "India Data Collection Coverage by State and City | Victaman",
+ "metaDescription": "Real-world AI data collection in India: manufacturing belts, logistics corridors; speech in Hindi, Bengali.",
+ "h1": "Data collection coverage across India's states and cities",
+ "angle": "Country page anchored on real clusters: manufacturing belts",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "India, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/bengali-speech-data",
+   "label": "Bengali Speech Data"
+  },
+  {
+   "href": "/data-types/marathi-speech-data",
+   "label": "Marathi Speech Data"
+  }
+ ],
+ "parent": "Locations",
+ "data": {
+  "name": "India",
+  "type": "country",
+  "parent": null,
+  "clusters": [
+   "manufacturing belts",
+   "logistics corridors",
+   "agriculture",
+   "services and 22 scheduled languages"
+  ],
+  "languages": [
+   "Hindi",
+   "Bengali",
+   "Marathi",
+   "Telugu",
+   "Tamil",
+   "Gujarati",
+   "Urdu",
+   "Kannada",
+   "Odia",
+   "Malayalam",
+   "Punjabi",
+   "Assamese and more"
+  ],
+  "children": [
+   {
+    "slug": "maharashtra",
+    "name": "Maharashtra"
+   },
+   {
+    "slug": "karnataka",
+    "name": "Karnataka"
+   },
+   {
+    "slug": "tamil-nadu",
+    "name": "Tamil Nadu"
+   },
+   {
+    "slug": "gujarat",
+    "name": "Gujarat"
+   },
+   {
+    "slug": "telangana",
+    "name": "Telangana"
+   },
+   {
+    "slug": "andhra-pradesh",
+    "name": "Andhra Pradesh"
+   },
+   {
+    "slug": "kerala",
+    "name": "Kerala"
+   },
+   {
+    "slug": "west-bengal",
+    "name": "West Bengal"
+   },
+   {
+    "slug": "uttar-pradesh",
+    "name": "Uttar Pradesh"
+   },
+   {
+    "slug": "haryana",
+    "name": "Haryana"
+   },
+   {
+    "slug": "punjab",
+    "name": "Punjab"
+   },
+   {
+    "slug": "rajasthan",
+    "name": "Rajasthan"
+   },
+   {
+    "slug": "madhya-pradesh",
+    "name": "Madhya Pradesh"
+   },
+   {
+    "slug": "odisha",
+    "name": "Odisha"
+   },
+   {
+    "slug": "bihar",
+    "name": "Bihar"
+   },
+   {
+    "slug": "jharkhand",
+    "name": "Jharkhand"
+   },
+   {
+    "slug": "assam",
+    "name": "Assam"
+   },
+   {
+    "slug": "delhi-ncr",
+    "name": "Delhi NCR"
+   },
+   {
+    "slug": "uttarakhand",
+    "name": "Uttarakhand"
+   },
+   {
+    "slug": "himachal-pradesh",
+    "name": "Himachal Pradesh"
+   },
+   {
+    "slug": "goa",
+    "name": "Goa"
+   },
+   {
+    "slug": "chhattisgarh",
+    "name": "Chhattisgarh"
+   },
+   {
+    "slug": "jammu-kashmir",
+    "name": "Jammu and Kashmir"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in India, around manufacturing belts, logistics corridors, agriculture, services and 22 scheduled languages; speech projects can cover Hindi, Bengali, Marathi and Telugu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in India?",
+   "a": "Partner coverage in India is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in India?",
+   "a": "Work linked to manufacturing belts, logistics corridors, agriculture, services and 22 scheduled languages, plus speech in Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Urdu, Kannada, Odia, Malayalam, Punjabi and Assamese and more."
+  }
+ ],
+ "live": true,
+ "rank": 0,
+ "media": {
+  "hero": "/media/seo/seo-loc-india-hero.jpg",
+  "cluster": "/media/seo/seo-loc-india-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-india-task-0.jpg",
+   "/media/seo/seo-loc-india-task-1.jpg",
+   "/media/seo/seo-loc-india-task-2.jpg",
+   "/media/seo/seo-loc-india-task-3.jpg",
+   "/media/seo/seo-loc-india-task-4.jpg",
+   "/media/seo/seo-loc-india-task-5.jpg"
+  ]
+ }
+}

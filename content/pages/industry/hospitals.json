@@ -1,0 +1,156 @@
+{
+ "kind": "industry",
+ "path": "/industries/hospitals",
+ "slug": "hospitals",
+ "number": 99,
+ "name": "Hospitals (Non-Clinical Operations)",
+ "primaryKeyword": "hospitals (non-clinical operations) AI training data",
+ "secondaryKeywords": [
+  "hospitals (non-clinical operations) data collection",
+  "hospitals (non-clinical operations) computer vision data",
+  "AI data for hospitals (non-clinical operations)"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in hospitals (non-clinical operations)",
+ "seoTitle": "AI Training Data for Hospitals (Non-Clinical Operations) |…",
+ "metaDescription": "Real-world AI training data for hospitals (non-clinical operations): logistics, supply and sterilisation-prep models. Collected in India with consent and QA.",
+ "h1": "AI training data for hospitals (non-clinical operations)",
+ "angle": "Buyer-industry view: logistics, supply and sterilisation-prep models; India context: subject to facility approval and ethics review",
+ "sections": [
+  "Direct answer",
+  "What Hospitals (Non-Clinical Operations) teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/tasks/healthcare/hospital-supply-restocking",
+   "label": "Hospital supply restocking"
+  },
+  {
+   "href": "/tasks/healthcare/instrument-tray-prep-simulated",
+   "label": "Surgical instrument tray preparation (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/pharmacy-dispensing",
+   "label": "Pharmacy shelf picking and dispensing"
+  },
+  {
+   "href": "/tasks/healthcare/wheelchair-assistance-simulated",
+   "label": "Mobility assistance (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/hand-hygiene-ppe-donning",
+   "label": "Hand hygiene and PPE donning"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Hospitals (Non-Clinical Operations)",
+  "buyersBuild": "logistics, supply and sterilisation-prep models",
+  "goals": [
+   "logistics",
+   "supply",
+   "sterilisation-prep models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "healthcare",
+    "name": "Healthcare and Life Sciences"
+   }
+  ],
+  "indiaContext": "subject to facility approval and ethics review",
+  "modalities": [
+   "video",
+   "images",
+   "audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "healthcare/hospital-supply-restocking",
+    "name": "Hospital supply restocking",
+    "businessType": "Hospital stores (with approval)"
+   },
+   {
+    "key": "healthcare/instrument-tray-prep-simulated",
+    "name": "Surgical instrument tray preparation (simulated)",
+    "businessType": "Training lab or CSSD (with approval)"
+   },
+   {
+    "key": "healthcare/pharmacy-dispensing",
+    "name": "Pharmacy shelf picking and dispensing",
+    "businessType": "Retail pharmacy"
+   },
+   {
+    "key": "healthcare/wheelchair-assistance-simulated",
+    "name": "Mobility assistance (simulated)",
+    "businessType": "Care training institute"
+   },
+   {
+    "key": "healthcare/hand-hygiene-ppe-donning",
+    "name": "Hand hygiene and PPE donning",
+    "businessType": "Training institute"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for hospitals (Non-Clinical operations) teams building logistics, supply and sterilisation-prep models. Subject to facility approval and ethics review.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside hospitals (non-clinical operations) workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Subject to facility approval and ethics review."
+  },
+  {
+   "q": "What data do hospitals (non-clinical operations) AI teams usually request?",
+   "a": "Projects are scoped around logistics, supply and sterilisation-prep models, usually as video, images and audio."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 36,
+ "media": {
+  "hero": "/media/seo/seo-ind-hospitals-hero.jpg",
+  "image": "/media/seo/seo-ind-hospitals-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-hospitals-video"
+  }
+ }
+}

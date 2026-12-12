@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { coreMetadata, corePage } from "@/lib/core";
 import { BreadcrumbJsonLd } from "@/components/core/BreadcrumbJsonLd";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
 import { PageHero } from "@/components/core/PageHero";
-import { PipelineMockup } from "@/components/core/hero/PipelineMockup";
+import { PipelineDemo } from "@/components/core/PipelineDemo";
 import { SectionHead } from "@/components/core/SectionHead";
 import { CtaPair } from "@/components/CtaPair";
 import { ProcessPipeline } from "@/components/collection/ProcessPipeline";
 import { CheckpointTabs, type CheckpointLike } from "@/components/collection/CheckpointTabs";
 import { CompareTable } from "@/components/collection/CompareTable";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/data-operations");
 
@@ -108,9 +110,7 @@ export default function DataOperationsPage() {
         tint="sky"
         variant="mockup"
       >
-        <PipelineMockup
-          stages={processSteps.map((s) => ({ label: s.label }))}
-        />
+        <PipelineDemo />
       </PageHero>
 
       <section className="border-b border-line bg-surface py-20">
@@ -144,7 +144,7 @@ export default function DataOperationsPage() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://placehold.co/1024x512?text=img"
+            src={mediaUrl("/media/data-operations-compare-bg.jpg")}
             alt=""
             className="h-full w-full object-cover"
             loading="lazy"
@@ -170,14 +170,15 @@ export default function DataOperationsPage() {
           <SectionHead eyebrow="Explore" title="Related links" tone="butter" />
           <div className="mt-8 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
             <div className="overflow-hidden rounded-3xl border border-line bg-ink">
-              <div className="aspect-[4/3]">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://placehold.co/1024x768?text=img"
-                  alt="Image placeholder"
+                  src={mediaUrl("/media/data-operations-related.jpg")}
+                  alt="QA lead inspecting a camera rig in Jaipur"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />
+                <MediaAnnotations ratio={4 / 3} tag="Kit check · camera rig" />
               </div>
             </div>
             <ul className="divide-y divide-line">

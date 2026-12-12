@@ -1,0 +1,168 @@
+{
+ "kind": "industry",
+ "path": "/industries/railways-metro",
+ "slug": "railways-metro",
+ "number": 116,
+ "name": "Railways and Metro",
+ "primaryKeyword": "railways and metro AI training data",
+ "secondaryKeywords": [
+  "railways and metro data collection",
+  "railways and metro computer vision data",
+  "AI data for railways and metro"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in railways and metro",
+ "seoTitle": "AI Training Data for Railways and Metro | Victaman",
+ "metaDescription": "Real-world AI training data for railways and metro: maintenance-assist and passenger-flow models. Collected in India with consent and QA.",
+ "h1": "AI training data for railways and metro",
+ "angle": "Buyer-industry view: maintenance-assist and passenger-flow models; India context: requires operator permissions",
+ "sections": [
+  "Direct answer",
+  "What Railways and Metro teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video",
+  "GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/tasks/transport/dashcam-urban-driving",
+   "label": "Urban dashcam driving"
+  },
+  {
+   "href": "/tasks/transport/bus-depot-operations",
+   "label": "Bus depot operations"
+  },
+  {
+   "href": "/tasks/transport/parking-operations",
+   "label": "Parking facility operations"
+  },
+  {
+   "href": "/tasks/transport/auto-rickshaw-operations",
+   "label": "Auto-rickshaw daily operations"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/adas-indian-roads-data",
+   "label": "ADAS Data for Indian Roads"
+  },
+  {
+   "href": "/solutions/two-wheeler-rider-data",
+   "label": "Two-Wheeler Rider Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Railways and Metro",
+  "buyersBuild": "maintenance-assist and passenger-flow models",
+  "goals": [
+   "maintenance-assist",
+   "passenger-flow models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "transport",
+    "name": "Transportation and Public Infrastructure"
+   }
+  ],
+  "indiaContext": "requires operator permissions",
+  "modalities": [
+   "dashcam video",
+   "GPS",
+   "IMU",
+   "images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "dashcam video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "transport/dashcam-urban-driving",
+    "name": "Urban dashcam driving",
+    "businessType": "Fleet and cab partners"
+   },
+   {
+    "key": "transport/bus-depot-operations",
+    "name": "Bus depot operations",
+    "businessType": "Transport operator (permitted)"
+   },
+   {
+    "key": "transport/parking-operations",
+    "name": "Parking facility operations",
+    "businessType": "Parking operator"
+   },
+   {
+    "key": "transport/auto-rickshaw-operations",
+    "name": "Auto-rickshaw daily operations",
+    "businessType": "Auto-rickshaw drivers (consented)"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for railways and metro teams building maintenance-assist and passenger-flow models. Requires operator permissions.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside railways and metro workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Requires operator permissions."
+  },
+  {
+   "q": "What data do railways and metro AI teams usually request?",
+   "a": "Projects are scoped around maintenance-assist and passenger-flow models, usually as dashcam video, GPS, IMU and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 54,
+ "media": {
+  "hero": "/media/seo/seo-ind-railways-metro-hero.jpg",
+  "image": "/media/seo/seo-ind-railways-metro-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-railways-metro-video"
+  }
+ }
+}

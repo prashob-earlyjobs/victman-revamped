@@ -1,0 +1,268 @@
+{
+ "kind": "industry",
+ "path": "/industries/smart-glasses-wearables",
+ "slug": "smart-glasses-wearables",
+ "number": 118,
+ "name": "Smart Glasses and Wearables",
+ "primaryKeyword": "smart glasses and wearables AI training data",
+ "secondaryKeywords": [
+  "smart glasses and wearables data collection",
+  "smart glasses and wearables computer vision data",
+  "AI data for smart glasses and wearables"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in smart glasses and wearables",
+ "seoTitle": "AI Training Data for Smart Glasses and Wearables | Victaman",
+ "metaDescription": "Real-world AI training data for smart glasses and wearables: egocentric assistants and activity recognition. Collected in India with consent and QA.",
+ "h1": "AI training data for smart glasses and wearables",
+ "angle": "Buyer-industry view: egocentric assistants and activity recognition; India context: first-person capture with consent",
+ "sections": [
+  "Direct answer",
+  "What Smart Glasses and Wearables teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/solutions/ai-research-labs",
+   "label": "Data Collection for AI Research Labs"
+  },
+  {
+   "href": "/solutions/foundation-model-developers",
+   "label": "Data Collection for Foundation Model Developers"
+  },
+  {
+   "href": "/solutions/university-research-data",
+   "label": "Data Collection for Universities and Research Institutions"
+  },
+  {
+   "href": "/solutions/ai-service-providers",
+   "label": "Field Collection for AI Service Providers"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Smart Glasses and Wearables",
+  "buyersBuild": "egocentric assistants and activity recognition",
+  "goals": [
+   "egocentric assistants",
+   "activity recognition"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   },
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   }
+  ],
+  "indiaContext": "first-person capture with consent",
+  "modalities": [
+   "egocentric video",
+   "audio",
+   "images",
+   "hand pose",
+   "depth",
+   "IMU",
+   "LiDAR",
+   "tactile",
+   "force/torque",
+   "teleop logs"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "LiDAR",
+    "dataType": "lidar-data",
+    "spec": "point clouds with calibration and GNSS/INS poses"
+   },
+   {
+    "name": "tactile",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "force/torque",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "teleop logs",
+    "dataType": "teleoperation-recordings",
+    "spec": "robot joint states, actions and synchronized camera views"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "everyday-life/street-market-shopping",
+    "name": "Street market shopping",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "everyday-life/public-transit-commute",
+    "name": "Public transit commute",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "everyday-life/personal-grooming-routine",
+    "name": "Personal grooming routine",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "everyday-life/cooking-family-meal",
+    "name": "Cooking a family meal",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "sensor/multisensor-sync-recording",
+    "name": "Time-synchronised multi-sensor recording",
+    "businessType": "Partner lab"
+   },
+   {
+    "key": "sensor/imu-wearable-activity",
+    "name": "Wearable IMU activity recording",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "sensor/tactile-glove-recording",
+    "name": "Tactile glove recording",
+    "businessType": "Partner lab"
+   },
+   {
+    "key": "sensor/vehicle-lidar-capture",
+    "name": "Vehicle LiDAR capture",
+    "businessType": "Partner fleet"
+   },
+   {
+    "key": "hand-object/tool-use-sequences",
+    "name": "Everyday tool use sequences",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "hand-object/bimanual-assembly-toys",
+    "name": "Bimanual object assembly",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "hand-object/opening-containers",
+    "name": "Opening and closing containers",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "hand-object/cloth-manipulation",
+    "name": "Cloth and fabric manipulation",
+    "businessType": "Demonstration studio"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for smart glasses and wearables teams building egocentric assistants and activity recognition. First-person capture with consent.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside smart glasses and wearables workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. First-person capture with consent."
+  },
+  {
+   "q": "What data do smart glasses and wearables AI teams usually request?",
+   "a": "Projects are scoped around egocentric assistants and activity recognition, usually as egocentric video, audio, images and hand pose."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 64,
+ "media": {
+  "hero": "/media/seo/seo-ind-smart-glasses-wearables-hero.jpg",
+  "image": "/media/seo/seo-ind-smart-glasses-wearables-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-smart-glasses-wearables-video"
+  }
+ }
+}

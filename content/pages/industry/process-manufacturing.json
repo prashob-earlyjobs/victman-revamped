@@ -1,0 +1,226 @@
+{
+ "kind": "industry",
+ "path": "/industries/process-manufacturing",
+ "slug": "process-manufacturing",
+ "number": 113,
+ "name": "Process Manufacturing",
+ "primaryKeyword": "process manufacturing AI training data",
+ "secondaryKeywords": [
+  "process manufacturing data collection",
+  "process manufacturing computer vision data",
+  "AI data for process manufacturing"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in process manufacturing",
+ "seoTitle": "AI Training Data for Process Manufacturing | Victaman",
+ "metaDescription": "Real-world AI training data for process manufacturing: operator-round and line-monitoring models. Collected in India with consent and QA.",
+ "h1": "AI training data for process manufacturing",
+ "angle": "Buyer-industry view: operator-round and line-monitoring models; India context: chemical, food and materials plants run continuous operations",
+ "sections": [
+  "Direct answer",
+  "What Process Manufacturing teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Process Manufacturing",
+  "buyersBuild": "operator-round and line-monitoring models",
+  "goals": [
+   "operator-round",
+   "line-monitoring models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   }
+  ],
+  "indiaContext": "chemical, food and materials plants run continuous operations",
+  "modalities": [
+   "egocentric video",
+   "fixed multi-view video",
+   "depth",
+   "IMU",
+   "fixed line video",
+   "image sets"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "food-processing/production-line-operation",
+    "name": "Food production line operation",
+    "businessType": "Food processing plant"
+   },
+   {
+    "key": "food-processing/momo-dumpling-making",
+    "name": "Dumpling and momo making",
+    "businessType": "Momo store or production kitchen"
+   },
+   {
+    "key": "food-processing/food-item-packing",
+    "name": "Packing food items",
+    "businessType": "Food packing unit"
+   },
+   {
+    "key": "food-processing/snack-frying-packing",
+    "name": "Namkeen frying and packing",
+    "businessType": "Snack manufacturer"
+   },
+   {
+    "key": "food-processing/spice-grinding-packing",
+    "name": "Spice grinding and packing",
+    "businessType": "Spice processing unit"
+   },
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for process manufacturing teams building operator-round and line-monitoring models. Chemical, food and materials plants run continuous operations.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside process manufacturing workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Chemical, food and materials plants run continuous operations."
+  },
+  {
+   "q": "What data do process manufacturing AI teams usually request?",
+   "a": "Projects are scoped around operator-round and line-monitoring models, usually as egocentric video, fixed multi-view video, depth and IMU."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 7,
+ "media": {
+  "hero": "/media/seo/seo-ind-process-manufacturing-hero.jpg",
+  "image": "/media/seo/seo-ind-process-manufacturing-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-process-manufacturing-video"
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/energy/ev-battery-swapping",
+ "slug": "energy/ev-battery-swapping",
+ "number": 175,
+ "name": "EV battery swapping",
+ "primaryKeyword": "eV battery swapping video data",
+ "secondaryKeywords": [
+  "eV battery swapping dataset",
+  "eV battery swapping training data",
+  "egocentric eV battery swapping video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "EV battery swapping Data Collection | Victaman",
+ "metaDescription": "EV battery swapping recorded in real battery-swap operator settings in India: remove depleted pack, place on charger, insert charged pack. Scoped per…",
+ "h1": "EV battery swapping data collection",
+ "angle": "Step-level protocol for eV battery swapping: Short, standardised manipulation cycles",
+ "sections": [
+  "Direct answer",
+  "What the eV battery swapping activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/industries/electric-vehicles",
+   "label": "Electric Vehicles"
+  },
+  {
+   "href": "/industries/solar-renewables",
+   "label": "Solar and Renewables"
+  },
+  {
+   "href": "/industries/power-utilities",
+   "label": "Power and Utilities"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Energy, Utilities and EV Infrastructure",
+ "data": {
+  "name": "EV battery swapping",
+  "category": {
+   "slug": "energy",
+   "name": "Energy, Utilities and EV Infrastructure"
+  },
+  "businessType": "Battery-swap operator",
+  "environment": "swap station",
+  "objects": [
+   "battery packs",
+   "swap racks"
+  ],
+  "steps": [
+   "remove depleted pack",
+   "place on charger",
+   "insert charged pack"
+  ],
+  "captureNote": "Short, standardised manipulation cycles",
+  "source": "Expansion",
+  "equipment": [
+   "helmet camera",
+   "smartphones",
+   "thermal camera (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records EV battery swapping in real battery-swap operator settings in India (swap station): remove depleted pack, place on charger and insert charged pack.",
+ "faqs": [
+  {
+   "q": "What does one episode of eV battery swapping data look like?",
+   "a": "One episode covers the full activity from start to finish: remove depleted pack, place on charger and insert charged pack. It is recorded as egocentric video and images, with battery packs and swap racks in frame."
+  },
+  {
+   "q": "Where is eV battery swapping recorded?",
+   "a": "In real battery-swap operator settings in India, typically a swap station."
+  },
+  {
+   "q": "Is eV battery swapping collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 101,
+ "media": {
+  "hero": "/media/seo/seo-task-energy-ev-battery-swapping-hero.jpg",
+  "objects": "/media/seo/seo-task-ev-battery-swapping-objects.jpg",
+  "videos": {
+   "main": "seo-task-energy-ev-battery-swapping-video"
+  }
+ }
+}

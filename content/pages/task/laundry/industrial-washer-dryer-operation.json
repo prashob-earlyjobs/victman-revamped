@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/laundry/industrial-washer-dryer-operation",
+ "slug": "laundry/industrial-washer-dryer-operation",
+ "number": 255,
+ "name": "Industrial washer and dryer operation",
+ "primaryKeyword": "industrial washer and dryer operation video data",
+ "secondaryKeywords": [
+  "industrial washer and dryer operation dataset",
+  "industrial washer and dryer operation training data",
+  "egocentric industrial washer and dryer operation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Industrial washer and dryer operation Data Collection | Victaman",
+ "metaDescription": "Industrial washer and dryer operation recorded in real commercial laundry settings in India: load by weight, select programme, unload. Scoped per project…",
+ "h1": "Industrial washer and dryer operation data collection",
+ "angle": "Step-level protocol for industrial washer and dryer operation: Large-machine interaction with control panels",
+ "sections": [
+  "Direct answer",
+  "What the industrial washer and dryer operation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "overhead video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/tasks/laundry/ironing-folding",
+   "label": "Ironing and folding"
+  },
+  {
+   "href": "/tasks/laundry/soiled-linen-sorting",
+   "label": "Soiled linen sorting and loading"
+  },
+  {
+   "href": "/tasks/laundry/dry-cleaning-spotting",
+   "label": "Dry-cleaning stain spotting"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/industries/commercial-laundry",
+   "label": "Commercial Laundry"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Laundry Services",
+ "data": {
+  "name": "Industrial washer and dryer operation",
+  "category": {
+   "slug": "laundry",
+   "name": "Laundry Services"
+  },
+  "businessType": "Commercial laundry",
+  "environment": "wash floor",
+  "objects": [
+   "washer-extractors",
+   "dryers",
+   "carts"
+  ],
+  "steps": [
+   "load by weight",
+   "select programme",
+   "unload",
+   "transfer to dryer"
+  ],
+  "captureNote": "Large-machine interaction with control panels",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead table rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Laundry Services",
+   "task": "Industrial washer / dryer operation"
+  }
+ },
+ "directAnswer": "Victaman records industrial washer and dryer operation in real commercial laundry settings in India (wash floor): load by weight, select programme, unload and transfer to dryer.",
+ "faqs": [
+  {
+   "q": "What does one episode of industrial washer and dryer operation data look like?",
+   "a": "One episode covers the full activity from start to finish: load by weight, select programme, unload and transfer to dryer. It is recorded as egocentric video and overhead video, with washer-extractors, dryers and carts in frame."
+  },
+  {
+   "q": "Where is industrial washer and dryer operation recorded?",
+   "a": "In real commercial laundry settings in India, typically a wash floor."
+  },
+  {
+   "q": "Is industrial washer and dryer operation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 9,
+ "media": {
+  "hero": "/media/seo/seo-task-industrial-washer-dryer-operation-hero.jpg",
+  "objects": "/media/seo/seo-task-industrial-washer-dryer-operation-objects.jpg",
+  "videos": {
+   "main": "seo-task-industrial-washer-dryer-operation-video"
+  }
+ }
+}

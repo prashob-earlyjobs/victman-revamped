@@ -1,0 +1,102 @@
+{
+ "kind": "location",
+ "path": "/locations/chhattisgarh",
+ "slug": "chhattisgarh",
+ "number": 384,
+ "name": "Chhattisgarh",
+ "primaryKeyword": "data collection chhattisgarh",
+ "secondaryKeywords": [
+  "AI data collection chhattisgarh",
+  "video data collection chhattisgarh",
+  "hindi speech data chhattisgarh"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Chhattisgarh | Victaman",
+ "metaDescription": "Real-world AI data collection in Chhattisgarh: steel (Bhilai, Raipur); speech in Hindi, Chhattisgarhi.",
+ "h1": "AI data collection in Chhattisgarh",
+ "angle": "State page anchored on real clusters: steel (Bhilai",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Chhattisgarh, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Chhattisgarh",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "steel (Bhilai, Raipur)",
+   "rice farming",
+   "minerals"
+  ],
+  "languages": [
+   "Hindi",
+   "Chhattisgarhi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Chhattisgarh, around steel (Bhilai, Raipur), rice farming, minerals; speech projects can cover Hindi and Chhattisgarhi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Chhattisgarh?",
+   "a": "Partner coverage in Chhattisgarh is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Chhattisgarh?",
+   "a": "Work linked to steel (Bhilai, Raipur), rice farming, minerals, plus speech in Hindi and Chhattisgarhi."
+  }
+ ],
+ "live": true,
+ "rank": 22,
+ "media": {
+  "hero": "/media/seo/seo-loc-chhattisgarh-hero.jpg",
+  "cluster": "/media/seo/seo-loc-chhattisgarh-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-chhattisgarh-task-0.jpg",
+   "/media/seo/seo-loc-chhattisgarh-task-1.jpg",
+   "/media/seo/seo-loc-chhattisgarh-task-2.jpg",
+   "/media/seo/seo-loc-chhattisgarh-task-3.jpg"
+  ]
+ }
+}

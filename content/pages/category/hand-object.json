@@ -1,0 +1,198 @@
+{
+ "kind": "category",
+ "path": "/data-collection/hand-object",
+ "slug": "hand-object",
+ "number": 30,
+ "name": "Hand-Object Interaction and Dexterous Manipulation Data Collection",
+ "primaryKeyword": "hand-object interaction dexterous manipulation data collection",
+ "secondaryKeywords": [
+  "hand-object interaction training data",
+  "hand-object interaction video dataset India",
+  "egocentric video hand-object interaction"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Hand-Object Interaction and Dexterous Manipulation Data…",
+ "metaDescription": "Hand-Object Interaction and Dexterous Manipulation data collection in India: scripted and natural grasping, tool use and fine manipulation tasks. 4 tasks…",
+ "h1": "Hand-Object Interaction and Dexterous Manipulation data collection",
+ "angle": "Hub for 4 hand-object interaction and dexterous manipulation tasks with environments, equipment and consent level (low sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What hand-object interaction and dexterous manipulation data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose",
+  "depth"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  },
+  {
+   "href": "/data-types/depth-camera-data",
+   "label": "Depth Camera (RGB-D) Data"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/physical-ai-data-collection",
+   "label": "Physical AI Data Collection"
+  },
+  {
+   "href": "/solutions/simulation-reference-data",
+   "label": "Real-World Reference Data for Simulation Teams"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Hand-Object Interaction and Dexterous Manipulation",
+  "recorded": "scripted and natural grasping, tool use and fine manipulation tasks",
+  "environments": [
+   "tabletop stations",
+   "workshops",
+   "homes"
+  ],
+  "modalities": [
+   "egocentric video",
+   "hand pose",
+   "depth"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "RGB-D",
+   "hand-tracking rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "hand-object/tool-use-sequences",
+    "name": "Everyday tool use sequences",
+    "businessType": "Demonstration studio",
+    "environment": "workbench"
+   },
+   {
+    "key": "hand-object/bimanual-assembly-toys",
+    "name": "Bimanual object assembly",
+    "businessType": "Demonstration studio",
+    "environment": "tabletop"
+   },
+   {
+    "key": "hand-object/opening-containers",
+    "name": "Opening and closing containers",
+    "businessType": "Demonstration studio",
+    "environment": "tabletop"
+   },
+   {
+    "key": "hand-object/cloth-manipulation",
+    "name": "Cloth and fabric manipulation",
+    "businessType": "Demonstration studio",
+    "environment": "tabletop"
+   }
+  ],
+  "where": [
+   {
+    "slug": "jalandhar",
+    "name": "Jalandhar",
+    "type": "city",
+    "cluster": "hand tools"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects Hand-Object interaction and dexterous manipulation data in India: scripted and natural grasping, tool use and fine manipulation tasks, recorded as egocentric video, hand pose and depth in real tabletop stations and workshops.",
+ "faqs": [
+  {
+   "q": "What kind of hand-object interaction and dexterous manipulation data can Victaman collect?",
+   "a": "Scripted and natural grasping, tool use and fine manipulation tasks, recorded as egocentric video, hand pose and depth."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent from everyone recorded."
+  }
+ ],
+ "live": true,
+ "rank": 38,
+ "media": {
+  "hero": "/media/seo/seo-dc-hand-object-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-hand-object-env-0.jpg",
+   "/media/seo/seo-dc-hand-object-env-1.jpg",
+   "/media/seo/seo-dc-hand-object-env-2.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-hand-object-video",
+   "taskExplorer": "seo-dc-hand-object-task"
+  }
+ }
+}

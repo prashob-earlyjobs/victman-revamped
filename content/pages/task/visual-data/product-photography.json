@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/visual-data/product-photography",
+ "slug": "visual-data/product-photography",
+ "number": 316,
+ "name": "Product image capture",
+ "primaryKeyword": "product image capture video data",
+ "secondaryKeywords": [
+  "product image capture dataset",
+  "product image capture training data",
+  "product image capture image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Product image capture Data Collection | Victaman",
+ "metaDescription": "Product image capture recorded in real retail and studio partners settings in India: place product, shoot angles, vary lighting. Scoped per project with…",
+ "h1": "Product image capture data collection",
+ "angle": "Step-level protocol for product image capture: Long-tail SKU coverage for retail CV",
+ "sections": [
+  "Direct answer",
+  "What the product image capture activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/insurance-claims",
+   "label": "Insurance Claims"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Image, Video and Visual Data",
+ "data": {
+  "name": "Product image capture",
+  "category": {
+   "slug": "visual-data",
+   "name": "Image, Video and Visual Data"
+  },
+  "businessType": "Retail and studio partners",
+  "environment": "stores and light tents",
+  "objects": [
+   "smartphones",
+   "light box"
+  ],
+  "steps": [
+   "place product",
+   "shoot angles",
+   "vary lighting"
+  ],
+  "captureNote": "Long-tail SKU coverage for retail CV",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "mirrorless cameras",
+   "lighting kits"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records product image capture in real retail and studio partners settings in India (stores and light tents): place product, shoot angles and vary lighting.",
+ "faqs": [
+  {
+   "q": "What does one episode of product image capture data look like?",
+   "a": "One episode covers the full activity from start to finish: place product, shoot angles and vary lighting. It is recorded as images and video, with smartphones and light box in frame."
+  },
+  {
+   "q": "Where is product image capture recorded?",
+   "a": "In real retail and studio partners settings in India, typically a stores and light tents."
+  },
+  {
+   "q": "Is product image capture collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 27,
+ "media": {
+  "hero": "/media/seo/seo-task-visual-data-product-photography-hero.jpg",
+  "objects": "/media/seo/seo-task-product-photography-objects.jpg",
+  "videos": {
+   "main": "seo-task-visual-data-product-photography-video"
+  }
+ }
+}

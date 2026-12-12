@@ -1,0 +1,155 @@
+{
+ "kind": "industry",
+ "path": "/industries/furniture",
+ "slug": "furniture",
+ "number": 91,
+ "name": "Furniture",
+ "primaryKeyword": "furniture AI training data",
+ "secondaryKeywords": [
+  "furniture data collection",
+  "furniture computer vision data",
+  "AI data for furniture"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in furniture",
+ "seoTitle": "AI Training Data for Furniture | Victaman",
+ "metaDescription": "Real-world AI training data for furniture: assembly and finishing robots. Collected in India with consent and QA.",
+ "h1": "AI training data for furniture",
+ "angle": "Buyer-industry view: assembly and finishing robots; India context: Jodhpur and Saharanpur are known furniture and woodcraft hubs",
+ "sections": [
+  "Direct answer",
+  "What Furniture teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/tasks/woodworking/painting-priming",
+   "label": "Painting and priming"
+  },
+  {
+   "href": "/tasks/woodworking/general-woodworking",
+   "label": "Woodworking"
+  },
+  {
+   "href": "/tasks/woodworking/wood-carving-sawing",
+   "label": "Wood carving and sawing"
+  },
+  {
+   "href": "/tasks/woodworking/wood-planing-shaping",
+   "label": "Wood planing and shaping"
+  },
+  {
+   "href": "/tasks/woodworking/furniture-assembly",
+   "label": "Furniture assembly"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Furniture",
+  "buyersBuild": "assembly and finishing robots",
+  "goals": [
+   "assembly",
+   "finishing robots"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "woodworking",
+    "name": "Woodworking and Fabrication"
+   }
+  ],
+  "indiaContext": "Jodhpur and Saharanpur are known furniture and woodcraft hubs",
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "woodworking/painting-priming",
+    "name": "Painting and priming",
+    "businessType": "Furniture or fabrication workshop"
+   },
+   {
+    "key": "woodworking/general-woodworking",
+    "name": "Woodworking",
+    "businessType": "Carpentry workshop"
+   },
+   {
+    "key": "woodworking/wood-carving-sawing",
+    "name": "Wood carving and sawing",
+    "businessType": "Woodcraft workshop"
+   },
+   {
+    "key": "woodworking/wood-planing-shaping",
+    "name": "Wood planing and shaping",
+    "businessType": "Carpentry workshop"
+   },
+   {
+    "key": "woodworking/furniture-assembly",
+    "name": "Furniture assembly",
+    "businessType": "Furniture maker or installer"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for furniture teams building assembly and finishing robots. Jodhpur and Saharanpur are known furniture and woodcraft hubs.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside furniture workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Jodhpur and Saharanpur are known furniture and woodcraft hubs."
+  },
+  {
+   "q": "What data do furniture AI teams usually request?",
+   "a": "Projects are scoped around assembly and finishing robots, usually as egocentric video, third-person video and audio."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 31,
+ "media": {
+  "hero": "/media/seo/seo-ind-furniture-hero.jpg",
+  "image": "/media/seo/seo-ind-furniture-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-furniture-video"
+  }
+ }
+}

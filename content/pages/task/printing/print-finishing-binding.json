@@ -1,0 +1,127 @@
+{
+ "kind": "task",
+ "path": "/tasks/printing/print-finishing-binding",
+ "slug": "printing/print-finishing-binding",
+ "number": 279,
+ "name": "Print finishing and binding",
+ "primaryKeyword": "print finishing and binding video data",
+ "secondaryKeywords": [
+  "print finishing and binding dataset",
+  "print finishing and binding training data",
+  "print finishing and binding image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Print finishing and binding Data Collection | Victaman",
+ "metaDescription": "Print finishing and binding recorded in real print shop settings in India: cut, fold, collate. Scoped per project with consent.",
+ "h1": "Print finishing and binding data collection",
+ "angle": "Step-level protocol for print finishing and binding: Paper manipulation at scale",
+ "sections": [
+  "Direct answer",
+  "What the print finishing and binding activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  },
+  {
+   "href": "/tasks/printing/offset-press-operation",
+   "label": "Offset press operation"
+  },
+  {
+   "href": "/tasks/printing/flex-banner-printing",
+   "label": "Flex banner printing and mounting"
+  },
+  {
+   "href": "/tasks/printing/screen-printing",
+   "label": "Screen printing"
+  },
+  {
+   "href": "/industries/printing-packaging",
+   "label": "Printing and Packaging"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Printing and Design",
+ "data": {
+  "name": "Print finishing and binding",
+  "category": {
+   "slug": "printing",
+   "name": "Printing and Design"
+  },
+  "businessType": "Print shop",
+  "environment": "finishing area",
+  "objects": [
+   "cutters",
+   "binders",
+   "folders"
+  ],
+  "steps": [
+   "cut",
+   "fold",
+   "collate",
+   "bind",
+   "trim"
+  ],
+  "captureNote": "Paper manipulation at scale",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera",
+   "colour-calibrated lighting"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records print finishing and binding in real print shop settings in India (finishing area): cut, fold, collate, bind and trim.",
+ "faqs": [
+  {
+   "q": "What does one episode of print finishing and binding data look like?",
+   "a": "One episode covers the full activity from start to finish: cut, fold, collate, bind and trim. It is recorded as video and high-resolution images, with cutters, binders and folders in frame."
+  },
+  {
+   "q": "Where is print finishing and binding recorded?",
+   "a": "In real print shop settings in India, typically a finishing area."
+  },
+  {
+   "q": "Is print finishing and binding collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 53,
+ "media": {
+  "hero": "/media/seo/seo-task-printing-print-finishing-binding-hero.jpg",
+  "objects": "/media/seo/seo-task-print-finishing-binding-objects.jpg",
+  "videos": {
+   "main": "seo-task-printing-print-finishing-binding-video"
+  }
+ }
+}

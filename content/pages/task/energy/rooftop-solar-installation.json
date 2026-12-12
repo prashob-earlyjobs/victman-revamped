@@ -1,0 +1,138 @@
+{
+ "kind": "task",
+ "path": "/tasks/energy/rooftop-solar-installation",
+ "slug": "energy/rooftop-solar-installation",
+ "number": 178,
+ "name": "Rooftop solar installation",
+ "primaryKeyword": "rooftop solar installation video data",
+ "secondaryKeywords": [
+  "rooftop solar installation dataset",
+  "rooftop solar installation training data",
+  "egocentric rooftop solar installation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Rooftop solar installation Data Collection | Victaman",
+ "metaDescription": "Rooftop solar installation recorded in real solar epc installer settings in India: install rails, mount panels, wire strings. Scoped per project with consent.",
+ "h1": "Rooftop solar installation data collection",
+ "angle": "Step-level protocol for rooftop solar installation: Work-at-height safety rules apply",
+ "sections": [
+  "Direct answer",
+  "What the rooftop solar installation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/industries/electric-vehicles",
+   "label": "Electric Vehicles"
+  },
+  {
+   "href": "/industries/solar-renewables",
+   "label": "Solar and Renewables"
+  },
+  {
+   "href": "/industries/power-utilities",
+   "label": "Power and Utilities"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Energy, Utilities and EV Infrastructure",
+ "data": {
+  "name": "Rooftop solar installation",
+  "category": {
+   "slug": "energy",
+   "name": "Energy, Utilities and EV Infrastructure"
+  },
+  "businessType": "Solar EPC installer",
+  "environment": "rooftops",
+  "objects": [
+   "panels",
+   "mounting rails",
+   "inverter"
+  ],
+  "steps": [
+   "install rails",
+   "mount panels",
+   "wire strings",
+   "connect inverter"
+  ],
+  "captureNote": "Work-at-height safety rules apply",
+  "source": "Expansion",
+  "equipment": [
+   "helmet camera",
+   "smartphones",
+   "thermal camera (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records rooftop solar installation in real solar epc installer settings in India (rooftops): install rails, mount panels, wire strings and connect inverter.",
+ "faqs": [
+  {
+   "q": "What does one episode of rooftop solar installation data look like?",
+   "a": "One episode covers the full activity from start to finish: install rails, mount panels, wire strings and connect inverter. It is recorded as egocentric video and images, with panels, mounting rails and inverter in frame."
+  },
+  {
+   "q": "Where is rooftop solar installation recorded?",
+   "a": "In real solar epc installer settings in India, typically a rooftops."
+  },
+  {
+   "q": "Is rooftop solar installation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 21,
+ "media": {
+  "hero": "/media/seo/seo-task-energy-rooftop-solar-installation-hero.jpg",
+  "objects": "/media/seo/seo-task-rooftop-solar-installation-objects.jpg",
+  "videos": {
+   "main": "seo-task-energy-rooftop-solar-installation-video"
+  }
+ }
+}

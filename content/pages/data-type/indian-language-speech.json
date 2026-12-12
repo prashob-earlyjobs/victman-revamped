@@ -1,0 +1,85 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/indian-language-speech",
+ "slug": "indian-language-speech",
+ "number": 344,
+ "name": "Indian Language Speech Data",
+ "primaryKeyword": "indian language speech data collection",
+ "secondaryKeywords": [
+  "indian language speech dataset",
+  "indian language speech training data",
+  "indian language speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Indian Language Speech Data Collection in India | Victaman",
+ "metaDescription": "Indian Language Speech Data collected in India: scheduled languages and dialects, native-speaker verification, code-mixing tags. Delivered as WAV with UTF-8…",
+ "h1": "Indian Language Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording types available",
+  "Language coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Indian Language Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Indian Language Speech Data",
+  "group": "language",
+  "spec": [
+   "scheduled languages and dialects",
+   "native-speaker verification",
+   "code-mixing tags"
+  ],
+  "specText": "scheduled languages and dialects, native-speaker verification, code-mixing tags",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV with UTF-8 transcripts in native script and optional romanisation",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects indian language speech data in India to your specification: scheduled languages and dialects, native-speaker verification, code-mixing tags. Delivered as WAV with UTF-8 transcripts in native script and optional romanisation.",
+ "faqs": [
+  {
+   "q": "What specification do you use for indian language speech data?",
+   "a": "Scheduled languages and dialects, native-speaker verification, code-mixing tags. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is indian language speech data delivered?",
+   "a": "WAV with UTF-8 transcripts in native script and optional romanisation."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 5,
+ "media": {
+  "hero": "/media/seo/seo-dt-indian-language-speech-hero.jpg",
+  "videos": {
+   "main": "seo-dt-indian-language-speech-video",
+   "rig": "seo-dt-indian-language-speech-rig"
+  }
+ }
+}

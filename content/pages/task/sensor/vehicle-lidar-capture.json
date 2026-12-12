@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/sensor/vehicle-lidar-capture",
+ "slug": "sensor/vehicle-lidar-capture",
+ "number": 295,
+ "name": "Vehicle LiDAR capture",
+ "primaryKeyword": "vehicle LiDAR capture video data",
+ "secondaryKeywords": [
+  "vehicle LiDAR capture dataset",
+  "vehicle LiDAR capture training data",
+  "vehicle LiDAR capture image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Vehicle LiDAR capture Data Collection | Victaman",
+ "metaDescription": "Vehicle LiDAR capture recorded in real partner fleet settings in India: calibrate rig, drive routes, log. Scoped per project with consent.",
+ "h1": "Vehicle LiDAR capture data collection",
+ "angle": "Step-level protocol for vehicle LiDAR capture: Specialist rig and permits",
+ "sections": [
+  "Direct answer",
+  "What the vehicle LiDAR capture activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "IMU",
+  "LiDAR"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/sensor/multisensor-sync-recording",
+   "label": "Time-synchronised multi-sensor recording"
+  },
+  {
+   "href": "/tasks/sensor/imu-wearable-activity",
+   "label": "Wearable IMU activity recording"
+  },
+  {
+   "href": "/tasks/sensor/tactile-glove-recording",
+   "label": "Tactile glove recording"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/industries/mining",
+   "label": "Mining (Permitted Surface Operations)"
+  },
+  {
+   "href": "/industries/autonomous-vehicles",
+   "label": "Autonomous and Assisted Driving"
+  },
+  {
+   "href": "/data-types/imu-sensor-data",
+   "label": "IMU Sensor Data"
+  },
+  {
+   "href": "/data-types/lidar-data",
+   "label": "LiDAR Data"
+  }
+ ],
+ "parent": "Sensor and Teleoperation Data",
+ "data": {
+  "name": "Vehicle LiDAR capture",
+  "category": {
+   "slug": "sensor",
+   "name": "Sensor and Teleoperation Data"
+  },
+  "businessType": "Partner fleet",
+  "environment": "roads",
+  "objects": [
+   "LiDAR",
+   "cameras",
+   "GNSS"
+  ],
+  "steps": [
+   "calibrate rig",
+   "drive routes",
+   "log"
+  ],
+  "captureNote": "Specialist rig and permits",
+  "source": "Expansion",
+  "equipment": [
+   "sensor kits (planned)",
+   "time-sync hardware (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records vehicle LiDAR capture in real partner fleet settings in India (roads): calibrate rig, drive routes and log.",
+ "faqs": [
+  {
+   "q": "What does one episode of vehicle LiDAR capture data look like?",
+   "a": "One episode covers the full activity from start to finish: calibrate rig, drive routes and log. It is recorded as IMU and LiDAR, with LiDAR, cameras and GNSS in frame."
+  },
+  {
+   "q": "Where is vehicle LiDAR capture recorded?",
+   "a": "In real partner fleet settings in India, typically a roads."
+  },
+  {
+   "q": "Is vehicle LiDAR capture collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 148,
+ "media": {
+  "hero": "/media/seo/seo-task-sensor-vehicle-lidar-capture-hero.jpg",
+  "objects": "/media/seo/seo-task-vehicle-lidar-capture-objects.jpg",
+  "videos": {
+   "main": "seo-task-sensor-vehicle-lidar-capture-video"
+  }
+ }
+}

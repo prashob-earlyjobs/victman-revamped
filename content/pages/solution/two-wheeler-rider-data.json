@@ -1,0 +1,110 @@
+{
+ "kind": "solution",
+ "path": "/solutions/two-wheeler-rider-data",
+ "slug": "two-wheeler-rider-data",
+ "number": 494,
+ "name": "Two-Wheeler Rider Data",
+ "primaryKeyword": "two-wheeler rider data",
+ "secondaryKeywords": [
+  "helmet video for rider-safety and mobility teams",
+  "rider-safety and mobility teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "rider-safety and mobility teams",
+ "seoTitle": "Two-Wheeler Rider Data | Victaman",
+ "metaDescription": "Two-Wheeler Rider Data from India for rider-safety and mobility teams: helmet video; IMU; GPS, collected with consent and validated against agreed criteria.",
+ "h1": "Two-Wheeler Rider Data",
+ "angle": "Problem-first: need helmet-view riding data",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "helmet video; IMU; GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/tasks/delivery/food-delivery-pickup",
+   "label": "Food order pickup at restaurant"
+  },
+  {
+   "href": "/tasks/delivery/two-wheeler-delivery-riding",
+   "label": "Two-wheeler delivery riding"
+  },
+  {
+   "href": "/tasks/delivery/field-technician-visit",
+   "label": "Field technician installation visit"
+  },
+  {
+   "href": "/tasks/transport/dashcam-urban-driving",
+   "label": "Urban dashcam driving"
+  },
+  {
+   "href": "/tasks/transport/bus-depot-operations",
+   "label": "Bus depot operations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Two-Wheeler Rider Data",
+  "buyer": "rider-safety and mobility teams",
+  "problem": "need helmet-view riding data",
+  "dataMix": [
+   "helmet video",
+   "IMU",
+   "GPS"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "transport",
+    "name": "Transportation and Public Infrastructure"
+   },
+   {
+    "slug": "delivery",
+    "name": "Delivery, Last-Mile and Field Service"
+   }
+  ]
+ },
+ "directAnswer": "For rider-safety and mobility teams who need helmet-view riding data, Victaman collects helmet video, IMU and GPS in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help rider-safety and mobility teams?",
+   "a": "Rider-safety and mobility teams need helmet-view riding data. We scope and collect helmet video, IMU and GPS in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first two-wheeler rider data delivery contain?",
+   "a": "A pilot batch of helmet video, IMU and GPS with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 41,
+ "media": {
+  "hero": "/media/seo/seo-sol-two-wheeler-rider-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-two-wheeler-rider-data-origin-0.jpg",
+   "/media/seo/seo-sol-two-wheeler-rider-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-two-wheeler-rider-data-video",
+   "dataMix": "seo-sol-two-wheeler-rider-data-mix"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "kind": "task",
+ "path": "/tasks/retail/bookstore-stationery-operations",
+ "slug": "retail/bookstore-stationery-operations",
+ "number": 281,
+ "name": "Bookstore and stationery store operations",
+ "primaryKeyword": "bookstore and stationery store operations video data",
+ "secondaryKeywords": [
+  "bookstore and stationery store operations dataset",
+  "bookstore and stationery store operations training data",
+  "egocentric bookstore and stationery store operations video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Bookstore and stationery store operations Data Collection |…",
+ "metaDescription": "Bookstore and stationery store operations recorded in real bookstore or stationery shop settings in India: receive stock, shelve by section, face items.…",
+ "h1": "Bookstore and stationery store operations data collection",
+ "angle": "Step-level protocol for bookstore and stationery store operations: Text-rich scenes help OCR-in-the-wild models",
+ "sections": [
+  "Direct answer",
+  "What the bookstore and stationery store operations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/grocery-retail",
+   "label": "Grocery and Kirana Retail"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Retail and Consumer Goods",
+ "data": {
+  "name": "Bookstore and stationery store operations",
+  "category": {
+   "slug": "retail",
+   "name": "Retail and Consumer Goods"
+  },
+  "businessType": "Bookstore or stationery shop",
+  "environment": "aisles and counters",
+  "objects": [
+   "books",
+   "stationery",
+   "shelves"
+  ],
+  "steps": [
+   "receive stock",
+   "shelve by section",
+   "face items",
+   "billing"
+  ],
+  "captureNote": "Text-rich scenes help OCR-in-the-wild models",
+  "source": "PDF",
+  "equipment": [
+   "smartphones",
+   "head-mounted camera",
+   "shelf-scan rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Retail and Consumer Goods",
+   "task": "Bookstores and stationery stores"
+  }
+ },
+ "directAnswer": "Victaman records bookstore and stationery store operations in real bookstore or stationery shop settings in India (aisles and counters): receive stock, shelve by section, face items and billing.",
+ "faqs": [
+  {
+   "q": "What does one episode of bookstore and stationery store operations data look like?",
+   "a": "One episode covers the full activity from start to finish: receive stock, shelve by section, face items and billing. It is recorded as images and egocentric video, with books, stationery and shelves in frame."
+  },
+  {
+   "q": "Where is bookstore and stationery store operations recorded?",
+   "a": "In real bookstore or stationery shop settings in India, typically a aisles and counters."
+  },
+  {
+   "q": "Is bookstore and stationery store operations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 166,
+ "media": {
+  "hero": "/media/seo/seo-task-retail-bookstore-stationery-operations-hero.jpg",
+  "objects": "/media/seo/seo-task-bookstore-stationery-operations-objects.jpg",
+  "videos": {
+   "main": "seo-task-retail-bookstore-stationery-operations-video"
+  }
+ }
+}

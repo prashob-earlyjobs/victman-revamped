@@ -1,0 +1,131 @@
+{
+ "kind": "task",
+ "path": "/tasks/hand-object/opening-containers",
+ "slug": "hand-object/opening-containers",
+ "number": 202,
+ "name": "Opening and closing containers",
+ "primaryKeyword": "opening and closing containers video data",
+ "secondaryKeywords": [
+  "opening and closing containers dataset",
+  "opening and closing containers training data",
+  "egocentric opening and closing containers video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Opening and closing containers Data Collection | Victaman",
+ "metaDescription": "Opening and closing containers recorded in real demonstration studio settings in India: grasp, twist or pull, open. Scoped per project with consent.",
+ "h1": "Opening and closing containers data collection",
+ "angle": "Step-level protocol for opening and closing containers: Articulated and deformable lids",
+ "sections": [
+  "Direct answer",
+  "What the opening and closing containers activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Hand-Object Interaction and Dexterous Manipulation",
+ "data": {
+  "name": "Opening and closing containers",
+  "category": {
+   "slug": "hand-object",
+   "name": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "objects": [
+   "jars",
+   "bottles",
+   "boxes",
+   "zip bags"
+  ],
+  "steps": [
+   "grasp",
+   "twist or pull",
+   "open",
+   "close"
+  ],
+  "captureNote": "Articulated and deformable lids",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "RGB-D",
+   "hand-tracking rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records opening and closing containers in real demonstration studio settings in India (tabletop): grasp, twist or pull, open and close.",
+ "faqs": [
+  {
+   "q": "What does one episode of opening and closing containers data look like?",
+   "a": "One episode covers the full activity from start to finish: grasp, twist or pull, open and close. It is recorded as egocentric video and hand pose, with jars, bottles and boxes in frame."
+  },
+  {
+   "q": "Where is opening and closing containers recorded?",
+   "a": "In real demonstration studio settings in India, typically a tabletop."
+  },
+  {
+   "q": "Is opening and closing containers collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 118,
+ "media": {
+  "hero": "/media/seo/seo-task-hand-object-opening-containers-hero.jpg",
+  "objects": "/media/seo/seo-task-opening-containers-objects.jpg",
+  "videos": {
+   "main": "seo-task-hand-object-opening-containers-video"
+  }
+ }
+}

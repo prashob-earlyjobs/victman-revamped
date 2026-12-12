@@ -1,0 +1,83 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/robot-demonstration-data",
+ "slug": "robot-demonstration-data",
+ "number": 358,
+ "name": "Robotics Demonstration Data",
+ "primaryKeyword": "robotics demonstration data collection",
+ "secondaryKeywords": [
+  "robotics demonstration dataset",
+  "robotics demonstration training data",
+  "robotics demonstration India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Robotics Demonstration Data Collection in India | Victaman",
+ "metaDescription": "Robotics Demonstration Data collected in India: episodic human demonstrations with success labels and resets. Delivered as episode folders, RLDS or LeRobot…",
+ "h1": "Robotics Demonstration Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Robotics Demonstration Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Robotics Demonstration Data",
+  "group": "modality",
+  "spec": [
+   "episodic human demonstrations with success labels and resets"
+  ],
+  "specText": "episodic human demonstrations with success labels and resets",
+  "equipment": [
+   "demonstration stations",
+   "fixed and wrist cameras"
+  ],
+  "delivery": "episode folders, RLDS or LeRobot formats",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects robotics demonstration data in India to your specification: episodic human demonstrations with success labels and resets. Delivered as episode folders, RLDS or LeRobot formats.",
+ "faqs": [
+  {
+   "q": "What specification do you use for robotics demonstration data?",
+   "a": "Episodic human demonstrations with success labels and resets. Equipment is usually demonstration stations or fixed and wrist cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is robotics demonstration data delivered?",
+   "a": "Episode folders, RLDS or LeRobot formats."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 18,
+ "media": {
+  "hero": "/media/seo/seo-dt-robot-demonstration-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-robot-demonstration-data-video",
+   "rig": "seo-dt-robot-demonstration-data-rig"
+  }
+ }
+}

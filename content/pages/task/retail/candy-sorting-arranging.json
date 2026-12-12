@@ -1,0 +1,141 @@
+{
+ "kind": "task",
+ "path": "/tasks/retail/candy-sorting-arranging",
+ "slug": "retail/candy-sorting-arranging",
+ "number": 282,
+ "name": "Sorting and arranging candy",
+ "primaryKeyword": "sorting and arranging candy video data",
+ "secondaryKeywords": [
+  "sorting and arranging candy dataset",
+  "sorting and arranging candy training data",
+  "egocentric sorting and arranging candy video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Sorting and arranging candy Data Collection | Victaman",
+ "metaDescription": "Sorting and arranging candy recorded in real confectionery retailer settings in India: sort by type, arrange in jars, face products. Scoped per project with…",
+ "h1": "Sorting and arranging candy data collection",
+ "angle": "Step-level protocol for sorting and arranging candy: Many small, similar-looking items",
+ "sections": [
+  "Direct answer",
+  "What the sorting and arranging candy activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/grocery-retail",
+   "label": "Grocery and Kirana Retail"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Retail and Consumer Goods",
+ "data": {
+  "name": "Sorting and arranging candy",
+  "category": {
+   "slug": "retail",
+   "name": "Retail and Consumer Goods"
+  },
+  "businessType": "Confectionery retailer",
+  "environment": "store shelves",
+  "objects": [
+   "candy packs",
+   "jars",
+   "trays"
+  ],
+  "steps": [
+   "sort by type",
+   "arrange in jars",
+   "face products"
+  ],
+  "captureNote": "Many small, similar-looking items",
+  "source": "PDF",
+  "equipment": [
+   "smartphones",
+   "head-mounted camera",
+   "shelf-scan rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Retail and Consumer Goods",
+   "task": "Sorting and arranging candy"
+  }
+ },
+ "directAnswer": "Victaman records sorting and arranging candy in real confectionery retailer settings in India (store shelves): sort by type, arrange in jars and face products.",
+ "faqs": [
+  {
+   "q": "What does one episode of sorting and arranging candy data look like?",
+   "a": "One episode covers the full activity from start to finish: sort by type, arrange in jars and face products. It is recorded as images and egocentric video, with candy packs, jars and trays in frame."
+  },
+  {
+   "q": "Where is sorting and arranging candy recorded?",
+   "a": "In real confectionery retailer settings in India, typically a store shelves."
+  },
+  {
+   "q": "Is sorting and arranging candy collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 11,
+ "media": {
+  "hero": "/media/seo/seo-task-retail-candy-sorting-arranging-hero.jpg",
+  "objects": "/media/seo/seo-task-candy-sorting-arranging-objects.jpg",
+  "videos": {
+   "main": "seo-task-retail-candy-sorting-arranging-video"
+  }
+ }
+}

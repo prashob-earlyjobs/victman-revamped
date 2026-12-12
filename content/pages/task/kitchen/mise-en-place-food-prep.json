@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/kitchen/mise-en-place-food-prep",
+ "slug": "kitchen/mise-en-place-food-prep",
+ "number": 247,
+ "name": "Food preparation and mise en place",
+ "primaryKeyword": "food preparation and mise en place video data",
+ "secondaryKeywords": [
+  "food preparation and mise en place dataset",
+  "food preparation and mise en place training data",
+  "egocentric food preparation and mise en place video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Food preparation and mise en place Data Collection | Victaman",
+ "metaDescription": "Food preparation and mise en place recorded in real restaurant or hotel kitchen settings in India: wash produce, peel, chop. Scoped per project with consent.",
+ "h1": "Food preparation and mise en place data collection",
+ "angle": "Step-level protocol for food preparation and mise en place: Dense knife-work sequences; overhead plus egocentric views recommended",
+ "sections": [
+  "Direct answer",
+  "What the food preparation and mise en place activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/tasks/kitchen/line-setup-breakdown",
+   "label": "Restaurant line setup and breakdown"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Preparation and Kitchen",
+ "data": {
+  "name": "Food preparation and mise en place",
+  "category": {
+   "slug": "kitchen",
+   "name": "Food Preparation and Kitchen"
+  },
+  "businessType": "Restaurant or hotel kitchen",
+  "environment": "prep station",
+  "objects": [
+   "knives",
+   "cutting boards",
+   "containers"
+  ],
+  "steps": [
+   "wash produce",
+   "peel",
+   "chop",
+   "portion into containers",
+   "label"
+  ],
+  "captureNote": "Dense knife-work sequences; overhead plus egocentric views recommended",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Preparation and Kitchen",
+   "task": "Food preparation and mise en place"
+  }
+ },
+ "directAnswer": "Victaman records food preparation and mise en place in real restaurant or hotel kitchen settings in India (prep station): wash produce, peel, chop, portion into containers and label.",
+ "faqs": [
+  {
+   "q": "What does one episode of food preparation and mise en place data look like?",
+   "a": "One episode covers the full activity from start to finish: wash produce, peel, chop, portion into containers and label. It is recorded as egocentric video and top-down video, with knives, cutting boards and containers in frame."
+  },
+  {
+   "q": "Where is food preparation and mise en place recorded?",
+   "a": "In real restaurant or hotel kitchen settings in India, typically a prep station."
+  },
+  {
+   "q": "Is food preparation and mise en place collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 85,
+ "media": {
+  "hero": "/media/seo/seo-task-kitchen-mise-en-place-food-prep-hero.jpg",
+  "objects": "/media/seo/seo-task-mise-en-place-food-prep-objects.jpg",
+  "videos": {
+   "main": "seo-task-kitchen-mise-en-place-food-prep-video"
+  }
+ }
+}

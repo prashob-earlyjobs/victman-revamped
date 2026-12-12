@@ -1,0 +1,128 @@
+{
+ "kind": "task",
+ "path": "/tasks/household/laundry-folding-home",
+ "slug": "household/laundry-folding-home",
+ "number": 226,
+ "name": "Home laundry folding",
+ "primaryKeyword": "home laundry folding video data",
+ "secondaryKeywords": [
+  "home laundry folding dataset",
+  "home laundry folding training data",
+  "egocentric home laundry folding video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Home laundry folding Data Collection | Victaman",
+ "metaDescription": "Home laundry folding recorded in real households (consented) settings in India: sort clothes, fold by type, stack. Scoped per project with consent.",
+ "h1": "Home laundry folding data collection",
+ "angle": "Step-level protocol for home laundry folding: Top-requested humanoid household task",
+ "sections": [
+  "Direct answer",
+  "What the home laundry folding activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  },
+  {
+   "href": "/tasks/household/floor-sweeping-mopping",
+   "label": "Floor sweeping and mopping"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  },
+  {
+   "href": "/tasks/household/bed-making-home",
+   "label": "Bed making at home"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Household Chores and Home Activities",
+ "data": {
+  "name": "Home laundry folding",
+  "category": {
+   "slug": "household",
+   "name": "Household Chores and Home Activities"
+  },
+  "businessType": "Households (consented)",
+  "environment": "bedrooms and living rooms",
+  "objects": [
+   "clothes",
+   "baskets"
+  ],
+  "steps": [
+   "sort clothes",
+   "fold by type",
+   "stack",
+   "put away"
+  ],
+  "captureNote": "Top-requested humanoid household task",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted phone rigs",
+   "chest mounts"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records home laundry folding in real households (consented) settings in India (bedrooms and living rooms): sort clothes, fold by type, stack and put away.",
+ "faqs": [
+  {
+   "q": "What does one episode of home laundry folding data look like?",
+   "a": "One episode covers the full activity from start to finish: sort clothes, fold by type, stack and put away. It is recorded as egocentric video and hand pose, with clothes and baskets in frame."
+  },
+  {
+   "q": "Where is home laundry folding recorded?",
+   "a": "In real households (consented) settings in India, typically a bedrooms and living rooms."
+  },
+  {
+   "q": "Is home laundry folding collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 32,
+ "media": {
+  "hero": "/media/seo/seo-task-household-laundry-folding-home-hero.jpg",
+  "objects": "/media/seo/seo-task-laundry-folding-home-objects.jpg",
+  "videos": {
+   "main": "seo-task-household-laundry-folding-home-video"
+  }
+ }
+}

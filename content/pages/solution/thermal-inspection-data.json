@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/thermal-inspection-data",
+ "slug": "thermal-inspection-data",
+ "number": 493,
+ "name": "Thermal Inspection Data",
+ "primaryKeyword": "thermal inspection data",
+ "secondaryKeywords": [
+  "thermal images for energy and maintenance AI teams",
+  "energy and maintenance AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "energy and maintenance AI teams",
+ "seoTitle": "Thermal Inspection Data | Victaman",
+ "metaDescription": "Thermal Inspection Data from India for energy and maintenance AI teams: thermal images, collected with consent and validated against agreed criteria.",
+ "h1": "Thermal Inspection Data",
+ "angle": "Problem-first: need thermal anomaly samples (planned)",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "thermal images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/tasks/drone/construction-progress-capture",
+   "label": "Construction progress aerial capture"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Thermal Inspection Data",
+  "buyer": "energy and maintenance AI teams",
+  "problem": "need thermal anomaly samples (planned)",
+  "dataMix": [
+   "thermal images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ]
+ },
+ "directAnswer": "For energy and maintenance AI teams who need thermal anomaly samples (planned), Victaman collects thermal images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help energy and maintenance AI teams?",
+   "a": "Energy and maintenance AI teams need thermal anomaly samples (planned). We scope and collect thermal images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first thermal inspection data delivery contain?",
+   "a": "A pilot batch of thermal images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 50,
+ "media": {
+  "hero": "/media/seo/seo-sol-thermal-inspection-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-thermal-inspection-data-origin-0.jpg",
+   "/media/seo/seo-sol-thermal-inspection-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-thermal-inspection-data-video",
+   "dataMix": "seo-sol-thermal-inspection-data-mix"
+  }
+ }
+}

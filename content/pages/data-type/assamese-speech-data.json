@@ -1,0 +1,104 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/assamese-speech-data",
+ "slug": "assamese-speech-data",
+ "number": 328,
+ "name": "Assamese Speech Data",
+ "primaryKeyword": "assamese speech data collection",
+ "secondaryKeywords": [
+  "assamese speech dataset",
+  "assamese speech training data",
+  "assamese speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Assamese Speech Data Collection in India | Victaman",
+ "metaDescription": "Assamese Speech Data collected in India: Upper and Lower Assam varieties. Delivered as WAV plus Assamese-script transcripts.",
+ "h1": "Assamese Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Assamese speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Assamese Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Assamese Speech Data",
+  "group": "language",
+  "spec": [
+   "Upper and Lower Assam varieties"
+  ],
+  "specText": "Upper and Lower Assam varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Assamese-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Assamese",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "assam",
+    "name": "Assam",
+    "type": "state"
+   },
+   {
+    "slug": "guwahati",
+    "name": "Guwahati",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects assamese speech data in India to your specification: Upper and Lower Assam varieties. Delivered as WAV plus Assamese-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for assamese speech data?",
+   "a": "Upper and Lower Assam varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is assamese speech data delivered?",
+   "a": "WAV plus Assamese-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 41,
+ "media": {
+  "hero": "/media/seo/seo-dt-assamese-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-assamese-speech-data-video",
+   "rig": "seo-dt-assamese-speech-data-rig"
+  }
+ }
+}

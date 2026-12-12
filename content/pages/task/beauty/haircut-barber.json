@@ -1,0 +1,125 @@
+{
+ "kind": "task",
+ "path": "/tasks/beauty/haircut-barber",
+ "slug": "beauty/haircut-barber",
+ "number": 144,
+ "name": "Haircut at barber shop",
+ "primaryKeyword": "haircut at barber shop video data",
+ "secondaryKeywords": [
+  "haircut at barber shop dataset",
+  "haircut at barber shop training data",
+  "egocentric haircut at barber shop video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Haircut at barber shop Data Collection | Victaman",
+ "metaDescription": "Haircut at barber shop recorded in real barber shop settings in India: section hair, cut, trim. Scoped per project with consent.",
+ "h1": "Haircut at barber shop data collection",
+ "angle": "Step-level protocol for haircut at barber shop: Client face consent required; can be framed to minimise identity",
+ "sections": [
+  "Direct answer",
+  "What the haircut at barber shop activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/tasks/beauty/manicure-pedicure",
+   "label": "Manicure and pedicure"
+  },
+  {
+   "href": "/tasks/beauty/hair-styling-blowdry",
+   "label": "Hair styling and blow-dry"
+  },
+  {
+   "href": "/tasks/beauty/mehendi-application",
+   "label": "Mehendi application"
+  },
+  {
+   "href": "/industries/beauty-wellness",
+   "label": "Beauty and Wellness"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Beauty, Salon and Grooming",
+ "data": {
+  "name": "Haircut at barber shop",
+  "category": {
+   "slug": "beauty",
+   "name": "Beauty, Salon and Grooming"
+  },
+  "businessType": "Barber shop",
+  "environment": "salon chair",
+  "objects": [
+   "scissors",
+   "trimmer",
+   "comb"
+  ],
+  "steps": [
+   "section hair",
+   "cut",
+   "trim",
+   "style"
+  ],
+  "captureNote": "Client face consent required; can be framed to minimise identity",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records haircut at barber shop in real barber shop settings in India (salon chair): section hair, cut, trim and style.",
+ "faqs": [
+  {
+   "q": "What does one episode of haircut at barber shop data look like?",
+   "a": "One episode covers the full activity from start to finish: section hair, cut, trim and style. It is recorded as third-person video and egocentric video, with scissors, trimmer and comb in frame."
+  },
+  {
+   "q": "Where is haircut at barber shop recorded?",
+   "a": "In real barber shop settings in India, typically a salon chair."
+  },
+  {
+   "q": "Is haircut at barber shop collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 36,
+ "media": {
+  "hero": "/media/seo/seo-task-beauty-haircut-barber-hero.jpg",
+  "objects": "/media/seo/seo-task-haircut-barber-objects.jpg",
+  "videos": {
+   "main": "seo-task-beauty-haircut-barber-video"
+  }
+ }
+}

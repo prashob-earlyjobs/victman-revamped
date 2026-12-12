@@ -1,0 +1,221 @@
+{
+ "kind": "industry",
+ "path": "/industries/printing-packaging",
+ "slug": "printing-packaging",
+ "number": 112,
+ "name": "Printing and Packaging",
+ "primaryKeyword": "printing and packaging AI training data",
+ "secondaryKeywords": [
+  "printing and packaging data collection",
+  "printing and packaging computer vision data",
+  "AI data for printing and packaging"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in printing and packaging",
+ "seoTitle": "AI Training Data for Printing and Packaging | Victaman",
+ "metaDescription": "Real-world AI training data for printing and packaging: press-assist and finishing automation. Collected in India with consent and QA.",
+ "h1": "AI training data for printing and packaging",
+ "angle": "Buyer-industry view: press-assist and finishing automation; India context: packaging printers serve FMCG and pharma",
+ "sections": [
+  "Direct answer",
+  "What Printing and Packaging teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/printing/offset-press-operation",
+   "label": "Offset press operation"
+  },
+  {
+   "href": "/tasks/printing/print-finishing-binding",
+   "label": "Print finishing and binding"
+  },
+  {
+   "href": "/tasks/printing/flex-banner-printing",
+   "label": "Flex banner printing and mounting"
+  },
+  {
+   "href": "/tasks/printing/screen-printing",
+   "label": "Screen printing"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Printing and Packaging",
+  "buyersBuild": "press-assist and finishing automation",
+  "goals": [
+   "press-assist",
+   "finishing automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "printing",
+    "name": "Printing and Design"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ],
+  "indiaContext": "packaging printers serve FMCG and pharma",
+  "modalities": [
+   "video",
+   "high-resolution images",
+   "egocentric video",
+   "fixed multi-view video",
+   "depth",
+   "IMU"
+  ],
+  "modalityInfo": [
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "high-resolution images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop"
+   },
+   {
+    "key": "printing/offset-press-operation",
+    "name": "Offset press operation",
+    "businessType": "Commercial printer"
+   },
+   {
+    "key": "printing/print-finishing-binding",
+    "name": "Print finishing and binding",
+    "businessType": "Print shop"
+   },
+   {
+    "key": "printing/flex-banner-printing",
+    "name": "Flex banner printing and mounting",
+    "businessType": "Signage shop"
+   },
+   {
+    "key": "printing/screen-printing",
+    "name": "Screen printing",
+    "businessType": "Textile or merchandise printer"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for printing and packaging teams building press-assist and finishing automation. Packaging printers serve FMCG and pharma.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside printing and packaging workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Packaging printers serve FMCG and pharma."
+  },
+  {
+   "q": "What data do printing and packaging AI teams usually request?",
+   "a": "Projects are scoped around press-assist and finishing automation, usually as video, high-resolution images, egocentric video and fixed multi-view video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 32,
+ "media": {
+  "hero": "/media/seo/seo-ind-printing-packaging-hero.jpg",
+  "image": "/media/seo/seo-ind-printing-packaging-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-printing-packaging-video"
+  }
+ }
+}

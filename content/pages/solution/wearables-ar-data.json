@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/wearables-ar-data",
+ "slug": "wearables-ar-data",
+ "number": 499,
+ "name": "Data for Smart Glasses and AR Assistants",
+ "primaryKeyword": "data for smart glasses ar assistants",
+ "secondaryKeywords": [
+  "egocentric video for wearable and AR teams",
+  "wearable and AR teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "wearable and AR teams",
+ "seoTitle": "Data for Smart Glasses and AR Assistants | Victaman",
+ "metaDescription": "Data for Smart Glasses and AR Assistants from India for wearable and AR teams: egocentric video; audio; eye tracking, collected with consent and validated…",
+ "h1": "Data for Smart Glasses and AR Assistants",
+ "angle": "Problem-first: need first-person context, gaze and speech",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; audio; eye tracking"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data for Smart Glasses and AR Assistants",
+  "buyer": "wearable and AR teams",
+  "problem": "need first-person context, gaze and speech",
+  "dataMix": [
+   "egocentric video",
+   "audio",
+   "eye tracking"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ]
+ },
+ "directAnswer": "For wearable and AR teams who need first-person context, gaze and speech, Victaman collects egocentric video, audio and eye tracking in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help wearable and AR teams?",
+   "a": "Wearable and AR teams need first-person context, gaze and speech. We scope and collect egocentric video, audio and eye tracking in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data for smart glasses and ar assistants delivery contain?",
+   "a": "A pilot batch of egocentric video, audio and eye tracking with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 14,
+ "media": {
+  "hero": "/media/seo/seo-sol-wearables-ar-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-wearables-ar-data-origin-0.jpg",
+   "/media/seo/seo-sol-wearables-ar-data-origin-1.jpg",
+   "/media/seo/seo-sol-wearables-ar-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-wearables-ar-data-video",
+   "dataMix": "seo-sol-wearables-ar-data-mix"
+  }
+ }
+}

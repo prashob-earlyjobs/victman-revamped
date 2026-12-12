@@ -1,0 +1,110 @@
+{
+ "kind": "solution",
+ "path": "/solutions/generative-ai-companies",
+ "slug": "generative-ai-companies",
+ "number": 462,
+ "name": "Data Collection for Generative AI Companies",
+ "primaryKeyword": "data collection for generative ai companies",
+ "secondaryKeywords": [
+  "images for generative AI product teams",
+  "generative AI product teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "generative AI product teams",
+ "seoTitle": "Data Collection for Generative AI Companies | Victaman",
+ "metaDescription": "Data Collection for Generative AI Companies from India for generative AI product teams: images; video; audio, collected with consent and validated against…",
+ "h1": "Data Collection for Generative AI Companies",
+ "angle": "Problem-first: need licensed source material and evaluation sets with clear provenance",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images; video; audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data Collection for Generative AI Companies",
+  "buyer": "generative AI product teams",
+  "problem": "need licensed source material and evaluation sets with clear provenance",
+  "dataMix": [
+   "images",
+   "video",
+   "audio"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For generative AI product teams who need licensed source material and evaluation sets with clear provenance, Victaman collects images, video and audio in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help generative AI product teams?",
+   "a": "Generative AI product teams need licensed source material and evaluation sets with clear provenance. We scope and collect images, video and audio in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data collection for generative ai companies delivery contain?",
+   "a": "A pilot batch of images, video and audio with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 2,
+ "media": {
+  "hero": "/media/seo/seo-sol-generative-ai-companies-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-generative-ai-companies-origin-0.jpg",
+   "/media/seo/seo-sol-generative-ai-companies-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-generative-ai-companies-video",
+   "dataMix": "seo-sol-generative-ai-companies-mix"
+  }
+ }
+}

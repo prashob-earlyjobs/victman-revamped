@@ -1,0 +1,144 @@
+{
+ "kind": "task",
+ "path": "/tasks/manufacturing/box-assembly-packing",
+ "slug": "manufacturing/box-assembly-packing",
+ "number": 263,
+ "name": "Box assembly and packing",
+ "primaryKeyword": "box assembly and packing video data",
+ "secondaryKeywords": [
+  "box assembly and packing dataset",
+  "box assembly and packing training data",
+  "egocentric box assembly and packing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Box assembly and packing Data Collection | Victaman",
+ "metaDescription": "Box assembly and packing recorded in real warehouse or factory settings in India: fold box, tape base, pack items. Scoped per project with consent.",
+ "h1": "Box assembly and packing data collection",
+ "angle": "Step-level protocol for box assembly and packing: Deformable cardboard plus object packing",
+ "sections": [
+  "Direct answer",
+  "What the box assembly and packing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Manufacturing and Industrial Operations",
+ "data": {
+  "name": "Box assembly and packing",
+  "category": {
+   "slug": "manufacturing",
+   "name": "Manufacturing and Industrial Operations"
+  },
+  "businessType": "Warehouse or factory",
+  "environment": "packing line",
+  "objects": [
+   "flat boxes",
+   "tape gun",
+   "fillers"
+  ],
+  "steps": [
+   "fold box",
+   "tape base",
+   "pack items",
+   "add filler",
+   "seal"
+  ],
+  "captureNote": "Deformable cardboard plus object packing",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead fixed cameras",
+   "RGB-D cameras",
+   "wrist IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Manufacturing and Assembly",
+   "task": "Box assembly and packing"
+  }
+ },
+ "directAnswer": "Victaman records box assembly and packing in real warehouse or factory settings in India (packing line): fold box, tape base, pack items, add filler and seal.",
+ "faqs": [
+  {
+   "q": "What does one episode of box assembly and packing data look like?",
+   "a": "One episode covers the full activity from start to finish: fold box, tape base, pack items, add filler and seal. It is recorded as egocentric video and fixed multi-view video, with flat boxes, tape gun and fillers in frame."
+  },
+  {
+   "q": "Where is box assembly and packing recorded?",
+   "a": "In real warehouse or factory settings in India, typically a packing line."
+  },
+  {
+   "q": "Is box assembly and packing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 121,
+ "media": {
+  "hero": "/media/seo/seo-task-manufacturing-box-assembly-packing-hero.jpg",
+  "objects": "/media/seo/seo-task-box-assembly-packing-objects.jpg",
+  "videos": {
+   "main": "seo-task-manufacturing-box-assembly-packing-video"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "kind": "location",
+ "path": "/locations/rajasthan",
+ "slug": "rajasthan",
+ "number": 424,
+ "name": "Rajasthan",
+ "primaryKeyword": "data collection rajasthan",
+ "secondaryKeywords": [
+  "AI data collection rajasthan",
+  "video data collection rajasthan",
+  "hindi speech data rajasthan"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Rajasthan | Victaman",
+ "metaDescription": "Real-world AI data collection in Rajasthan: gems and jewellery, block printing (Jaipur); speech in Hindi, Rajasthani.",
+ "h1": "AI data collection in Rajasthan",
+ "angle": "State page anchored on real clusters: gems and jewellery",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Rajasthan, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  },
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/locations/jaipur",
+   "label": "Jaipur"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Rajasthan",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "gems and jewellery",
+   "block printing (Jaipur)",
+   "furniture (Jodhpur)",
+   "marble (Kishangarh)"
+  ],
+  "languages": [
+   "Hindi",
+   "Rajasthani",
+   "Marwari"
+  ],
+  "children": [
+   {
+    "slug": "jaipur",
+    "name": "Jaipur"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Rajasthan, around gems and jewellery, block printing (Jaipur), furniture (Jodhpur), marble (Kishangarh); speech projects can cover Hindi, Rajasthani and Marwari.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Rajasthan?",
+   "a": "Partner coverage in Rajasthan is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Rajasthan?",
+   "a": "Work linked to gems and jewellery, block printing (Jaipur), furniture (Jodhpur), marble (Kishangarh), plus speech in Hindi, Rajasthani and Marwari."
+  }
+ ],
+ "live": true,
+ "rank": 12,
+ "media": {
+  "hero": "/media/seo/seo-loc-rajasthan-hero.jpg",
+  "cluster": "/media/seo/seo-loc-rajasthan-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-rajasthan-task-0.jpg",
+   "/media/seo/seo-loc-rajasthan-task-1.jpg",
+   "/media/seo/seo-loc-rajasthan-task-2.jpg",
+   "/media/seo/seo-loc-rajasthan-task-3.jpg",
+   "/media/seo/seo-loc-rajasthan-task-4.jpg",
+   "/media/seo/seo-loc-rajasthan-task-5.jpg"
+  ]
+ }
+}

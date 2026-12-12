@@ -1,0 +1,166 @@
+{
+ "kind": "category",
+ "path": "/data-collection/waste",
+ "slug": "waste",
+ "number": 54,
+ "name": "Waste Management and Recycling Data Collection",
+ "primaryKeyword": "waste management recycling data collection",
+ "secondaryKeywords": [
+  "waste management training data",
+  "waste management video dataset India",
+  "egocentric video waste management"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Waste Management and Recycling Data Collection in India |…",
+ "metaDescription": "Waste Management and Recycling data collection in India: segregation, hauling and material recovery. 3 tasks, recorded as egocentric video and more.",
+ "h1": "Waste Management and Recycling data collection",
+ "angle": "Hub for 3 waste management and recycling tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What waste management and recycling data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/tasks/waste/recycling-container-hauling",
+   "label": "Recycling container hauling"
+  },
+  {
+   "href": "/tasks/waste/dry-waste-segregation",
+   "label": "Dry waste segregation"
+  },
+  {
+   "href": "/tasks/waste/scrap-sorting",
+   "label": "Scrap metal and plastic sorting"
+  },
+  {
+   "href": "/industries/waste-recycling",
+   "label": "Waste and Recycling"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Waste Management and Recycling",
+  "recorded": "segregation, hauling and material recovery",
+  "environments": [
+   "material recovery facilities",
+   "scrap dealers",
+   "municipal transfer points"
+  ],
+  "modalities": [
+   "egocentric video",
+   "images"
+  ],
+  "equipment": [
+   "ruggedised head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "waste/recycling-container-hauling",
+    "name": "Recycling container hauling",
+    "businessType": "Waste management company",
+    "environment": "collection points"
+   },
+   {
+    "key": "waste/dry-waste-segregation",
+    "name": "Dry waste segregation",
+    "businessType": "Material recovery facility",
+    "environment": "sorting line"
+   },
+   {
+    "key": "waste/scrap-sorting",
+    "name": "Scrap metal and plastic sorting",
+    "businessType": "Scrap dealer (kabadiwala)",
+    "environment": "scrap yard"
+   }
+  ],
+  "where": [
+   {
+    "slug": "haryana",
+    "name": "Haryana",
+    "type": "state",
+    "cluster": "textile recycling and handloom (Panipat)"
+   },
+   {
+    "slug": "panipat",
+    "name": "Panipat",
+    "type": "city",
+    "cluster": "textile recycling"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects waste management and recycling data in India: segregation, hauling and material recovery, recorded as egocentric video and images in real material recovery facilities and scrap dealers.",
+ "faqs": [
+  {
+   "q": "What kind of waste management and recycling data can Victaman collect?",
+   "a": "Segregation, hauling and material recovery, recorded as egocentric video and images."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 20,
+ "media": {
+  "hero": "/media/seo/seo-dc-waste-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-waste-env-0.jpg",
+   "/media/seo/seo-dc-waste-env-1.jpg",
+   "/media/seo/seo-dc-waste-env-2.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-waste-video",
+   "taskExplorer": "seo-dc-waste-task"
+  }
+ }
+}

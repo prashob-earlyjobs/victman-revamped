@@ -1,0 +1,96 @@
+{
+ "kind": "location",
+ "path": "/locations/nashik",
+ "slug": "nashik",
+ "number": 417,
+ "name": "Nashik",
+ "primaryKeyword": "data collection nashik",
+ "secondaryKeywords": [
+  "AI data collection nashik",
+  "video data collection nashik",
+  "marathi speech data nashik"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Nashik | Victaman",
+ "metaDescription": "Real-world AI data collection in Nashik: grapes and wine, automotive; speech in Marathi.",
+ "h1": "AI data collection in Nashik",
+ "angle": "City page anchored on real clusters: grapes and wine",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Nashik, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/maharashtra",
+   "label": "Maharashtra"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/data-types/marathi-speech-data",
+   "label": "Marathi Speech Data"
+  }
+ ],
+ "parent": "Maharashtra",
+ "data": {
+  "name": "Nashik",
+  "type": "city",
+  "parent": {
+   "slug": "maharashtra",
+   "name": "Maharashtra"
+  },
+  "clusters": [
+   "grapes and wine",
+   "automotive",
+   "aerospace"
+  ],
+  "languages": [
+   "Marathi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Nashik, around grapes and wine, automotive, aerospace; speech projects can cover Marathi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Nashik?",
+   "a": "Partner coverage in Nashik is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Nashik?",
+   "a": "Work linked to grapes and wine, automotive, aerospace, plus speech in Marathi."
+  }
+ ],
+ "live": true,
+ "rank": 57,
+ "media": {
+  "hero": "/media/seo/seo-loc-nashik-hero.jpg",
+  "cluster": "/media/seo/seo-loc-nashik-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-nashik-task-0.jpg",
+   "/media/seo/seo-loc-nashik-task-1.jpg",
+   "/media/seo/seo-loc-nashik-task-2.jpg"
+  ]
+ }
+}

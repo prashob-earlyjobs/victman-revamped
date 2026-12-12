@@ -1,0 +1,96 @@
+{
+ "kind": "solution",
+ "path": "/solutions/smart-glasses-assistant-data",
+ "slug": "smart-glasses-assistant-data",
+ "number": 491,
+ "name": "Smart Glasses Assistant Data",
+ "primaryKeyword": "smart glasses assistant data",
+ "secondaryKeywords": [
+  "egocentric video for AI assistant teams",
+  "AI assistant teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI assistant teams",
+ "seoTitle": "Smart Glasses Assistant Data | Victaman",
+ "metaDescription": "Smart Glasses Assistant Data from India for AI assistant teams: egocentric video; audio, collected with consent and validated against agreed criteria.",
+ "h1": "Smart Glasses Assistant Data",
+ "angle": "Problem-first: need everyday first-person context with speech",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Smart Glasses Assistant Data",
+  "buyer": "AI assistant teams",
+  "problem": "need everyday first-person context with speech",
+  "dataMix": [
+   "egocentric video",
+   "audio"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   }
+  ]
+ },
+ "directAnswer": "For AI assistant teams who need everyday first-person context with speech, Victaman collects egocentric video and audio in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help AI assistant teams?",
+   "a": "AI assistant teams need everyday first-person context with speech. We scope and collect egocentric video and audio in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first smart glasses assistant data delivery contain?",
+   "a": "A pilot batch of egocentric video and audio with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 42,
+ "media": {
+  "hero": "/media/seo/seo-sol-smart-glasses-assistant-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-smart-glasses-assistant-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-smart-glasses-assistant-data-video",
+   "dataMix": "seo-sol-smart-glasses-assistant-data-mix"
+  }
+ }
+}

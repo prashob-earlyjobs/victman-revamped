@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/healthcare/instrument-tray-prep-simulated",
+ "slug": "healthcare/instrument-tray-prep-simulated",
+ "number": 210,
+ "name": "Surgical instrument tray preparation (simulated)",
+ "primaryKeyword": "surgical instrument tray preparation (simulated) video data",
+ "secondaryKeywords": [
+  "surgical instrument tray preparation (simulated) dataset",
+  "surgical instrument tray preparation (simulated) training data",
+  "surgical instrument tray preparation (simulated) image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Surgical instrument tray preparation (simulated) Data…",
+ "metaDescription": "Surgical instrument tray preparation (simulated) recorded in real training lab or cssd (with approval) settings in India: sort instruments, count, arrange…",
+ "h1": "Surgical instrument tray preparation (simulated) data collection",
+ "angle": "Step-level protocol for surgical instrument tray preparation (simulated): Simulated or patient-free only; ethics review required",
+ "sections": [
+  "Direct answer",
+  "What the surgical instrument tray preparation (simulated) activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/tasks/healthcare/hospital-supply-restocking",
+   "label": "Hospital supply restocking"
+  },
+  {
+   "href": "/tasks/healthcare/pharmacy-dispensing",
+   "label": "Pharmacy shelf picking and dispensing"
+  },
+  {
+   "href": "/tasks/healthcare/wheelchair-assistance-simulated",
+   "label": "Mobility assistance (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/hand-hygiene-ppe-donning",
+   "label": "Hand hygiene and PPE donning"
+  },
+  {
+   "href": "/industries/hospitals",
+   "label": "Hospitals (Non-Clinical Operations)"
+  },
+  {
+   "href": "/industries/care-training",
+   "label": "Care and Nursing Training"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Healthcare and Life Sciences",
+ "data": {
+  "name": "Surgical instrument tray preparation (simulated)",
+  "category": {
+   "slug": "healthcare",
+   "name": "Healthcare and Life Sciences"
+  },
+  "businessType": "Training lab or CSSD (with approval)",
+  "environment": "sterilisation prep area",
+  "objects": [
+   "instruments",
+   "trays",
+   "count sheets"
+  ],
+  "steps": [
+   "sort instruments",
+   "count",
+   "arrange tray",
+   "wrap"
+  ],
+  "captureNote": "Simulated or patient-free only; ethics review required",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records surgical instrument tray preparation (simulated) in real training lab or cssd (with approval) settings in India (sterilisation prep area): sort instruments, count, arrange tray and wrap.",
+ "faqs": [
+  {
+   "q": "What does one episode of surgical instrument tray preparation (simulated) data look like?",
+   "a": "One episode covers the full activity from start to finish: sort instruments, count, arrange tray and wrap. It is recorded as video and images, with instruments, trays and count sheets in frame."
+  },
+  {
+   "q": "Where is surgical instrument tray preparation (simulated) recorded?",
+   "a": "In real training lab or cssd (with approval) settings in India, typically a sterilisation prep area."
+  },
+  {
+   "q": "Is surgical instrument tray preparation (simulated) collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 56,
+ "media": {
+  "hero": "/media/seo/seo-task-healthcare-instrument-tray-prep-simulated-hero.jpg",
+  "objects": "/media/seo/seo-task-instrument-tray-prep-simulated-objects.jpg",
+  "videos": {
+   "main": "seo-task-healthcare-instrument-tray-prep-simulated-video"
+  }
+ }
+}

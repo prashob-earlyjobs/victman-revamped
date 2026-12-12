@@ -1,0 +1,197 @@
+{
+ "kind": "industry",
+ "path": "/industries/apparel-manufacturing",
+ "slug": "apparel-manufacturing",
+ "number": 58,
+ "name": "Apparel Manufacturing",
+ "primaryKeyword": "apparel manufacturing AI training data",
+ "secondaryKeywords": [
+  "apparel manufacturing data collection",
+  "apparel manufacturing computer vision data",
+  "AI data for apparel manufacturing"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in apparel manufacturing",
+ "seoTitle": "AI Training Data for Apparel Manufacturing | Victaman",
+ "metaDescription": "Real-world AI training data for apparel manufacturing: sewing-assist and garment-handling robots. Collected in India with consent and QA.",
+ "h1": "AI training data for apparel manufacturing",
+ "angle": "Buyer-industry view: sewing-assist and garment-handling robots; India context: Tiruppur, Bengaluru, NCR and Ludhiana are major hubs",
+ "sections": [
+  "Direct answer",
+  "What Apparel Manufacturing teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/tasks/fashion/shoemaking",
+   "label": "Shoemaking"
+  },
+  {
+   "href": "/tasks/fashion/hanging-ironing-clothes",
+   "label": "Hanging and ironing clothes"
+  },
+  {
+   "href": "/tasks/fashion/bridal-dress-jewellery-cleaning",
+   "label": "Cleaning bridal dresses and jewellery"
+  },
+  {
+   "href": "/tasks/fashion/leather-goods-non-stitch",
+   "label": "Leather goods manufacturing without stitching"
+  },
+  {
+   "href": "/tasks/fashion/fabric-assembly",
+   "label": "Fabric assembly"
+  },
+  {
+   "href": "/tasks/fashion/garment-packing",
+   "label": "Garment packing"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Apparel Manufacturing",
+  "buyersBuild": "sewing-assist and garment-handling robots",
+  "goals": [
+   "sewing-assist",
+   "garment-handling robots"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "fashion",
+    "name": "Fashion and Garment Manufacturing"
+   },
+   {
+    "slug": "textiles",
+    "name": "Textiles, Handloom and Handicrafts"
+   }
+  ],
+  "indiaContext": "Tiruppur, Bengaluru, NCR and Ludhiana are major hubs",
+  "modalities": [
+   "egocentric video",
+   "close-range video",
+   "images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "close-range video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "fashion/shoemaking",
+    "name": "Shoemaking",
+    "businessType": "Footwear workshop"
+   },
+   {
+    "key": "fashion/hanging-ironing-clothes",
+    "name": "Hanging and ironing clothes",
+    "businessType": "Boutique or garment store"
+   },
+   {
+    "key": "fashion/bridal-dress-jewellery-cleaning",
+    "name": "Cleaning bridal dresses and jewellery",
+    "businessType": "Bridal boutique or specialist cleaner"
+   },
+   {
+    "key": "fashion/leather-goods-non-stitch",
+    "name": "Leather goods manufacturing without stitching",
+    "businessType": "Leather goods workshop"
+   },
+   {
+    "key": "fashion/fabric-assembly",
+    "name": "Fabric assembly",
+    "businessType": "Garment factory"
+   },
+   {
+    "key": "fashion/garment-packing",
+    "name": "Garment packing",
+    "businessType": "Garment exporter or warehouse"
+   },
+   {
+    "key": "textiles/handloom-weaving",
+    "name": "Handloom weaving",
+    "businessType": "Handloom cluster"
+   },
+   {
+    "key": "textiles/block-printing",
+    "name": "Hand block printing",
+    "businessType": "Block-printing workshop"
+   },
+   {
+    "key": "textiles/embroidery-zari",
+    "name": "Hand embroidery and zari work",
+    "businessType": "Embroidery workshop"
+   },
+   {
+    "key": "textiles/pottery-wheel",
+    "name": "Pottery wheel throwing",
+    "businessType": "Pottery workshop"
+   },
+   {
+    "key": "textiles/fabric-dyeing",
+    "name": "Fabric dyeing",
+    "businessType": "Dye house"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for apparel manufacturing teams building sewing-assist and garment-handling robots. Tiruppur, Bengaluru, NCR and Ludhiana are major hubs.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside apparel manufacturing workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Tiruppur, Bengaluru, NCR and Ludhiana are major hubs."
+  },
+  {
+   "q": "What data do apparel manufacturing AI teams usually request?",
+   "a": "Projects are scoped around sewing-assist and garment-handling robots, usually as egocentric video, close-range video and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 27,
+ "media": {
+  "hero": "/media/seo/seo-ind-apparel-manufacturing-hero.jpg",
+  "image": "/media/seo/seo-ind-apparel-manufacturing-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-apparel-manufacturing-video"
+  }
+ }
+}

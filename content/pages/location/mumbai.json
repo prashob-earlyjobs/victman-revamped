@@ -1,0 +1,122 @@
+{
+ "kind": "location",
+ "path": "/locations/mumbai",
+ "slug": "mumbai",
+ "number": 414,
+ "name": "Mumbai",
+ "primaryKeyword": "data collection mumbai",
+ "secondaryKeywords": [
+  "AI data collection mumbai",
+  "video data collection mumbai",
+  "marathi speech data mumbai"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Mumbai | Victaman",
+ "metaDescription": "Real-world AI data collection in Mumbai: BFSI back offices, ports; speech in Marathi, Hindi.",
+ "h1": "AI data collection in Mumbai",
+ "angle": "City page anchored on real clusters: BFSI back offices",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Mumbai, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/maharashtra",
+   "label": "Maharashtra"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/marathi-speech-data",
+   "label": "Marathi Speech Data"
+  },
+  {
+   "href": "/data-types/gujarati-speech-data",
+   "label": "Gujarati Speech Data"
+  }
+ ],
+ "parent": "Maharashtra",
+ "data": {
+  "name": "Mumbai",
+  "type": "city",
+  "parent": {
+   "slug": "maharashtra",
+   "name": "Maharashtra"
+  },
+  "clusters": [
+   "BFSI back offices",
+   "ports",
+   "film and media",
+   "wholesale markets"
+  ],
+  "languages": [
+   "Marathi",
+   "Hindi",
+   "Gujarati"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Mumbai, around BFSI back offices, ports, film and media, wholesale markets; speech projects can cover Marathi, Hindi and Gujarati.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Mumbai?",
+   "a": "Partner coverage in Mumbai is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Mumbai?",
+   "a": "Work linked to BFSI back offices, ports, film and media, wholesale markets, plus speech in Marathi, Hindi and Gujarati."
+  }
+ ],
+ "live": true,
+ "rank": 25,
+ "media": {
+  "hero": "/media/seo/seo-loc-mumbai-hero.jpg",
+  "cluster": "/media/seo/seo-loc-mumbai-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-mumbai-task-0.jpg",
+   "/media/seo/seo-loc-mumbai-task-1.jpg",
+   "/media/seo/seo-loc-mumbai-task-2.jpg",
+   "/media/seo/seo-loc-mumbai-task-3.jpg",
+   "/media/seo/seo-loc-mumbai-task-4.jpg",
+   "/media/seo/seo-loc-mumbai-task-5.jpg"
+  ]
+ }
+}

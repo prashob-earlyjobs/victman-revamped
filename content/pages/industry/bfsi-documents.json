@@ -1,0 +1,221 @@
+{
+ "kind": "industry",
+ "path": "/industries/bfsi-documents",
+ "slug": "bfsi-documents",
+ "number": 66,
+ "name": "Banking, Financial Services and Insurance",
+ "primaryKeyword": "banking, financial services and insurance AI training data",
+ "secondaryKeywords": [
+  "banking, financial services and insurance data collection",
+  "banking, financial services and insurance computer vision data",
+  "AI data for banking, financial services and insurance"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in banking, financial services and insurance",
+ "seoTitle": "AI Training Data for Banking, Financial Services and Insurance…",
+ "metaDescription": "Real-world AI training data for banking, financial services and insurance: document AI, KYC-form understanding and claims imaging. Collected in India with…",
+ "h1": "AI training data for banking, financial services and insurance",
+ "angle": "Buyer-industry view: document AI, KYC-form understanding and claims imaging; India context: synthetic documents avoid real customer data",
+ "sections": [
+  "Direct answer",
+  "What Banking, Financial Services and Insurance teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/multilingual-llm-evaluation",
+   "label": "Multilingual LLM Evaluation Data"
+  },
+  {
+   "href": "/solutions/ocr-indic-scripts",
+   "label": "OCR Data for Indic Scripts"
+  },
+  {
+   "href": "/solutions/handwriting-recognition-data",
+   "label": "Handwriting Recognition Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Banking, Financial Services and Insurance",
+  "buyersBuild": "document AI, KYC-form understanding and claims imaging",
+  "goals": [
+   "document AI",
+   "KYC-form understanding",
+   "claims imaging"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   },
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   }
+  ],
+  "indiaContext": "synthetic documents avoid real customer data",
+  "modalities": [
+   "screen recordings",
+   "document images",
+   "egocentric video",
+   "images",
+   "video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "screen recordings",
+    "dataType": "screen-recording-data",
+    "spec": "desktop and mobile screen capture of consented workflows with input events, PII redacted"
+   },
+   {
+    "name": "document images",
+    "dataType": "ocr-document-data",
+    "spec": "synthetic or consented documents, layouts"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "office/document-scanning",
+    "name": "Document scanning and digitisation",
+    "businessType": "Back-office or digitisation agency"
+   },
+   {
+    "key": "office/form-filling-handwritten",
+    "name": "Handwritten form filling",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "office/mailroom-sorting",
+    "name": "Mailroom sorting",
+    "businessType": "Corporate mailroom"
+   },
+   {
+    "key": "office/desk-computer-workflows",
+    "name": "Desk computer workflows",
+    "businessType": "Office teams (consented)"
+   },
+   {
+    "key": "office/cash-counting-simulated",
+    "name": "Cash handling (simulated)",
+    "businessType": "Training institute"
+   },
+   {
+    "key": "visual-data/product-photography",
+    "name": "Product image capture",
+    "businessType": "Retail and studio partners"
+   },
+   {
+    "key": "visual-data/storefront-signage-images",
+    "name": "Storefront and signage imagery",
+    "businessType": "Field photographers"
+   },
+   {
+    "key": "visual-data/food-dish-photography",
+    "name": "Food dish photography",
+    "businessType": "Restaurants and home cooks"
+   },
+   {
+    "key": "visual-data/indoor-scene-capture",
+    "name": "Indoor scene capture",
+    "businessType": "Consented households and businesses"
+   },
+   {
+    "key": "visual-data/handwriting-samples",
+    "name": "Handwriting sample collection",
+    "businessType": "Consented writers"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for banking, financial services and insurance teams building document AI, KYC-form understanding and claims imaging. Synthetic documents avoid real customer data.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside banking, financial services and insurance workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Synthetic documents avoid real customer data."
+  },
+  {
+   "q": "What data do banking, financial services and insurance AI teams usually request?",
+   "a": "Projects are scoped around document AI, KYC-form understanding and claims imaging, usually as screen recordings, document images, egocentric video and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 56,
+ "media": {
+  "hero": "/media/seo/seo-ind-bfsi-documents-hero.jpg",
+  "image": "/media/seo/seo-ind-bfsi-documents-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-bfsi-documents-video"
+  }
+ }
+}

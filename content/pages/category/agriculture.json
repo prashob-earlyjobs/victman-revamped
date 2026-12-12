@@ -1,0 +1,244 @@
+{
+ "kind": "category",
+ "path": "/data-collection/agriculture",
+ "slug": "agriculture",
+ "number": 16,
+ "name": "Agriculture and Horticulture Data Collection",
+ "primaryKeyword": "agriculture horticulture data collection",
+ "secondaryKeywords": [
+  "agriculture training data",
+  "agriculture video dataset India",
+  "images agriculture"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Agriculture and Horticulture Data Collection in India | Victaman",
+ "metaDescription": "Agriculture and Horticulture data collection in India: field operations, harvesting, sorting, nursery and post-harvest work. 5 tasks, recorded as images and…",
+ "h1": "Agriculture and Horticulture data collection",
+ "angle": "Hub for 5 agriculture and horticulture tasks with environments, equipment and consent level (low sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What agriculture and horticulture data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video",
+  "drone imagery"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/industries/horticulture",
+   "label": "Horticulture"
+  },
+  {
+   "href": "/industries/agritech",
+   "label": "Agritech"
+  },
+  {
+   "href": "/industries/fisheries-aquaculture",
+   "label": "Fisheries and Aquaculture"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/drone-aerial-imagery",
+   "label": "Drone and Aerial Imagery"
+  },
+  {
+   "href": "/data-types/geospatial-data",
+   "label": "Geospatial Data"
+  },
+  {
+   "href": "/solutions/crop-disease-image-data",
+   "label": "Crop Disease Image Data"
+  },
+  {
+   "href": "/solutions/agriculture-robotics-data",
+   "label": "Agricultural Robotics Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Agriculture and Horticulture",
+  "recorded": "field operations, harvesting, sorting, nursery and post-harvest work",
+  "environments": [
+   "smallholder farms",
+   "orchards",
+   "polyhouses",
+   "mandis",
+   "pack-houses",
+   "nurseries"
+  ],
+  "modalities": [
+   "images",
+   "egocentric video",
+   "drone imagery",
+   "geotagged metadata"
+  ],
+  "equipment": [
+   "smartphones with GPS",
+   "head-mounted camera",
+   "drones via licensed operators"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "agriculture/manual-harvesting",
+    "name": "Manual crop harvesting",
+    "businessType": "Farm",
+    "environment": "fields"
+   },
+   {
+    "key": "agriculture/transplanting-seedlings",
+    "name": "Seedling transplanting",
+    "businessType": "Farm or nursery",
+    "environment": "paddy fields and beds"
+   },
+   {
+    "key": "agriculture/fruit-grading-packhouse",
+    "name": "Fruit grading in pack-house",
+    "businessType": "Pack-house",
+    "environment": "grading tables"
+   },
+   {
+    "key": "agriculture/crop-disease-imaging",
+    "name": "Crop disease field imaging",
+    "businessType": "Agronomy partner farms",
+    "environment": "fields"
+   },
+   {
+    "key": "agriculture/polyhouse-operations",
+    "name": "Polyhouse and greenhouse operations",
+    "businessType": "Polyhouse grower",
+    "environment": "polyhouses"
+   }
+  ],
+  "where": [
+   {
+    "slug": "haryana",
+    "name": "Haryana",
+    "type": "state",
+    "cluster": "agriculture"
+   },
+   {
+    "slug": "bihar",
+    "name": "Bihar",
+    "type": "state",
+    "cluster": "agriculture (makhana, litchi)"
+   },
+   {
+    "slug": "patna",
+    "name": "Patna",
+    "type": "city",
+    "cluster": "agriculture trade"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "drone imagery",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "geotagged metadata",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects agriculture and horticulture data in India: field operations, harvesting, sorting, nursery and post-harvest work, recorded as images, egocentric video and drone imagery in real smallholder farms and orchards.",
+ "faqs": [
+  {
+   "q": "What kind of agriculture and horticulture data can Victaman collect?",
+   "a": "Field operations, harvesting, sorting, nursery and post-harvest work, recorded as images, egocentric video, drone imagery and geotagged metadata."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent from everyone recorded."
+  }
+ ],
+ "live": true,
+ "rank": 7,
+ "media": {
+  "hero": "/media/seo/seo-dc-agriculture-hero.jpg",
+  "videos": {
+   "cover": "seo-dc-agriculture-video",
+   "taskExplorer": "seo-dc-agriculture-task"
+  },
+  "environments": [
+   "/media/seo/seo-dc-agriculture-env-0.jpg",
+   "/media/seo/seo-dc-agriculture-env-1.jpg",
+   "/media/seo/seo-dc-agriculture-env-2.jpg",
+   "/media/seo/seo-dc-agriculture-env-3.jpg",
+   "/media/seo/seo-dc-agriculture-env-4.jpg",
+   "/media/seo/seo-dc-agriculture-env-5.jpg"
+  ]
+ }
+}

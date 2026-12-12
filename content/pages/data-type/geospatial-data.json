@@ -1,0 +1,95 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/geospatial-data",
+ "slug": "geospatial-data",
+ "number": 336,
+ "name": "Geospatial Data",
+ "primaryKeyword": "geospatial data collection",
+ "secondaryKeywords": [
+  "geospatial dataset",
+  "geospatial training data",
+  "geospatial India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Geospatial Data Collection in India | Victaman",
+ "metaDescription": "Geospatial Data collected in India: geotagged observations with accuracy metadata. Delivered as GeoJSON/KML/CSV.",
+ "h1": "Geospatial Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Geospatial Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Geospatial Data",
+  "group": "modality",
+  "spec": [
+   "geotagged observations with accuracy metadata"
+  ],
+  "specText": "geotagged observations with accuracy metadata",
+  "equipment": [
+   "GNSS phones",
+   "survey devices"
+  ],
+  "delivery": "GeoJSON/KML/CSV",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects geospatial data in India to your specification: geotagged observations with accuracy metadata. Delivered as GeoJSON/KML/CSV.",
+ "faqs": [
+  {
+   "q": "What specification do you use for geospatial data?",
+   "a": "Geotagged observations with accuracy metadata. Equipment is usually GNSS phones or survey devices. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is geospatial data delivered?",
+   "a": "GeoJSON/KML/CSV."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 19,
+ "media": {
+  "hero": "/media/seo/seo-dt-geospatial-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-geospatial-data-video",
+   "rig": "seo-dt-geospatial-data-rig"
+  }
+ }
+}

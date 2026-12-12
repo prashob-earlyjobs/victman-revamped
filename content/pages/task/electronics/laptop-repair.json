@@ -1,0 +1,145 @@
+{
+ "kind": "task",
+ "path": "/tasks/electronics/laptop-repair",
+ "slug": "electronics/laptop-repair",
+ "number": 172,
+ "name": "Laptop repair",
+ "primaryKeyword": "laptop repair video data",
+ "secondaryKeywords": [
+  "laptop repair dataset",
+  "laptop repair training data",
+  "egocentric laptop repair video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Laptop repair Data Collection | Victaman",
+ "metaDescription": "Laptop repair recorded in real laptop service centre settings in India: open chassis, replace component, repaste CPU. Scoped per project with consent.",
+ "h1": "Laptop repair data collection",
+ "angle": "Step-level protocol for laptop repair: Tiny screws and connectors stress fine-grained perception",
+ "sections": [
+  "Direct answer",
+  "What the laptop repair activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "close-range video",
+  "macro images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/cable-harness-assembly",
+   "label": "Cable harness assembly"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/electronics-ems",
+   "label": "Electronics Manufacturing Services"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Electronics Manufacturing and Repair",
+ "data": {
+  "name": "Laptop repair",
+  "category": {
+   "slug": "electronics",
+   "name": "Electronics Manufacturing and Repair"
+  },
+  "businessType": "Laptop service centre",
+  "environment": "repair bench",
+  "objects": [
+   "precision drivers",
+   "thermal paste",
+   "RAM",
+   "SSD"
+  ],
+  "steps": [
+   "open chassis",
+   "replace component",
+   "repaste CPU",
+   "reassemble",
+   "boot test"
+  ],
+  "captureNote": "Tiny screws and connectors stress fine-grained perception",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "top-down macro rig",
+   "ring lighting",
+   "ESD-safe mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Crafting, Repair and Quality Control",
+   "task": "Laptop repair"
+  }
+ },
+ "directAnswer": "Victaman records laptop repair in real laptop service centre settings in India (repair bench): open chassis, replace component, repaste CPU, reassemble and boot test.",
+ "faqs": [
+  {
+   "q": "What does one episode of laptop repair data look like?",
+   "a": "One episode covers the full activity from start to finish: open chassis, replace component, repaste CPU, reassemble and boot test. It is recorded as close-range video and macro images, with precision drivers, thermal paste and RAM in frame."
+  },
+  {
+   "q": "Where is laptop repair recorded?",
+   "a": "In real laptop service centre settings in India, typically a repair bench."
+  },
+  {
+   "q": "Is laptop repair collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 82,
+ "media": {
+  "hero": "/media/seo/seo-task-electronics-laptop-repair-hero.jpg",
+  "objects": "/media/seo/seo-task-laptop-repair-objects.jpg",
+  "videos": {
+   "main": "seo-task-electronics-laptop-repair-video"
+  }
+ }
+}

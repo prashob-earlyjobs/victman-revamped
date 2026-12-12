@@ -1,0 +1,126 @@
+{
+ "kind": "task",
+ "path": "/tasks/motion-capture/markerless-multiview",
+ "slug": "motion-capture/markerless-multiview",
+ "number": 270,
+ "name": "Markerless multi-view capture",
+ "primaryKeyword": "markerless multi-view capture video data",
+ "secondaryKeywords": [
+  "markerless multi-view capture dataset",
+  "markerless multi-view capture training data",
+  "markerless multi-view capture image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Markerless multi-view capture Data Collection | Victaman",
+ "metaDescription": "Markerless multi-view capture recorded in real demonstration studio settings in India: calibrate cameras, perform actions, record. Scoped per project with…",
+ "h1": "Markerless multi-view capture data collection",
+ "angle": "Step-level protocol for markerless multi-view capture: Cost-effective 3D pose with calibration",
+ "sections": [
+  "Direct answer",
+  "What the markerless multi-view capture activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "3D pose",
+  "marker/markerless mocap"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/motion-capture/full-body-mocap",
+   "label": "Full-body motion capture"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/industries/gaming-avatars",
+   "label": "Gaming, Animation and Avatars"
+  },
+  {
+   "href": "/data-types/pose-data",
+   "label": "2D and 3D Pose Data"
+  },
+  {
+   "href": "/data-types/motion-capture-data",
+   "label": "Human Motion Capture Data"
+  }
+ ],
+ "parent": "Motion Capture and Spatial Data",
+ "data": {
+  "name": "Markerless multi-view capture",
+  "category": {
+   "slug": "motion-capture",
+   "name": "Motion Capture and Spatial Data"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "calibrated room",
+  "objects": [
+   "synchronised cameras"
+  ],
+  "steps": [
+   "calibrate cameras",
+   "perform actions",
+   "record"
+  ],
+  "captureNote": "Cost-effective 3D pose with calibration",
+  "source": "Expansion",
+  "equipment": [
+   "optical mocap via partner studios (planned)",
+   "multi-view markerless rigs"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records markerless multi-view capture in real demonstration studio settings in India (calibrated room): calibrate cameras, perform actions and record.",
+ "faqs": [
+  {
+   "q": "What does one episode of markerless multi-view capture data look like?",
+   "a": "One episode covers the full activity from start to finish: calibrate cameras, perform actions and record. It is recorded as 3D pose and marker/markerless mocap, with synchronised cameras in frame."
+  },
+  {
+   "q": "Where is markerless multi-view capture recorded?",
+   "a": "In real demonstration studio settings in India, typically a calibrated room."
+  },
+  {
+   "q": "Is markerless multi-view capture collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 69,
+ "media": {
+  "hero": "/media/seo/seo-task-motion-capture-markerless-multiview-hero.jpg",
+  "objects": "/media/seo/seo-task-markerless-multiview-objects.jpg",
+  "videos": {
+   "main": "seo-task-motion-capture-markerless-multiview-video"
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/textiles/handloom-weaving",
+ "slug": "textiles/handloom-weaving",
+ "number": 307,
+ "name": "Handloom weaving",
+ "primaryKeyword": "handloom weaving video data",
+ "secondaryKeywords": [
+  "handloom weaving dataset",
+  "handloom weaving training data",
+  "egocentric handloom weaving video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Handloom weaving Data Collection | Victaman",
+ "metaDescription": "Handloom weaving recorded in real handloom cluster settings in India: warp setup, throw shuttle, beat. Scoped per project with consent.",
+ "h1": "Handloom weaving data collection",
+ "angle": "Step-level protocol for handloom weaving: Rhythmic bimanual motion; Varanasi and Kanchipuram clusters",
+ "sections": [
+  "Direct answer",
+  "What the handloom weaving activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/tasks/textiles/block-printing",
+   "label": "Hand block printing"
+  },
+  {
+   "href": "/tasks/textiles/embroidery-zari",
+   "label": "Hand embroidery and zari work"
+  },
+  {
+   "href": "/tasks/textiles/pottery-wheel",
+   "label": "Pottery wheel throwing"
+  },
+  {
+   "href": "/tasks/textiles/fabric-dyeing",
+   "label": "Fabric dyeing"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/home-textiles",
+   "label": "Home Textiles"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Textiles, Handloom and Handicrafts",
+ "data": {
+  "name": "Handloom weaving",
+  "category": {
+   "slug": "textiles",
+   "name": "Textiles, Handloom and Handicrafts"
+  },
+  "businessType": "Handloom cluster",
+  "environment": "weaver's home or shed",
+  "objects": [
+   "pit or frame loom",
+   "shuttle"
+  ],
+  "steps": [
+   "warp setup",
+   "throw shuttle",
+   "beat",
+   "advance"
+  ],
+  "captureNote": "Rhythmic bimanual motion; Varanasi and Kanchipuram clusters",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records handloom weaving in real handloom cluster settings in India (weaver's home or shed): warp setup, throw shuttle, beat and advance.",
+ "faqs": [
+  {
+   "q": "What does one episode of handloom weaving data look like?",
+   "a": "One episode covers the full activity from start to finish: warp setup, throw shuttle, beat and advance. It is recorded as egocentric video and close-range video, with pit or frame loom and shuttle in frame."
+  },
+  {
+   "q": "Where is handloom weaving recorded?",
+   "a": "In real handloom cluster settings in India, typically a weaver's home or shed."
+  },
+  {
+   "q": "Is handloom weaving collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 33,
+ "media": {
+  "hero": "/media/seo/seo-task-textiles-handloom-weaving-hero.jpg",
+  "objects": "/media/seo/seo-task-handloom-weaving-objects.jpg",
+  "videos": {
+   "main": "seo-task-textiles-handloom-weaving-video"
+  }
+ }
+}

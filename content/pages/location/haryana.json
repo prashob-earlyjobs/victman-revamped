@@ -1,0 +1,124 @@
+{
+ "kind": "location",
+ "path": "/locations/haryana",
+ "slug": "haryana",
+ "number": 391,
+ "name": "Haryana",
+ "primaryKeyword": "data collection haryana",
+ "secondaryKeywords": [
+  "AI data collection haryana",
+  "video data collection haryana",
+  "hindi speech data haryana"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Haryana | Victaman",
+ "metaDescription": "Real-world AI data collection in Haryana: automotive (Gurugram–Manesar), textile recycling and handloom (Panipat); speech in Hindi, Haryanvi.",
+ "h1": "AI data collection in Haryana",
+ "angle": "State page anchored on real clusters: automotive (Gurugram–Manesar)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Haryana, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/waste",
+   "label": "Waste Management and Recycling"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/locations/gurugram",
+   "label": "Gurugram"
+  },
+  {
+   "href": "/locations/panipat",
+   "label": "Panipat"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Haryana",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "automotive (Gurugram–Manesar)",
+   "textile recycling and handloom (Panipat)",
+   "agriculture"
+  ],
+  "languages": [
+   "Hindi",
+   "Haryanvi"
+  ],
+  "children": [
+   {
+    "slug": "gurugram",
+    "name": "Gurugram"
+   },
+   {
+    "slug": "panipat",
+    "name": "Panipat"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Haryana, around automotive (Gurugram–Manesar), textile recycling and handloom (Panipat), agriculture; speech projects can cover Hindi and Haryanvi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Haryana?",
+   "a": "Partner coverage in Haryana is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Haryana?",
+   "a": "Work linked to automotive (Gurugram–Manesar), textile recycling and handloom (Panipat), agriculture, plus speech in Hindi and Haryanvi."
+  }
+ ],
+ "live": true,
+ "rank": 10,
+ "media": {
+  "hero": "/media/seo/seo-loc-haryana-hero.jpg",
+  "cluster": "/media/seo/seo-loc-haryana-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-haryana-task-0.jpg",
+   "/media/seo/seo-loc-haryana-task-1.jpg",
+   "/media/seo/seo-loc-haryana-task-2.jpg",
+   "/media/seo/seo-loc-haryana-task-3.jpg",
+   "/media/seo/seo-loc-haryana-task-4.jpg"
+  ]
+ }
+}

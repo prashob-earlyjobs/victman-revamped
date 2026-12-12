@@ -1,0 +1,219 @@
+{
+ "kind": "industry",
+ "path": "/industries/fashion-retail",
+ "slug": "fashion-retail",
+ "number": 87,
+ "name": "Fashion Retail",
+ "primaryKeyword": "fashion retail AI training data",
+ "secondaryKeywords": [
+  "fashion retail data collection",
+  "fashion retail computer vision data",
+  "AI data for fashion retail"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in fashion retail",
+ "seoTitle": "AI Training Data for Fashion Retail | Victaman",
+ "metaDescription": "Real-world AI training data for fashion retail: garment handling and visual-merchandising models. Collected in India with consent and QA.",
+ "h1": "AI training data for fashion retail",
+ "angle": "Buyer-industry view: garment handling and visual-merchandising models; India context: ethnic-wear retail adds unique fabric types",
+ "sections": [
+  "Direct answer",
+  "What Fashion Retail teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/fashion/shoemaking",
+   "label": "Shoemaking"
+  },
+  {
+   "href": "/tasks/fashion/hanging-ironing-clothes",
+   "label": "Hanging and ironing clothes"
+  },
+  {
+   "href": "/tasks/fashion/bridal-dress-jewellery-cleaning",
+   "label": "Cleaning bridal dresses and jewellery"
+  },
+  {
+   "href": "/tasks/fashion/leather-goods-non-stitch",
+   "label": "Leather goods manufacturing without stitching"
+  },
+  {
+   "href": "/tasks/fashion/fabric-assembly",
+   "label": "Fabric assembly"
+  },
+  {
+   "href": "/tasks/fashion/garment-packing",
+   "label": "Garment packing"
+  },
+  {
+   "href": "/solutions/computer-vision-data-collection",
+   "label": "Computer Vision Data Collection"
+  },
+  {
+   "href": "/solutions/retail-shelf-recognition",
+   "label": "Retail Shelf Recognition Data"
+  },
+  {
+   "href": "/solutions/product-image-datasets",
+   "label": "Product Image Datasets"
+  },
+  {
+   "href": "/solutions/3d-object-scan-datasets",
+   "label": "3D Object Scan Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Fashion Retail",
+  "buyersBuild": "garment handling and visual-merchandising models",
+  "goals": [
+   "garment handling",
+   "visual-merchandising models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "fashion",
+    "name": "Fashion and Garment Manufacturing"
+   },
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   }
+  ],
+  "indiaContext": "ethnic-wear retail adds unique fabric types",
+  "modalities": [
+   "egocentric video",
+   "close-range video",
+   "images",
+   "shelf photography"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "close-range video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "shelf photography",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "fashion/shoemaking",
+    "name": "Shoemaking",
+    "businessType": "Footwear workshop"
+   },
+   {
+    "key": "fashion/hanging-ironing-clothes",
+    "name": "Hanging and ironing clothes",
+    "businessType": "Boutique or garment store"
+   },
+   {
+    "key": "fashion/bridal-dress-jewellery-cleaning",
+    "name": "Cleaning bridal dresses and jewellery",
+    "businessType": "Bridal boutique or specialist cleaner"
+   },
+   {
+    "key": "fashion/leather-goods-non-stitch",
+    "name": "Leather goods manufacturing without stitching",
+    "businessType": "Leather goods workshop"
+   },
+   {
+    "key": "fashion/fabric-assembly",
+    "name": "Fabric assembly",
+    "businessType": "Garment factory"
+   },
+   {
+    "key": "fashion/garment-packing",
+    "name": "Garment packing",
+    "businessType": "Garment exporter or warehouse"
+   },
+   {
+    "key": "retail/candy-sorting-arranging",
+    "name": "Sorting and arranging candy",
+    "businessType": "Confectionery retailer"
+   },
+   {
+    "key": "retail/cleaning-supplies-organising",
+    "name": "Organising and cleaning supplies",
+    "businessType": "Retail store"
+   },
+   {
+    "key": "retail/mobile-phone-organising",
+    "name": "Organising mobile phones",
+    "businessType": "Mobile phone retailer"
+   },
+   {
+    "key": "retail/plant-arrangement",
+    "name": "Plant arrangement",
+    "businessType": "Plant nursery"
+   },
+   {
+    "key": "retail/bookstore-stationery-operations",
+    "name": "Bookstore and stationery store operations",
+    "businessType": "Bookstore or stationery shop"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for fashion retail teams building garment handling and visual-merchandising models. Ethnic-wear retail adds unique fabric types.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside fashion retail workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Ethnic-wear retail adds unique fabric types."
+  },
+  {
+   "q": "What data do fashion retail AI teams usually request?",
+   "a": "Projects are scoped around garment handling and visual-merchandising models, usually as egocentric video, close-range video, images and shelf photography."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 26,
+ "media": {
+  "hero": "/media/seo/seo-ind-fashion-retail-hero.jpg",
+  "image": "/media/seo/seo-ind-fashion-retail-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-fashion-retail-video"
+  }
+ }
+}

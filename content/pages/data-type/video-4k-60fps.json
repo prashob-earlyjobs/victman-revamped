@@ -1,0 +1,77 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/video-4k-60fps",
+ "slug": "video-4k-60fps",
+ "number": 375,
+ "name": "4K 60 fps Video Capture",
+ "primaryKeyword": "4k 60 fps video capture data collection",
+ "secondaryKeywords": [
+  "4k 60 fps video capture dataset",
+  "4k 60 fps video capture training data",
+  "4k 60 fps video capture India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "4K 60 fps Video Capture Collection in India | Victaman",
+ "metaDescription": "4K 60 fps Video Capture collected in India: 3840×2160 at 60 fps for fast hand motion and fine detail. Delivered as H.265 MP4.",
+ "h1": "4K 60 fps Video Capture collection",
+ "angle": "Spec specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "4K 60 fps Video Capture"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "4K 60 fps Video Capture",
+  "group": "spec",
+  "spec": [
+   "3840×2160 at 60 fps for fast hand motion and fine detail"
+  ],
+  "specText": "3840×2160 at 60 fps for fast hand motion and fine detail",
+  "equipment": [
+   "flagship phones",
+   "action cameras"
+  ],
+  "delivery": "H.265 MP4",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects 4k 60 fps video capture in India to your specification: 3840×2160 at 60 fps for fast hand motion and fine detail. Delivered as H.265 MP4.",
+ "faqs": [
+  {
+   "q": "What specification do you use for 4k 60 fps video capture?",
+   "a": "3840×2160 at 60 fps for fast hand motion and fine detail. Equipment is usually flagship phones or action cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is 4k 60 fps video capture delivered?",
+   "a": "H.265 MP4."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 45,
+ "media": {
+  "hero": "/media/seo/seo-dt-video-4k-60fps-hero.jpg",
+  "videos": {
+   "main": "seo-dt-video-4k-60fps-video",
+   "rig": "seo-dt-video-4k-60fps-rig"
+  }
+ }
+}

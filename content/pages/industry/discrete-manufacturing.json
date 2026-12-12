@@ -1,0 +1,216 @@
+{
+ "kind": "industry",
+ "path": "/industries/discrete-manufacturing",
+ "slug": "discrete-manufacturing",
+ "number": 78,
+ "name": "Discrete Manufacturing",
+ "primaryKeyword": "discrete manufacturing AI training data",
+ "secondaryKeywords": [
+  "discrete manufacturing data collection",
+  "discrete manufacturing computer vision data",
+  "AI data for discrete manufacturing"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in discrete manufacturing",
+ "seoTitle": "AI Training Data for Discrete Manufacturing | Victaman",
+ "metaDescription": "Real-world AI training data for discrete manufacturing: machine-tending, kitting and assembly robots. Collected in India with consent and QA.",
+ "h1": "AI training data for discrete manufacturing",
+ "angle": "Buyer-industry view: machine-tending, kitting and assembly robots; India context: MSMEs provide long-tail process diversity",
+ "sections": [
+  "Direct answer",
+  "What Discrete Manufacturing teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Discrete Manufacturing",
+  "buyersBuild": "machine-tending, kitting and assembly robots",
+  "goals": [
+   "machine-tending",
+   "kitting",
+   "assembly robots"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ],
+  "indiaContext": "MSMEs provide long-tail process diversity",
+  "modalities": [
+   "egocentric video",
+   "fixed multi-view video",
+   "depth",
+   "IMU",
+   "hand pose"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop"
+   },
+   {
+    "key": "hand-object/tool-use-sequences",
+    "name": "Everyday tool use sequences",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "hand-object/bimanual-assembly-toys",
+    "name": "Bimanual object assembly",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "hand-object/opening-containers",
+    "name": "Opening and closing containers",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "hand-object/cloth-manipulation",
+    "name": "Cloth and fabric manipulation",
+    "businessType": "Demonstration studio"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for discrete manufacturing teams building machine-tending, kitting and assembly robots. MSMEs provide long-tail process diversity.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside discrete manufacturing workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. MSMEs provide long-tail process diversity."
+  },
+  {
+   "q": "What data do discrete manufacturing AI teams usually request?",
+   "a": "Projects are scoped around machine-tending, kitting and assembly robots, usually as egocentric video, fixed multi-view video, depth and IMU."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 6,
+ "media": {
+  "hero": "/media/seo/seo-ind-discrete-manufacturing-hero.jpg",
+  "image": "/media/seo/seo-ind-discrete-manufacturing-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-discrete-manufacturing-video"
+  }
+ }
+}

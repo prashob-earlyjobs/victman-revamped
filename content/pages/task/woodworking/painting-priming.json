@@ -1,0 +1,138 @@
+{
+ "kind": "task",
+ "path": "/tasks/woodworking/painting-priming",
+ "slug": "woodworking/painting-priming",
+ "number": 323,
+ "name": "Painting and priming",
+ "primaryKeyword": "painting and priming video data",
+ "secondaryKeywords": [
+  "painting and priming dataset",
+  "painting and priming training data",
+  "egocentric painting and priming video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Painting and priming Data Collection | Victaman",
+ "metaDescription": "Painting and priming recorded in real furniture or fabrication workshop settings in India: sand, prime, dry. Scoped per project with consent.",
+ "h1": "Painting and priming data collection",
+ "angle": "Step-level protocol for painting and priming: Spray motion trajectories",
+ "sections": [
+  "Direct answer",
+  "What the painting and priming activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/tasks/woodworking/general-woodworking",
+   "label": "Woodworking"
+  },
+  {
+   "href": "/tasks/woodworking/wood-carving-sawing",
+   "label": "Wood carving and sawing"
+  },
+  {
+   "href": "/tasks/woodworking/wood-planing-shaping",
+   "label": "Wood planing and shaping"
+  },
+  {
+   "href": "/tasks/woodworking/furniture-assembly",
+   "label": "Furniture assembly"
+  },
+  {
+   "href": "/industries/furniture",
+   "label": "Furniture"
+  },
+  {
+   "href": "/industries/steel-metals",
+   "label": "Steel and Metals"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Woodworking and Fabrication",
+ "data": {
+  "name": "Painting and priming",
+  "category": {
+   "slug": "woodworking",
+   "name": "Woodworking and Fabrication"
+  },
+  "businessType": "Furniture or fabrication workshop",
+  "environment": "finishing booth",
+  "objects": [
+   "primer",
+   "spray gun",
+   "brushes",
+   "sandpaper"
+  ],
+  "steps": [
+   "sand",
+   "prime",
+   "dry",
+   "paint coats"
+  ],
+  "captureNote": "Spray motion trajectories",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera with dust protection",
+   "tripod cameras"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Fabrication and Woodworking",
+   "task": "Painting and priming"
+  }
+ },
+ "directAnswer": "Victaman records painting and priming in real furniture or fabrication workshop settings in India (finishing booth): sand, prime, dry and paint coats.",
+ "faqs": [
+  {
+   "q": "What does one episode of painting and priming data look like?",
+   "a": "One episode covers the full activity from start to finish: sand, prime, dry and paint coats. It is recorded as egocentric video and third-person video, with primer, spray gun and brushes in frame."
+  },
+  {
+   "q": "Where is painting and priming recorded?",
+   "a": "In real furniture or fabrication workshop settings in India, typically a finishing booth."
+  },
+  {
+   "q": "Is painting and priming collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 15,
+ "media": {
+  "hero": "/media/seo/seo-task-woodworking-painting-priming-hero.jpg",
+  "objects": "/media/seo/seo-task-painting-priming-objects.jpg",
+  "videos": {
+   "main": "seo-task-woodworking-painting-priming-video"
+  }
+ }
+}

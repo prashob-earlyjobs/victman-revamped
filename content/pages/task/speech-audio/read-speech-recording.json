@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/speech-audio/read-speech-recording",
+ "slug": "speech-audio/read-speech-recording",
+ "number": 298,
+ "name": "Scripted read speech recording",
+ "primaryKeyword": "scripted read speech recording video data",
+ "secondaryKeywords": [
+  "scripted read speech recording dataset",
+  "scripted read speech recording training data",
+  "scripted read speech recording image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Scripted read speech recording Data Collection | Victaman",
+ "metaDescription": "Scripted read speech recording recorded in real consented speakers settings in India: read prompts, re-record errors, QC levels. Scoped per project with…",
+ "h1": "Scripted read speech recording data collection",
+ "angle": "Step-level protocol for scripted read speech recording: Clean baseline data for ASR and TTS",
+ "sections": [
+  "Direct answer",
+  "What the scripted read speech recording activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech audio",
+  "transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/government-services",
+   "label": "Government and Public Services"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/data-types/transcribed-speech-corpus",
+   "label": "Transcribed Speech Corpora"
+  }
+ ],
+ "parent": "Language, Speech and Audio",
+ "data": {
+  "name": "Scripted read speech recording",
+  "category": {
+   "slug": "speech-audio",
+   "name": "Language, Speech and Audio"
+  },
+  "businessType": "Consented speakers",
+  "environment": "quiet rooms",
+  "objects": [
+   "smartphone or USB mic",
+   "scripts"
+  ],
+  "steps": [
+   "read prompts",
+   "re-record errors",
+   "QC levels"
+  ],
+  "captureNote": "Clean baseline data for ASR and TTS",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "USB studio microphones",
+   "lavalier mics"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records scripted read speech recording in real consented speakers settings in India (quiet rooms): read prompts, re-record errors and QC levels.",
+ "faqs": [
+  {
+   "q": "What does one episode of scripted read speech recording data look like?",
+   "a": "One episode covers the full activity from start to finish: read prompts, re-record errors and QC levels. It is recorded as speech audio and transcripts, with smartphone or USB mic and scripts in frame."
+  },
+  {
+   "q": "Where is scripted read speech recording recorded?",
+   "a": "In real consented speakers settings in India, typically a quiet rooms."
+  },
+  {
+   "q": "Is scripted read speech recording collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 26,
+ "media": {
+  "hero": "/media/seo/seo-task-speech-audio-read-speech-recording-hero.jpg",
+  "objects": "/media/seo/seo-task-read-speech-recording-objects.jpg",
+  "videos": {
+   "main": "seo-task-speech-audio-read-speech-recording-video"
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/maithili-speech-data",
+ "slug": "maithili-speech-data",
+ "number": 348,
+ "name": "Maithili Speech Data",
+ "primaryKeyword": "maithili speech data collection",
+ "secondaryKeywords": [
+  "maithili speech dataset",
+  "maithili speech training data",
+  "maithili speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Maithili Speech Data Collection in India | Victaman",
+ "metaDescription": "Maithili Speech Data collected in India: Mithila region of Bihar. Delivered as WAV plus Devanagari transcripts.",
+ "h1": "Maithili Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Maithili speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Maithili Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Maithili Speech Data",
+  "group": "language",
+  "spec": [
+   "Mithila region of Bihar"
+  ],
+  "specText": "Mithila region of Bihar",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Devanagari transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Maithili",
+  "recruitedIn": [
+   {
+    "slug": "bihar",
+    "name": "Bihar",
+    "type": "state"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects maithili speech data in India to your specification: Mithila region of Bihar. Delivered as WAV plus Devanagari transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for maithili speech data?",
+   "a": "Mithila region of Bihar. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is maithili speech data delivered?",
+   "a": "WAV plus Devanagari transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 43,
+ "media": {
+  "hero": "/media/seo/seo-dt-maithili-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-maithili-speech-data-video",
+   "rig": "seo-dt-maithili-speech-data-rig"
+  }
+ }
+}

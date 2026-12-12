@@ -1,0 +1,159 @@
+{
+ "kind": "industry",
+ "path": "/industries/ev-charging",
+ "slug": "ev-charging",
+ "number": 84,
+ "name": "EV Charging and Battery Swapping",
+ "primaryKeyword": "ev charging and battery swapping AI training data",
+ "secondaryKeywords": [
+  "ev charging and battery swapping data collection",
+  "ev charging and battery swapping computer vision data",
+  "AI data for ev charging and battery swapping"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in ev charging and battery swapping",
+ "seoTitle": "AI Training Data for EV Charging and Battery Swapping | Victaman",
+ "metaDescription": "Real-world AI training data for ev charging and battery swapping: connector-insertion and swap automation. Collected in India with consent and QA.",
+ "h1": "AI training data for ev charging and battery swapping",
+ "angle": "Buyer-industry view: connector-insertion and swap automation; India context: swap stations serve e-rickshaws and two-wheelers",
+ "sections": [
+  "Direct answer",
+  "What EV Charging and Battery Swapping teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/solutions/thermal-inspection-data",
+   "label": "Thermal Inspection Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "EV Charging and Battery Swapping",
+  "buyersBuild": "connector-insertion and swap automation",
+  "goals": [
+   "connector-insertion",
+   "swap automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   }
+  ],
+  "indiaContext": "swap stations serve e-rickshaws and two-wheelers",
+  "modalities": [
+   "egocentric video",
+   "images",
+   "thermal imagery"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "thermal imagery",
+    "dataType": "thermal-infrared-imagery",
+    "spec": "radiometric thermal with emissivity notes"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "energy/rooftop-solar-installation",
+    "name": "Rooftop solar installation",
+    "businessType": "Solar EPC installer"
+   },
+   {
+    "key": "energy/solar-panel-cleaning",
+    "name": "Solar panel cleaning",
+    "businessType": "Solar O&M provider"
+   },
+   {
+    "key": "energy/ev-battery-swapping",
+    "name": "EV battery swapping",
+    "businessType": "Battery-swap operator"
+   },
+   {
+    "key": "energy/ev-charger-connection",
+    "name": "EV charger connection",
+    "businessType": "Charging hub operator"
+   },
+   {
+    "key": "energy/meter-reading-installation",
+    "name": "Electricity meter installation",
+    "businessType": "Utility contractor"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for EV charging and battery swapping teams building connector-insertion and swap automation. Swap stations serve e-rickshaws and two-wheelers.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside ev charging and battery swapping workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Swap stations serve e-rickshaws and two-wheelers."
+  },
+  {
+   "q": "What data do ev charging and battery swapping AI teams usually request?",
+   "a": "Projects are scoped around connector-insertion and swap automation, usually as egocentric video, images and thermal imagery."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 52,
+ "media": {
+  "hero": "/media/seo/seo-ind-ev-charging-hero.jpg",
+  "image": "/media/seo/seo-ind-ev-charging-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-ev-charging-video"
+  }
+ }
+}

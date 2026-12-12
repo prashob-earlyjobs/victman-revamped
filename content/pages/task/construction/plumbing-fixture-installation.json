@@ -1,0 +1,148 @@
+{
+ "kind": "task",
+ "path": "/tasks/construction/plumbing-fixture-installation",
+ "slug": "construction/plumbing-fixture-installation",
+ "number": 150,
+ "name": "Plumbing fixture installation",
+ "primaryKeyword": "plumbing fixture installation video data",
+ "secondaryKeywords": [
+  "plumbing fixture installation dataset",
+  "plumbing fixture installation training data",
+  "egocentric plumbing fixture installation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Plumbing fixture installation Data Collection | Victaman",
+ "metaDescription": "Plumbing fixture installation recorded in real plumbing contractor settings in India: shut supply, remove old fixture, tape threads. Scoped per project with…",
+ "h1": "Plumbing fixture installation data collection",
+ "angle": "Step-level protocol for plumbing fixture installation: Fine thread work benefits from close-range inserts",
+ "sections": [
+  "Direct answer",
+  "What the plumbing fixture installation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  },
+  {
+   "href": "/industries/heavy-equipment",
+   "label": "Construction and Heavy Equipment"
+  },
+  {
+   "href": "/industries/construction-real-estate",
+   "label": "Construction and Real Estate"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Construction and Skilled Trades",
+ "data": {
+  "name": "Plumbing fixture installation",
+  "category": {
+   "slug": "construction",
+   "name": "Construction and Skilled Trades"
+  },
+  "businessType": "Plumbing contractor",
+  "environment": "bathroom and kitchen",
+  "objects": [
+   "taps",
+   "mixers",
+   "PTFE tape",
+   "spanners"
+  ],
+  "steps": [
+   "shut supply",
+   "remove old fixture",
+   "tape threads",
+   "install",
+   "leak test"
+  ],
+  "captureNote": "Fine thread work benefits from close-range inserts",
+  "source": "PDF",
+  "equipment": [
+   "helmet-mounted camera",
+   "chest mount",
+   "ruggedised phones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Construction and Trades",
+   "task": "Plumbing fixture installation"
+  }
+ },
+ "directAnswer": "Victaman records plumbing fixture installation in real plumbing contractor settings in India (bathroom and kitchen): shut supply, remove old fixture, tape threads, install and leak test.",
+ "faqs": [
+  {
+   "q": "What does one episode of plumbing fixture installation data look like?",
+   "a": "One episode covers the full activity from start to finish: shut supply, remove old fixture, tape threads, install and leak test. It is recorded as egocentric video and third-person video, with taps, mixers and PTFE tape in frame."
+  },
+  {
+   "q": "Where is plumbing fixture installation recorded?",
+   "a": "In real plumbing contractor settings in India, typically a bathroom and kitchen."
+  },
+  {
+   "q": "Is plumbing fixture installation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 124,
+ "media": {
+  "hero": "/media/seo/seo-task-construction-plumbing-fixture-installation-hero.jpg",
+  "objects": "/media/seo/seo-task-plumbing-fixture-installation-objects.jpg",
+  "videos": {
+   "main": "seo-task-construction-plumbing-fixture-installation-video"
+  }
+ }
+}

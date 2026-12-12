@@ -74,7 +74,8 @@ export function ClusterMap({
               }`}
             >
               {cluster.chips.map((chip) => (
-                <li key={chip.href}>
+                <li key={chip.label}>
+                  {chip.href ? (
                   <Link
                     href={chip.href}
                     className={`inline-flex max-w-full rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
@@ -85,6 +86,11 @@ export function ClusterMap({
                   >
                     <span className="truncate">{chip.label}</span>
                   </Link>
+                  ) : (
+                    <span className="inline-flex max-w-full rounded-full border border-line bg-surface px-3 py-1 text-xs font-medium text-muted">
+                      <span className="truncate">{chip.label}</span>
+                    </span>
+                  )}
                 </li>
               ))}
             </ul>

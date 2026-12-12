@@ -1,0 +1,146 @@
+{
+ "kind": "task",
+ "path": "/tasks/fashion/leather-goods-non-stitch",
+ "slug": "fashion/leather-goods-non-stitch",
+ "number": 193,
+ "name": "Leather goods manufacturing without stitching",
+ "primaryKeyword": "leather goods manufacturing without stitching video data",
+ "secondaryKeywords": [
+  "leather goods manufacturing without stitching dataset",
+  "leather goods manufacturing without stitching training data",
+  "egocentric leather goods manufacturing without stitching video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Leather goods manufacturing without stitching Data Collection |…",
+ "metaDescription": "Leather goods manufacturing without stitching recorded in real leather goods workshop settings in India: cut pattern, skive, glue. Scoped per project with…",
+ "h1": "Leather goods manufacturing without stitching data collection",
+ "angle": "Step-level protocol for leather goods manufacturing without stitching: Kept distinct from stitching per the source description",
+ "sections": [
+  "Direct answer",
+  "What the leather goods manufacturing without stitching activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/tasks/fashion/shoemaking",
+   "label": "Shoemaking"
+  },
+  {
+   "href": "/tasks/fashion/hanging-ironing-clothes",
+   "label": "Hanging and ironing clothes"
+  },
+  {
+   "href": "/tasks/fashion/bridal-dress-jewellery-cleaning",
+   "label": "Cleaning bridal dresses and jewellery"
+  },
+  {
+   "href": "/tasks/fashion/fabric-assembly",
+   "label": "Fabric assembly"
+  },
+  {
+   "href": "/tasks/fashion/garment-packing",
+   "label": "Garment packing"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/footwear-leather",
+   "label": "Footwear and Leather"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Fashion and Garment Manufacturing",
+ "data": {
+  "name": "Leather goods manufacturing without stitching",
+  "category": {
+   "slug": "fashion",
+   "name": "Fashion and Garment Manufacturing"
+  },
+  "businessType": "Leather goods workshop",
+  "environment": "cutting and finishing bench",
+  "objects": [
+   "leather sheets",
+   "cutters",
+   "edge paint",
+   "adhesives"
+  ],
+  "steps": [
+   "cut pattern",
+   "skive",
+   "glue",
+   "edge-finish"
+  ],
+  "captureNote": "Kept distinct from stitching per the source description",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Fashion",
+   "task": "Leather goods manufacturing without stitching"
+  }
+ },
+ "directAnswer": "Victaman records leather goods manufacturing without stitching in real leather goods workshop settings in India (cutting and finishing bench): cut pattern, skive, glue and edge-finish.",
+ "faqs": [
+  {
+   "q": "What does one episode of leather goods manufacturing without stitching data look like?",
+   "a": "One episode covers the full activity from start to finish: cut pattern, skive, glue and edge-finish. It is recorded as egocentric video and close-range video, with leather sheets, cutters and edge paint in frame."
+  },
+  {
+   "q": "Where is leather goods manufacturing without stitching recorded?",
+   "a": "In real leather goods workshop settings in India, typically a cutting and finishing bench."
+  },
+  {
+   "q": "Is leather goods manufacturing without stitching collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 132,
+ "media": {
+  "hero": "/media/seo/seo-task-fashion-leather-goods-non-stitch-hero.jpg",
+  "objects": "/media/seo/seo-task-leather-goods-non-stitch-objects.jpg",
+  "videos": {
+   "main": "seo-task-fashion-leather-goods-non-stitch-video"
+  }
+ }
+}

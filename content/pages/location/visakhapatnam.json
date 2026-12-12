@@ -1,0 +1,112 @@
+{
+ "kind": "location",
+ "path": "/locations/visakhapatnam",
+ "slug": "visakhapatnam",
+ "number": 434,
+ "name": "Visakhapatnam",
+ "primaryKeyword": "data collection visakhapatnam",
+ "secondaryKeywords": [
+  "AI data collection visakhapatnam",
+  "video data collection visakhapatnam",
+  "telugu speech data visakhapatnam"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Visakhapatnam | Victaman",
+ "metaDescription": "Real-world AI data collection in Visakhapatnam: port logistics, steel; speech in Telugu.",
+ "h1": "AI data collection in Visakhapatnam",
+ "angle": "City page anchored on real clusters: port logistics",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Visakhapatnam, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/andhra-pradesh",
+   "label": "Andhra Pradesh"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-types/telugu-speech-data",
+   "label": "Telugu Speech Data"
+  }
+ ],
+ "parent": "Andhra Pradesh",
+ "data": {
+  "name": "Visakhapatnam",
+  "type": "city",
+  "parent": {
+   "slug": "andhra-pradesh",
+   "name": "Andhra Pradesh"
+  },
+  "clusters": [
+   "port logistics",
+   "steel",
+   "pharmaceuticals",
+   "aquaculture"
+  ],
+  "languages": [
+   "Telugu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Visakhapatnam, around port logistics, steel, pharmaceuticals, aquaculture; speech projects can cover Telugu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Visakhapatnam?",
+   "a": "Partner coverage in Visakhapatnam is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Visakhapatnam?",
+   "a": "Work linked to port logistics, steel, pharmaceuticals, aquaculture, plus speech in Telugu."
+  }
+ ],
+ "live": true,
+ "rank": 44,
+ "media": {
+  "hero": "/media/seo/seo-loc-visakhapatnam-hero.jpg",
+  "cluster": "/media/seo/seo-loc-visakhapatnam-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-visakhapatnam-task-0.jpg",
+   "/media/seo/seo-loc-visakhapatnam-task-1.jpg",
+   "/media/seo/seo-loc-visakhapatnam-task-2.jpg",
+   "/media/seo/seo-loc-visakhapatnam-task-3.jpg",
+   "/media/seo/seo-loc-visakhapatnam-task-4.jpg",
+   "/media/seo/seo-loc-visakhapatnam-task-5.jpg"
+  ]
+ }
+}

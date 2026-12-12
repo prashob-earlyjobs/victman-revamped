@@ -1,0 +1,131 @@
+{
+ "kind": "task",
+ "path": "/tasks/healthcare/wheelchair-assistance-simulated",
+ "slug": "healthcare/wheelchair-assistance-simulated",
+ "number": 212,
+ "name": "Mobility assistance (simulated)",
+ "primaryKeyword": "mobility assistance (simulated) video data",
+ "secondaryKeywords": [
+  "mobility assistance (simulated) dataset",
+  "mobility assistance (simulated) training data",
+  "mobility assistance (simulated) image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Mobility assistance (simulated) Data Collection | Victaman",
+ "metaDescription": "Mobility assistance (simulated) recorded in real care training institute settings in India: position chair, lock brakes, assist transfer. Scoped per project…",
+ "h1": "Mobility assistance (simulated) data collection",
+ "angle": "Step-level protocol for mobility assistance (simulated): Actors or trainees only, never patients without formal approval",
+ "sections": [
+  "Direct answer",
+  "What the mobility assistance (simulated) activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/tasks/healthcare/hospital-supply-restocking",
+   "label": "Hospital supply restocking"
+  },
+  {
+   "href": "/tasks/healthcare/instrument-tray-prep-simulated",
+   "label": "Surgical instrument tray preparation (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/pharmacy-dispensing",
+   "label": "Pharmacy shelf picking and dispensing"
+  },
+  {
+   "href": "/tasks/healthcare/hand-hygiene-ppe-donning",
+   "label": "Hand hygiene and PPE donning"
+  },
+  {
+   "href": "/industries/hospitals",
+   "label": "Hospitals (Non-Clinical Operations)"
+  },
+  {
+   "href": "/industries/care-training",
+   "label": "Care and Nursing Training"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Healthcare and Life Sciences",
+ "data": {
+  "name": "Mobility assistance (simulated)",
+  "category": {
+   "slug": "healthcare",
+   "name": "Healthcare and Life Sciences"
+  },
+  "businessType": "Care training institute",
+  "environment": "training ward",
+  "objects": [
+   "wheelchair",
+   "transfer board"
+  ],
+  "steps": [
+   "position chair",
+   "lock brakes",
+   "assist transfer"
+  ],
+  "captureNote": "Actors or trainees only, never patients without formal approval",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records mobility assistance (simulated) in real care training institute settings in India (training ward): position chair, lock brakes and assist transfer.",
+ "faqs": [
+  {
+   "q": "What does one episode of mobility assistance (simulated) data look like?",
+   "a": "One episode covers the full activity from start to finish: position chair, lock brakes and assist transfer. It is recorded as video and images, with wheelchair and transfer board in frame."
+  },
+  {
+   "q": "Where is mobility assistance (simulated) recorded?",
+   "a": "In real care training institute settings in India, typically a training ward."
+  },
+  {
+   "q": "Is mobility assistance (simulated) collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 136,
+ "media": {
+  "hero": "/media/seo/seo-task-healthcare-wheelchair-assistance-simulated-hero.jpg",
+  "objects": "/media/seo/seo-task-wheelchair-assistance-simulated-objects.jpg",
+  "videos": {
+   "main": "seo-task-healthcare-wheelchair-assistance-simulated-video"
+  }
+ }
+}

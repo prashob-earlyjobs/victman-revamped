@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/woodworking/furniture-assembly",
+ "slug": "woodworking/furniture-assembly",
+ "number": 321,
+ "name": "Furniture assembly",
+ "primaryKeyword": "furniture assembly video data",
+ "secondaryKeywords": [
+  "furniture assembly dataset",
+  "furniture assembly training data",
+  "egocentric furniture assembly video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Furniture assembly Data Collection | Victaman",
+ "metaDescription": "Furniture assembly recorded in real furniture maker or installer settings in India: lay out parts, fasten, align. Scoped per project with consent.",
+ "h1": "Furniture assembly data collection",
+ "angle": "Step-level protocol for furniture assembly: Sequential assembly with instructions",
+ "sections": [
+  "Direct answer",
+  "What the furniture assembly activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/tasks/woodworking/painting-priming",
+   "label": "Painting and priming"
+  },
+  {
+   "href": "/tasks/woodworking/general-woodworking",
+   "label": "Woodworking"
+  },
+  {
+   "href": "/tasks/woodworking/wood-carving-sawing",
+   "label": "Wood carving and sawing"
+  },
+  {
+   "href": "/tasks/woodworking/wood-planing-shaping",
+   "label": "Wood planing and shaping"
+  },
+  {
+   "href": "/industries/furniture",
+   "label": "Furniture"
+  },
+  {
+   "href": "/industries/steel-metals",
+   "label": "Steel and Metals"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Woodworking and Fabrication",
+ "data": {
+  "name": "Furniture assembly",
+  "category": {
+   "slug": "woodworking",
+   "name": "Woodworking and Fabrication"
+  },
+  "businessType": "Furniture maker or installer",
+  "environment": "assembly area",
+  "objects": [
+   "panels",
+   "cam locks",
+   "drill"
+  ],
+  "steps": [
+   "lay out parts",
+   "fasten",
+   "align",
+   "level"
+  ],
+  "captureNote": "Sequential assembly with instructions",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera with dust protection",
+   "tripod cameras"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records furniture assembly in real furniture maker or installer settings in India (assembly area): lay out parts, fasten, align and level.",
+ "faqs": [
+  {
+   "q": "What does one episode of furniture assembly data look like?",
+   "a": "One episode covers the full activity from start to finish: lay out parts, fasten, align and level. It is recorded as egocentric video and third-person video, with panels, cam locks and drill in frame."
+  },
+  {
+   "q": "Where is furniture assembly recorded?",
+   "a": "In real furniture maker or installer settings in India, typically a assembly area."
+  },
+  {
+   "q": "Is furniture assembly collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 168,
+ "media": {
+  "hero": "/media/seo/seo-task-woodworking-furniture-assembly-hero.jpg",
+  "objects": "/media/seo/seo-task-furniture-assembly-objects.jpg",
+  "videos": {
+   "main": "seo-task-woodworking-furniture-assembly-video"
+  }
+ }
+}

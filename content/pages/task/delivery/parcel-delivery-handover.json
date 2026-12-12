@@ -1,0 +1,134 @@
+{
+ "kind": "task",
+ "path": "/tasks/delivery/parcel-delivery-handover",
+ "slug": "delivery/parcel-delivery-handover",
+ "number": 159,
+ "name": "Parcel delivery and handover",
+ "primaryKeyword": "parcel delivery and handover video data",
+ "secondaryKeywords": [
+  "parcel delivery and handover dataset",
+  "parcel delivery and handover training data",
+  "egocentric parcel delivery and handover video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Parcel delivery and handover Data Collection | Victaman",
+ "metaDescription": "Parcel delivery and handover recorded in real logistics delivery partner settings in India: park, locate address, scan. Scoped per project with consent.",
+ "h1": "Parcel delivery and handover data collection",
+ "angle": "Step-level protocol for parcel delivery and handover: Recipient consent and face blurring required",
+ "sections": [
+  "Direct answer",
+  "What the parcel delivery and handover activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "helmet video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/tasks/delivery/food-delivery-pickup",
+   "label": "Food order pickup at restaurant"
+  },
+  {
+   "href": "/tasks/delivery/two-wheeler-delivery-riding",
+   "label": "Two-wheeler delivery riding"
+  },
+  {
+   "href": "/tasks/delivery/field-technician-visit",
+   "label": "Field technician installation visit"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Delivery, Last-Mile and Field Service",
+ "data": {
+  "name": "Parcel delivery and handover",
+  "category": {
+   "slug": "delivery",
+   "name": "Delivery, Last-Mile and Field Service"
+  },
+  "businessType": "Logistics delivery partner",
+  "environment": "doorsteps (consented)",
+  "objects": [
+   "parcels",
+   "scanner",
+   "bike"
+  ],
+  "steps": [
+   "park",
+   "locate address",
+   "scan",
+   "hand over"
+  ],
+  "captureNote": "Recipient consent and face blurring required",
+  "source": "Expansion",
+  "equipment": [
+   "helmet cameras",
+   "smartphones",
+   "GPS loggers"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records parcel delivery and handover in real logistics delivery partner settings in India (doorsteps (consented)): park, locate address, scan and hand over.",
+ "faqs": [
+  {
+   "q": "What does one episode of parcel delivery and handover data look like?",
+   "a": "One episode covers the full activity from start to finish: park, locate address, scan and hand over. It is recorded as helmet video and egocentric video, with parcels, scanner and bike in frame."
+  },
+  {
+   "q": "Where is parcel delivery and handover recorded?",
+   "a": "In real logistics delivery partner settings in India, typically a doorsteps (consented)."
+  },
+  {
+   "q": "Is parcel delivery and handover collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 37,
+ "media": {
+  "hero": "/media/seo/seo-task-delivery-parcel-delivery-handover-hero.jpg",
+  "objects": "/media/seo/seo-task-parcel-delivery-handover-objects.jpg",
+  "videos": {
+   "main": "seo-task-delivery-parcel-delivery-handover-video"
+  }
+ }
+}

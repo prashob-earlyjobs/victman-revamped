@@ -1,0 +1,208 @@
+{
+ "kind": "category",
+ "path": "/data-collection/drone",
+ "slug": "drone",
+ "number": 22,
+ "name": "Drone, Aerial and Geospatial Data Data Collection",
+ "primaryKeyword": "drone, aerial geospatial data data collection",
+ "secondaryKeywords": [
+  "drone, aerial training data",
+  "drone, aerial video dataset India",
+  "aerial images drone, aerial"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Drone, Aerial and Geospatial Data Data Collection in India |…",
+ "metaDescription": "Drone, Aerial and Geospatial Data data collection in India: aerial imagery, mapping and inspection footage. 4 tasks, recorded as aerial images and more.",
+ "h1": "Drone, Aerial and Geospatial Data data collection",
+ "angle": "Hub for 4 drone, aerial and geospatial data tasks with environments, equipment and consent level (high sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What drone, aerial and geospatial data data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "aerial images",
+  "video",
+  "orthomosaics"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/tasks/drone/construction-progress-capture",
+   "label": "Construction progress aerial capture"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  },
+  {
+   "href": "/tasks/drone/infrastructure-corridor-mapping",
+   "label": "Infrastructure corridor mapping"
+  },
+  {
+   "href": "/industries/heavy-equipment",
+   "label": "Construction and Heavy Equipment"
+  },
+  {
+   "href": "/industries/construction-real-estate",
+   "label": "Construction and Real Estate"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/industries/agritech",
+   "label": "Agritech"
+  },
+  {
+   "href": "/industries/solar-renewables",
+   "label": "Solar and Renewables"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/geospatial-data",
+   "label": "Geospatial Data"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  },
+  {
+   "href": "/solutions/drone-inspection-imagery",
+   "label": "Drone Inspection Imagery"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Drone, Aerial and Geospatial Data",
+  "recorded": "aerial imagery, mapping and inspection footage",
+  "environments": [
+   "farms",
+   "construction sites",
+   "solar parks",
+   "infrastructure corridors"
+  ],
+  "modalities": [
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS"
+  ],
+  "equipment": [
+   "DGCA-compliant drones via licensed remote pilots"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "drone/agricultural-drone-survey",
+    "name": "Agricultural drone survey",
+    "businessType": "Licensed drone operator",
+    "environment": "farmland"
+   },
+   {
+    "key": "drone/construction-progress-capture",
+    "name": "Construction progress aerial capture",
+    "businessType": "Licensed drone operator",
+    "environment": "construction sites"
+   },
+   {
+    "key": "drone/solar-park-inspection",
+    "name": "Solar park drone inspection",
+    "businessType": "Licensed drone operator",
+    "environment": "solar parks"
+   },
+   {
+    "key": "drone/infrastructure-corridor-mapping",
+    "name": "Infrastructure corridor mapping",
+    "businessType": "Licensed drone operator",
+    "environment": "roads and power lines"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "aerial images",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "orthomosaics",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects drone, aerial and geospatial data data in India: aerial imagery, mapping and inspection footage, recorded as aerial images, video and orthomosaics in real farms and construction sites.",
+ "faqs": [
+  {
+   "q": "What kind of drone, aerial and geospatial data data can Victaman collect?",
+   "a": "Aerial imagery, mapping and inspection footage, recorded as aerial images, video, orthomosaics and GPS."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture."
+  }
+ ],
+ "live": true,
+ "rank": 31,
+ "media": {
+  "hero": "/media/seo/seo-dc-drone-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-drone-env-0.jpg",
+   "/media/seo/seo-dc-drone-env-1.jpg",
+   "/media/seo/seo-dc-drone-env-2.jpg",
+   "/media/seo/seo-dc-drone-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-drone-video",
+   "taskExplorer": "seo-dc-drone-task"
+  }
+ }
+}

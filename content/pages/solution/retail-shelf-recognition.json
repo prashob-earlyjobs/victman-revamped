@@ -1,0 +1,100 @@
+{
+ "kind": "solution",
+ "path": "/solutions/retail-shelf-recognition",
+ "slug": "retail-shelf-recognition",
+ "number": 485,
+ "name": "Retail Shelf Recognition Data",
+ "primaryKeyword": "retail shelf recognition data",
+ "secondaryKeywords": [
+  "shelf images for retail CV teams",
+  "retail CV teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "retail CV teams",
+ "seoTitle": "Retail Shelf Recognition Data | Victaman",
+ "metaDescription": "Retail Shelf Recognition Data from India for retail CV teams: shelf images; video, collected with consent and validated against agreed criteria.",
+ "h1": "Retail Shelf Recognition Data",
+ "angle": "Problem-first: need dense, messy real shelves",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "shelf images; video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Retail Shelf Recognition Data",
+  "buyer": "retail CV teams",
+  "problem": "need dense, messy real shelves",
+  "dataMix": [
+   "shelf images",
+   "video"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   }
+  ]
+ },
+ "directAnswer": "For retail CV teams who need dense, messy real shelves, Victaman collects shelf images and video in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help retail CV teams?",
+   "a": "Retail CV teams need dense, messy real shelves. We scope and collect shelf images and video in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first retail shelf recognition data delivery contain?",
+   "a": "A pilot batch of shelf images and video with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 35,
+ "media": {
+  "hero": "/media/seo/seo-sol-retail-shelf-recognition-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-retail-shelf-recognition-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-retail-shelf-recognition-video",
+   "dataMix": "seo-sol-retail-shelf-recognition-mix"
+  }
+ }
+}

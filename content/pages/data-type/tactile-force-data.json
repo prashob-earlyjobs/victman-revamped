@@ -1,0 +1,88 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/tactile-force-data",
+ "slug": "tactile-force-data",
+ "number": 365,
+ "name": "Tactile and Force Sensor Data",
+ "primaryKeyword": "tactile and force sensor data collection",
+ "secondaryKeywords": [
+  "tactile and force sensor dataset",
+  "tactile and force sensor training data",
+  "tactile and force sensor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Tactile and Force Sensor Data Collection in India | Victaman",
+ "metaDescription": "Tactile and Force Sensor Data collected in India: pressure maps and force/torque streams time-aligned with video. Delivered as HDF5/CSV.",
+ "h1": "Tactile and Force Sensor Data collection",
+ "angle": "Modality specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Tactile and Force Sensor Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Tactile and Force Sensor Data",
+  "group": "modality",
+  "spec": [
+   "pressure maps and force/torque streams time-aligned with video"
+  ],
+  "specText": "pressure maps and force/torque streams time-aligned with video",
+  "equipment": [
+   "tactile gloves",
+   "F/T sensors via partner labs"
+  ],
+  "delivery": "HDF5/CSV",
+  "usedBy": [
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects tactile and force sensor data in India to your specification: pressure maps and force/torque streams time-aligned with video. Delivered as HDF5/CSV.",
+ "faqs": [
+  {
+   "q": "What specification do you use for tactile and force sensor data?",
+   "a": "Pressure maps and force/torque streams time-aligned with video. Equipment is usually tactile gloves or F/T sensors via partner labs. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is tactile and force sensor data delivered?",
+   "a": "HDF5/CSV."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 16,
+ "media": {
+  "hero": "/media/seo/seo-dt-tactile-force-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-tactile-force-data-video",
+   "rig": "seo-dt-tactile-force-data-rig"
+  }
+ }
+}

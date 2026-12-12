@@ -1,0 +1,200 @@
+{
+ "kind": "category",
+ "path": "/data-collection/speech-audio",
+ "slug": "speech-audio",
+ "number": 49,
+ "name": "Language, Speech and Audio Data Collection",
+ "primaryKeyword": "language, speech audio data collection",
+ "secondaryKeywords": [
+  "language, speech training data",
+  "language, speech video dataset India",
+  "speech audio language, speech"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Language, Speech and Audio Data Collection in India | Victaman",
+ "metaDescription": "Language, Speech and Audio data collection in India: read, spontaneous and conversational speech plus environmental audio. 5 tasks, recorded as speech audio…",
+ "h1": "Language, Speech and Audio data collection",
+ "angle": "Hub for 5 language, speech and audio tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What language, speech and audio data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech audio",
+  "transcripts",
+  "ambient audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/government-services",
+   "label": "Government and Public Services"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/data-types/transcribed-speech-corpus",
+   "label": "Transcribed Speech Corpora"
+  },
+  {
+   "href": "/solutions/ai-research-labs",
+   "label": "Data Collection for AI Research Labs"
+  },
+  {
+   "href": "/solutions/foundation-model-developers",
+   "label": "Data Collection for Foundation Model Developers"
+  },
+  {
+   "href": "/solutions/generative-ai-companies",
+   "label": "Data Collection for Generative AI Companies"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Language, Speech and Audio",
+  "recorded": "read, spontaneous and conversational speech plus environmental audio",
+  "environments": [
+   "homes",
+   "studios",
+   "offices",
+   "streets",
+   "vehicles"
+  ],
+  "modalities": [
+   "speech audio",
+   "transcripts",
+   "ambient audio"
+  ],
+  "equipment": [
+   "smartphones",
+   "USB studio microphones",
+   "lavalier mics"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "speech-audio/read-speech-recording",
+    "name": "Scripted read speech recording",
+    "businessType": "Consented speakers",
+    "environment": "quiet rooms"
+   },
+   {
+    "key": "speech-audio/conversational-speech",
+    "name": "Two-party conversational speech",
+    "businessType": "Consented speaker pairs",
+    "environment": "homes and offices"
+   },
+   {
+    "key": "speech-audio/scripted-call-roleplay",
+    "name": "Scripted customer-service role-play",
+    "businessType": "Consented speakers",
+    "environment": "home offices"
+   },
+   {
+    "key": "speech-audio/noisy-environment-speech",
+    "name": "Speech in noisy environments",
+    "businessType": "Consented speakers",
+    "environment": "markets; traffic; kitchens"
+   },
+   {
+    "key": "speech-audio/wake-word-commands",
+    "name": "Wake-word and command recording",
+    "businessType": "Consented speakers",
+    "environment": "homes"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "speech audio",
+    "dataType": "speech-data",
+    "spec": "16–48 kHz, speaker metadata"
+   },
+   {
+    "name": "transcripts",
+    "dataType": "transcribed-speech-corpus",
+    "spec": "verbatim or clean transcripts, timestamps"
+   },
+   {
+    "name": "ambient audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects language, speech and audio data in India: read, spontaneous and conversational speech plus environmental audio, recorded as speech audio, transcripts and ambient audio in real homes and studios.",
+ "faqs": [
+  {
+   "q": "What kind of language, speech and audio data can Victaman collect?",
+   "a": "Read, spontaneous and conversational speech plus environmental audio, recorded as speech audio, transcripts and ambient audio."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 26,
+ "media": {
+  "hero": "/media/seo/seo-dc-speech-audio-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-speech-audio-env-0.jpg",
+   "/media/seo/seo-dc-speech-audio-env-1.jpg",
+   "/media/seo/seo-dc-speech-audio-env-2.jpg",
+   "/media/seo/seo-dc-speech-audio-env-3.jpg",
+   "/media/seo/seo-dc-speech-audio-env-4.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-speech-audio-video",
+   "taskExplorer": "seo-dc-speech-audio-task"
+  }
+ }
+}

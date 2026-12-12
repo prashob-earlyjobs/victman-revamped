@@ -1,0 +1,115 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/punjabi-speech-data",
+ "slug": "punjabi-speech-data",
+ "number": 357,
+ "name": "Punjabi Speech Data",
+ "primaryKeyword": "punjabi speech data collection",
+ "secondaryKeywords": [
+  "punjabi speech dataset",
+  "punjabi speech training data",
+  "punjabi speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Punjabi Speech Data Collection in India | Victaman",
+ "metaDescription": "Punjabi Speech Data collected in India: Majhi, Doabi and Malwai varieties. Delivered as WAV plus Gurmukhi transcripts.",
+ "h1": "Punjabi Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Punjabi speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Punjabi Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Punjabi Speech Data",
+  "group": "language",
+  "spec": [
+   "Majhi",
+   "Doabi and Malwai varieties"
+  ],
+  "specText": "Majhi, Doabi and Malwai varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Gurmukhi transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Punjabi",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "punjab",
+    "name": "Punjab",
+    "type": "state"
+   },
+   {
+    "slug": "delhi-ncr",
+    "name": "Delhi NCR",
+    "type": "region"
+   },
+   {
+    "slug": "ludhiana",
+    "name": "Ludhiana",
+    "type": "city"
+   },
+   {
+    "slug": "jalandhar",
+    "name": "Jalandhar",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects punjabi speech data in India to your specification: Majhi, Doabi and Malwai varieties. Delivered as WAV plus Gurmukhi transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for punjabi speech data?",
+   "a": "Majhi, Doabi and Malwai varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is punjabi speech data delivered?",
+   "a": "WAV plus Gurmukhi transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 40,
+ "media": {
+  "hero": "/media/seo/seo-dt-punjabi-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-punjabi-speech-data-video",
+   "rig": "seo-dt-punjabi-speech-data-rig"
+  }
+ }
+}

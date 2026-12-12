@@ -28,6 +28,7 @@
   --color-lilac-ink: #4a2fb0;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-bricolage);
 }
 
 html {
@@ -39,9 +40,24 @@ body {
   color: var(--color-ink);
 }
 
+/* Headings use Bricolage Grotesque; body stays Geist. Remove this block to revert. */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
 /* Vivid media: slight punch without looking processed. */
 .media-vivid {
   filter: saturate(1.1) contrast(1.05);
+}
+
+/* Crop AI watermark sparkle at bottom-right; parent needs overflow-hidden. */
+.media-crop {
+  transform: scale(1.12);
+  transform-origin: top left;
 }
 
 /* Hero mosaic: seamless vertical drift (track is duplicated once). */

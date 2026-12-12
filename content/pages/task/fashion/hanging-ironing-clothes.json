@@ -1,0 +1,145 @@
+{
+ "kind": "task",
+ "path": "/tasks/fashion/hanging-ironing-clothes",
+ "slug": "fashion/hanging-ironing-clothes",
+ "number": 192,
+ "name": "Hanging and ironing clothes",
+ "primaryKeyword": "hanging and ironing clothes video data",
+ "secondaryKeywords": [
+  "hanging and ironing clothes dataset",
+  "hanging and ironing clothes training data",
+  "egocentric hanging and ironing clothes video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hanging and ironing clothes Data Collection | Victaman",
+ "metaDescription": "Hanging and ironing clothes recorded in real boutique or garment store settings in India: unpack, steam, hang. Scoped per project with consent.",
+ "h1": "Hanging and ironing clothes data collection",
+ "angle": "Step-level protocol for hanging and ironing clothes: Hanger manipulation is a classic robotics challenge",
+ "sections": [
+  "Direct answer",
+  "What the hanging and ironing clothes activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/tasks/fashion/shoemaking",
+   "label": "Shoemaking"
+  },
+  {
+   "href": "/tasks/fashion/bridal-dress-jewellery-cleaning",
+   "label": "Cleaning bridal dresses and jewellery"
+  },
+  {
+   "href": "/tasks/fashion/leather-goods-non-stitch",
+   "label": "Leather goods manufacturing without stitching"
+  },
+  {
+   "href": "/tasks/fashion/fabric-assembly",
+   "label": "Fabric assembly"
+  },
+  {
+   "href": "/tasks/fashion/garment-packing",
+   "label": "Garment packing"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/footwear-leather",
+   "label": "Footwear and Leather"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Fashion and Garment Manufacturing",
+ "data": {
+  "name": "Hanging and ironing clothes",
+  "category": {
+   "slug": "fashion",
+   "name": "Fashion and Garment Manufacturing"
+  },
+  "businessType": "Boutique or garment store",
+  "environment": "store backroom",
+  "objects": [
+   "hangers",
+   "steamer",
+   "iron"
+  ],
+  "steps": [
+   "unpack",
+   "steam",
+   "hang",
+   "arrange by size"
+  ],
+  "captureNote": "Hanger manipulation is a classic robotics challenge",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Fashion",
+   "task": "Hanging and ironing clothes"
+  }
+ },
+ "directAnswer": "Victaman records hanging and ironing clothes in real boutique or garment store settings in India (store backroom): unpack, steam, hang and arrange by size.",
+ "faqs": [
+  {
+   "q": "What does one episode of hanging and ironing clothes data look like?",
+   "a": "One episode covers the full activity from start to finish: unpack, steam, hang and arrange by size. It is recorded as egocentric video and close-range video, with hangers, steamer and iron in frame."
+  },
+  {
+   "q": "Where is hanging and ironing clothes recorded?",
+   "a": "In real boutique or garment store settings in India, typically a store backroom."
+  },
+  {
+   "q": "Is hanging and ironing clothes collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 52,
+ "media": {
+  "hero": "/media/seo/seo-task-fashion-hanging-ironing-clothes-hero.jpg",
+  "objects": "/media/seo/seo-task-hanging-ironing-clothes-objects.jpg",
+  "videos": {
+   "main": "seo-task-fashion-hanging-ironing-clothes-video"
+  }
+ }
+}

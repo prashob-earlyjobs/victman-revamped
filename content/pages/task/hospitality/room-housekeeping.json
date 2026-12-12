@@ -1,0 +1,138 @@
+{
+ "kind": "task",
+ "path": "/tasks/hospitality/room-housekeeping",
+ "slug": "hospitality/room-housekeeping",
+ "number": 222,
+ "name": "Hotel room housekeeping",
+ "primaryKeyword": "hotel room housekeeping video data",
+ "secondaryKeywords": [
+  "hotel room housekeeping dataset",
+  "hotel room housekeeping training data",
+  "egocentric hotel room housekeeping video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hotel room housekeeping Data Collection | Victaman",
+ "metaDescription": "Hotel room housekeeping recorded in real hotel settings in India: strip bed, make bed, dust. Scoped per project with consent.",
+ "h1": "Hotel room housekeeping data collection",
+ "angle": "Step-level protocol for hotel room housekeeping: Canonical home-like robotics task in a controllable setting",
+ "sections": [
+  "Direct answer",
+  "What the hotel room housekeeping activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/amenity-restocking",
+   "label": "Hotel amenity restocking"
+  },
+  {
+   "href": "/tasks/hospitality/bathroom-deep-cleaning",
+   "label": "Hotel bathroom deep cleaning"
+  },
+  {
+   "href": "/tasks/hospitality/pool-spa-maintenance",
+   "label": "Hotel pool and spa maintenance"
+  },
+  {
+   "href": "/tasks/hospitality/luggage-handling",
+   "label": "Luggage handling"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Hospitality and Housekeeping",
+ "data": {
+  "name": "Hotel room housekeeping",
+  "category": {
+   "slug": "hospitality",
+   "name": "Hospitality and Housekeeping"
+  },
+  "businessType": "Hotel",
+  "environment": "guest rooms",
+  "objects": [
+   "linen",
+   "trolley",
+   "cleaning supplies"
+  ],
+  "steps": [
+   "strip bed",
+   "make bed",
+   "dust",
+   "restock",
+   "inspect"
+  ],
+  "captureNote": "Canonical home-like robotics task in a controllable setting",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Hospitality and Housekeeping",
+   "task": "Hospitality housekeeping"
+  }
+ },
+ "directAnswer": "Victaman records hotel room housekeeping in real hotel settings in India (guest rooms): strip bed, make bed, dust, restock and inspect.",
+ "faqs": [
+  {
+   "q": "What does one episode of hotel room housekeeping data look like?",
+   "a": "One episode covers the full activity from start to finish: strip bed, make bed, dust, restock and inspect. It is recorded as egocentric video and third-person video, with linen, trolley and cleaning supplies in frame."
+  },
+  {
+   "q": "Where is hotel room housekeeping recorded?",
+   "a": "In real hotel settings in India, typically a guest rooms."
+  },
+  {
+   "q": "Is hotel room housekeeping collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 8,
+ "media": {
+  "hero": "/media/seo/seo-task-room-housekeeping-hero.jpg",
+  "objects": "/media/seo/seo-task-room-housekeeping-objects.jpg",
+  "videos": {
+   "main": "seo-task-room-housekeeping-video"
+  }
+ }
+}

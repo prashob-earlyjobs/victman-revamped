@@ -1,0 +1,125 @@
+{
+ "kind": "task",
+ "path": "/tasks/hardware/paint-tinting",
+ "slug": "hardware/paint-tinting",
+ "number": 206,
+ "name": "Paint tinting at dealer counter",
+ "primaryKeyword": "paint tinting at dealer counter video data",
+ "secondaryKeywords": [
+  "paint tinting at dealer counter dataset",
+  "paint tinting at dealer counter training data",
+  "egocentric paint tinting at dealer counter video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Paint tinting at dealer counter Data Collection | Victaman",
+ "metaDescription": "Paint tinting at dealer counter recorded in real paint dealer settings in India: select shade, dispense, shake. Scoped per project with consent.",
+ "h1": "Paint tinting at dealer counter data collection",
+ "angle": "Step-level protocol for paint tinting at dealer counter: Machine + screen interaction",
+ "sections": [
+  "Direct answer",
+  "What the paint tinting at dealer counter activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/tasks/hardware/hardware-sorting",
+   "label": "Sorting and organising hardware items"
+  },
+  {
+   "href": "/tasks/hardware/tile-packaging",
+   "label": "Tile packaging"
+  },
+  {
+   "href": "/tasks/hardware/cement-bag-handling",
+   "label": "Cement bag handling"
+  },
+  {
+   "href": "/industries/building-materials",
+   "label": "Building Materials and Ceramics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Hardware and Building Materials",
+ "data": {
+  "name": "Paint tinting at dealer counter",
+  "category": {
+   "slug": "hardware",
+   "name": "Hardware and Building Materials"
+  },
+  "businessType": "Paint dealer",
+  "environment": "tinting machine counter",
+  "objects": [
+   "base paint",
+   "tinting machine",
+   "shaker"
+  ],
+  "steps": [
+   "select shade",
+   "dispense",
+   "shake",
+   "label"
+  ],
+  "captureNote": "Machine + screen interaction",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records paint tinting at dealer counter in real paint dealer settings in India (tinting machine counter): select shade, dispense, shake and label.",
+ "faqs": [
+  {
+   "q": "What does one episode of paint tinting at dealer counter data look like?",
+   "a": "One episode covers the full activity from start to finish: select shade, dispense, shake and label. It is recorded as egocentric video and images, with base paint, tinting machine and shaker in frame."
+  },
+  {
+   "q": "Where is paint tinting at dealer counter recorded?",
+   "a": "In real paint dealer settings in India, typically a tinting machine counter."
+  },
+  {
+   "q": "Is paint tinting at dealer counter collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 94,
+ "media": {
+  "hero": "/media/seo/seo-task-hardware-paint-tinting-hero.jpg",
+  "objects": "/media/seo/seo-task-paint-tinting-objects.jpg",
+  "videos": {
+   "main": "seo-task-hardware-paint-tinting-video"
+  }
+ }
+}

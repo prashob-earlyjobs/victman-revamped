@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/household/floor-sweeping-mopping",
+ "slug": "household/floor-sweeping-mopping",
+ "number": 225,
+ "name": "Floor sweeping and mopping",
+ "primaryKeyword": "floor sweeping and mopping video data",
+ "secondaryKeywords": [
+  "floor sweeping and mopping dataset",
+  "floor sweeping and mopping training data",
+  "egocentric floor sweeping and mopping video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Floor sweeping and mopping Data Collection | Victaman",
+ "metaDescription": "Floor sweeping and mopping recorded in real households (consented) settings in India: sweep, collect dust, mop. Scoped per project with consent.",
+ "h1": "Floor sweeping and mopping data collection",
+ "angle": "Step-level protocol for floor sweeping and mopping: Indian floor-level cleaning postures differ from Western datasets",
+ "sections": [
+  "Direct answer",
+  "What the floor sweeping and mopping activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  },
+  {
+   "href": "/tasks/household/bed-making-home",
+   "label": "Bed making at home"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Household Chores and Home Activities",
+ "data": {
+  "name": "Floor sweeping and mopping",
+  "category": {
+   "slug": "household",
+   "name": "Household Chores and Home Activities"
+  },
+  "businessType": "Households (consented)",
+  "environment": "home floors",
+  "objects": [
+   "broom",
+   "mop",
+   "bucket"
+  ],
+  "steps": [
+   "sweep",
+   "collect dust",
+   "mop",
+   "dry"
+  ],
+  "captureNote": "Indian floor-level cleaning postures differ from Western datasets",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted phone rigs",
+   "chest mounts"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records floor sweeping and mopping in real households (consented) settings in India (home floors): sweep, collect dust, mop and dry.",
+ "faqs": [
+  {
+   "q": "What does one episode of floor sweeping and mopping data look like?",
+   "a": "One episode covers the full activity from start to finish: sweep, collect dust, mop and dry. It is recorded as egocentric video and hand pose, with broom, mop and bucket in frame."
+  },
+  {
+   "q": "Where is floor sweeping and mopping recorded?",
+   "a": "In real households (consented) settings in India, typically a home floors."
+  },
+  {
+   "q": "Is floor sweeping and mopping collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 112,
+ "media": {
+  "hero": "/media/seo/seo-task-household-floor-sweeping-mopping-hero.jpg",
+  "objects": "/media/seo/seo-task-floor-sweeping-mopping-objects.jpg",
+  "videos": {
+   "main": "seo-task-household-floor-sweeping-mopping-video"
+  }
+ }
+}

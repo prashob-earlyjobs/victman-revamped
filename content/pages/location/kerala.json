@@ -1,0 +1,121 @@
+{
+ "kind": "location",
+ "path": "/locations/kerala",
+ "slug": "kerala",
+ "number": 405,
+ "name": "Kerala",
+ "primaryKeyword": "data collection kerala",
+ "secondaryKeywords": [
+  "AI data collection kerala",
+  "video data collection kerala",
+  "malayalam speech data kerala"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Kerala | Victaman",
+ "metaDescription": "Real-world AI data collection in Kerala: seafood processing (Kochi), spices; speech in Malayalam.",
+ "h1": "AI data collection in Kerala",
+ "angle": "State page anchored on real clusters: seafood processing (Kochi)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Kerala, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-types/malayalam-speech-data",
+   "label": "Malayalam Speech Data"
+  },
+  {
+   "href": "/locations/kochi",
+   "label": "Kochi"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Kerala",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "seafood processing (Kochi)",
+   "spices",
+   "coir",
+   "hospitality and tourism"
+  ],
+  "languages": [
+   "Malayalam"
+  ],
+  "children": [
+   {
+    "slug": "kochi",
+    "name": "Kochi"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Kerala, around seafood processing (Kochi), spices, coir, hospitality and tourism; speech projects can cover Malayalam.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Kerala?",
+   "a": "Partner coverage in Kerala is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Kerala?",
+   "a": "Work linked to seafood processing (Kochi), spices, coir, hospitality and tourism, plus speech in Malayalam."
+  }
+ ],
+ "live": true,
+ "rank": 7,
+ "media": {
+  "hero": "/media/seo/seo-loc-kerala-hero.jpg",
+  "cluster": "/media/seo/seo-loc-kerala-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-kerala-task-0.jpg",
+   "/media/seo/seo-loc-kerala-task-1.jpg",
+   "/media/seo/seo-loc-kerala-task-2.jpg",
+   "/media/seo/seo-loc-kerala-task-3.jpg",
+   "/media/seo/seo-loc-kerala-task-4.jpg",
+   "/media/seo/seo-loc-kerala-task-5.jpg"
+  ]
+ }
+}

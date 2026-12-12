@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/dairy/milk-collection-centre",
+ "slug": "dairy/milk-collection-centre",
+ "number": 155,
+ "name": "Milk collection centre operations",
+ "primaryKeyword": "milk collection centre operations video data",
+ "secondaryKeywords": [
+  "milk collection centre operations dataset",
+  "milk collection centre operations training data",
+  "egocentric milk collection centre operations video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Milk collection centre operations Data Collection | Victaman",
+ "metaDescription": "Milk collection centre operations recorded in real dairy cooperative settings in India: receive cans, test fat/SNF, weigh. Scoped per project with consent.",
+ "h1": "Milk collection centre operations data collection",
+ "angle": "Step-level protocol for milk collection centre operations: Instrument readouts plus handling",
+ "sections": [
+  "Direct answer",
+  "What the milk collection centre operations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/tasks/dairy/milking-operations",
+   "label": "Milking operations"
+  },
+  {
+   "href": "/tasks/dairy/fodder-preparation",
+   "label": "Fodder chopping and feeding"
+  },
+  {
+   "href": "/tasks/dairy/cattle-shed-cleaning",
+   "label": "Cattle shed cleaning"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/dairy-industry",
+   "label": "Dairy"
+  },
+  {
+   "href": "/industries/poultry-livestock",
+   "label": "Poultry and Livestock"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Animal Husbandry and Dairy",
+ "data": {
+  "name": "Milk collection centre operations",
+  "category": {
+   "slug": "dairy",
+   "name": "Animal Husbandry and Dairy"
+  },
+  "businessType": "Dairy cooperative",
+  "environment": "collection centre",
+  "objects": [
+   "cans",
+   "fat analyser",
+   "weighing"
+  ],
+  "steps": [
+   "receive cans",
+   "test fat/SNF",
+   "weigh",
+   "record"
+  ],
+  "captureNote": "Instrument readouts plus handling",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records milk collection centre operations in real dairy cooperative settings in India (collection centre): receive cans, test fat/SNF, weigh and record.",
+ "faqs": [
+  {
+   "q": "What does one episode of milk collection centre operations data look like?",
+   "a": "One episode covers the full activity from start to finish: receive cans, test fat/SNF, weigh and record. It is recorded as egocentric video and images, with cans, fat analyser and weighing in frame."
+  },
+  {
+   "q": "Where is milk collection centre operations recorded?",
+   "a": "In real dairy cooperative settings in India, typically a collection centre."
+  },
+  {
+   "q": "Is milk collection centre operations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 119,
+ "media": {
+  "hero": "/media/seo/seo-task-dairy-milk-collection-centre-hero.jpg",
+  "objects": "/media/seo/seo-task-milk-collection-centre-objects.jpg",
+  "videos": {
+   "main": "seo-task-dairy-milk-collection-centre-video"
+  }
+ }
+}

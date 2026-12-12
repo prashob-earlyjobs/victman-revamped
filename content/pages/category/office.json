@@ -1,0 +1,230 @@
+{
+ "kind": "category",
+ "path": "/data-collection/office",
+ "slug": "office",
+ "number": 44,
+ "name": "Finance, Office and Document Operations Data Collection",
+ "primaryKeyword": "finance, office document operations data collection",
+ "secondaryKeywords": [
+  "finance, office training data",
+  "finance, office video dataset India",
+  "screen recordings finance, office"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Finance, Office and Document Operations Data Collection in…",
+ "metaDescription": "Finance, Office and Document Operations data collection in India: document handling, scanning, form filling and desk workflows. 5 tasks, recorded as screen…",
+ "h1": "Finance, Office and Document Operations data collection",
+ "angle": "Hub for 5 finance, office and document operations tasks with environments, equipment and consent level (high sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What finance, office and document operations data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/bpo-back-office",
+   "label": "BPO and Back Office"
+  },
+  {
+   "href": "/industries/government-services",
+   "label": "Government and Public Services"
+  },
+  {
+   "href": "/data-types/ocr-document-data",
+   "label": "OCR and Document Data"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/multilingual-llm-evaluation",
+   "label": "Multilingual LLM Evaluation Data"
+  },
+  {
+   "href": "/solutions/ocr-indic-scripts",
+   "label": "OCR Data for Indic Scripts"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Finance, Office and Document Operations",
+  "recorded": "document handling, scanning, form filling and desk workflows",
+  "environments": [
+   "back offices",
+   "BPO floors",
+   "bank branches (permitted)",
+   "co-working spaces"
+  ],
+  "modalities": [
+   "screen recordings",
+   "document images",
+   "egocentric video"
+  ],
+  "equipment": [
+   "document cameras",
+   "scanners",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "office/document-scanning",
+    "name": "Document scanning and digitisation",
+    "businessType": "Back-office or digitisation agency",
+    "environment": "scanning room"
+   },
+   {
+    "key": "office/form-filling-handwritten",
+    "name": "Handwritten form filling",
+    "businessType": "Consented contributors",
+    "environment": "desks"
+   },
+   {
+    "key": "office/mailroom-sorting",
+    "name": "Mailroom sorting",
+    "businessType": "Corporate mailroom",
+    "environment": "mailroom"
+   },
+   {
+    "key": "office/desk-computer-workflows",
+    "name": "Desk computer workflows",
+    "businessType": "Office teams (consented)",
+    "environment": "workstations"
+   },
+   {
+    "key": "office/cash-counting-simulated",
+    "name": "Cash handling (simulated)",
+    "businessType": "Training institute",
+    "environment": "counter"
+   }
+  ],
+  "where": [
+   {
+    "slug": "maharashtra",
+    "name": "Maharashtra",
+    "type": "state",
+    "cluster": "finance (Mumbai)"
+   },
+   {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "type": "city",
+    "cluster": "BFSI back offices"
+   },
+   {
+    "slug": "gurugram",
+    "name": "Gurugram",
+    "type": "city",
+    "cluster": "corporate offices"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "screen recordings",
+    "dataType": "screen-recording-data",
+    "spec": "desktop and mobile screen capture of consented workflows with input events, PII redacted"
+   },
+   {
+    "name": "document images",
+    "dataType": "ocr-document-data",
+    "spec": "synthetic or consented documents, layouts"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects finance, office and document operations data in India: document handling, scanning, form filling and desk workflows, recorded as screen recordings, document images and egocentric video in real back offices and BPO floors.",
+ "faqs": [
+  {
+   "q": "What kind of finance, office and document operations data can Victaman collect?",
+   "a": "Document handling, scanning, form filling and desk workflows, recorded as screen recordings, document images and egocentric video."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture."
+  }
+ ],
+ "live": true,
+ "rank": 24,
+ "media": {
+  "hero": "/media/seo/seo-dc-office-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-office-env-0.jpg",
+   "/media/seo/seo-dc-office-env-1.jpg",
+   "/media/seo/seo-dc-office-env-2.jpg",
+   "/media/seo/seo-dc-office-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-office-video",
+   "taskExplorer": "seo-dc-office-task"
+  }
+ }
+}

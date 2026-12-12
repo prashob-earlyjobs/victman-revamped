@@ -1,0 +1,104 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/odia-speech-data",
+ "slug": "odia-speech-data",
+ "number": 355,
+ "name": "Odia Speech Data",
+ "primaryKeyword": "odia speech data collection",
+ "secondaryKeywords": [
+  "odia speech dataset",
+  "odia speech training data",
+  "odia speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Odia Speech Data Collection in India | Victaman",
+ "metaDescription": "Odia Speech Data collected in India: coastal and western Odisha varieties. Delivered as WAV plus Odia-script transcripts.",
+ "h1": "Odia Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Odia speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Odia Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Odia Speech Data",
+  "group": "language",
+  "spec": [
+   "coastal and western Odisha varieties"
+  ],
+  "specText": "coastal and western Odisha varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Odia-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Odia",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "odisha",
+    "name": "Odisha",
+    "type": "state"
+   },
+   {
+    "slug": "bhubaneswar",
+    "name": "Bhubaneswar",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects odia speech data in India to your specification: coastal and western Odisha varieties. Delivered as WAV plus Odia-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for odia speech data?",
+   "a": "Coastal and western Odisha varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is odia speech data delivered?",
+   "a": "WAV plus Odia-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 38,
+ "media": {
+  "hero": "/media/seo/seo-dt-odia-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-odia-speech-data-video",
+   "rig": "seo-dt-odia-speech-data-rig"
+  }
+ }
+}

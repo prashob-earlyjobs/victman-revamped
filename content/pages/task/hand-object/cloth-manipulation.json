@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/hand-object/cloth-manipulation",
+ "slug": "hand-object/cloth-manipulation",
+ "number": 201,
+ "name": "Cloth and fabric manipulation",
+ "primaryKeyword": "cloth and fabric manipulation video data",
+ "secondaryKeywords": [
+  "cloth and fabric manipulation dataset",
+  "cloth and fabric manipulation training data",
+  "egocentric cloth and fabric manipulation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Cloth and fabric manipulation Data Collection | Victaman",
+ "metaDescription": "Cloth and fabric manipulation recorded in real demonstration studio settings in India: spread, fold, flip. Scoped per project with consent.",
+ "h1": "Cloth and fabric manipulation data collection",
+ "angle": "Step-level protocol for cloth and fabric manipulation: Benchmark-style deformable tasks",
+ "sections": [
+  "Direct answer",
+  "What the cloth and fabric manipulation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Hand-Object Interaction and Dexterous Manipulation",
+ "data": {
+  "name": "Cloth and fabric manipulation",
+  "category": {
+   "slug": "hand-object",
+   "name": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "objects": [
+   "towels",
+   "shirts"
+  ],
+  "steps": [
+   "spread",
+   "fold",
+   "flip",
+   "stack"
+  ],
+  "captureNote": "Benchmark-style deformable tasks",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "RGB-D",
+   "hand-tracking rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records cloth and fabric manipulation in real demonstration studio settings in India (tabletop): spread, fold, flip and stack.",
+ "faqs": [
+  {
+   "q": "What does one episode of cloth and fabric manipulation data look like?",
+   "a": "One episode covers the full activity from start to finish: spread, fold, flip and stack. It is recorded as egocentric video and hand pose, with towels and shirts in frame."
+  },
+  {
+   "q": "Where is cloth and fabric manipulation recorded?",
+   "a": "In real demonstration studio settings in India, typically a tabletop."
+  },
+  {
+   "q": "Is cloth and fabric manipulation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 154,
+ "media": {
+  "hero": "/media/seo/seo-task-hand-object-cloth-manipulation-hero.jpg",
+  "objects": "/media/seo/seo-task-cloth-manipulation-objects.jpg",
+  "videos": {
+   "main": "seo-task-hand-object-cloth-manipulation-video"
+  }
+ }
+}

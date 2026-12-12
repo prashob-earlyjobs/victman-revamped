@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/education/library-circulation",
+ "slug": "education/library-circulation",
+ "number": 166,
+ "name": "Library circulation",
+ "primaryKeyword": "library circulation video data",
+ "secondaryKeywords": [
+  "library circulation dataset",
+  "library circulation training data",
+  "egocentric library circulation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Library circulation Data Collection | Victaman",
+ "metaDescription": "Library circulation recorded in real library settings in India: scan card, scan book, stamp/date. Scoped per project with consent.",
+ "h1": "Library circulation data collection",
+ "angle": "Step-level protocol for library circulation: Desk interaction with screens",
+ "sections": [
+  "Direct answer",
+  "What the library circulation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/tasks/education/classroom-activities",
+   "label": "Classroom activities"
+  },
+  {
+   "href": "/tasks/education/training-counters",
+   "label": "Training counters"
+  },
+  {
+   "href": "/tasks/education/library-stacks",
+   "label": "Library stacks"
+  },
+  {
+   "href": "/tasks/education/library-shelving",
+   "label": "Library shelving"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Education, Training and Libraries",
+ "data": {
+  "name": "Library circulation",
+  "category": {
+   "slug": "education",
+   "name": "Education, Training and Libraries"
+  },
+  "businessType": "Library",
+  "environment": "circulation desk",
+  "objects": [
+   "scanner",
+   "books",
+   "cards"
+  ],
+  "steps": [
+   "scan card",
+   "scan book",
+   "stamp/date",
+   "hand over"
+  ],
+  "captureNote": "Desk interaction with screens",
+  "source": "PDF",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": {
+   "category": "Education, Training and Libraries",
+   "task": "Library circulation"
+  }
+ },
+ "directAnswer": "Victaman records library circulation in real library settings in India (circulation desk): scan card, scan book, stamp/date and hand over.",
+ "faqs": [
+  {
+   "q": "What does one episode of library circulation data look like?",
+   "a": "One episode covers the full activity from start to finish: scan card, scan book, stamp/date and hand over. It is recorded as third-person video and egocentric video, with scanner, books and cards in frame."
+  },
+  {
+   "q": "Where is library circulation recorded?",
+   "a": "In real library settings in India, typically a circulation desk."
+  },
+  {
+   "q": "Is library circulation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 170,
+ "media": {
+  "hero": "/media/seo/seo-task-education-library-circulation-hero.jpg",
+  "objects": "/media/seo/seo-task-library-circulation-objects.jpg",
+  "videos": {
+   "main": "seo-task-education-library-circulation-video"
+  }
+ }
+}

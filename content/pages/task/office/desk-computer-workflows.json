@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/office/desk-computer-workflows",
+ "slug": "office/desk-computer-workflows",
+ "number": 273,
+ "name": "Desk computer workflows",
+ "primaryKeyword": "desk computer workflows video data",
+ "secondaryKeywords": [
+  "desk computer workflows dataset",
+  "desk computer workflows training data",
+  "egocentric desk computer workflows video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Desk computer workflows Data Collection | Victaman",
+ "metaDescription": "Desk computer workflows recorded in real office teams (consented) settings in India: open applications, enter data, switch between tools. Scoped per project…",
+ "h1": "Desk computer workflows data collection",
+ "angle": "Step-level protocol for desk computer workflows: Screen recording for computer-use agents with redaction",
+ "sections": [
+  "Direct answer",
+  "What the desk computer workflows activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/bpo-back-office",
+   "label": "BPO and Back Office"
+  },
+  {
+   "href": "/data-types/ocr-document-data",
+   "label": "OCR and Document Data"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Finance, Office and Document Operations",
+ "data": {
+  "name": "Desk computer workflows",
+  "category": {
+   "slug": "office",
+   "name": "Finance, Office and Document Operations"
+  },
+  "businessType": "Office teams (consented)",
+  "environment": "workstations",
+  "objects": [
+   "PC",
+   "documents"
+  ],
+  "steps": [
+   "open applications",
+   "enter data",
+   "switch between tools"
+  ],
+  "captureNote": "Screen recording for computer-use agents with redaction",
+  "source": "Expansion",
+  "equipment": [
+   "document cameras",
+   "scanners",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records desk computer workflows in real office teams (consented) settings in India (workstations): open applications, enter data and switch between tools.",
+ "faqs": [
+  {
+   "q": "What does one episode of desk computer workflows data look like?",
+   "a": "One episode covers the full activity from start to finish: open applications, enter data and switch between tools. It is recorded as screen recordings and document images, with PC and documents in frame."
+  },
+  {
+   "q": "Where is desk computer workflows recorded?",
+   "a": "In real office teams (consented) settings in India, typically a workstations."
+  },
+  {
+   "q": "Is desk computer workflows collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 142,
+ "media": {
+  "hero": "/media/seo/seo-task-office-desk-computer-workflows-hero.jpg",
+  "objects": "/media/seo/seo-task-desk-computer-workflows-objects.jpg",
+  "videos": {
+   "main": "seo-task-office-desk-computer-workflows-video"
+  }
+ }
+}

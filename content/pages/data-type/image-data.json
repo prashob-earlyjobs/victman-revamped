@@ -1,0 +1,148 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/image-data",
+ "slug": "image-data",
+ "number": 342,
+ "name": "Image Data",
+ "primaryKeyword": "image data collection",
+ "secondaryKeywords": [
+  "image dataset",
+  "image training data",
+  "image India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Image Data Collection in India | Victaman",
+ "metaDescription": "Image Data collected in India: controlled angles, resolution floors, lighting variation, EXIF retention or stripping per spec. Delivered as JPEG/PNG/HEIC…",
+ "h1": "Image Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Image Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Image Data",
+  "group": "modality",
+  "spec": [
+   "controlled angles",
+   "resolution floors",
+   "lighting variation",
+   "EXIF retention or stripping per spec"
+  ],
+  "specText": "controlled angles, resolution floors, lighting variation, EXIF retention or stripping per spec",
+  "equipment": [
+   "smartphones",
+   "DSLR/mirrorless",
+   "light boxes"
+  ],
+  "delivery": "JPEG/PNG/HEIC plus CSV/JSON manifest",
+  "usedBy": [
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   },
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   },
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   },
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   },
+   {
+    "slug": "fashion",
+    "name": "Fashion and Garment Manufacturing"
+   },
+   {
+    "slug": "printing",
+    "name": "Printing and Design"
+   },
+   {
+    "slug": "hardware",
+    "name": "Hardware and Building Materials"
+   },
+   {
+    "slug": "healthcare",
+    "name": "Healthcare and Life Sciences"
+   },
+   {
+    "slug": "waste",
+    "name": "Waste Management and Recycling"
+   },
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects image data in India to your specification: controlled angles, resolution floors, lighting variation, EXIF retention or stripping per spec. Delivered as JPEG/PNG/HEIC plus CSV/JSON manifest.",
+ "faqs": [
+  {
+   "q": "What specification do you use for image data?",
+   "a": "Controlled angles, resolution floors, lighting variation, EXIF retention or stripping per spec. Equipment is usually smartphones, DSLR/mirrorless or light boxes. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is image data delivered?",
+   "a": "JPEG/PNG/HEIC plus CSV/JSON manifest."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 2,
+ "media": {
+  "hero": "/media/seo/seo-dt-image-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-image-data-video",
+   "rig": "seo-dt-image-data-rig"
+  }
+ }
+}

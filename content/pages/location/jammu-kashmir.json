@@ -1,0 +1,102 @@
+{
+ "kind": "location",
+ "path": "/locations/jammu-kashmir",
+ "slug": "jammu-kashmir",
+ "number": 399,
+ "name": "Jammu and Kashmir",
+ "primaryKeyword": "data collection jammu and kashmir",
+ "secondaryKeywords": [
+  "AI data collection jammu and kashmir",
+  "video data collection jammu and kashmir",
+  "kashmiri speech data jammu and kashmir"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Jammu and Kashmir | Victaman",
+ "metaDescription": "Real-world AI data collection in Jammu and Kashmir: handicrafts (carpets, papier-mâché); speech in Kashmiri, Dogri.",
+ "h1": "AI data collection in Jammu and Kashmir",
+ "angle": "Union Territory page anchored on real clusters: handicrafts (carpets",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Jammu and Kashmir, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-types/urdu-speech-data",
+   "label": "Urdu Speech Data"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Jammu and Kashmir",
+  "type": "union territory",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "handicrafts (carpets, papier-mâché)",
+   "apples and saffron"
+  ],
+  "languages": [
+   "Kashmiri",
+   "Dogri",
+   "Urdu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Jammu and Kashmir, around handicrafts (carpets, papier-mâché), apples and saffron; speech projects can cover Kashmiri, Dogri and Urdu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Jammu and Kashmir?",
+   "a": "Partner coverage in Jammu and Kashmir is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Jammu and Kashmir?",
+   "a": "Work linked to handicrafts (carpets, papier-mâché), apples and saffron, plus speech in Kashmiri, Dogri and Urdu."
+  }
+ ],
+ "live": true,
+ "rank": 23,
+ "media": {
+  "hero": "/media/seo/seo-loc-jammu-kashmir-hero.jpg",
+  "cluster": "/media/seo/seo-loc-jammu-kashmir-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-jammu-kashmir-task-0.jpg",
+   "/media/seo/seo-loc-jammu-kashmir-task-1.jpg",
+   "/media/seo/seo-loc-jammu-kashmir-task-2.jpg",
+   "/media/seo/seo-loc-jammu-kashmir-task-3.jpg"
+  ]
+ }
+}

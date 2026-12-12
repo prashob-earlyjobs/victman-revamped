@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/construction-progress-data",
+ "slug": "construction-progress-data",
+ "number": 446,
+ "name": "Construction Progress Monitoring Data",
+ "primaryKeyword": "construction progress monitoring data",
+ "secondaryKeywords": [
+  "drone and ground images for construction-tech teams",
+  "construction-tech teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "construction-tech teams",
+ "seoTitle": "Construction Progress Monitoring Data | Victaman",
+ "metaDescription": "Construction Progress Monitoring Data from India for construction-tech teams: drone and ground images, collected with consent and validated against agreed…",
+ "h1": "Construction Progress Monitoring Data",
+ "angle": "Problem-first: need repeat-pass site imagery",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "drone and ground images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  },
+  {
+   "href": "/tasks/drone/infrastructure-corridor-mapping",
+   "label": "Infrastructure corridor mapping"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Construction Progress Monitoring Data",
+  "buyer": "construction-tech teams",
+  "problem": "need repeat-pass site imagery",
+  "dataMix": [
+   "drone and ground images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ]
+ },
+ "directAnswer": "For construction-tech teams who need repeat-pass site imagery, Victaman collects drone and ground images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help construction-tech teams?",
+   "a": "Construction-tech teams need repeat-pass site imagery. We scope and collect drone and ground images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first construction progress monitoring data delivery contain?",
+   "a": "A pilot batch of drone and ground images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 48,
+ "media": {
+  "hero": "/media/seo/seo-sol-construction-progress-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-construction-progress-data-origin-0.jpg",
+   "/media/seo/seo-sol-construction-progress-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-construction-progress-data-video",
+   "dataMix": "seo-sol-construction-progress-data-mix"
+  }
+ }
+}

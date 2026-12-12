@@ -1,0 +1,164 @@
+{
+ "kind": "industry",
+ "path": "/industries/footwear-leather",
+ "slug": "footwear-leather",
+ "number": 90,
+ "name": "Footwear and Leather",
+ "primaryKeyword": "footwear and leather AI training data",
+ "secondaryKeywords": [
+  "footwear and leather data collection",
+  "footwear and leather computer vision data",
+  "AI data for footwear and leather"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in footwear and leather",
+ "seoTitle": "AI Training Data for Footwear and Leather | Victaman",
+ "metaDescription": "Real-world AI training data for footwear and leather: lasting and finishing automation. Collected in India with consent and QA.",
+ "h1": "AI training data for footwear and leather",
+ "angle": "Buyer-industry view: lasting and finishing automation; India context: Agra, Kanpur, Chennai and Ambur are leather and footwear centres",
+ "sections": [
+  "Direct answer",
+  "What Footwear and Leather teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/tasks/fashion/shoemaking",
+   "label": "Shoemaking"
+  },
+  {
+   "href": "/tasks/fashion/hanging-ironing-clothes",
+   "label": "Hanging and ironing clothes"
+  },
+  {
+   "href": "/tasks/fashion/bridal-dress-jewellery-cleaning",
+   "label": "Cleaning bridal dresses and jewellery"
+  },
+  {
+   "href": "/tasks/fashion/leather-goods-non-stitch",
+   "label": "Leather goods manufacturing without stitching"
+  },
+  {
+   "href": "/tasks/fashion/fabric-assembly",
+   "label": "Fabric assembly"
+  },
+  {
+   "href": "/tasks/fashion/garment-packing",
+   "label": "Garment packing"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Footwear and Leather",
+  "buyersBuild": "lasting and finishing automation",
+  "goals": [
+   "lasting",
+   "finishing automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "fashion",
+    "name": "Fashion and Garment Manufacturing"
+   }
+  ],
+  "indiaContext": "Agra, Kanpur, Chennai and Ambur are leather and footwear centres",
+  "modalities": [
+   "egocentric video",
+   "close-range video",
+   "images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "close-range video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "fashion/shoemaking",
+    "name": "Shoemaking",
+    "businessType": "Footwear workshop"
+   },
+   {
+    "key": "fashion/hanging-ironing-clothes",
+    "name": "Hanging and ironing clothes",
+    "businessType": "Boutique or garment store"
+   },
+   {
+    "key": "fashion/bridal-dress-jewellery-cleaning",
+    "name": "Cleaning bridal dresses and jewellery",
+    "businessType": "Bridal boutique or specialist cleaner"
+   },
+   {
+    "key": "fashion/leather-goods-non-stitch",
+    "name": "Leather goods manufacturing without stitching",
+    "businessType": "Leather goods workshop"
+   },
+   {
+    "key": "fashion/fabric-assembly",
+    "name": "Fabric assembly",
+    "businessType": "Garment factory"
+   },
+   {
+    "key": "fashion/garment-packing",
+    "name": "Garment packing",
+    "businessType": "Garment exporter or warehouse"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for footwear and leather teams building lasting and finishing automation. Agra, Kanpur, Chennai and Ambur are leather and footwear centres.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside footwear and leather workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Agra, Kanpur, Chennai and Ambur are leather and footwear centres."
+  },
+  {
+   "q": "What data do footwear and leather AI teams usually request?",
+   "a": "Projects are scoped around lasting and finishing automation, usually as egocentric video, close-range video and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 29,
+ "media": {
+  "hero": "/media/seo/seo-ind-footwear-leather-hero.jpg",
+  "image": "/media/seo/seo-ind-footwear-leather-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-footwear-leather-video"
+  }
+ }
+}

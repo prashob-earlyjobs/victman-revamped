@@ -1,0 +1,226 @@
+{
+ "kind": "industry",
+ "path": "/industries/steel-metals",
+ "slug": "steel-metals",
+ "number": 121,
+ "name": "Steel and Metals",
+ "primaryKeyword": "steel and metals AI training data",
+ "secondaryKeywords": [
+  "steel and metals data collection",
+  "steel and metals computer vision data",
+  "AI data for steel and metals"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in steel and metals",
+ "seoTitle": "AI Training Data for Steel and Metals | Victaman",
+ "metaDescription": "Real-world AI training data for steel and metals: fabrication and inspection models. Collected in India with consent and QA.",
+ "h1": "AI training data for steel and metals",
+ "angle": "Buyer-industry view: fabrication and inspection models; India context: Jamshedpur, Bhilai and Raipur anchor the steel belt",
+ "sections": [
+  "Direct answer",
+  "What Steel and Metals teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/woodworking/painting-priming",
+   "label": "Painting and priming"
+  },
+  {
+   "href": "/tasks/woodworking/general-woodworking",
+   "label": "Woodworking"
+  },
+  {
+   "href": "/tasks/woodworking/wood-carving-sawing",
+   "label": "Wood carving and sawing"
+  },
+  {
+   "href": "/tasks/woodworking/wood-planing-shaping",
+   "label": "Wood planing and shaping"
+  },
+  {
+   "href": "/tasks/woodworking/furniture-assembly",
+   "label": "Furniture assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Steel and Metals",
+  "buyersBuild": "fabrication and inspection models",
+  "goals": [
+   "fabrication",
+   "inspection models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "woodworking",
+    "name": "Woodworking and Fabrication"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ],
+  "indiaContext": "Jamshedpur, Bhilai and Raipur anchor the steel belt",
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio",
+   "fixed multi-view video",
+   "depth",
+   "IMU"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop"
+   },
+   {
+    "key": "woodworking/painting-priming",
+    "name": "Painting and priming",
+    "businessType": "Furniture or fabrication workshop"
+   },
+   {
+    "key": "woodworking/general-woodworking",
+    "name": "Woodworking",
+    "businessType": "Carpentry workshop"
+   },
+   {
+    "key": "woodworking/wood-carving-sawing",
+    "name": "Wood carving and sawing",
+    "businessType": "Woodcraft workshop"
+   },
+   {
+    "key": "woodworking/wood-planing-shaping",
+    "name": "Wood planing and shaping",
+    "businessType": "Carpentry workshop"
+   },
+   {
+    "key": "woodworking/furniture-assembly",
+    "name": "Furniture assembly",
+    "businessType": "Furniture maker or installer"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for steel and metals teams building fabrication and inspection models. Jamshedpur, Bhilai and Raipur anchor the steel belt.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside steel and metals workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Jamshedpur, Bhilai and Raipur anchor the steel belt."
+  },
+  {
+   "q": "What data do steel and metals AI teams usually request?",
+   "a": "Projects are scoped around fabrication and inspection models, usually as egocentric video, third-person video, audio and fixed multi-view video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 34,
+ "media": {
+  "hero": "/media/seo/seo-ind-steel-metals-hero.jpg",
+  "image": "/media/seo/seo-ind-steel-metals-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-steel-metals-video"
+  }
+ }
+}

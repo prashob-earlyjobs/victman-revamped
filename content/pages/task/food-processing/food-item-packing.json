@@ -1,0 +1,144 @@
+{
+ "kind": "task",
+ "path": "/tasks/food-processing/food-item-packing",
+ "slug": "food-processing/food-item-packing",
+ "number": 195,
+ "name": "Packing food items",
+ "primaryKeyword": "packing food items video data",
+ "secondaryKeywords": [
+  "packing food items dataset",
+  "packing food items training data",
+  "egocentric packing food items video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Packing food items Data Collection | Victaman",
+ "metaDescription": "Packing food items recorded in real food packing unit settings in India: weigh, fill pouch, seal. Scoped per project with consent.",
+ "h1": "Packing food items data collection",
+ "angle": "Step-level protocol for packing food items: Repetitive pick-place-seal cycles at scale",
+ "sections": [
+  "Direct answer",
+  "What the packing food items activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/industries/process-manufacturing",
+   "label": "Process Manufacturing"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/packaged-foods",
+   "label": "Packaged Foods"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Processing and Packaging",
+ "data": {
+  "name": "Packing food items",
+  "category": {
+   "slug": "food-processing",
+   "name": "Food Processing and Packaging"
+  },
+  "businessType": "Food packing unit",
+  "environment": "packing table",
+  "objects": [
+   "pouches",
+   "sealer",
+   "scale",
+   "labels"
+  ],
+  "steps": [
+   "weigh",
+   "fill pouch",
+   "seal",
+   "label",
+   "box"
+  ],
+  "captureNote": "Repetitive pick-place-seal cycles at scale",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "fixed line cameras",
+   "hygienic mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Processing and Packaging",
+   "task": "Packing food items"
+  }
+ },
+ "directAnswer": "Victaman records packing food items in real food packing unit settings in India (packing table): weigh, fill pouch, seal, label and box.",
+ "faqs": [
+  {
+   "q": "What does one episode of packing food items data look like?",
+   "a": "One episode covers the full activity from start to finish: weigh, fill pouch, seal, label and box. It is recorded as egocentric video and fixed line video, with pouches, sealer and scale in frame."
+  },
+  {
+   "q": "Where is packing food items recorded?",
+   "a": "In real food packing unit settings in India, typically a packing table."
+  },
+  {
+   "q": "Is packing food items collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 86,
+ "media": {
+  "hero": "/media/seo/seo-task-food-processing-food-item-packing-hero.jpg",
+  "objects": "/media/seo/seo-task-food-item-packing-objects.jpg",
+  "videos": {
+   "main": "seo-task-food-processing-food-item-packing-video"
+  }
+ }
+}

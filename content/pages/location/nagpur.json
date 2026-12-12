@@ -1,0 +1,106 @@
+{
+ "kind": "location",
+ "path": "/locations/nagpur",
+ "slug": "nagpur",
+ "number": 416,
+ "name": "Nagpur",
+ "primaryKeyword": "data collection nagpur",
+ "secondaryKeywords": [
+  "AI data collection nagpur",
+  "video data collection nagpur",
+  "marathi speech data nagpur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Nagpur | Victaman",
+ "metaDescription": "Real-world AI data collection in Nagpur: logistics hub, oranges; speech in Marathi, Hindi.",
+ "h1": "AI data collection in Nagpur",
+ "angle": "City page anchored on real clusters: logistics hub",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Nagpur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/maharashtra",
+   "label": "Maharashtra"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/marathi-speech-data",
+   "label": "Marathi Speech Data"
+  }
+ ],
+ "parent": "Maharashtra",
+ "data": {
+  "name": "Nagpur",
+  "type": "city",
+  "parent": {
+   "slug": "maharashtra",
+   "name": "Maharashtra"
+  },
+  "clusters": [
+   "logistics hub",
+   "oranges",
+   "MRO"
+  ],
+  "languages": [
+   "Marathi",
+   "Hindi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Nagpur, around logistics hub, oranges, MRO; speech projects can cover Marathi and Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Nagpur?",
+   "a": "Partner coverage in Nagpur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Nagpur?",
+   "a": "Work linked to logistics hub, oranges, MRO, plus speech in Marathi and Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 45,
+ "media": {
+  "hero": "/media/seo/seo-loc-nagpur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-nagpur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-nagpur-task-0.jpg",
+   "/media/seo/seo-loc-nagpur-task-1.jpg",
+   "/media/seo/seo-loc-nagpur-task-2.jpg",
+   "/media/seo/seo-loc-nagpur-task-3.jpg"
+  ]
+ }
+}

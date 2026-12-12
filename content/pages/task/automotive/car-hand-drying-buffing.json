@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/car-hand-drying-buffing",
+ "slug": "automotive/car-hand-drying-buffing",
+ "number": 134,
+ "name": "Car hand drying and buffing",
+ "primaryKeyword": "car hand drying and buffing video data",
+ "secondaryKeywords": [
+  "car hand drying and buffing dataset",
+  "car hand drying and buffing training data",
+  "egocentric car hand drying and buffing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Car hand drying and buffing Data Collection | Victaman",
+ "metaDescription": "Car hand drying and buffing recorded in real car wash and detailing studio settings in India: blot water from panels, work section by section, apply polish.…",
+ "h1": "Car hand drying and buffing data collection",
+ "angle": "Step-level protocol for car hand drying and buffing: Large reflective surfaces stress exposure settings; lock white balance before re",
+ "sections": [
+  "Direct answer",
+  "What the car hand drying and buffing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/tasks/automotive/tyre-rotation-pressure-check",
+   "label": "Tyre rotation and pressure check"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Car hand drying and buffing",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Car wash and detailing studio",
+  "environment": "wash bay or detailing booth",
+  "objects": [
+   "microfibre towels",
+   "orbital buffer",
+   "polish"
+  ],
+  "steps": [
+   "blot water from panels",
+   "work section by section",
+   "apply polish",
+   "buff to finish"
+  ],
+  "captureNote": "Large reflective surfaces stress exposure settings; lock white balance before recording",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive",
+   "task": "Car hand drying and buffing"
+  }
+ },
+ "directAnswer": "Victaman records car hand drying and buffing in real car wash and detailing studio settings in India (wash bay or detailing booth): blot water from panels, work section by section, apply polish and buff to finish.",
+ "faqs": [
+  {
+   "q": "What does one episode of car hand drying and buffing data look like?",
+   "a": "One episode covers the full activity from start to finish: blot water from panels, work section by section, apply polish and buff to finish. It is recorded as egocentric video and multi-view video, with microfibre towels, orbital buffer and polish in frame."
+  },
+  {
+   "q": "Where is car hand drying and buffing recorded?",
+   "a": "In real car wash and detailing studio settings in India, typically a wash bay or detailing booth."
+  },
+  {
+   "q": "Is car hand drying and buffing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 80,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-car-hand-drying-buffing-hero.jpg",
+  "objects": "/media/seo/seo-task-car-hand-drying-buffing-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-car-hand-drying-buffing-video"
+  }
+ }
+}

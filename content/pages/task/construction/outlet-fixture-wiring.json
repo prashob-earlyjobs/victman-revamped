@@ -1,0 +1,148 @@
+{
+ "kind": "task",
+ "path": "/tasks/construction/outlet-fixture-wiring",
+ "slug": "construction/outlet-fixture-wiring",
+ "number": 149,
+ "name": "Outlet and fixture wiring",
+ "primaryKeyword": "outlet and fixture wiring video data",
+ "secondaryKeywords": [
+  "outlet and fixture wiring dataset",
+  "outlet and fixture wiring training data",
+  "egocentric outlet and fixture wiring video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Outlet and fixture wiring Data Collection | Victaman",
+ "metaDescription": "Outlet and fixture wiring recorded in real electrical contractor settings in India: isolate power, test dead, strip and terminate. Scoped per project with…",
+ "h1": "Outlet and fixture wiring data collection",
+ "angle": "Step-level protocol for outlet and fixture wiring: Requires certified electricians and strict isolation steps on camera",
+ "sections": [
+  "Direct answer",
+  "What the outlet and fixture wiring activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  },
+  {
+   "href": "/industries/heavy-equipment",
+   "label": "Construction and Heavy Equipment"
+  },
+  {
+   "href": "/industries/construction-real-estate",
+   "label": "Construction and Real Estate"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Construction and Skilled Trades",
+ "data": {
+  "name": "Outlet and fixture wiring",
+  "category": {
+   "slug": "construction",
+   "name": "Construction and Skilled Trades"
+  },
+  "businessType": "Electrical contractor",
+  "environment": "wall boxes and ceiling points",
+  "objects": [
+   "switch plates",
+   "wires",
+   "tester",
+   "screwdrivers"
+  ],
+  "steps": [
+   "isolate power",
+   "test dead",
+   "strip and terminate",
+   "mount fixture",
+   "test"
+  ],
+  "captureNote": "Requires certified electricians and strict isolation steps on camera",
+  "source": "PDF",
+  "equipment": [
+   "helmet-mounted camera",
+   "chest mount",
+   "ruggedised phones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Construction and Trades",
+   "task": "Outlet and fixture wiring"
+  }
+ },
+ "directAnswer": "Victaman records outlet and fixture wiring in real electrical contractor settings in India (wall boxes and ceiling points): isolate power, test dead, strip and terminate, mount fixture and test.",
+ "faqs": [
+  {
+   "q": "What does one episode of outlet and fixture wiring data look like?",
+   "a": "One episode covers the full activity from start to finish: isolate power, test dead, strip and terminate, mount fixture and test. It is recorded as egocentric video and third-person video, with switch plates, wires and tester in frame."
+  },
+  {
+   "q": "Where is outlet and fixture wiring recorded?",
+   "a": "In real electrical contractor settings in India, typically a wall boxes and ceiling points."
+  },
+  {
+   "q": "Is outlet and fixture wiring collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 84,
+ "media": {
+  "hero": "/media/seo/seo-task-construction-outlet-fixture-wiring-hero.jpg",
+  "objects": "/media/seo/seo-task-outlet-fixture-wiring-objects.jpg",
+  "videos": {
+   "main": "seo-task-construction-outlet-fixture-wiring-video"
+  }
+ }
+}

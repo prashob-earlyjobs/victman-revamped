@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/household-robot-data",
+ "slug": "household-robot-data",
+ "number": 467,
+ "name": "Household Robot Training Data",
+ "primaryKeyword": "household robot training data",
+ "secondaryKeywords": [
+  "egocentric video for home robot companies",
+  "home robot companies data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "home robot companies",
+ "seoTitle": "Household Robot Training Data | Victaman",
+ "metaDescription": "Household Robot Training Data from India for home robot companies: egocentric video; demonstrations, collected with consent and validated against agreed…",
+ "h1": "Household Robot Training Data",
+ "angle": "Problem-first: need varied real homes, not lab sets",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; demonstrations"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Household Robot Training Data",
+  "buyer": "home robot companies",
+  "problem": "need varied real homes, not lab sets",
+  "dataMix": [
+   "egocentric video",
+   "demonstrations"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   }
+  ]
+ },
+ "directAnswer": "For home robot companies who need varied real homes, not lab sets, Victaman collects egocentric video and demonstrations in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help home robot companies?",
+   "a": "Home robot companies need varied real homes, not lab sets. We scope and collect egocentric video and demonstrations in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first household robot training data delivery contain?",
+   "a": "A pilot batch of egocentric video and demonstrations with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 22,
+ "media": {
+  "hero": "/media/seo/seo-sol-household-robot-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-household-robot-data-origin-0.jpg",
+   "/media/seo/seo-sol-household-robot-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-household-robot-data-video",
+   "dataMix": "seo-sol-household-robot-data-mix"
+  }
+ }
+}

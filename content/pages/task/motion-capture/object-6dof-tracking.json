@@ -1,0 +1,127 @@
+{
+ "kind": "task",
+ "path": "/tasks/motion-capture/object-6dof-tracking",
+ "slug": "motion-capture/object-6dof-tracking",
+ "number": 271,
+ "name": "Object 6-DoF tracking",
+ "primaryKeyword": "object 6-DoF tracking video data",
+ "secondaryKeywords": [
+  "object 6-DoF tracking dataset",
+  "object 6-DoF tracking training data",
+  "object 6-DoF tracking image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Object 6-DoF tracking Data Collection | Victaman",
+ "metaDescription": "Object 6-DoF tracking recorded in real demonstration studio settings in India: handle objects, track pose, export. Scoped per project with consent.",
+ "h1": "Object 6-DoF tracking data collection",
+ "angle": "Step-level protocol for object 6-DoF tracking: Paired hand-object trajectories",
+ "sections": [
+  "Direct answer",
+  "What the object 6-DoF tracking activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "3D pose",
+  "marker/markerless mocap"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/motion-capture/full-body-mocap",
+   "label": "Full-body motion capture"
+  },
+  {
+   "href": "/tasks/motion-capture/markerless-multiview",
+   "label": "Markerless multi-view capture"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/industries/gaming-avatars",
+   "label": "Gaming, Animation and Avatars"
+  },
+  {
+   "href": "/data-types/pose-data",
+   "label": "2D and 3D Pose Data"
+  },
+  {
+   "href": "/data-types/motion-capture-data",
+   "label": "Human Motion Capture Data"
+  }
+ ],
+ "parent": "Motion Capture and Spatial Data",
+ "data": {
+  "name": "Object 6-DoF tracking",
+  "category": {
+   "slug": "motion-capture",
+   "name": "Motion Capture and Spatial Data"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "objects": [
+   "tracked objects",
+   "cameras"
+  ],
+  "steps": [
+   "handle objects",
+   "track pose",
+   "export"
+  ],
+  "captureNote": "Paired hand-object trajectories",
+  "source": "Expansion",
+  "equipment": [
+   "optical mocap via partner studios (planned)",
+   "multi-view markerless rigs"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records object 6-DoF tracking in real demonstration studio settings in India (tabletop): handle objects, track pose and export.",
+ "faqs": [
+  {
+   "q": "What does one episode of object 6-DoF tracking data look like?",
+   "a": "One episode covers the full activity from start to finish: handle objects, track pose and export. It is recorded as 3D pose and marker/markerless mocap, with tracked objects and cameras in frame."
+  },
+  {
+   "q": "Where is object 6-DoF tracking recorded?",
+   "a": "In real demonstration studio settings in India, typically a tabletop."
+  },
+  {
+   "q": "Is object 6-DoF tracking collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 147,
+ "media": {
+  "hero": "/media/seo/seo-task-motion-capture-object-6dof-tracking-hero.jpg",
+  "objects": "/media/seo/seo-task-object-6dof-tracking-objects.jpg",
+  "videos": {
+   "main": "seo-task-motion-capture-object-6dof-tracking-video"
+  }
+ }
+}

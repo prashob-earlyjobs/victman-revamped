@@ -1,0 +1,112 @@
+{
+ "kind": "location",
+ "path": "/locations/goa",
+ "slug": "goa",
+ "number": 387,
+ "name": "Goa",
+ "primaryKeyword": "data collection goa",
+ "secondaryKeywords": [
+  "AI data collection goa",
+  "video data collection goa",
+  "konkani speech data goa"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Goa | Victaman",
+ "metaDescription": "Real-world AI data collection in Goa: hospitality, pharmaceuticals; speech in Konkani, Marathi.",
+ "h1": "AI data collection in Goa",
+ "angle": "State page anchored on real clusters: hospitality",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Goa, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/data-types/marathi-speech-data",
+   "label": "Marathi Speech Data"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Goa",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "hospitality",
+   "pharmaceuticals",
+   "fisheries"
+  ],
+  "languages": [
+   "Konkani",
+   "Marathi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Goa, around hospitality, pharmaceuticals, fisheries; speech projects can cover Konkani and Marathi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Goa?",
+   "a": "Partner coverage in Goa is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Goa?",
+   "a": "Work linked to hospitality, pharmaceuticals, fisheries, plus speech in Konkani and Marathi."
+  }
+ ],
+ "live": true,
+ "rank": 21,
+ "media": {
+  "hero": "/media/seo/seo-loc-goa-hero.jpg",
+  "cluster": "/media/seo/seo-loc-goa-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-goa-task-0.jpg",
+   "/media/seo/seo-loc-goa-task-1.jpg",
+   "/media/seo/seo-loc-goa-task-2.jpg",
+   "/media/seo/seo-loc-goa-task-3.jpg",
+   "/media/seo/seo-loc-goa-task-4.jpg",
+   "/media/seo/seo-loc-goa-task-5.jpg"
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/transcribed-speech-corpus",
+ "slug": "transcribed-speech-corpus",
+ "number": 372,
+ "name": "Transcribed Speech Corpora",
+ "primaryKeyword": "transcribed speech corpora data collection",
+ "secondaryKeywords": [
+  "transcribed speech corpora dataset",
+  "transcribed speech corpora training data",
+  "transcribed speech corpora India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Transcribed Speech Corpora Collection in India | Victaman",
+ "metaDescription": "Transcribed Speech Corpora collected in India: verbatim or clean transcripts, timestamps, speaker turns. Delivered as WAV plus JSON/TextGrid.",
+ "h1": "Transcribed Speech Corpora collection",
+ "angle": "Spec specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Transcribed Speech Corpora"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Transcribed Speech Corpora",
+  "group": "spec",
+  "spec": [
+   "verbatim or clean transcripts",
+   "timestamps",
+   "speaker turns"
+  ],
+  "specText": "verbatim or clean transcripts, timestamps, speaker turns",
+  "equipment": [
+   "n/a (post-capture)"
+  ],
+  "delivery": "WAV plus JSON/TextGrid",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects transcribed speech corpora in India to your specification: verbatim or clean transcripts, timestamps, speaker turns. Delivered as WAV plus JSON/TextGrid.",
+ "faqs": [
+  {
+   "q": "What specification do you use for transcribed speech corpora?",
+   "a": "Verbatim or clean transcripts, timestamps, speaker turns. Equipment is usually n/a (post-capture). Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is transcribed speech corpora delivered?",
+   "a": "WAV plus JSON/TextGrid."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 48,
+ "media": {
+  "hero": "/media/seo/seo-dt-transcribed-speech-corpus-hero.jpg",
+  "videos": {
+   "main": "seo-dt-transcribed-speech-corpus-video",
+   "rig": "seo-dt-transcribed-speech-corpus-rig"
+  }
+ }
+}

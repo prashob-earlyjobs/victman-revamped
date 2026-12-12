@@ -1,0 +1,103 @@
+{
+ "kind": "location",
+ "path": "/locations/jaipur",
+ "slug": "jaipur",
+ "number": 397,
+ "name": "Jaipur",
+ "primaryKeyword": "data collection jaipur",
+ "secondaryKeywords": [
+  "AI data collection jaipur",
+  "video data collection jaipur",
+  "hindi speech data jaipur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Jaipur | Victaman",
+ "metaDescription": "Real-world AI data collection in Jaipur: gem cutting, jewellery; speech in Hindi, Rajasthani.",
+ "h1": "AI data collection in Jaipur",
+ "angle": "City page anchored on real clusters: gem cutting",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Jaipur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/rajasthan",
+   "label": "Rajasthan"
+  },
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  },
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Rajasthan",
+ "data": {
+  "name": "Jaipur",
+  "type": "city",
+  "parent": {
+   "slug": "rajasthan",
+   "name": "Rajasthan"
+  },
+  "clusters": [
+   "gem cutting",
+   "jewellery",
+   "block printing",
+   "handicrafts"
+  ],
+  "languages": [
+   "Hindi",
+   "Rajasthani"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Jaipur, around gem cutting, jewellery, block printing, handicrafts; speech projects can cover Hindi and Rajasthani.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Jaipur?",
+   "a": "Partner coverage in Jaipur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Jaipur?",
+   "a": "Work linked to gem cutting, jewellery, block printing, handicrafts, plus speech in Hindi and Rajasthani."
+  }
+ ],
+ "live": true,
+ "rank": 32,
+ "media": {
+  "hero": "/media/seo/seo-loc-jaipur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-jaipur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-jaipur-task-0.jpg",
+   "/media/seo/seo-loc-jaipur-task-1.jpg",
+   "/media/seo/seo-loc-jaipur-task-2.jpg",
+   "/media/seo/seo-loc-jaipur-task-3.jpg"
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/simulation-reference-data",
+ "slug": "simulation-reference-data",
+ "number": 490,
+ "name": "Real-World Reference Data for Simulation Teams",
+ "primaryKeyword": "real-world reference data for simulation teams",
+ "secondaryKeywords": [
+  "multi-view video for simulation and robotics research teams",
+  "simulation and robotics research teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "simulation and robotics research teams",
+ "seoTitle": "Real-World Reference Data for Simulation Teams | Victaman",
+ "metaDescription": "Real-World Reference Data for Simulation Teams from India for simulation and robotics research teams: multi-view video; object scans; motion, collected with…",
+ "h1": "Real-World Reference Data for Simulation Teams",
+ "angle": "Problem-first: need real footage and measurements to calibrate and validate simulators",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "multi-view video; object scans; motion"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Real-World Reference Data for Simulation Teams",
+  "buyer": "simulation and robotics research teams",
+  "problem": "need real footage and measurements to calibrate and validate simulators",
+  "dataMix": [
+   "multi-view video",
+   "object scans",
+   "motion"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   },
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   }
+  ]
+ },
+ "directAnswer": "For simulation and robotics research teams who need real footage and measurements to calibrate and validate simulators, Victaman collects multi-view video, object scans and motion in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help simulation and robotics research teams?",
+   "a": "Simulation and robotics research teams need real footage and measurements to calibrate and validate simulators. We scope and collect multi-view video, object scans and motion in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first real-world reference data for simulation teams delivery contain?",
+   "a": "A pilot batch of multi-view video, object scans and motion with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 13,
+ "media": {
+  "hero": "/media/seo/seo-sol-simulation-reference-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-simulation-reference-data-origin-0.jpg",
+   "/media/seo/seo-sol-simulation-reference-data-origin-1.jpg",
+   "/media/seo/seo-sol-simulation-reference-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-simulation-reference-data-video",
+   "dataMix": "seo-sol-simulation-reference-data-mix"
+  }
+ }
+}

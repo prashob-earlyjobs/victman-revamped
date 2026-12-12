@@ -1,0 +1,210 @@
+{
+ "kind": "industry",
+ "path": "/industries/building-materials",
+ "slug": "building-materials",
+ "number": 68,
+ "name": "Building Materials and Ceramics",
+ "primaryKeyword": "building materials and ceramics AI training data",
+ "secondaryKeywords": [
+  "building materials and ceramics data collection",
+  "building materials and ceramics computer vision data",
+  "AI data for building materials and ceramics"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in building materials and ceramics",
+ "seoTitle": "AI Training Data for Building Materials and Ceramics | Victaman",
+ "metaDescription": "Real-world AI training data for building materials and ceramics: tile handling and depot logistics. Collected in India with consent and QA.",
+ "h1": "AI training data for building materials and ceramics",
+ "angle": "Buyer-industry view: tile handling and depot logistics; India context: Morbi is India's ceramic tile hub",
+ "sections": [
+  "Direct answer",
+  "What Building Materials and Ceramics teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/tasks/hardware/hardware-sorting",
+   "label": "Sorting and organising hardware items"
+  },
+  {
+   "href": "/tasks/hardware/tile-packaging",
+   "label": "Tile packaging"
+  },
+  {
+   "href": "/tasks/hardware/paint-tinting",
+   "label": "Paint tinting at dealer counter"
+  },
+  {
+   "href": "/tasks/hardware/cement-bag-handling",
+   "label": "Cement bag handling"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  },
+  {
+   "href": "/solutions/industrial-safety-ppe-data",
+   "label": "Industrial Safety and PPE Data"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Building Materials and Ceramics",
+  "buyersBuild": "tile handling and depot logistics",
+  "goals": [
+   "tile handling",
+   "depot logistics"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "hardware",
+    "name": "Hardware and Building Materials"
+   },
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   }
+  ],
+  "indiaContext": "Morbi is India's ceramic tile hub",
+  "modalities": [
+   "egocentric video",
+   "images",
+   "third-person video",
+   "audio narration"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio narration",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "construction/drain-clearing-cleanup",
+    "name": "Drain clearing and cleanup",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/hvac-equipment-installation",
+    "name": "HVAC equipment installation",
+    "businessType": "HVAC contractor"
+   },
+   {
+    "key": "construction/outlet-fixture-wiring",
+    "name": "Outlet and fixture wiring",
+    "businessType": "Electrical contractor"
+   },
+   {
+    "key": "construction/plumbing-fixture-installation",
+    "name": "Plumbing fixture installation",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/plumbing-inspection-repair",
+    "name": "Plumbing inspection and repair",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/wall-plastering",
+    "name": "Wall plastering",
+    "businessType": "Masonry contractor"
+   },
+   {
+    "key": "hardware/hardware-sorting",
+    "name": "Sorting and organising hardware items",
+    "businessType": "Hardware store"
+   },
+   {
+    "key": "hardware/tile-packaging",
+    "name": "Tile packaging",
+    "businessType": "Tile manufacturer or distributor"
+   },
+   {
+    "key": "hardware/paint-tinting",
+    "name": "Paint tinting at dealer counter",
+    "businessType": "Paint dealer"
+   },
+   {
+    "key": "hardware/cement-bag-handling",
+    "name": "Cement bag handling",
+    "businessType": "Building material depot"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for building materials and ceramics teams building tile handling and depot logistics. Morbi is India's ceramic tile hub.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside building materials and ceramics workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Morbi is India's ceramic tile hub."
+  },
+  {
+   "q": "What data do building materials and ceramics AI teams usually request?",
+   "a": "Projects are scoped around tile handling and depot logistics, usually as egocentric video, images, third-person video and audio narration."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 33,
+ "media": {
+  "hero": "/media/seo/seo-ind-building-materials-hero.jpg",
+  "image": "/media/seo/seo-ind-building-materials-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-building-materials-video"
+  }
+ }
+}

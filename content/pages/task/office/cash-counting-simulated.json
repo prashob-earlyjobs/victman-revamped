@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/office/cash-counting-simulated",
+ "slug": "office/cash-counting-simulated",
+ "number": 272,
+ "name": "Cash handling (simulated)",
+ "primaryKeyword": "cash handling (simulated) video data",
+ "secondaryKeywords": [
+  "cash handling (simulated) dataset",
+  "cash handling (simulated) training data",
+  "egocentric cash handling (simulated) video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Cash handling (simulated) Data Collection | Victaman",
+ "metaDescription": "Cash handling (simulated) recorded in real training institute settings in India: count notes, bundle, record. Scoped per project with consent.",
+ "h1": "Cash handling (simulated) data collection",
+ "angle": "Step-level protocol for cash handling (simulated): Simulated currency only",
+ "sections": [
+  "Direct answer",
+  "What the cash handling (simulated) activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/bpo-back-office",
+   "label": "BPO and Back Office"
+  },
+  {
+   "href": "/data-types/ocr-document-data",
+   "label": "OCR and Document Data"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Finance, Office and Document Operations",
+ "data": {
+  "name": "Cash handling (simulated)",
+  "category": {
+   "slug": "office",
+   "name": "Finance, Office and Document Operations"
+  },
+  "businessType": "Training institute",
+  "environment": "counter",
+  "objects": [
+   "play money",
+   "counting machine"
+  ],
+  "steps": [
+   "count notes",
+   "bundle",
+   "record"
+  ],
+  "captureNote": "Simulated currency only",
+  "source": "Expansion",
+  "equipment": [
+   "document cameras",
+   "scanners",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records cash handling (simulated) in real training institute settings in India (counter): count notes, bundle and record.",
+ "faqs": [
+  {
+   "q": "What does one episode of cash handling (simulated) data look like?",
+   "a": "One episode covers the full activity from start to finish: count notes, bundle and record. It is recorded as screen recordings and document images, with play money and counting machine in frame."
+  },
+  {
+   "q": "Where is cash handling (simulated) recorded?",
+   "a": "In real training institute settings in India, typically a counter."
+  },
+  {
+   "q": "Is cash handling (simulated) collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 174,
+ "media": {
+  "hero": "/media/seo/seo-task-office-cash-counting-simulated-hero.jpg",
+  "objects": "/media/seo/seo-task-cash-counting-simulated-objects.jpg",
+  "videos": {
+   "main": "seo-task-office-cash-counting-simulated-video"
+  }
+ }
+}

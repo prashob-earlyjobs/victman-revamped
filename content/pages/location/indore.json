@@ -1,0 +1,107 @@
+{
+ "kind": "location",
+ "path": "/locations/indore",
+ "slug": "indore",
+ "number": 396,
+ "name": "Indore",
+ "primaryKeyword": "data collection indore",
+ "secondaryKeywords": [
+  "AI data collection indore",
+  "video data collection indore",
+  "hindi speech data indore"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Indore | Victaman",
+ "metaDescription": "Real-world AI data collection in Indore: automotive (Pithampur), food processing; speech in Hindi, Malvi.",
+ "h1": "AI data collection in Indore",
+ "angle": "City page anchored on real clusters: automotive (Pithampur)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Indore, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/madhya-pradesh",
+   "label": "Madhya Pradesh"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Madhya Pradesh",
+ "data": {
+  "name": "Indore",
+  "type": "city",
+  "parent": {
+   "slug": "madhya-pradesh",
+   "name": "Madhya Pradesh"
+  },
+  "clusters": [
+   "automotive (Pithampur)",
+   "food processing",
+   "textiles"
+  ],
+  "languages": [
+   "Hindi",
+   "Malvi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Indore, around automotive (Pithampur), food processing, textiles; speech projects can cover Hindi and Malvi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Indore?",
+   "a": "Partner coverage in Indore is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Indore?",
+   "a": "Work linked to automotive (Pithampur), food processing, textiles, plus speech in Hindi and Malvi."
+  }
+ ],
+ "live": true,
+ "rank": 42,
+ "media": {
+  "hero": "/media/seo/seo-loc-indore-hero.jpg",
+  "cluster": "/media/seo/seo-loc-indore-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-indore-task-0.jpg",
+   "/media/seo/seo-loc-indore-task-1.jpg",
+   "/media/seo/seo-loc-indore-task-2.jpg",
+   "/media/seo/seo-loc-indore-task-3.jpg",
+   "/media/seo/seo-loc-indore-task-4.jpg"
+  ]
+ }
+}

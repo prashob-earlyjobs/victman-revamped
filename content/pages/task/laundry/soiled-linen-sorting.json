@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/laundry/soiled-linen-sorting",
+ "slug": "laundry/soiled-linen-sorting",
+ "number": 257,
+ "name": "Soiled linen sorting and loading",
+ "primaryKeyword": "soiled linen sorting and loading video data",
+ "secondaryKeywords": [
+  "soiled linen sorting and loading dataset",
+  "soiled linen sorting and loading training data",
+  "egocentric soiled linen sorting and loading video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Soiled linen sorting and loading Data Collection | Victaman",
+ "metaDescription": "Soiled linen sorting and loading recorded in real hotel or hospital laundry settings in India: sort by type and soil level, weigh, load. Scoped per project…",
+ "h1": "Soiled linen sorting and loading data collection",
+ "angle": "Step-level protocol for soiled linen sorting and loading: Hygiene protocols and PPE must be shown on camera",
+ "sections": [
+  "Direct answer",
+  "What the soiled linen sorting and loading activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "overhead video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/tasks/laundry/industrial-washer-dryer-operation",
+   "label": "Industrial washer and dryer operation"
+  },
+  {
+   "href": "/tasks/laundry/ironing-folding",
+   "label": "Ironing and folding"
+  },
+  {
+   "href": "/tasks/laundry/dry-cleaning-spotting",
+   "label": "Dry-cleaning stain spotting"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/industries/commercial-laundry",
+   "label": "Commercial Laundry"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Laundry Services",
+ "data": {
+  "name": "Soiled linen sorting and loading",
+  "category": {
+   "slug": "laundry",
+   "name": "Laundry Services"
+  },
+  "businessType": "Hotel or hospital laundry",
+  "environment": "sorting area",
+  "objects": [
+   "bins",
+   "carts",
+   "PPE"
+  ],
+  "steps": [
+   "sort by type and soil level",
+   "weigh",
+   "load"
+  ],
+  "captureNote": "Hygiene protocols and PPE must be shown on camera",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead table rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Laundry Services",
+   "task": "Soiled-linen sorting and loading"
+  }
+ },
+ "directAnswer": "Victaman records soiled linen sorting and loading in real hotel or hospital laundry settings in India (sorting area): sort by type and soil level, weigh and load.",
+ "faqs": [
+  {
+   "q": "What does one episode of soiled linen sorting and loading data look like?",
+   "a": "One episode covers the full activity from start to finish: sort by type and soil level, weigh and load. It is recorded as egocentric video and overhead video, with bins, carts and PPE in frame."
+  },
+  {
+   "q": "Where is soiled linen sorting and loading recorded?",
+   "a": "In real hotel or hospital laundry settings in India, typically a sorting area."
+  },
+  {
+   "q": "Is soiled linen sorting and loading collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 89,
+ "media": {
+  "hero": "/media/seo/seo-task-laundry-soiled-linen-sorting-hero.jpg",
+  "objects": "/media/seo/seo-task-soiled-linen-sorting-objects.jpg",
+  "videos": {
+   "main": "seo-task-laundry-soiled-linen-sorting-video"
+  }
+ }
+}

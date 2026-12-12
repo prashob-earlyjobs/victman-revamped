@@ -1,5 +1,6 @@
 import { heroImages, heroClips } from "@/lib/assets";
 import { LazyVideo } from "@/components/LazyVideo";
+import { mediaUrl } from "@/lib/media";
 
 // Drifting mosaic of real-world captures for the hero right column.
 // Real photos come from public/hero/; clips from public/clips/ when present.
@@ -77,14 +78,14 @@ export function HeroMosaic() {
                           <div key={`${copy}-${ti}`} className="relative aspect-[3/4] overflow-hidden rounded-2xl bg-accent-tint">
                             {clip ? (
                               <LazyVideo
-                                src={clip.src}
-                                poster={poster}
+                                src={mediaUrl(clip.src)}
+                                poster={poster ? mediaUrl(poster) : undefined}
                                 className="media-vivid h-full w-full object-cover"
                               />
                             ) : img ? (
                               // eslint-disable-next-line @next/next/no-img-element
                               <img
-                                src={img}
+                                src={mediaUrl(img)}
                                 alt=""
                                 className="media-vivid h-full w-full object-cover"
                                 loading={ti < 6 && copy === 0 ? "eager" : "lazy"}
@@ -129,7 +130,12 @@ export function HeroMosaic() {
           >
             <div className="aspect-video overflow-hidden rounded-2xl bg-accent-tint">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={PEER_SRC} alt="" className="media-vivid h-full w-full object-cover" loading="lazy" />
+              <img
+                src={mediaUrl(PEER_SRC)}
+                alt=""
+                className="media-vivid h-full w-full object-cover"
+                loading="lazy"
+              />
             </div>
           </div>
           <div className="relative z-10 w-full lg:-rotate-2">
@@ -148,8 +154,9 @@ function FeaturedClipCard() {
       <div className="relative">
         <div className="aspect-video overflow-hidden rounded-2xl bg-accent-tint">
           <LazyVideo
-            src={FEATURED_SRC}
-            poster={FEATURED_POSTER}
+            eager
+            src={mediaUrl(FEATURED_SRC)}
+            poster={mediaUrl(FEATURED_POSTER)}
             className="media-vivid h-full w-full object-cover"
           />
         </div>

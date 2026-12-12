@@ -1,0 +1,105 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/multi-view-video",
+ "slug": "multi-view-video",
+ "number": 352,
+ "name": "Synchronised Multi-View Video",
+ "primaryKeyword": "synchronised multi-view video data collection",
+ "secondaryKeywords": [
+  "synchronised multi-view video dataset",
+  "synchronised multi-view video training data",
+  "synchronised multi-view video India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Synchronised Multi-View Video Collection in India | Victaman",
+ "metaDescription": "Synchronised Multi-View Video collected in India: 2–8 cameras, hardware or audio-clap sync, extrinsics recorded. Delivered as per-view MP4 plus sync offsets.",
+ "h1": "Synchronised Multi-View Video collection",
+ "angle": "Specialist specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Synchronised Multi-View Video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Synchronised Multi-View Video",
+  "group": "specialist",
+  "spec": [
+   "2–8 cameras",
+   "hardware or audio-clap sync",
+   "extrinsics recorded"
+  ],
+  "specText": "2–8 cameras, hardware or audio-clap sync, extrinsics recorded",
+  "equipment": [
+   "tripod camera arrays"
+  ],
+  "delivery": "per-view MP4 plus sync offsets",
+  "usedBy": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "sports",
+    "name": "Sports, Fitness and Recreation"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects synchronised Multi-View video in India to your specification: 2–8 cameras, hardware or audio-clap sync, extrinsics recorded. Delivered as per-view MP4 plus sync offsets.",
+ "faqs": [
+  {
+   "q": "What specification do you use for synchronised multi-view video?",
+   "a": "2–8 cameras, hardware or audio-clap sync, extrinsics recorded. Equipment is usually tripod camera arrays. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is synchronised multi-view video delivered?",
+   "a": "Per-view MP4 plus sync offsets."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 26,
+ "media": {
+  "hero": "/media/seo/seo-dt-multi-view-video-hero.jpg",
+  "videos": {
+   "main": "seo-dt-multi-view-video-video",
+   "rig": "seo-dt-multi-view-video-rig"
+  }
+ }
+}

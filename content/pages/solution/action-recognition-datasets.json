@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/action-recognition-datasets",
+ "slug": "action-recognition-datasets",
+ "number": 437,
+ "name": "Action Recognition Datasets",
+ "primaryKeyword": "action recognition datasets",
+ "secondaryKeywords": [
+  "video for video understanding teams",
+  "video understanding teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "video understanding teams",
+ "seoTitle": "Action Recognition Datasets | Victaman",
+ "metaDescription": "Action Recognition Datasets from India for video understanding teams: video; segments, collected with consent and validated against agreed criteria.",
+ "h1": "Action Recognition Datasets",
+ "angle": "Problem-first: need labelled human actions in context",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; segments"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Action Recognition Datasets",
+  "buyer": "video understanding teams",
+  "problem": "need labelled human actions in context",
+  "dataMix": [
+   "video",
+   "segments"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ]
+ },
+ "directAnswer": "For video understanding teams who need labelled human actions in context, Victaman collects video and segments in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help video understanding teams?",
+   "a": "Video understanding teams need labelled human actions in context. We scope and collect video and segments in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first action recognition datasets delivery contain?",
+   "a": "A pilot batch of video and segments with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 43,
+ "media": {
+  "hero": "/media/seo/seo-sol-action-recognition-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-action-recognition-datasets-origin-0.jpg",
+   "/media/seo/seo-sol-action-recognition-datasets-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-action-recognition-datasets-video",
+   "dataMix": "seo-sol-action-recognition-datasets-mix"
+  }
+ }
+}

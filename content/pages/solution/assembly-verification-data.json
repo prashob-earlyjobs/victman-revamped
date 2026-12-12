@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/assembly-verification-data",
+ "slug": "assembly-verification-data",
+ "number": 442,
+ "name": "Assembly Verification Data",
+ "primaryKeyword": "assembly verification data",
+ "secondaryKeywords": [
+  "multi-view video for manufacturing AI teams",
+  "manufacturing AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "manufacturing AI teams",
+ "seoTitle": "Assembly Verification Data | Victaman",
+ "metaDescription": "Assembly Verification Data from India for manufacturing AI teams: multi-view video, collected with consent and validated against agreed criteria.",
+ "h1": "Assembly Verification Data",
+ "angle": "Problem-first: need correct and incorrect assembly sequences",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Assembly Verification Data",
+  "buyer": "manufacturing AI teams",
+  "problem": "need correct and incorrect assembly sequences",
+  "dataMix": [
+   "multi-view video"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   }
+  ]
+ },
+ "directAnswer": "For manufacturing AI teams who need correct and incorrect assembly sequences, Victaman collects multi-view video in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help manufacturing AI teams?",
+   "a": "Manufacturing AI teams need correct and incorrect assembly sequences. We scope and collect multi-view video in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first assembly verification data delivery contain?",
+   "a": "A pilot batch of multi-view video with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 47,
+ "media": {
+  "hero": "/media/seo/seo-sol-assembly-verification-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-assembly-verification-data-origin-0.jpg",
+   "/media/seo/seo-sol-assembly-verification-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-assembly-verification-data-video",
+   "dataMix": "seo-sol-assembly-verification-data-mix"
+  }
+ }
+}

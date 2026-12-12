@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/quality-inspection-defect-images",
+ "slug": "quality-inspection-defect-images",
+ "number": 484,
+ "name": "Quality Inspection Defect Images",
+ "primaryKeyword": "quality inspection defect images",
+ "secondaryKeywords": [
+  "macro images for visual inspection teams",
+  "visual inspection teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "visual inspection teams",
+ "seoTitle": "Quality Inspection Defect Images | Victaman",
+ "metaDescription": "Quality Inspection Defect Images from India for visual inspection teams: macro images, collected with consent and validated against agreed criteria.",
+ "h1": "Quality Inspection Defect Images",
+ "angle": "Problem-first: need real defect samples",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "macro images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/cable-harness-assembly",
+   "label": "Cable harness assembly"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Quality Inspection Defect Images",
+  "buyer": "visual inspection teams",
+  "problem": "need real defect samples",
+  "dataMix": [
+   "macro images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   }
+  ]
+ },
+ "directAnswer": "For visual inspection teams who need real defect samples, Victaman collects macro images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help visual inspection teams?",
+   "a": "Visual inspection teams need real defect samples. We scope and collect macro images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first quality inspection defect images delivery contain?",
+   "a": "A pilot batch of macro images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 46,
+ "media": {
+  "hero": "/media/seo/seo-sol-quality-inspection-defect-images-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-quality-inspection-defect-images-origin-0.jpg",
+   "/media/seo/seo-sol-quality-inspection-defect-images-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-quality-inspection-defect-images-video",
+   "dataMix": "seo-sol-quality-inspection-defect-images-mix"
+  }
+ }
+}

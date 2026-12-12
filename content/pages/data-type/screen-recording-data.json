@@ -1,0 +1,82 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/screen-recording-data",
+ "slug": "screen-recording-data",
+ "number": 360,
+ "name": "Screen Recording Data",
+ "primaryKeyword": "screen recording data collection",
+ "secondaryKeywords": [
+  "screen recording dataset",
+  "screen recording training data",
+  "screen recording India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Screen Recording Data Collection in India | Victaman",
+ "metaDescription": "Screen Recording Data collected in India: desktop and mobile screen capture of consented workflows with input events, PII redacted. Delivered as MP4 plus…",
+ "h1": "Screen Recording Data collection",
+ "angle": "Specialist specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Screen Recording Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Screen Recording Data",
+  "group": "specialist",
+  "spec": [
+   "desktop and mobile screen capture of consented workflows with input events",
+   "PII redacted"
+  ],
+  "specText": "desktop and mobile screen capture of consented workflows with input events, PII redacted",
+  "equipment": [
+   "recording software on consented devices"
+  ],
+  "delivery": "MP4 plus event logs (JSON)",
+  "usedBy": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects screen recording data in India to your specification: desktop and mobile screen capture of consented workflows with input events, PII redacted. Delivered as MP4 plus event logs (JSON).",
+ "faqs": [
+  {
+   "q": "What specification do you use for screen recording data?",
+   "a": "Desktop and mobile screen capture of consented workflows with input events, PII redacted. Equipment is usually recording software on consented devices. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is screen recording data delivered?",
+   "a": "MP4 plus event logs (JSON)."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 28,
+ "media": {
+  "hero": "/media/seo/seo-dt-screen-recording-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-screen-recording-data-video",
+   "rig": "seo-dt-screen-recording-data-rig"
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/telugu-speech-data",
+ "slug": "telugu-speech-data",
+ "number": 368,
+ "name": "Telugu Speech Data",
+ "primaryKeyword": "telugu speech data collection",
+ "secondaryKeywords": [
+  "telugu speech dataset",
+  "telugu speech training data",
+  "telugu speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Telugu Speech Data Collection in India | Victaman",
+ "metaDescription": "Telugu Speech Data collected in India: Telangana and Andhra Pradesh varieties. Delivered as WAV plus Telugu-script transcripts.",
+ "h1": "Telugu Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Telugu speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Telugu Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Telugu Speech Data",
+  "group": "language",
+  "spec": [
+   "Telangana and Andhra Pradesh varieties"
+  ],
+  "specText": "Telangana and Andhra Pradesh varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Telugu-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Telugu",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "telangana",
+    "name": "Telangana",
+    "type": "state"
+   },
+   {
+    "slug": "andhra-pradesh",
+    "name": "Andhra Pradesh",
+    "type": "state"
+   },
+   {
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "type": "city"
+   },
+   {
+    "slug": "hyderabad",
+    "name": "Hyderabad",
+    "type": "city"
+   },
+   {
+    "slug": "visakhapatnam",
+    "name": "Visakhapatnam",
+    "type": "city"
+   },
+   {
+    "slug": "hosur",
+    "name": "Hosur",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects telugu speech data in India to your specification: Telangana and Andhra Pradesh varieties. Delivered as WAV plus Telugu-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for telugu speech data?",
+   "a": "Telangana and Andhra Pradesh varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is telugu speech data delivered?",
+   "a": "WAV plus Telugu-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 33,
+ "media": {
+  "hero": "/media/seo/seo-dt-telugu-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-telugu-speech-data-video",
+   "rig": "seo-dt-telugu-speech-data-rig"
+  }
+ }
+}

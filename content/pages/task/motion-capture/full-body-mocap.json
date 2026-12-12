@@ -1,0 +1,127 @@
+{
+ "kind": "task",
+ "path": "/tasks/motion-capture/full-body-mocap",
+ "slug": "motion-capture/full-body-mocap",
+ "number": 268,
+ "name": "Full-body motion capture",
+ "primaryKeyword": "full-body motion capture video data",
+ "secondaryKeywords": [
+  "full-body motion capture dataset",
+  "full-body motion capture training data",
+  "full-body motion capture image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Full-body motion capture Data Collection | Victaman",
+ "metaDescription": "Full-body motion capture recorded in real partner mocap studio settings in India: calibrate, perform actions, record takes. Scoped per project with consent.",
+ "h1": "Full-body motion capture data collection",
+ "angle": "Step-level protocol for full-body motion capture: Partner studio required",
+ "sections": [
+  "Direct answer",
+  "What the full-body motion capture activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "3D pose",
+  "marker/markerless mocap"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/motion-capture/markerless-multiview",
+   "label": "Markerless multi-view capture"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/industries/gaming-avatars",
+   "label": "Gaming, Animation and Avatars"
+  },
+  {
+   "href": "/data-types/pose-data",
+   "label": "2D and 3D Pose Data"
+  },
+  {
+   "href": "/data-types/motion-capture-data",
+   "label": "Human Motion Capture Data"
+  }
+ ],
+ "parent": "Motion Capture and Spatial Data",
+ "data": {
+  "name": "Full-body motion capture",
+  "category": {
+   "slug": "motion-capture",
+   "name": "Motion Capture and Spatial Data"
+  },
+  "businessType": "Partner mocap studio",
+  "environment": "capture volume",
+  "objects": [
+   "mocap suit",
+   "markers"
+  ],
+  "steps": [
+   "calibrate",
+   "perform actions",
+   "record takes"
+  ],
+  "captureNote": "Partner studio required",
+  "source": "Expansion",
+  "equipment": [
+   "optical mocap via partner studios (planned)",
+   "multi-view markerless rigs"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records full-body motion capture in real partner mocap studio settings in India (capture volume): calibrate, perform actions and record takes.",
+ "faqs": [
+  {
+   "q": "What does one episode of full-body motion capture data look like?",
+   "a": "One episode covers the full activity from start to finish: calibrate, perform actions and record takes. It is recorded as 3D pose and marker/markerless mocap, with mocap suit and markers in frame."
+  },
+  {
+   "q": "Where is full-body motion capture recorded?",
+   "a": "In real partner mocap studio settings in India, typically a capture volume."
+  },
+  {
+   "q": "Is full-body motion capture collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 29,
+ "media": {
+  "hero": "/media/seo/seo-task-motion-capture-full-body-mocap-hero.jpg",
+  "objects": "/media/seo/seo-task-full-body-mocap-objects.jpg",
+  "videos": {
+   "main": "seo-task-motion-capture-full-body-mocap-video"
+  }
+ }
+}

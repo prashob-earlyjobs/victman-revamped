@@ -1,0 +1,78 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/spatial-coordinate-data",
+ "slug": "spatial-coordinate-data",
+ "number": 361,
+ "name": "Spatial Coordinate Data",
+ "primaryKeyword": "spatial coordinate data collection",
+ "secondaryKeywords": [
+  "spatial coordinate dataset",
+  "spatial coordinate training data",
+  "spatial coordinate India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Spatial Coordinate Data Collection in India | Victaman",
+ "metaDescription": "Spatial Coordinate Data collected in India: camera trajectories, object positions and scene coordinates. Delivered as CSV/JSON trajectories; poses per frame.",
+ "h1": "Spatial Coordinate Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Spatial Coordinate Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Spatial Coordinate Data",
+  "group": "modality",
+  "spec": [
+   "camera trajectories",
+   "object positions and scene coordinates"
+  ],
+  "specText": "camera trajectories, object positions and scene coordinates",
+  "equipment": [
+   "visual-inertial rigs",
+   "phones with AR tracking"
+  ],
+  "delivery": "CSV/JSON trajectories; poses per frame",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects spatial coordinate data in India to your specification: camera trajectories, object positions and scene coordinates. Delivered as CSV/JSON trajectories; poses per frame.",
+ "faqs": [
+  {
+   "q": "What specification do you use for spatial coordinate data?",
+   "a": "Camera trajectories, object positions and scene coordinates. Equipment is usually visual-inertial rigs or phones with AR tracking. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is spatial coordinate data delivered?",
+   "a": "CSV/JSON trajectories; poses per frame."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 12,
+ "media": {
+  "hero": "/media/seo/seo-dt-spatial-coordinate-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-spatial-coordinate-data-video",
+   "rig": "seo-dt-spatial-coordinate-data-rig"
+  }
+ }
+}

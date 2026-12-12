@@ -1,18 +1,11 @@
 .band {
-  /* Exact Ether footer.lp-footer values — wordmark sits low, slightly cropped */
-  --footer-band: 20vh;
-  --footer-mark-size: 0.96;
-  --lp-mark-lift: 8px;
+  /* Wordmark at its original size; the band sizes to it so there is no empty gap and no crop. */
+  --mark-size: clamp(56px, 6.8vw, 120px);
   position: relative;
   overflow: hidden;
-  height: var(--footer-band);
+  padding-top: clamp(4px, 1vw, 12px);
+  padding-bottom: clamp(10px, 1.5vw, 24px);
   background: var(--color-paper);
-}
-
-@media (min-width: 768px) {
-  .band {
-    --lp-mark-lift: 18px;
-  }
 }
 
 .globe {
@@ -45,13 +38,9 @@
 
 .mark {
   pointer-events: none;
-  position: absolute;
-  inset-inline: 0;
-  bottom: 0;
+  position: relative;
   display: flex;
   justify-content: center;
-  /* Ether: parent lifts slightly; wordmark is then shoved down into the crop */
-  translate: 0 calc(-1 * var(--lp-mark-lift));
 }
 
 .mark::before {
@@ -74,14 +63,9 @@
   display: flex;
   align-items: baseline;
   gap: 0.1em;
-  font-size: calc(
-    min(
-        calc(clamp(80px, 11vw, 180px) * var(--footer-mark-size, 1)),
-        calc(var(--footer-band) * 0.45)
-      ) *
-      1.2
-  );
-  line-height: 1;
+  font-size: var(--mark-size);
+  line-height: 1.05;
+  padding-bottom: 0.06em; /* room for descender-free baseline without clipping */
   white-space: nowrap;
   font-weight: 600;
   letter-spacing: -0.04em;

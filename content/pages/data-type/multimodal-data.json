@@ -1,0 +1,119 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/multimodal-data",
+ "slug": "multimodal-data",
+ "number": 353,
+ "name": "Multimodal Audio-Video Data",
+ "primaryKeyword": "multimodal audio-video data collection",
+ "secondaryKeywords": [
+  "multimodal audio-video dataset",
+  "multimodal audio-video training data",
+  "multimodal audio-video India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Multimodal Audio-Video Data Collection in India | Victaman",
+ "metaDescription": "Multimodal Audio-Video Data collected in India: synchronised video, audio and optional text/sensor streams with common timestamps. Delivered as MP4/MKV plus…",
+ "h1": "Multimodal Audio-Video Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Multimodal Audio-Video Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Multimodal Audio-Video Data",
+  "group": "modality",
+  "spec": [
+   "synchronised video",
+   "audio and optional text/sensor streams with common timestamps"
+  ],
+  "specText": "synchronised video, audio and optional text/sensor streams with common timestamps",
+  "equipment": [
+   "cameras with external mics",
+   "sync tools"
+  ],
+  "delivery": "MP4/MKV plus aligned sidecar files",
+  "usedBy": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "woodworking",
+    "name": "Woodworking and Fabrication"
+   },
+   {
+    "slug": "healthcare",
+    "name": "Healthcare and Life Sciences"
+   },
+   {
+    "slug": "education",
+    "name": "Education, Training and Libraries"
+   },
+   {
+    "slug": "home-services",
+    "name": "Home Services and Repairs"
+   },
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects multimodal Audio-Video data in India to your specification: synchronised video, audio and optional text/sensor streams with common timestamps. Delivered as MP4/MKV plus aligned sidecar files.",
+ "faqs": [
+  {
+   "q": "What specification do you use for multimodal audio-video data?",
+   "a": "Synchronised video, audio and optional text/sensor streams with common timestamps. Equipment is usually cameras with external mics or sync tools. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is multimodal audio-video data delivered?",
+   "a": "MP4/MKV plus aligned sidecar files."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 9,
+ "media": {
+  "hero": "/media/seo/seo-dt-multimodal-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-multimodal-data-video",
+   "rig": "seo-dt-multimodal-data-rig"
+  }
+ }
+}

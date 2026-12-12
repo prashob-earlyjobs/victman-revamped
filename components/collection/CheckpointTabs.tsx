@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
+import { mediaUrl } from "@/lib/media";
 
 type CheckpointId = "protocol" | "pilot" | "batch";
 
@@ -86,12 +87,12 @@ function ProtocolMock() {
 
 function PilotMock() {
   const thumbs = [
-    { src: "https://placehold.co/320x180?text=video", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
-    { src: "https://placehold.co/320x180?text=video", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
-    { src: "https://placehold.co/320x180?text=video", chip: "Flagged", tone: "bg-peach text-peach-ink" },
-    { src: "https://placehold.co/320x180?text=video", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
-    { src: "https://placehold.co/320x180?text=video", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
-    { src: "https://placehold.co/320x180?text=video", chip: "Flagged", tone: "bg-peach text-peach-ink" },
+    { src: "/media/data-operations-pilot-1.mp4", poster: "/media/data-operations-pilot-1.jpg", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
+    { src: "/media/data-operations-pilot-2.mp4", poster: "/media/data-operations-pilot-2.jpg", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
+    { src: "/media/data-operations-pilot-3.mp4", poster: "/media/data-operations-pilot-3.jpg", chip: "Flagged", tone: "bg-peach text-peach-ink" },
+    { src: "/media/data-operations-pilot-4.mp4", poster: "/media/data-operations-pilot-4.jpg", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
+    { src: "/media/data-operations-pilot-5.mp4", poster: "/media/data-operations-pilot-5.jpg", chip: "Approved ✓", tone: "bg-mint text-mint-ink" },
+    { src: "/media/data-operations-pilot-6.mp4", poster: "/media/data-operations-pilot-6.jpg", chip: "Flagged", tone: "bg-peach text-peach-ink" },
   ] as const;
 
   return (
@@ -101,12 +102,15 @@ function PilotMock() {
         <div className="mt-3 grid grid-cols-3 gap-2">
           {thumbs.map((t, i) => (
             <div key={`${t.chip}-${i}`} className="relative overflow-hidden rounded-xl bg-accent-tint">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={t.src}
-                alt=""
-                className="media-vivid h-full w-full object-cover"
-                loading="lazy"
+              <video
+                src={mediaUrl(t.src)}
+                poster={mediaUrl(t.poster)}
+                className="media-vivid aspect-video h-full w-full object-cover"
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="none"
               />
               <span
                 className={`absolute left-2 top-2 rounded-full px-2 py-0.5 text-[10px] font-semibold ${t.tone}`}

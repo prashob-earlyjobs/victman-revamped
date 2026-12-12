@@ -1,0 +1,233 @@
+{
+ "kind": "industry",
+ "path": "/industries/construction-real-estate",
+ "slug": "construction-real-estate",
+ "number": 74,
+ "name": "Construction and Real Estate",
+ "primaryKeyword": "construction and real estate AI training data",
+ "secondaryKeywords": [
+  "construction and real estate data collection",
+  "construction and real estate computer vision data",
+  "AI data for construction and real estate"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in construction and real estate",
+ "seoTitle": "AI Training Data for Construction and Real Estate | Victaman",
+ "metaDescription": "Real-world AI training data for construction and real estate: progress monitoring, trade-assist and site-safety models. Collected in India with consent and…",
+ "h1": "AI training data for construction and real estate",
+ "angle": "Buyer-industry view: progress monitoring, trade-assist and site-safety models; India context: residential and commercial projects run nationwide",
+ "sections": [
+  "Direct answer",
+  "What Construction and Real Estate teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  },
+  {
+   "href": "/solutions/industrial-safety-ppe-data",
+   "label": "Industrial Safety and PPE Data"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Construction and Real Estate",
+  "buyersBuild": "progress monitoring, trade-assist and site-safety models",
+  "goals": [
+   "progress monitoring",
+   "trade-assist",
+   "site-safety models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ],
+  "indiaContext": "residential and commercial projects run nationwide",
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio narration",
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio narration",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "aerial images",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "orthomosaics",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "construction/drain-clearing-cleanup",
+    "name": "Drain clearing and cleanup",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/hvac-equipment-installation",
+    "name": "HVAC equipment installation",
+    "businessType": "HVAC contractor"
+   },
+   {
+    "key": "construction/outlet-fixture-wiring",
+    "name": "Outlet and fixture wiring",
+    "businessType": "Electrical contractor"
+   },
+   {
+    "key": "construction/plumbing-fixture-installation",
+    "name": "Plumbing fixture installation",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/plumbing-inspection-repair",
+    "name": "Plumbing inspection and repair",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/wall-plastering",
+    "name": "Wall plastering",
+    "businessType": "Masonry contractor"
+   },
+   {
+    "key": "drone/agricultural-drone-survey",
+    "name": "Agricultural drone survey",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/construction-progress-capture",
+    "name": "Construction progress aerial capture",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/solar-park-inspection",
+    "name": "Solar park drone inspection",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/infrastructure-corridor-mapping",
+    "name": "Infrastructure corridor mapping",
+    "businessType": "Licensed drone operator"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for construction and real estate teams building progress monitoring, trade-assist and site-safety models. Residential and commercial projects run nationwide.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside construction and real estate workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Residential and commercial projects run nationwide."
+  },
+  {
+   "q": "What data do construction and real estate AI teams usually request?",
+   "a": "Projects are scoped around progress monitoring, trade-assist and site-safety models, usually as egocentric video, third-person video, audio narration and aerial images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 14,
+ "media": {
+  "hero": "/media/seo/seo-ind-construction-real-estate-hero.jpg",
+  "image": "/media/seo/seo-ind-construction-real-estate-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-construction-real-estate-video"
+  }
+ }
+}

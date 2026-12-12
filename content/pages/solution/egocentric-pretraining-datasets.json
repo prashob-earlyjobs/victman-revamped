@@ -1,0 +1,118 @@
+{
+ "kind": "solution",
+ "path": "/solutions/egocentric-pretraining-datasets",
+ "slug": "egocentric-pretraining-datasets",
+ "number": 456,
+ "name": "Egocentric Pretraining Datasets",
+ "primaryKeyword": "egocentric pretraining datasets",
+ "secondaryKeywords": [
+  "egocentric video for robot foundation model teams",
+  "robot foundation model teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "robot foundation model teams",
+ "seoTitle": "Egocentric Pretraining Datasets | Victaman",
+ "metaDescription": "Egocentric Pretraining Datasets from India for robot foundation model teams: egocentric video; hand pose, collected with consent and validated against…",
+ "h1": "Egocentric Pretraining Datasets",
+ "angle": "Problem-first: need hours of first-person manipulation across many settings",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Egocentric Pretraining Datasets",
+  "buyer": "robot foundation model teams",
+  "problem": "need hours of first-person manipulation across many settings",
+  "dataMix": [
+   "egocentric video",
+   "hand pose"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ]
+ },
+ "directAnswer": "For robot foundation model teams who need hours of first-person manipulation across many settings, Victaman collects egocentric video and hand pose in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help robot foundation model teams?",
+   "a": "Robot foundation model teams need hours of first-person manipulation across many settings. We scope and collect egocentric video and hand pose in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first egocentric pretraining datasets delivery contain?",
+   "a": "A pilot batch of egocentric video and hand pose with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 17,
+ "media": {
+  "hero": "/media/seo/seo-sol-egocentric-pretraining-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-egocentric-pretraining-datasets-origin-0.jpg",
+   "/media/seo/seo-sol-egocentric-pretraining-datasets-origin-1.jpg",
+   "/media/seo/seo-sol-egocentric-pretraining-datasets-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-egocentric-pretraining-datasets-video",
+   "dataMix": "seo-sol-egocentric-pretraining-datasets-mix"
+  }
+ }
+}

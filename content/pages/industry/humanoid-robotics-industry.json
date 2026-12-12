@@ -1,0 +1,261 @@
+{
+ "kind": "industry",
+ "path": "/industries/humanoid-robotics-industry",
+ "slug": "humanoid-robotics-industry",
+ "number": 101,
+ "name": "Humanoid Robotics",
+ "primaryKeyword": "humanoid robotics AI training data",
+ "secondaryKeywords": [
+  "humanoid robotics data collection",
+  "humanoid robotics computer vision data",
+  "AI data for humanoid robotics"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in humanoid robotics",
+ "seoTitle": "AI Training Data for Humanoid Robotics | Victaman",
+ "metaDescription": "Real-world AI training data for humanoid robotics: general-purpose humanoid policies. Collected in India with consent and QA.",
+ "h1": "AI training data for humanoid robotics",
+ "angle": "Buyer-industry view: general-purpose humanoid policies; India context: varied homes and workplaces for diversity",
+ "sections": [
+  "Direct answer",
+  "What Humanoid Robotics teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "teleoperation logs"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/humanoid-robot-training-data",
+   "label": "Humanoid Robot Training Data"
+  },
+  {
+   "href": "/solutions/physical-ai-data-collection",
+   "label": "Physical AI Data Collection"
+  },
+  {
+   "href": "/solutions/university-research-data",
+   "label": "Data Collection for Universities and Research Institutions"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Humanoid Robotics",
+  "buyersBuild": "general-purpose humanoid policies",
+  "goals": [
+   "general-purpose humanoid policies"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   }
+  ],
+  "indiaContext": "varied homes and workplaces for diversity",
+  "modalities": [
+   "egocentric video",
+   "teleoperation logs",
+   "proprioception",
+   "depth",
+   "hand pose",
+   "audio",
+   "3D pose",
+   "marker/markerless mocap",
+   "IMU suits"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "teleoperation logs",
+    "dataType": "teleoperation-recordings",
+    "spec": "robot joint states, actions and synchronized camera views"
+   },
+   {
+    "name": "proprioception",
+    "dataType": null,
+    "spec": null
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "3D pose",
+    "dataType": "pose-data",
+    "spec": "keypoint sets (body, hand"
+   },
+   {
+    "name": "marker/markerless mocap",
+    "dataType": "motion-capture-data",
+    "spec": "marker or markerless, 100+ Hz optical where available"
+   },
+   {
+    "name": "IMU suits",
+    "dataType": "motion-capture-data",
+    "spec": "marker or markerless, 100+ Hz optical where available"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "household/laundry-folding-home",
+    "name": "Home laundry folding",
+    "businessType": "Households (consented)"
+   },
+   {
+    "key": "household/dishwashing-home",
+    "name": "Home dishwashing",
+    "businessType": "Households (consented)"
+   },
+   {
+    "key": "household/floor-sweeping-mopping",
+    "name": "Floor sweeping and mopping",
+    "businessType": "Households (consented)"
+   },
+   {
+    "key": "household/tidying-decluttering",
+    "name": "Tidying and decluttering",
+    "businessType": "Households (consented)"
+   },
+   {
+    "key": "household/bed-making-home",
+    "name": "Bed making at home",
+    "businessType": "Households (consented)"
+   },
+   {
+    "key": "robotics/tabletop-pick-place-demos",
+    "name": "Tabletop pick-and-place demonstrations",
+    "businessType": "Demonstration studio or partner lab"
+   },
+   {
+    "key": "robotics/mobile-manipulation-demos",
+    "name": "Mobile manipulation demonstrations",
+    "businessType": "Partner mock homes"
+   },
+   {
+    "key": "robotics/umi-gripper-demonstrations",
+    "name": "Handheld gripper (UMI-style) demonstrations",
+    "businessType": "Partner lab"
+   },
+   {
+    "key": "robotics/teleoperation-sessions",
+    "name": "Robot teleoperation sessions",
+    "businessType": "Partner robotics lab"
+   },
+   {
+    "key": "robotics/robot-evaluation-runs",
+    "name": "Robot policy evaluation runs",
+    "businessType": "Partner robotics lab"
+   },
+   {
+    "key": "robotics/failure-recovery-demos",
+    "name": "Failure and recovery demonstrations",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "motion-capture/full-body-mocap",
+    "name": "Full-body motion capture",
+    "businessType": "Partner mocap studio"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for humanoid robotics teams building general-purpose humanoid policies. Varied homes and workplaces for diversity.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside humanoid robotics workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Varied homes and workplaces for diversity."
+  },
+  {
+   "q": "What data do humanoid robotics AI teams usually request?",
+   "a": "Projects are scoped around general-purpose humanoid policies, usually as egocentric video, teleoperation logs, proprioception and depth."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 63,
+ "media": {
+  "hero": "/media/seo/seo-ind-humanoid-robotics-industry-hero.jpg",
+  "image": "/media/seo/seo-ind-humanoid-robotics-industry-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-humanoid-robotics-industry-video"
+  }
+ }
+}

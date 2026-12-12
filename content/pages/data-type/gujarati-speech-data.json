@@ -1,0 +1,125 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/gujarati-speech-data",
+ "slug": "gujarati-speech-data",
+ "number": 337,
+ "name": "Gujarati Speech Data",
+ "primaryKeyword": "gujarati speech data collection",
+ "secondaryKeywords": [
+  "gujarati speech dataset",
+  "gujarati speech training data",
+  "gujarati speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Gujarati Speech Data Collection in India | Victaman",
+ "metaDescription": "Gujarati Speech Data collected in India: Saurashtra, Ahmedabad and Surat varieties. Delivered as WAV plus Gujarati-script transcripts.",
+ "h1": "Gujarati Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Gujarati speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Gujarati Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Gujarati Speech Data",
+  "group": "language",
+  "spec": [
+   "Saurashtra",
+   "Ahmedabad and Surat varieties"
+  ],
+  "specText": "Saurashtra, Ahmedabad and Surat varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Gujarati-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Gujarati",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "gujarat",
+    "name": "Gujarat",
+    "type": "state"
+   },
+   {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "type": "city"
+   },
+   {
+    "slug": "ahmedabad",
+    "name": "Ahmedabad",
+    "type": "city"
+   },
+   {
+    "slug": "surat",
+    "name": "Surat",
+    "type": "city"
+   },
+   {
+    "slug": "rajkot",
+    "name": "Rajkot",
+    "type": "city"
+   },
+   {
+    "slug": "morbi",
+    "name": "Morbi",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects gujarati speech data in India to your specification: Saurashtra, Ahmedabad and Surat varieties. Delivered as WAV plus Gujarati-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for gujarati speech data?",
+   "a": "Saurashtra, Ahmedabad and Surat varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is gujarati speech data delivered?",
+   "a": "WAV plus Gujarati-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 35,
+ "media": {
+  "hero": "/media/seo/seo-dt-gujarati-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-gujarati-speech-data-video",
+   "rig": "seo-dt-gujarati-speech-data-rig"
+  }
+ }
+}

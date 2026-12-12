@@ -1,0 +1,94 @@
+{
+ "kind": "location",
+ "path": "/locations/saharanpur",
+ "slug": "saharanpur",
+ "number": 426,
+ "name": "Saharanpur",
+ "primaryKeyword": "data collection saharanpur",
+ "secondaryKeywords": [
+  "AI data collection saharanpur",
+  "video data collection saharanpur",
+  "hindi speech data saharanpur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Saharanpur | Victaman",
+ "metaDescription": "Real-world AI data collection in Saharanpur: wood carving and furniture; speech in Hindi, Urdu.",
+ "h1": "AI data collection in Saharanpur",
+ "angle": "City page anchored on real clusters: wood carving and furniture",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Saharanpur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/uttar-pradesh",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/urdu-speech-data",
+   "label": "Urdu Speech Data"
+  }
+ ],
+ "parent": "Uttar Pradesh",
+ "data": {
+  "name": "Saharanpur",
+  "type": "city",
+  "parent": {
+   "slug": "uttar-pradesh",
+   "name": "Uttar Pradesh"
+  },
+  "clusters": [
+   "wood carving and furniture"
+  ],
+  "languages": [
+   "Hindi",
+   "Urdu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Saharanpur, around wood carving and furniture; speech projects can cover Hindi and Urdu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Saharanpur?",
+   "a": "Partner coverage in Saharanpur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Saharanpur?",
+   "a": "Work linked to wood carving and furniture, plus speech in Hindi and Urdu."
+  }
+ ],
+ "live": true,
+ "rank": 58,
+ "media": {
+  "hero": "/media/seo/seo-loc-saharanpur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-saharanpur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-saharanpur-task-0.jpg",
+   "/media/seo/seo-loc-saharanpur-task-1.jpg"
+  ]
+ }
+}

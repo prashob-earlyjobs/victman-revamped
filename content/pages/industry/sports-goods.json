@@ -1,0 +1,216 @@
+{
+ "kind": "industry",
+ "path": "/industries/sports-goods",
+ "slug": "sports-goods",
+ "number": 120,
+ "name": "Sports Goods",
+ "primaryKeyword": "sports goods AI training data",
+ "secondaryKeywords": [
+  "sports goods data collection",
+  "sports goods computer vision data",
+  "AI data for sports goods"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in sports goods",
+ "seoTitle": "AI Training Data for Sports Goods | Victaman",
+ "metaDescription": "Real-world AI training data for sports goods: manufacturing and product-use models. Collected in India with consent and QA.",
+ "h1": "AI training data for sports goods",
+ "angle": "Buyer-industry view: manufacturing and product-use models; India context: Jalandhar and Meerut are sports-goods centres",
+ "sections": [
+  "Direct answer",
+  "What Sports Goods teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "multi-view video",
+  "pose data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/sports/gym-equipment-setup",
+   "label": "Gym equipment setup and handling"
+  },
+  {
+   "href": "/tasks/sports/exercise-form-recording",
+   "label": "Exercise form recording"
+  },
+  {
+   "href": "/tasks/sports/sports-ground-maintenance",
+   "label": "Sports ground maintenance"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/solutions/full-body-motion-datasets",
+   "label": "Full-Body Motion Datasets"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Sports Goods",
+  "buyersBuild": "manufacturing and product-use models",
+  "goals": [
+   "manufacturing",
+   "product-use models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "sports",
+    "name": "Sports, Fitness and Recreation"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ],
+  "indiaContext": "Jalandhar and Meerut are sports-goods centres",
+  "modalities": [
+   "multi-view video",
+   "pose data",
+   "IMU",
+   "egocentric video",
+   "fixed multi-view video",
+   "depth"
+  ],
+  "modalityInfo": [
+   {
+    "name": "multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "pose data",
+    "dataType": "pose-data",
+    "spec": "keypoint sets (body, hand"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop"
+   },
+   {
+    "key": "sports/gym-equipment-setup",
+    "name": "Gym equipment setup and handling",
+    "businessType": "Gym"
+   },
+   {
+    "key": "sports/exercise-form-recording",
+    "name": "Exercise form recording",
+    "businessType": "Gym or fitness studio"
+   },
+   {
+    "key": "sports/sports-ground-maintenance",
+    "name": "Sports ground maintenance",
+    "businessType": "Sports academy"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for sports goods teams building manufacturing and product-use models. Jalandhar and Meerut are sports-goods centres.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside sports goods workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Jalandhar and Meerut are sports-goods centres."
+  },
+  {
+   "q": "What data do sports goods AI teams usually request?",
+   "a": "Projects are scoped around manufacturing and product-use models, usually as multi-view video, pose data, IMU and egocentric video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 47,
+ "media": {
+  "hero": "/media/seo/seo-ind-sports-goods-hero.jpg",
+  "image": "/media/seo/seo-ind-sports-goods-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-sports-goods-video"
+  }
+ }
+}

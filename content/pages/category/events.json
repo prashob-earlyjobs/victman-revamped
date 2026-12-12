@@ -1,0 +1,175 @@
+{
+ "kind": "category",
+ "path": "/data-collection/events",
+ "slug": "events",
+ "number": 26,
+ "name": "Events and Entertainment Data Collection",
+ "primaryKeyword": "events entertainment data collection",
+ "secondaryKeywords": [
+  "events training data",
+  "events video dataset India",
+  "egocentric video events"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Events and Entertainment Data Collection in India | Victaman",
+ "metaDescription": "Events and Entertainment data collection in India: stage, AV, seating setup and event sanitation. 5 tasks, recorded as egocentric video and more.",
+ "h1": "Events and Entertainment data collection",
+ "angle": "Hub for 5 events and entertainment tasks with environments, equipment and consent level (low sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What events and entertainment data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "time-lapse video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/events/av-cable-management",
+   "label": "AV and cable management"
+  },
+  {
+   "href": "/tasks/events/event-restroom-sanitation",
+   "label": "Event restroom sanitation"
+  },
+  {
+   "href": "/tasks/events/table-chair-arrangement",
+   "label": "Event table and chair arrangement"
+  },
+  {
+   "href": "/tasks/events/stage-setup-teardown",
+   "label": "Stage and equipment setup and teardown"
+  },
+  {
+   "href": "/tasks/events/wedding-decor-setup",
+   "label": "Wedding decor setup"
+  },
+  {
+   "href": "/industries/events-venues",
+   "label": "Events and Venues"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Events and Entertainment",
+  "recorded": "stage, AV, seating setup and event sanitation",
+  "environments": [
+   "banquet halls",
+   "conference venues",
+   "wedding venues",
+   "auditoriums"
+  ],
+  "modalities": [
+   "egocentric video",
+   "time-lapse video"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "time-lapse cameras"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "events/av-cable-management",
+    "name": "AV and cable management",
+    "businessType": "Event production company",
+    "environment": "stage and FOH"
+   },
+   {
+    "key": "events/event-restroom-sanitation",
+    "name": "Event restroom sanitation",
+    "businessType": "Event services company",
+    "environment": "temporary restrooms"
+   },
+   {
+    "key": "events/table-chair-arrangement",
+    "name": "Event table and chair arrangement",
+    "businessType": "Event venue",
+    "environment": "halls and lawns"
+   },
+   {
+    "key": "events/stage-setup-teardown",
+    "name": "Stage and equipment setup and teardown",
+    "businessType": "Event production company",
+    "environment": "venues"
+   },
+   {
+    "key": "events/wedding-decor-setup",
+    "name": "Wedding decor setup",
+    "businessType": "Decorator",
+    "environment": "wedding venues"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "time-lapse video",
+    "dataType": "long-horizon-task-video",
+    "spec": "continuous 30–120 min episodes with step boundaries"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects events and entertainment data in India: stage, AV, seating setup and event sanitation, recorded as egocentric video and time-lapse video in real banquet halls and conference venues.",
+ "faqs": [
+  {
+   "q": "What kind of events and entertainment data can Victaman collect?",
+   "a": "Stage, AV, seating setup and event sanitation, recorded as egocentric video and time-lapse video."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent from everyone recorded."
+  }
+ ],
+ "live": true,
+ "rank": 19,
+ "media": {
+  "hero": "/media/seo/seo-dc-events-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-events-env-0.jpg",
+   "/media/seo/seo-dc-events-env-1.jpg",
+   "/media/seo/seo-dc-events-env-2.jpg",
+   "/media/seo/seo-dc-events-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-events-video",
+   "taskExplorer": "seo-dc-events-task"
+  }
+ }
+}

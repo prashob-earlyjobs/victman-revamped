@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/textiles/embroidery-zari",
+ "slug": "textiles/embroidery-zari",
+ "number": 305,
+ "name": "Hand embroidery and zari work",
+ "primaryKeyword": "hand embroidery and zari work video data",
+ "secondaryKeywords": [
+  "hand embroidery and zari work dataset",
+  "hand embroidery and zari work training data",
+  "egocentric hand embroidery and zari work video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hand embroidery and zari work Data Collection | Victaman",
+ "metaDescription": "Hand embroidery and zari work recorded in real embroidery workshop settings in India: trace design, stitch, add beads. Scoped per project with consent.",
+ "h1": "Hand embroidery and zari work data collection",
+ "angle": "Step-level protocol for hand embroidery and zari work: Fine needlework, extreme dexterity",
+ "sections": [
+  "Direct answer",
+  "What the hand embroidery and zari work activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/tasks/textiles/handloom-weaving",
+   "label": "Handloom weaving"
+  },
+  {
+   "href": "/tasks/textiles/block-printing",
+   "label": "Hand block printing"
+  },
+  {
+   "href": "/tasks/textiles/pottery-wheel",
+   "label": "Pottery wheel throwing"
+  },
+  {
+   "href": "/tasks/textiles/fabric-dyeing",
+   "label": "Fabric dyeing"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/home-textiles",
+   "label": "Home Textiles"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Textiles, Handloom and Handicrafts",
+ "data": {
+  "name": "Hand embroidery and zari work",
+  "category": {
+   "slug": "textiles",
+   "name": "Textiles, Handloom and Handicrafts"
+  },
+  "businessType": "Embroidery workshop",
+  "environment": "adda frame",
+  "objects": [
+   "needles",
+   "threads",
+   "frame"
+  ],
+  "steps": [
+   "trace design",
+   "stitch",
+   "add beads"
+  ],
+  "captureNote": "Fine needlework, extreme dexterity",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records hand embroidery and zari work in real embroidery workshop settings in India (adda frame): trace design, stitch and add beads.",
+ "faqs": [
+  {
+   "q": "What does one episode of hand embroidery and zari work data look like?",
+   "a": "One episode covers the full activity from start to finish: trace design, stitch and add beads. It is recorded as egocentric video and close-range video, with needles, threads and frame in frame."
+  },
+  {
+   "q": "Where is hand embroidery and zari work recorded?",
+   "a": "In real embroidery workshop settings in India, typically a adda frame."
+  },
+  {
+   "q": "Is hand embroidery and zari work collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 113,
+ "media": {
+  "hero": "/media/seo/seo-task-textiles-embroidery-zari-hero.jpg",
+  "objects": "/media/seo/seo-task-embroidery-zari-objects.jpg",
+  "videos": {
+   "main": "seo-task-textiles-embroidery-zari-video"
+  }
+ }
+}

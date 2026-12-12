@@ -68,36 +68,9 @@ export const home: PageEntry = {
   indexing: "index, follow",
 };
 
-// Other rows of the sheet go here. Pages render through app/[slug]/page.tsx.
-// The entries below are TEMPLATE PREVIEWS ONLY (noindex) until the sheet's
-// real rows replace them.
-export const pages: PageEntry[] = [
-  {
-    path: "/egocentric-video-data-collection",
-    pageName: "Egocentric video data collection",
-    pageType: "Modality",
-    primaryKeyword: "egocentric video data collection",
-    secondaryKeywords: ["first-person video dataset India", "human activity video data"],
-    seoTitle: "Egocentric Video Data Collection in India | Victaman",
-    metaDescription:
-      "Custom egocentric and human activity video collected in real Indian homes and workplaces, with consent and task-level metadata.",
-    h1: "Egocentric video data collection in India",
-    intro:
-      "Victaman records first-person and third-person video of people doing real tasks in real environments across India, captured to your protocol with consent and per-clip metadata.",
-    faqs: [
-      {
-        q: "What cameras do you use?",
-        a: "We use head-mounted and handheld cameras chosen for your resolution, frame rate and field-of-view needs, or the hardware you send us.",
-      },
-    ],
-    related: [
-      { label: "Robotics demonstration data", href: "/robotics-demonstration-data" },
-      { label: "Home", href: "/" },
-    ],
-    indexing: "noindex, follow",
-    modalitySlug: "egocentric-video-data-collection",
-  },
-];
+// Sheet rows other than core pages are served by the SEO templates in
+// lib/seo-pages (app/data-collection/[slug], app/tasks/[category]/[task], ...).
+export const pages: PageEntry[] = [];
 
 export function getPage(slug: string) {
   return pages.find((p) => p.path === `/${slug}`);

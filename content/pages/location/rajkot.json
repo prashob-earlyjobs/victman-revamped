@@ -1,0 +1,91 @@
+{
+ "kind": "location",
+ "path": "/locations/rajkot",
+ "slug": "rajkot",
+ "number": 425,
+ "name": "Rajkot",
+ "primaryKeyword": "data collection rajkot",
+ "secondaryKeywords": [
+  "AI data collection rajkot",
+  "video data collection rajkot",
+  "gujarati speech data rajkot"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Rajkot | Victaman",
+ "metaDescription": "Real-world AI data collection in Rajkot: engineering components, diesel engines; speech in Gujarati.",
+ "h1": "AI data collection in Rajkot",
+ "angle": "City page anchored on real clusters: engineering components",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Rajkot, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/gujarat",
+   "label": "Gujarat"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/data-types/gujarati-speech-data",
+   "label": "Gujarati Speech Data"
+  }
+ ],
+ "parent": "Gujarat",
+ "data": {
+  "name": "Rajkot",
+  "type": "city",
+  "parent": {
+   "slug": "gujarat",
+   "name": "Gujarat"
+  },
+  "clusters": [
+   "engineering components",
+   "diesel engines",
+   "jewellery"
+  ],
+  "languages": [
+   "Gujarati"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Rajkot, around engineering components, diesel engines, jewellery; speech projects can cover Gujarati.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Rajkot?",
+   "a": "Partner coverage in Rajkot is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Rajkot?",
+   "a": "Work linked to engineering components, diesel engines, jewellery, plus speech in Gujarati."
+  }
+ ],
+ "live": true,
+ "rank": 52,
+ "media": {
+  "hero": "/media/seo/seo-loc-rajkot-hero.jpg",
+  "cluster": "/media/seo/seo-loc-rajkot-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-rajkot-task-0.jpg",
+   "/media/seo/seo-loc-rajkot-task-1.jpg"
+  ]
+ }
+}

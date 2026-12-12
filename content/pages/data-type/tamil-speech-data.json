@@ -1,0 +1,131 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/tamil-speech-data",
+ "slug": "tamil-speech-data",
+ "number": 366,
+ "name": "Tamil Speech Data",
+ "primaryKeyword": "tamil speech data collection",
+ "secondaryKeywords": [
+  "tamil speech dataset",
+  "tamil speech training data",
+  "tamil speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Tamil Speech Data Collection in India | Victaman",
+ "metaDescription": "Tamil Speech Data collected in India: Chennai, Kongu, Madurai and other regional varieties. Delivered as WAV plus Tamil-script transcripts.",
+ "h1": "Tamil Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Tamil speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Tamil Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Tamil Speech Data",
+  "group": "language",
+  "spec": [
+   "Chennai",
+   "Kongu",
+   "Madurai and other regional varieties"
+  ],
+  "specText": "Chennai, Kongu, Madurai and other regional varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Tamil-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Tamil",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "tamil-nadu",
+    "name": "Tamil Nadu",
+    "type": "state"
+   },
+   {
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "type": "city"
+   },
+   {
+    "slug": "chennai",
+    "name": "Chennai",
+    "type": "city"
+   },
+   {
+    "slug": "coimbatore",
+    "name": "Coimbatore",
+    "type": "city"
+   },
+   {
+    "slug": "tiruppur",
+    "name": "Tiruppur",
+    "type": "city"
+   },
+   {
+    "slug": "hosur",
+    "name": "Hosur",
+    "type": "city"
+   },
+   {
+    "slug": "karur",
+    "name": "Karur",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects tamil speech data in India to your specification: Chennai, Kongu, Madurai and other regional varieties. Delivered as WAV plus Tamil-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for tamil speech data?",
+   "a": "Chennai, Kongu, Madurai and other regional varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is tamil speech data delivered?",
+   "a": "WAV plus Tamil-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 34,
+ "media": {
+  "hero": "/media/seo/seo-dt-tamil-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-tamil-speech-data-video",
+   "rig": "seo-dt-tamil-speech-data-rig"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/ocr-document-data",
+ "slug": "ocr-document-data",
+ "number": 354,
+ "name": "OCR and Document Data",
+ "primaryKeyword": "ocr and document data collection",
+ "secondaryKeywords": [
+  "ocr and document dataset",
+  "ocr and document training data",
+  "ocr and document India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "OCR and Document Data Collection in India | Victaman",
+ "metaDescription": "OCR and Document Data collected in India: synthetic or consented documents, layouts, skew and lighting variation. Delivered as images or PDFs plus layout…",
+ "h1": "OCR and Document Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "OCR and Document Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "OCR and Document Data",
+  "group": "modality",
+  "spec": [
+   "synthetic or consented documents",
+   "layouts",
+   "skew and lighting variation"
+  ],
+  "specText": "synthetic or consented documents, layouts, skew and lighting variation",
+  "equipment": [
+   "scanners",
+   "document cameras"
+  ],
+  "delivery": "images or PDFs plus layout annotations on request",
+  "usedBy": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects OCR and document data in India to your specification: synthetic or consented documents, layouts, skew and lighting variation. Delivered as images or PDFs plus layout annotations on request.",
+ "faqs": [
+  {
+   "q": "What specification do you use for ocr and document data?",
+   "a": "Synthetic or consented documents, layouts, skew and lighting variation. Equipment is usually scanners or document cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is ocr and document data delivered?",
+   "a": "Images or PDFs plus layout annotations on request."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 8,
+ "media": {
+  "hero": "/media/seo/seo-dt-ocr-document-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-ocr-document-data-video",
+   "rig": "seo-dt-ocr-document-data-rig"
+  }
+ }
+}

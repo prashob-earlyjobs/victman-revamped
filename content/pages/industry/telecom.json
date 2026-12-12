@@ -1,0 +1,196 @@
+{
+ "kind": "industry",
+ "path": "/industries/telecom",
+ "slug": "telecom",
+ "number": 122,
+ "name": "Telecom and Broadband",
+ "primaryKeyword": "telecom and broadband AI training data",
+ "secondaryKeywords": [
+  "telecom and broadband data collection",
+  "telecom and broadband computer vision data",
+  "AI data for telecom and broadband"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in telecom and broadband",
+ "seoTitle": "AI Training Data for Telecom and Broadband | Victaman",
+ "metaDescription": "Real-world AI training data for telecom and broadband: field-installation guidance models. Collected in India with consent and QA.",
+ "h1": "AI training data for telecom and broadband",
+ "angle": "Buyer-industry view: field-installation guidance models; India context: fibre rollouts create many field visits",
+ "sections": [
+  "Direct answer",
+  "What Telecom and Broadband teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "helmet video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/delivery/parcel-delivery-handover",
+   "label": "Parcel delivery and handover"
+  },
+  {
+   "href": "/tasks/delivery/food-delivery-pickup",
+   "label": "Food order pickup at restaurant"
+  },
+  {
+   "href": "/tasks/delivery/two-wheeler-delivery-riding",
+   "label": "Two-wheeler delivery riding"
+  },
+  {
+   "href": "/tasks/delivery/field-technician-visit",
+   "label": "Field technician installation visit"
+  },
+  {
+   "href": "/tasks/home-services/ac-servicing-at-home",
+   "label": "AC servicing at home"
+  },
+  {
+   "href": "/tasks/home-services/ro-purifier-servicing",
+   "label": "Water purifier servicing"
+  },
+  {
+   "href": "/solutions/two-wheeler-rider-data",
+   "label": "Two-Wheeler Rider Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Telecom and Broadband",
+  "buyersBuild": "field-installation guidance models",
+  "goals": [
+   "field-installation guidance models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "delivery",
+    "name": "Delivery, Last-Mile and Field Service"
+   },
+   {
+    "slug": "home-services",
+    "name": "Home Services and Repairs"
+   }
+  ],
+  "indiaContext": "fibre rollouts create many field visits",
+  "modalities": [
+   "helmet video",
+   "egocentric video",
+   "GPS",
+   "audio narration"
+  ],
+  "modalityInfo": [
+   {
+    "name": "helmet video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "audio narration",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "home-services/ac-servicing-at-home",
+    "name": "AC servicing at home",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/ro-purifier-servicing",
+    "name": "Water purifier servicing",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/pest-control-treatment",
+    "name": "Pest control treatment",
+    "businessType": "Pest control company"
+   },
+   {
+    "key": "home-services/home-carpentry-repair",
+    "name": "Home carpentry repair",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/electrical-fault-repair",
+    "name": "Home electrical fault repair",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "delivery/parcel-delivery-handover",
+    "name": "Parcel delivery and handover",
+    "businessType": "Logistics delivery partner"
+   },
+   {
+    "key": "delivery/food-delivery-pickup",
+    "name": "Food order pickup at restaurant",
+    "businessType": "Food delivery partner"
+   },
+   {
+    "key": "delivery/two-wheeler-delivery-riding",
+    "name": "Two-wheeler delivery riding",
+    "businessType": "Delivery partner"
+   },
+   {
+    "key": "delivery/field-technician-visit",
+    "name": "Field technician installation visit",
+    "businessType": "Broadband or DTH provider"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for telecom and broadband teams building field-installation guidance models. Fibre rollouts create many field visits.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside telecom and broadband workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Fibre rollouts create many field visits."
+  },
+  {
+   "q": "What data do telecom and broadband AI teams usually request?",
+   "a": "Projects are scoped around field-installation guidance models, usually as helmet video, egocentric video, GPS and audio narration."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 53,
+ "media": {
+  "hero": "/media/seo/seo-ind-telecom-hero.jpg",
+  "image": "/media/seo/seo-ind-telecom-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-telecom-video"
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "kind": "location",
+ "path": "/locations/mysuru",
+ "slug": "mysuru",
+ "number": 415,
+ "name": "Mysuru",
+ "primaryKeyword": "data collection mysuru",
+ "secondaryKeywords": [
+  "AI data collection mysuru",
+  "video data collection mysuru",
+  "kannada speech data mysuru"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Mysuru | Victaman",
+ "metaDescription": "Real-world AI data collection in Mysuru: silk weaving, sandalwood crafts; speech in Kannada.",
+ "h1": "AI data collection in Mysuru",
+ "angle": "City page anchored on real clusters: silk weaving",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Mysuru, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/karnataka",
+   "label": "Karnataka"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/kannada-speech-data",
+   "label": "Kannada Speech Data"
+  }
+ ],
+ "parent": "Karnataka",
+ "data": {
+  "name": "Mysuru",
+  "type": "city",
+  "parent": {
+   "slug": "karnataka",
+   "name": "Karnataka"
+  },
+  "clusters": [
+   "silk weaving",
+   "sandalwood crafts",
+   "electronics"
+  ],
+  "languages": [
+   "Kannada"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Mysuru, around silk weaving, sandalwood crafts, electronics; speech projects can cover Kannada.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Mysuru?",
+   "a": "Partner coverage in Mysuru is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Mysuru?",
+   "a": "Work linked to silk weaving, sandalwood crafts, electronics, plus speech in Kannada."
+  }
+ ],
+ "live": true,
+ "rank": 50,
+ "media": {
+  "hero": "/media/seo/seo-loc-mysuru-hero.jpg",
+  "cluster": "/media/seo/seo-loc-mysuru-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-mysuru-task-0.jpg",
+   "/media/seo/seo-loc-mysuru-task-1.jpg",
+   "/media/seo/seo-loc-mysuru-task-2.jpg"
+  ]
+ }
+}

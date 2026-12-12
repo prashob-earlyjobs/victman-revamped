@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/computer-vision-data-collection",
+ "slug": "computer-vision-data-collection",
+ "number": 445,
+ "name": "Computer Vision Data Collection",
+ "primaryKeyword": "computer vision data collection",
+ "secondaryKeywords": [
+  "images for computer vision companies",
+  "computer vision companies data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "computer vision companies",
+ "seoTitle": "Computer Vision Data Collection | Victaman",
+ "metaDescription": "Computer Vision Data Collection from India for computer vision companies: images; video, collected with consent and validated against agreed criteria.",
+ "h1": "Computer Vision Data Collection",
+ "angle": "Problem-first: need images and video of long-tail objects and scenes",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images; video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Computer Vision Data Collection",
+  "buyer": "computer vision companies",
+  "problem": "need images and video of long-tail objects and scenes",
+  "dataMix": [
+   "images",
+   "video"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   }
+  ]
+ },
+ "directAnswer": "For computer vision companies who need images and video of long-tail objects and scenes, Victaman collects images and video in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help computer vision companies?",
+   "a": "Computer vision companies need images and video of long-tail objects and scenes. We scope and collect images and video in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first computer vision data collection delivery contain?",
+   "a": "A pilot batch of images and video with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 6,
+ "media": {
+  "hero": "/media/seo/seo-sol-computer-vision-data-collection-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-computer-vision-data-collection-origin-0.jpg",
+   "/media/seo/seo-sol-computer-vision-data-collection-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-computer-vision-data-collection-video",
+   "dataMix": "seo-sol-computer-vision-data-collection-mix"
+  }
+ }
+}
