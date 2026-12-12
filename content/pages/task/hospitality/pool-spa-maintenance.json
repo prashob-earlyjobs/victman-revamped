@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/hospitality/pool-spa-maintenance",
+ "slug": "hospitality/pool-spa-maintenance",
+ "number": 221,
+ "name": "Hotel pool and spa maintenance",
+ "primaryKeyword": "hotel pool and spa maintenance video data",
+ "secondaryKeywords": [
+  "hotel pool and spa maintenance dataset",
+  "hotel pool and spa maintenance training data",
+  "egocentric hotel pool and spa maintenance video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hotel pool and spa maintenance Data Collection | Victaman",
+ "metaDescription": "Hotel pool and spa maintenance recorded in real resort or hotel settings in India: skim, test water, dose chemicals. Scoped per project with consent.",
+ "h1": "Hotel pool and spa maintenance data collection",
+ "angle": "Step-level protocol for hotel pool and spa maintenance: Outdoor lighting variation and water surfaces",
+ "sections": [
+  "Direct answer",
+  "What the hotel pool and spa maintenance activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/room-housekeeping",
+   "label": "Hotel room housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/amenity-restocking",
+   "label": "Hotel amenity restocking"
+  },
+  {
+   "href": "/tasks/hospitality/bathroom-deep-cleaning",
+   "label": "Hotel bathroom deep cleaning"
+  },
+  {
+   "href": "/tasks/hospitality/luggage-handling",
+   "label": "Luggage handling"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Hospitality and Housekeeping",
+ "data": {
+  "name": "Hotel pool and spa maintenance",
+  "category": {
+   "slug": "hospitality",
+   "name": "Hospitality and Housekeeping"
+  },
+  "businessType": "Resort or hotel",
+  "environment": "pool deck and plant room",
+  "objects": [
+   "skimmer",
+   "test kit",
+   "vacuum"
+  ],
+  "steps": [
+   "skim",
+   "test water",
+   "dose chemicals",
+   "vacuum floor"
+  ],
+  "captureNote": "Outdoor lighting variation and water surfaces",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Hospitality and Housekeeping",
+   "task": "Hotel pool and spa maintenance"
+  }
+ },
+ "directAnswer": "Victaman records hotel pool and spa maintenance in real resort or hotel settings in India (pool deck and plant room): skim, test water, dose chemicals and vacuum floor.",
+ "faqs": [
+  {
+   "q": "What does one episode of hotel pool and spa maintenance data look like?",
+   "a": "One episode covers the full activity from start to finish: skim, test water, dose chemicals and vacuum floor. It is recorded as egocentric video and third-person video, with skimmer, test kit and vacuum in frame."
+  },
+  {
+   "q": "Where is hotel pool and spa maintenance recorded?",
+   "a": "In real resort or hotel settings in India, typically a pool deck and plant room."
+  },
+  {
+   "q": "Is hotel pool and spa maintenance collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 128,
+ "media": {
+  "hero": "/media/seo/seo-task-hospitality-pool-spa-maintenance-hero.jpg",
+  "objects": "/media/seo/seo-task-pool-spa-maintenance-objects.jpg",
+  "videos": {
+   "main": "seo-task-hospitality-pool-spa-maintenance-video"
+  }
+ }
+}

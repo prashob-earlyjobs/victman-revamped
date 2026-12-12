@@ -1,0 +1,160 @@
+{
+ "kind": "industry",
+ "path": "/industries/power-utilities",
+ "slug": "power-utilities",
+ "number": 111,
+ "name": "Power and Utilities",
+ "primaryKeyword": "power and utilities AI training data",
+ "secondaryKeywords": [
+  "power and utilities data collection",
+  "power and utilities computer vision data",
+  "AI data for power and utilities"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in power and utilities",
+ "seoTitle": "AI Training Data for Power and Utilities | Victaman",
+ "metaDescription": "Real-world AI training data for power and utilities: meter, line and substation-assist models. Collected in India with consent and QA.",
+ "h1": "AI training data for power and utilities",
+ "angle": "Buyer-industry view: meter, line and substation-assist models; India context: work only in permitted areas with licensed staff",
+ "sections": [
+  "Direct answer",
+  "What Power and Utilities teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/solutions/thermal-inspection-data",
+   "label": "Thermal Inspection Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Power and Utilities",
+  "buyersBuild": "meter, line and substation-assist models",
+  "goals": [
+   "meter",
+   "line",
+   "substation-assist models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   }
+  ],
+  "indiaContext": "work only in permitted areas with licensed staff",
+  "modalities": [
+   "egocentric video",
+   "images",
+   "thermal imagery"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "thermal imagery",
+    "dataType": "thermal-infrared-imagery",
+    "spec": "radiometric thermal with emissivity notes"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "energy/rooftop-solar-installation",
+    "name": "Rooftop solar installation",
+    "businessType": "Solar EPC installer"
+   },
+   {
+    "key": "energy/solar-panel-cleaning",
+    "name": "Solar panel cleaning",
+    "businessType": "Solar O&M provider"
+   },
+   {
+    "key": "energy/ev-battery-swapping",
+    "name": "EV battery swapping",
+    "businessType": "Battery-swap operator"
+   },
+   {
+    "key": "energy/ev-charger-connection",
+    "name": "EV charger connection",
+    "businessType": "Charging hub operator"
+   },
+   {
+    "key": "energy/meter-reading-installation",
+    "name": "Electricity meter installation",
+    "businessType": "Utility contractor"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for power and utilities teams building meter, line and substation-assist models. Work only in permitted areas with licensed staff.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside power and utilities workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Work only in permitted areas with licensed staff."
+  },
+  {
+   "q": "What data do power and utilities AI teams usually request?",
+   "a": "Projects are scoped around meter, line and substation-assist models, usually as egocentric video, images and thermal imagery."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 51,
+ "media": {
+  "hero": "/media/seo/seo-ind-power-utilities-hero.jpg",
+  "image": "/media/seo/seo-ind-power-utilities-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-power-utilities-video"
+  }
+ }
+}

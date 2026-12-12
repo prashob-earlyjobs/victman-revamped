@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/ai-service-providers",
+ "slug": "ai-service-providers",
+ "number": 441,
+ "name": "Field Collection for AI Service Providers",
+ "primaryKeyword": "field collection for ai service providers",
+ "secondaryKeywords": [
+  "any modality for AI service and annotation firms",
+  "AI service and annotation firms data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI service and annotation firms",
+ "seoTitle": "Field Collection for AI Service Providers | Victaman",
+ "metaDescription": "Field Collection for AI Service Providers from India for AI service and annotation firms: any modality, collected with consent and validated against agreed…",
+ "h1": "Field Collection for AI Service Providers",
+ "angle": "Problem-first: need upstream raw-data collection before labelling",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "any modality"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Field Collection for AI Service Providers",
+  "buyer": "AI service and annotation firms",
+  "problem": "need upstream raw-data collection before labelling",
+  "dataMix": [
+   "any modality"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   }
+  ]
+ },
+ "directAnswer": "For AI service and annotation firms who need upstream raw-data collection before labelling, Victaman collects any modality in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help AI service and annotation firms?",
+   "a": "AI service and annotation firms need upstream raw-data collection before labelling. We scope and collect any modality in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first field collection for ai service providers delivery contain?",
+   "a": "A pilot batch of any modality with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 12,
+ "media": {
+  "hero": "/media/seo/seo-sol-ai-service-providers-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-ai-service-providers-origin-0.jpg",
+   "/media/seo/seo-sol-ai-service-providers-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-ai-service-providers-video",
+   "dataMix": "seo-sol-ai-service-providers-mix"
+  }
+ }
+}

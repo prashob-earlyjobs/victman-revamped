@@ -1,0 +1,135 @@
+{
+ "kind": "location",
+ "path": "/locations/maharashtra",
+ "slug": "maharashtra",
+ "number": 411,
+ "name": "Maharashtra",
+ "primaryKeyword": "data collection maharashtra",
+ "secondaryKeywords": [
+  "AI data collection maharashtra",
+  "video data collection maharashtra",
+  "marathi speech data maharashtra"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Maharashtra | Victaman",
+ "metaDescription": "Real-world AI data collection in Maharashtra: automotive (Pune, Aurangabad); speech in Marathi, Hindi.",
+ "h1": "AI data collection in Maharashtra",
+ "angle": "State page anchored on real clusters: automotive (Pune",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Maharashtra, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/marathi-speech-data",
+   "label": "Marathi Speech Data"
+  },
+  {
+   "href": "/locations/mumbai",
+   "label": "Mumbai"
+  },
+  {
+   "href": "/locations/pune",
+   "label": "Pune"
+  },
+  {
+   "href": "/locations/nagpur",
+   "label": "Nagpur"
+  },
+  {
+   "href": "/locations/nashik",
+   "label": "Nashik"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Maharashtra",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "automotive (Pune, Aurangabad)",
+   "finance (Mumbai)",
+   "grapes and wine (Nashik)",
+   "textiles (Bhiwandi)"
+  ],
+  "languages": [
+   "Marathi",
+   "Hindi"
+  ],
+  "children": [
+   {
+    "slug": "mumbai",
+    "name": "Mumbai"
+   },
+   {
+    "slug": "pune",
+    "name": "Pune"
+   },
+   {
+    "slug": "nagpur",
+    "name": "Nagpur"
+   },
+   {
+    "slug": "nashik",
+    "name": "Nashik"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Maharashtra, around automotive (Pune, Aurangabad), finance (Mumbai), grapes and wine (Nashik), textiles (Bhiwandi); speech projects can cover Marathi and Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Maharashtra?",
+   "a": "Partner coverage in Maharashtra is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Maharashtra?",
+   "a": "Work linked to automotive (Pune, Aurangabad), finance (Mumbai), grapes and wine (Nashik), textiles (Bhiwandi), plus speech in Marathi and Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 1,
+ "media": {
+  "hero": "/media/seo/seo-loc-maharashtra-hero.jpg",
+  "cluster": "/media/seo/seo-loc-maharashtra-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-maharashtra-task-0.jpg",
+   "/media/seo/seo-loc-maharashtra-task-1.jpg",
+   "/media/seo/seo-loc-maharashtra-task-2.jpg"
+  ]
+ }
+}

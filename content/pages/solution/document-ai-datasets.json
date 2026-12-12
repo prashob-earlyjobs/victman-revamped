@@ -1,0 +1,99 @@
+{
+ "kind": "solution",
+ "path": "/solutions/document-ai-datasets",
+ "slug": "document-ai-datasets",
+ "number": 454,
+ "name": "Document AI Datasets",
+ "primaryKeyword": "document ai datasets",
+ "secondaryKeywords": [
+  "document images for document understanding teams",
+  "document understanding teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "document understanding teams",
+ "seoTitle": "Document AI Datasets | Victaman",
+ "metaDescription": "Document AI Datasets from India for document understanding teams: document images, collected with consent and validated against agreed criteria.",
+ "h1": "Document AI Datasets",
+ "angle": "Problem-first: need realistic synthetic forms, receipts and layouts",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Document AI Datasets",
+  "buyer": "document understanding teams",
+  "problem": "need realistic synthetic forms, receipts and layouts",
+  "dataMix": [
+   "document images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ]
+ },
+ "directAnswer": "For document understanding teams who need realistic synthetic forms, receipts and layouts, Victaman collects document images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help document understanding teams?",
+   "a": "Document understanding teams need realistic synthetic forms, receipts and layouts. We scope and collect document images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first document ai datasets delivery contain?",
+   "a": "A pilot batch of document images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 34,
+ "media": {
+  "hero": "/media/seo/seo-sol-document-ai-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-document-ai-datasets-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-document-ai-datasets-video",
+   "dataMix": "seo-sol-document-ai-datasets-mix"
+  }
+ }
+}

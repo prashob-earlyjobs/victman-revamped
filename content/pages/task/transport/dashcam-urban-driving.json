@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/transport/dashcam-urban-driving",
+ "slug": "transport/dashcam-urban-driving",
+ "number": 311,
+ "name": "Urban dashcam driving",
+ "primaryKeyword": "urban dashcam driving video data",
+ "secondaryKeywords": [
+  "urban dashcam driving dataset",
+  "urban dashcam driving training data",
+  "urban dashcam driving image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Urban dashcam driving Data Collection | Victaman",
+ "metaDescription": "Urban dashcam driving recorded in real fleet and cab partners settings in India: drive planned routes, log GPS, vary time of day. Scoped per project with…",
+ "h1": "Urban dashcam driving data collection",
+ "angle": "Step-level protocol for urban dashcam driving: Unstructured Indian traffic is a priority for ADAS robustness",
+ "sections": [
+  "Direct answer",
+  "What the urban dashcam driving activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video",
+  "GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/tasks/transport/bus-depot-operations",
+   "label": "Bus depot operations"
+  },
+  {
+   "href": "/tasks/transport/parking-operations",
+   "label": "Parking facility operations"
+  },
+  {
+   "href": "/tasks/transport/auto-rickshaw-operations",
+   "label": "Auto-rickshaw daily operations"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/railways-metro",
+   "label": "Railways and Metro"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/geospatial-data",
+   "label": "Geospatial Data"
+  }
+ ],
+ "parent": "Transportation and Public Infrastructure",
+ "data": {
+  "name": "Urban dashcam driving",
+  "category": {
+   "slug": "transport",
+   "name": "Transportation and Public Infrastructure"
+  },
+  "businessType": "Fleet and cab partners",
+  "environment": "city roads",
+  "objects": [
+   "dashcam",
+   "GPS logger"
+  ],
+  "steps": [
+   "drive planned routes",
+   "log GPS",
+   "vary time of day"
+  ],
+  "captureNote": "Unstructured Indian traffic is a priority for ADAS robustness",
+  "source": "Expansion",
+  "equipment": [
+   "dashcams",
+   "helmet cameras",
+   "GPS loggers"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records urban dashcam driving in real fleet and cab partners settings in India (city roads): drive planned routes, log GPS and vary time of day.",
+ "faqs": [
+  {
+   "q": "What does one episode of urban dashcam driving data look like?",
+   "a": "One episode covers the full activity from start to finish: drive planned routes, log GPS and vary time of day. It is recorded as dashcam video and GPS, with dashcam and GPS logger in frame."
+  },
+  {
+   "q": "Where is urban dashcam driving recorded?",
+   "a": "In real fleet and cab partners settings in India, typically a city roads."
+  },
+  {
+   "q": "Is urban dashcam driving collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 23,
+ "media": {
+  "hero": "/media/seo/seo-task-transport-dashcam-urban-driving-hero.jpg",
+  "objects": "/media/seo/seo-task-dashcam-urban-driving-objects.jpg",
+  "videos": {
+   "main": "seo-task-transport-dashcam-urban-driving-video"
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/enterprise-ai-teams",
+ "slug": "enterprise-ai-teams",
+ "number": 457,
+ "name": "Data Collection for Enterprise AI Teams",
+ "primaryKeyword": "data collection for enterprise ai teams",
+ "secondaryKeywords": [
+  "video for enterprise AI teams",
+  "enterprise AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "enterprise AI teams",
+ "seoTitle": "Data Collection for Enterprise AI Teams | Victaman",
+ "metaDescription": "Data Collection for Enterprise AI Teams from India for enterprise AI teams: video; documents; images, collected with consent and validated against agreed…",
+ "h1": "Data Collection for Enterprise AI Teams",
+ "angle": "Problem-first: need domain data from their own industry's workflows",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; documents; images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/tasks/logistics/sorting-organising-items",
+   "label": "Sorting and organising items"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data Collection for Enterprise AI Teams",
+  "buyer": "enterprise AI teams",
+  "problem": "need domain data from their own industry's workflows",
+  "dataMix": [
+   "video",
+   "documents",
+   "images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "logistics",
+    "name": "Logistics and Warehousing"
+   }
+  ]
+ },
+ "directAnswer": "For enterprise AI teams who need domain data from their own industry's workflows, Victaman collects video, documents and images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help enterprise AI teams?",
+   "a": "Enterprise AI teams need domain data from their own industry's workflows. We scope and collect video, documents and images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data collection for enterprise ai teams delivery contain?",
+   "a": "A pilot batch of video, documents and images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 9,
+ "media": {
+  "hero": "/media/seo/seo-sol-enterprise-ai-teams-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-enterprise-ai-teams-origin-0.jpg",
+   "/media/seo/seo-sol-enterprise-ai-teams-origin-1.jpg",
+   "/media/seo/seo-sol-enterprise-ai-teams-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-enterprise-ai-teams-video",
+   "dataMix": "seo-sol-enterprise-ai-teams-mix"
+  }
+ }
+}

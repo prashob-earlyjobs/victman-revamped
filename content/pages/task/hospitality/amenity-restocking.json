@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/hospitality/amenity-restocking",
+ "slug": "hospitality/amenity-restocking",
+ "number": 218,
+ "name": "Hotel amenity restocking",
+ "primaryKeyword": "hotel amenity restocking video data",
+ "secondaryKeywords": [
+  "hotel amenity restocking dataset",
+  "hotel amenity restocking training data",
+  "egocentric hotel amenity restocking video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hotel amenity restocking Data Collection | Victaman",
+ "metaDescription": "Hotel amenity restocking recorded in real hotel settings in India: check inventory, restock toiletries, arrange. Scoped per project with consent.",
+ "h1": "Hotel amenity restocking data collection",
+ "angle": "Step-level protocol for hotel amenity restocking: Precise placement of small objects",
+ "sections": [
+  "Direct answer",
+  "What the hotel amenity restocking activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/room-housekeeping",
+   "label": "Hotel room housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/bathroom-deep-cleaning",
+   "label": "Hotel bathroom deep cleaning"
+  },
+  {
+   "href": "/tasks/hospitality/pool-spa-maintenance",
+   "label": "Hotel pool and spa maintenance"
+  },
+  {
+   "href": "/tasks/hospitality/luggage-handling",
+   "label": "Luggage handling"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Hospitality and Housekeeping",
+ "data": {
+  "name": "Hotel amenity restocking",
+  "category": {
+   "slug": "hospitality",
+   "name": "Hospitality and Housekeeping"
+  },
+  "businessType": "Hotel",
+  "environment": "guest rooms and pantry",
+  "objects": [
+   "amenity kits",
+   "trolley"
+  ],
+  "steps": [
+   "check inventory",
+   "restock toiletries",
+   "arrange",
+   "log"
+  ],
+  "captureNote": "Precise placement of small objects",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Hospitality and Housekeeping",
+   "task": "Hotel amenity restocking"
+  }
+ },
+ "directAnswer": "Victaman records hotel amenity restocking in real hotel settings in India (guest rooms and pantry): check inventory, restock toiletries, arrange and log.",
+ "faqs": [
+  {
+   "q": "What does one episode of hotel amenity restocking data look like?",
+   "a": "One episode covers the full activity from start to finish: check inventory, restock toiletries, arrange and log. It is recorded as egocentric video and third-person video, with amenity kits and trolley in frame."
+  },
+  {
+   "q": "Where is hotel amenity restocking recorded?",
+   "a": "In real hotel settings in India, typically a guest rooms and pantry."
+  },
+  {
+   "q": "Is hotel amenity restocking collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 48,
+ "media": {
+  "hero": "/media/seo/seo-task-hospitality-amenity-restocking-hero.jpg",
+  "objects": "/media/seo/seo-task-amenity-restocking-objects.jpg",
+  "videos": {
+   "main": "seo-task-hospitality-amenity-restocking-video"
+  }
+ }
+}

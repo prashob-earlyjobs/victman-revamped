@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/robotics/mobile-manipulation-demos",
+ "slug": "robotics/mobile-manipulation-demos",
+ "number": 287,
+ "name": "Mobile manipulation demonstrations",
+ "primaryKeyword": "mobile manipulation demonstrations video data",
+ "secondaryKeywords": [
+  "mobile manipulation demonstrations dataset",
+  "mobile manipulation demonstrations training data",
+  "egocentric mobile manipulation demonstrations video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Mobile manipulation demonstrations Data Collection | Victaman",
+ "metaDescription": "Mobile manipulation demonstrations recorded in real partner mock homes settings in India: navigate to object, pick, carry. Scoped per project with consent.",
+ "h1": "Mobile manipulation demonstrations data collection",
+ "angle": "Step-level protocol for mobile manipulation demonstrations: Combines locomotion and manipulation",
+ "sections": [
+  "Direct answer",
+  "What the mobile manipulation demonstrations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "teleoperation logs"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/industries/industrial-robotics",
+   "label": "Industrial Robotics and Automation"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/teleoperation-recordings",
+   "label": "Teleoperation Recordings"
+  }
+ ],
+ "parent": "Robotics and Physical AI",
+ "data": {
+  "name": "Mobile manipulation demonstrations",
+  "category": {
+   "slug": "robotics",
+   "name": "Robotics and Physical AI"
+  },
+  "businessType": "Partner mock homes",
+  "environment": "apartment-style sets",
+  "objects": [
+   "everyday objects"
+  ],
+  "steps": [
+   "navigate to object",
+   "pick",
+   "carry",
+   "place"
+  ],
+  "captureNote": "Combines locomotion and manipulation",
+  "source": "Expansion",
+  "equipment": [
+   "demonstration rigs",
+   "teleoperation setups (planned)",
+   "RGB-D"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records mobile manipulation demonstrations in real partner mock homes settings in India (apartment-style sets): navigate to object, pick, carry and place.",
+ "faqs": [
+  {
+   "q": "What does one episode of mobile manipulation demonstrations data look like?",
+   "a": "One episode covers the full activity from start to finish: navigate to object, pick, carry and place. It is recorded as egocentric video and teleoperation logs, with everyday objects in frame."
+  },
+  {
+   "q": "Where is mobile manipulation demonstrations recorded?",
+   "a": "In real partner mock homes settings in India, typically a apartment-style sets."
+  },
+  {
+   "q": "Is mobile manipulation demonstrations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 68,
+ "media": {
+  "hero": "/media/seo/seo-task-robotics-mobile-manipulation-demos-hero.jpg",
+  "objects": "/media/seo/seo-task-mobile-manipulation-demos-objects.jpg",
+  "videos": {
+   "main": "seo-task-robotics-mobile-manipulation-demos-video"
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "kind": "task",
+ "path": "/tasks/printing/screen-printing",
+ "slug": "printing/screen-printing",
+ "number": 280,
+ "name": "Screen printing",
+ "primaryKeyword": "screen printing video data",
+ "secondaryKeywords": [
+  "screen printing dataset",
+  "screen printing training data",
+  "screen printing image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Screen printing Data Collection | Victaman",
+ "metaDescription": "Screen printing recorded in real textile or merchandise printer settings in India: align screen, flood ink, pull squeegee. Scoped per project with consent.",
+ "h1": "Screen printing data collection",
+ "angle": "Step-level protocol for screen printing: Repetitive registration accuracy",
+ "sections": [
+  "Direct answer",
+  "What the screen printing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  },
+  {
+   "href": "/tasks/printing/offset-press-operation",
+   "label": "Offset press operation"
+  },
+  {
+   "href": "/tasks/printing/print-finishing-binding",
+   "label": "Print finishing and binding"
+  },
+  {
+   "href": "/tasks/printing/flex-banner-printing",
+   "label": "Flex banner printing and mounting"
+  },
+  {
+   "href": "/industries/printing-packaging",
+   "label": "Printing and Packaging"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Printing and Design",
+ "data": {
+  "name": "Screen printing",
+  "category": {
+   "slug": "printing",
+   "name": "Printing and Design"
+  },
+  "businessType": "Textile or merchandise printer",
+  "environment": "print table",
+  "objects": [
+   "screens",
+   "squeegee",
+   "inks"
+  ],
+  "steps": [
+   "align screen",
+   "flood ink",
+   "pull squeegee",
+   "cure"
+  ],
+  "captureNote": "Repetitive registration accuracy",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera",
+   "colour-calibrated lighting"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records screen printing in real textile or merchandise printer settings in India (print table): align screen, flood ink, pull squeegee and cure.",
+ "faqs": [
+  {
+   "q": "What does one episode of screen printing data look like?",
+   "a": "One episode covers the full activity from start to finish: align screen, flood ink, pull squeegee and cure. It is recorded as video and high-resolution images, with screens, squeegee and inks in frame."
+  },
+  {
+   "q": "Where is screen printing recorded?",
+   "a": "In real textile or merchandise printer settings in India, typically a print table."
+  },
+  {
+   "q": "Is screen printing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 133,
+ "media": {
+  "hero": "/media/seo/seo-task-printing-screen-printing-hero.jpg",
+  "objects": "/media/seo/seo-task-screen-printing-objects.jpg",
+  "videos": {
+   "main": "seo-task-printing-screen-printing-video"
+  }
+ }
+}

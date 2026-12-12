@@ -1,0 +1,201 @@
+{
+ "kind": "industry",
+ "path": "/industries/hotels-hospitality",
+ "slug": "hotels-hospitality",
+ "number": 100,
+ "name": "Hotels and Hospitality",
+ "primaryKeyword": "hotels and hospitality AI training data",
+ "secondaryKeywords": [
+  "hotels and hospitality data collection",
+  "hotels and hospitality computer vision data",
+  "AI data for hotels and hospitality"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in hotels and hospitality",
+ "seoTitle": "AI Training Data for Hotels and Hospitality | Victaman",
+ "metaDescription": "Real-world AI training data for hotels and hospitality: housekeeping robots and service models. Collected in India with consent and QA.",
+ "h1": "AI training data for hotels and hospitality",
+ "angle": "Buyer-industry view: housekeeping robots and service models; India context: hotel chains and independents offer consistent room layouts",
+ "sections": [
+  "Direct answer",
+  "What Hotels and Hospitality teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/tasks/hospitality/room-housekeeping",
+   "label": "Hotel room housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/amenity-restocking",
+   "label": "Hotel amenity restocking"
+  },
+  {
+   "href": "/tasks/hospitality/bathroom-deep-cleaning",
+   "label": "Hotel bathroom deep cleaning"
+  },
+  {
+   "href": "/tasks/hospitality/pool-spa-maintenance",
+   "label": "Hotel pool and spa maintenance"
+  },
+  {
+   "href": "/tasks/hospitality/luggage-handling",
+   "label": "Luggage handling"
+  },
+  {
+   "href": "/tasks/laundry/industrial-washer-dryer-operation",
+   "label": "Industrial washer and dryer operation"
+  },
+  {
+   "href": "/solutions/mobile-manipulation-data",
+   "label": "Mobile Manipulation and Navigation Data"
+  },
+  {
+   "href": "/solutions/hospitality-robot-data",
+   "label": "Hospitality Robot Training Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Hotels and Hospitality",
+  "buyersBuild": "housekeeping robots and service models",
+  "goals": [
+   "housekeeping robots",
+   "service models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "hospitality",
+    "name": "Hospitality and Housekeeping"
+   },
+   {
+    "slug": "laundry",
+    "name": "Laundry Services"
+   }
+  ],
+  "indiaContext": "hotel chains and independents offer consistent room layouts",
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "overhead video",
+   "hand pose"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "overhead video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "hospitality/room-housekeeping",
+    "name": "Hotel room housekeeping",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "hospitality/amenity-restocking",
+    "name": "Hotel amenity restocking",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "hospitality/bathroom-deep-cleaning",
+    "name": "Hotel bathroom deep cleaning",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "hospitality/pool-spa-maintenance",
+    "name": "Hotel pool and spa maintenance",
+    "businessType": "Resort or hotel"
+   },
+   {
+    "key": "hospitality/luggage-handling",
+    "name": "Luggage handling",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "laundry/industrial-washer-dryer-operation",
+    "name": "Industrial washer and dryer operation",
+    "businessType": "Commercial laundry"
+   },
+   {
+    "key": "laundry/ironing-folding",
+    "name": "Ironing and folding",
+    "businessType": "Laundry or dry cleaner"
+   },
+   {
+    "key": "laundry/soiled-linen-sorting",
+    "name": "Soiled linen sorting and loading",
+    "businessType": "Hotel or hospital laundry"
+   },
+   {
+    "key": "laundry/dry-cleaning-spotting",
+    "name": "Dry-cleaning stain spotting",
+    "businessType": "Dry cleaner"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for hotels and hospitality teams building housekeeping robots and service models. Hotel chains and independents offer consistent room layouts.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside hotels and hospitality workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Hotel chains and independents offer consistent room layouts."
+  },
+  {
+   "q": "What data do hotels and hospitality AI teams usually request?",
+   "a": "Projects are scoped around housekeeping robots and service models, usually as egocentric video, third-person video, overhead video and hand pose."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 23,
+ "media": {
+  "hero": "/media/seo/seo-ind-hotels-hospitality-hero.jpg",
+  "image": "/media/seo/seo-ind-hotels-hospitality-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-hotels-hospitality-video"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "kind": "task",
+ "path": "/tasks/retail/cleaning-supplies-organising",
+ "slug": "retail/cleaning-supplies-organising",
+ "number": 283,
+ "name": "Organising and cleaning supplies",
+ "primaryKeyword": "organising and cleaning supplies video data",
+ "secondaryKeywords": [
+  "organising and cleaning supplies dataset",
+  "organising and cleaning supplies training data",
+  "egocentric organising and cleaning supplies video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Organising and cleaning supplies Data Collection | Victaman",
+ "metaDescription": "Organising and cleaning supplies recorded in real retail store settings in India: remove expired, dust, face products. Scoped per project with consent.",
+ "h1": "Organising and cleaning supplies data collection",
+ "angle": "Step-level protocol for organising and cleaning supplies: Shelf maintenance actions",
+ "sections": [
+  "Direct answer",
+  "What the organising and cleaning supplies activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/grocery-retail",
+   "label": "Grocery and Kirana Retail"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Retail and Consumer Goods",
+ "data": {
+  "name": "Organising and cleaning supplies",
+  "category": {
+   "slug": "retail",
+   "name": "Retail and Consumer Goods"
+  },
+  "businessType": "Retail store",
+  "environment": "household-goods aisle",
+  "objects": [
+   "bottles",
+   "packs",
+   "shelves"
+  ],
+  "steps": [
+   "remove expired",
+   "dust",
+   "face products",
+   "restock"
+  ],
+  "captureNote": "Shelf maintenance actions",
+  "source": "PDF",
+  "equipment": [
+   "smartphones",
+   "head-mounted camera",
+   "shelf-scan rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Retail and Consumer Goods",
+   "task": "Organising and cleaning supplies"
+  }
+ },
+ "directAnswer": "Victaman records organising and cleaning supplies in real retail store settings in India (household-goods aisle): remove expired, dust, face products and restock.",
+ "faqs": [
+  {
+   "q": "What does one episode of organising and cleaning supplies data look like?",
+   "a": "One episode covers the full activity from start to finish: remove expired, dust, face products and restock. It is recorded as images and egocentric video, with bottles, packs and shelves in frame."
+  },
+  {
+   "q": "Where is organising and cleaning supplies recorded?",
+   "a": "In real retail store settings in India, typically a household-goods aisle."
+  },
+  {
+   "q": "Is organising and cleaning supplies collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 51,
+ "media": {
+  "hero": "/media/seo/seo-task-retail-cleaning-supplies-organising-hero.jpg",
+  "objects": "/media/seo/seo-task-cleaning-supplies-organising-objects.jpg",
+  "videos": {
+   "main": "seo-task-retail-cleaning-supplies-organising-video"
+  }
+ }
+}

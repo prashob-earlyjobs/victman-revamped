@@ -1,0 +1,209 @@
+{
+ "kind": "industry",
+ "path": "/industries/hvac-mep",
+ "slug": "hvac-mep",
+ "number": 102,
+ "name": "HVAC and MEP Services",
+ "primaryKeyword": "hvac and mep services AI training data",
+ "secondaryKeywords": [
+  "hvac and mep services data collection",
+  "hvac and mep services computer vision data",
+  "AI data for hvac and mep services"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in hvac and mep services",
+ "seoTitle": "AI Training Data for HVAC and MEP Services | Victaman",
+ "metaDescription": "Real-world AI training data for hvac and mep services: installation-guidance and service models. Collected in India with consent and QA.",
+ "h1": "AI training data for hvac and mep services",
+ "angle": "Buyer-industry view: installation-guidance and service models; India context: split-AC installation and servicing volumes are very high",
+ "sections": [
+  "Direct answer",
+  "What HVAC and MEP Services teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  },
+  {
+   "href": "/solutions/industrial-safety-ppe-data",
+   "label": "Industrial Safety and PPE Data"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "HVAC and MEP Services",
+  "buyersBuild": "installation-guidance and service models",
+  "goals": [
+   "installation-guidance",
+   "service models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "home-services",
+    "name": "Home Services and Repairs"
+   }
+  ],
+  "indiaContext": "split-AC installation and servicing volumes are very high",
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio narration"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio narration",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "construction/drain-clearing-cleanup",
+    "name": "Drain clearing and cleanup",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/hvac-equipment-installation",
+    "name": "HVAC equipment installation",
+    "businessType": "HVAC contractor"
+   },
+   {
+    "key": "construction/outlet-fixture-wiring",
+    "name": "Outlet and fixture wiring",
+    "businessType": "Electrical contractor"
+   },
+   {
+    "key": "construction/plumbing-fixture-installation",
+    "name": "Plumbing fixture installation",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/plumbing-inspection-repair",
+    "name": "Plumbing inspection and repair",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/wall-plastering",
+    "name": "Wall plastering",
+    "businessType": "Masonry contractor"
+   },
+   {
+    "key": "home-services/ac-servicing-at-home",
+    "name": "AC servicing at home",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/ro-purifier-servicing",
+    "name": "Water purifier servicing",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/pest-control-treatment",
+    "name": "Pest control treatment",
+    "businessType": "Pest control company"
+   },
+   {
+    "key": "home-services/home-carpentry-repair",
+    "name": "Home carpentry repair",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/electrical-fault-repair",
+    "name": "Home electrical fault repair",
+    "businessType": "Home services provider"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for HVAC and MEP services teams building installation-guidance and service models. Split-AC installation and servicing volumes are very high.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside hvac and mep services workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Split-AC installation and servicing volumes are very high."
+  },
+  {
+   "q": "What data do hvac and mep services AI teams usually request?",
+   "a": "Projects are scoped around installation-guidance and service models, usually as egocentric video, third-person video and audio narration."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 16,
+ "media": {
+  "hero": "/media/seo/seo-ind-hvac-mep-hero.jpg",
+  "image": "/media/seo/seo-ind-hvac-mep-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-hvac-mep-video"
+  }
+ }
+}

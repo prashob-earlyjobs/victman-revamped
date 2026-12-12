@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/speech-audio/scripted-call-roleplay",
+ "slug": "speech-audio/scripted-call-roleplay",
+ "number": 299,
+ "name": "Scripted customer-service role-play",
+ "primaryKeyword": "scripted customer-service role-play video data",
+ "secondaryKeywords": [
+  "scripted customer-service role-play dataset",
+  "scripted customer-service role-play training data",
+  "scripted customer-service role-play image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Scripted customer-service role-play Data Collection | Victaman",
+ "metaDescription": "Scripted customer-service role-play recorded in real consented speakers settings in India: act agent and customer roles per script. Scoped per project with…",
+ "h1": "Scripted customer-service role-play data collection",
+ "angle": "Step-level protocol for scripted customer-service role-play: Telephony-band audio without real customer data",
+ "sections": [
+  "Direct answer",
+  "What the scripted customer-service role-play activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech audio",
+  "transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/government-services",
+   "label": "Government and Public Services"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/data-types/transcribed-speech-corpus",
+   "label": "Transcribed Speech Corpora"
+  }
+ ],
+ "parent": "Language, Speech and Audio",
+ "data": {
+  "name": "Scripted customer-service role-play",
+  "category": {
+   "slug": "speech-audio",
+   "name": "Language, Speech and Audio"
+  },
+  "businessType": "Consented speakers",
+  "environment": "home offices",
+  "objects": [
+   "phone-quality recording"
+  ],
+  "steps": [
+   "act agent and customer roles per script"
+  ],
+  "captureNote": "Telephony-band audio without real customer data",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "USB studio microphones",
+   "lavalier mics"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records scripted customer-service role-play in real consented speakers settings in India (home offices): act agent and customer roles per script.",
+ "faqs": [
+  {
+   "q": "What does one episode of scripted customer-service role-play data look like?",
+   "a": "One episode covers the full activity from start to finish: act agent and customer roles per script. It is recorded as speech audio and transcripts, with phone-quality recording in frame."
+  },
+  {
+   "q": "Where is scripted customer-service role-play recorded?",
+   "a": "In real consented speakers settings in India, typically a home offices."
+  },
+  {
+   "q": "Is scripted customer-service role-play collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 106,
+ "media": {
+  "hero": "/media/seo/seo-task-speech-audio-scripted-call-roleplay-hero.jpg",
+  "objects": "/media/seo/seo-task-scripted-call-roleplay-objects.jpg",
+  "videos": {
+   "main": "seo-task-speech-audio-scripted-call-roleplay-video"
+  }
+ }
+}

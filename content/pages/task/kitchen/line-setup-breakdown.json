@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/kitchen/line-setup-breakdown",
+ "slug": "kitchen/line-setup-breakdown",
+ "number": 245,
+ "name": "Restaurant line setup and breakdown",
+ "primaryKeyword": "restaurant line setup and breakdown video data",
+ "secondaryKeywords": [
+  "restaurant line setup and breakdown dataset",
+  "restaurant line setup and breakdown training data",
+  "egocentric restaurant line setup and breakdown video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Restaurant line setup and breakdown Data Collection | Victaman",
+ "metaDescription": "Restaurant line setup and breakdown recorded in real restaurant settings in India: stock line, label pans, set tools. Scoped per project with consent.",
+ "h1": "Restaurant line setup and breakdown data collection",
+ "angle": "Step-level protocol for restaurant line setup and breakdown: Structured setup suits object-placement models",
+ "sections": [
+  "Direct answer",
+  "What the restaurant line setup and breakdown activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Preparation and Kitchen",
+ "data": {
+  "name": "Restaurant line setup and breakdown",
+  "category": {
+   "slug": "kitchen",
+   "name": "Food Preparation and Kitchen"
+  },
+  "businessType": "Restaurant",
+  "environment": "hot and cold lines",
+  "objects": [
+   "hotel pans",
+   "inserts",
+   "labels"
+  ],
+  "steps": [
+   "stock line",
+   "label pans",
+   "set tools",
+   "break down",
+   "store and clean"
+  ],
+  "captureNote": "Structured setup suits object-placement models",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Preparation and Kitchen",
+   "task": "Restaurant line setup and breakdown"
+  }
+ },
+ "directAnswer": "Victaman records restaurant line setup and breakdown in real restaurant settings in India (hot and cold lines): stock line, label pans, set tools, break down and store and clean.",
+ "faqs": [
+  {
+   "q": "What does one episode of restaurant line setup and breakdown data look like?",
+   "a": "One episode covers the full activity from start to finish: stock line, label pans, set tools, break down and store and clean. It is recorded as egocentric video and top-down video, with hotel pans, inserts and labels in frame."
+  },
+  {
+   "q": "Where is restaurant line setup and breakdown recorded?",
+   "a": "In real restaurant settings in India, typically a hot and cold lines."
+  },
+  {
+   "q": "Is restaurant line setup and breakdown collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 187,
+ "media": {
+  "hero": "/media/seo/seo-task-kitchen-line-setup-breakdown-hero.jpg",
+  "objects": "/media/seo/seo-task-line-setup-breakdown-objects.jpg",
+  "videos": {
+   "main": "seo-task-kitchen-line-setup-breakdown-video"
+  }
+ }
+}

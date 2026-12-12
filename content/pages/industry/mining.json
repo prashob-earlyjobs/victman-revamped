@@ -1,0 +1,234 @@
+{
+ "kind": "industry",
+ "path": "/industries/mining",
+ "slug": "mining",
+ "number": 107,
+ "name": "Mining (Permitted Surface Operations)",
+ "primaryKeyword": "mining (permitted surface operations) AI training data",
+ "secondaryKeywords": [
+  "mining (permitted surface operations) data collection",
+  "mining (permitted surface operations) computer vision data",
+  "AI data for mining (permitted surface operations)"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in mining (permitted surface operations)",
+ "seoTitle": "AI Training Data for Mining (Permitted Surface Operations) |…",
+ "metaDescription": "Real-world AI training data for mining (permitted surface operations): equipment-assist and safety models. Collected in India with consent and QA.",
+ "h1": "AI training data for mining (permitted surface operations)",
+ "angle": "Buyer-industry view: equipment-assist and safety models; India context: operator permission and safety clearance required",
+ "sections": [
+  "Direct answer",
+  "What Mining (Permitted Surface Operations) teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "aerial images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/tasks/drone/construction-progress-capture",
+   "label": "Construction progress aerial capture"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  },
+  {
+   "href": "/tasks/drone/infrastructure-corridor-mapping",
+   "label": "Infrastructure corridor mapping"
+  },
+  {
+   "href": "/tasks/sensor/multisensor-sync-recording",
+   "label": "Time-synchronised multi-sensor recording"
+  },
+  {
+   "href": "/tasks/sensor/imu-wearable-activity",
+   "label": "Wearable IMU activity recording"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  },
+  {
+   "href": "/solutions/drone-inspection-imagery",
+   "label": "Drone Inspection Imagery"
+  },
+  {
+   "href": "/solutions/thermal-inspection-data",
+   "label": "Thermal Inspection Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Mining (Permitted Surface Operations)",
+  "buyersBuild": "equipment-assist and safety models",
+  "goals": [
+   "equipment-assist",
+   "safety models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   },
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   }
+  ],
+  "indiaContext": "operator permission and safety clearance required",
+  "modalities": [
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS",
+   "IMU",
+   "LiDAR",
+   "tactile",
+   "force/torque",
+   "teleop logs"
+  ],
+  "modalityInfo": [
+   {
+    "name": "aerial images",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "orthomosaics",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "LiDAR",
+    "dataType": "lidar-data",
+    "spec": "point clouds with calibration and GNSS/INS poses"
+   },
+   {
+    "name": "tactile",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "force/torque",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "teleop logs",
+    "dataType": "teleoperation-recordings",
+    "spec": "robot joint states, actions and synchronized camera views"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "sensor/multisensor-sync-recording",
+    "name": "Time-synchronised multi-sensor recording",
+    "businessType": "Partner lab"
+   },
+   {
+    "key": "sensor/imu-wearable-activity",
+    "name": "Wearable IMU activity recording",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "sensor/tactile-glove-recording",
+    "name": "Tactile glove recording",
+    "businessType": "Partner lab"
+   },
+   {
+    "key": "sensor/vehicle-lidar-capture",
+    "name": "Vehicle LiDAR capture",
+    "businessType": "Partner fleet"
+   },
+   {
+    "key": "drone/agricultural-drone-survey",
+    "name": "Agricultural drone survey",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/construction-progress-capture",
+    "name": "Construction progress aerial capture",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/solar-park-inspection",
+    "name": "Solar park drone inspection",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/infrastructure-corridor-mapping",
+    "name": "Infrastructure corridor mapping",
+    "businessType": "Licensed drone operator"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for mining (permitted surface operations) teams building equipment-assist and safety models. Operator permission and safety clearance required.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside mining (permitted surface operations) workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Operator permission and safety clearance required."
+  },
+  {
+   "q": "What data do mining (permitted surface operations) AI teams usually request?",
+   "a": "Projects are scoped around equipment-assist and safety models, usually as aerial images, video, orthomosaics and GPS."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 66,
+ "media": {
+  "hero": "/media/seo/seo-ind-mining-hero.jpg",
+  "image": "/media/seo/seo-ind-mining-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-mining-video"
+  }
+ }
+}

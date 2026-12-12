@@ -1,0 +1,104 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/depth-camera-data",
+ "slug": "depth-camera-data",
+ "number": 332,
+ "name": "Depth Camera (RGB-D) Data",
+ "primaryKeyword": "depth camera rgb-d data collection",
+ "secondaryKeywords": [
+  "depth camera rgb-d dataset",
+  "depth camera rgb-d training data",
+  "depth camera rgb-d India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Depth Camera (RGB-D) Data Collection in India | Victaman",
+ "metaDescription": "Depth Camera (RGB-D) Data collected in India: aligned RGB and depth at 15–30 fps, intrinsics recorded. Delivered as ROS bags, PNG depth with RGB, or HDF5.",
+ "h1": "Depth Camera (RGB-D) Data collection",
+ "angle": "Modality specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Depth Camera (RGB-D) Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Depth Camera (RGB-D) Data",
+  "group": "modality",
+  "spec": [
+   "aligned RGB and depth at 15–30 fps",
+   "intrinsics recorded"
+  ],
+  "specText": "aligned RGB and depth at 15–30 fps, intrinsics recorded",
+  "equipment": [
+   "RGB-D cameras"
+  ],
+  "delivery": "ROS bags, PNG depth with RGB, or HDF5",
+  "usedBy": [
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects depth camera (RGB-D) data in India to your specification: aligned RGB and depth at 15–30 fps, intrinsics recorded. Delivered as ROS bags, PNG depth with RGB, or HDF5.",
+ "faqs": [
+  {
+   "q": "What specification do you use for depth camera (rgb-d) data?",
+   "a": "Aligned RGB and depth at 15–30 fps, intrinsics recorded. Equipment is usually RGB-D cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is depth camera (rgb-d) data delivered?",
+   "a": "ROS bags, PNG depth with RGB, or HDF5."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 13,
+ "media": {
+  "hero": "/media/seo/seo-dt-depth-camera-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-depth-camera-data-video",
+   "rig": "seo-dt-depth-camera-data-rig"
+  }
+ }
+}

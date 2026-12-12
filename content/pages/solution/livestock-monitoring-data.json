@@ -1,0 +1,96 @@
+{
+ "kind": "solution",
+ "path": "/solutions/livestock-monitoring-data",
+ "slug": "livestock-monitoring-data",
+ "number": 474,
+ "name": "Livestock Monitoring Data",
+ "primaryKeyword": "livestock monitoring data",
+ "secondaryKeywords": [
+  "video for animal-health AI teams",
+  "animal-health AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "animal-health AI teams",
+ "seoTitle": "Livestock Monitoring Data | Victaman",
+ "metaDescription": "Livestock Monitoring Data from India for animal-health AI teams: video; images, collected with consent and validated against agreed criteria.",
+ "h1": "Livestock Monitoring Data",
+ "angle": "Problem-first: need farm footage with owner consent",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/tasks/dairy/milk-collection-centre",
+   "label": "Milk collection centre operations"
+  },
+  {
+   "href": "/tasks/dairy/cattle-shed-cleaning",
+   "label": "Cattle shed cleaning"
+  },
+  {
+   "href": "/tasks/dairy/milking-operations",
+   "label": "Milking operations"
+  },
+  {
+   "href": "/tasks/dairy/fodder-preparation",
+   "label": "Fodder chopping and feeding"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Livestock Monitoring Data",
+  "buyer": "animal-health AI teams",
+  "problem": "need farm footage with owner consent",
+  "dataMix": [
+   "video",
+   "images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "dairy",
+    "name": "Animal Husbandry and Dairy"
+   }
+  ]
+ },
+ "directAnswer": "For animal-health AI teams who need farm footage with owner consent, Victaman collects video and images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help animal-health AI teams?",
+   "a": "Animal-health AI teams need farm footage with owner consent. We scope and collect video and images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first livestock monitoring data delivery contain?",
+   "a": "A pilot batch of video and images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 39,
+ "media": {
+  "hero": "/media/seo/seo-sol-livestock-monitoring-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-livestock-monitoring-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-livestock-monitoring-data-video",
+   "dataMix": "seo-sol-livestock-monitoring-data-mix"
+  }
+ }
+}

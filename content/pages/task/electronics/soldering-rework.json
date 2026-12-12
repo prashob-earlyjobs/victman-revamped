@@ -1,0 +1,141 @@
+{
+ "kind": "task",
+ "path": "/tasks/electronics/soldering-rework",
+ "slug": "electronics/soldering-rework",
+ "number": 174,
+ "name": "PCB soldering and rework",
+ "primaryKeyword": "pCB soldering and rework video data",
+ "secondaryKeywords": [
+  "pCB soldering and rework dataset",
+  "pCB soldering and rework training data",
+  "egocentric pCB soldering and rework video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "PCB soldering and rework Data Collection | Victaman",
+ "metaDescription": "PCB soldering and rework recorded in real ems or repair unit settings in India: apply flux, remove component, clean pads. Scoped per project with consent.",
+ "h1": "PCB soldering and rework data collection",
+ "angle": "Step-level protocol for pCB soldering and rework: Macro capture is essential for useful frames",
+ "sections": [
+  "Direct answer",
+  "What the pCB soldering and rework activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "close-range video",
+  "macro images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/cable-harness-assembly",
+   "label": "Cable harness assembly"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/electronics-ems",
+   "label": "Electronics Manufacturing Services"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Electronics Manufacturing and Repair",
+ "data": {
+  "name": "PCB soldering and rework",
+  "category": {
+   "slug": "electronics",
+   "name": "Electronics Manufacturing and Repair"
+  },
+  "businessType": "EMS or repair unit",
+  "environment": "ESD bench",
+  "objects": [
+   "soldering iron",
+   "flux",
+   "solder",
+   "microscope"
+  ],
+  "steps": [
+   "apply flux",
+   "remove component",
+   "clean pads",
+   "solder new part",
+   "inspect"
+  ],
+  "captureNote": "Macro capture is essential for useful frames",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "top-down macro rig",
+   "ring lighting",
+   "ESD-safe mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records PCB soldering and rework in real ems or repair unit settings in India (ESD bench): apply flux, remove component, clean pads, solder new part and inspect.",
+ "faqs": [
+  {
+   "q": "What does one episode of pCB soldering and rework data look like?",
+   "a": "One episode covers the full activity from start to finish: apply flux, remove component, clean pads, solder new part and inspect. It is recorded as close-range video and macro images, with soldering iron, flux and solder in frame."
+  },
+  {
+   "q": "Where is pCB soldering and rework recorded?",
+   "a": "In real ems or repair unit settings in India, typically a ESD bench."
+  },
+  {
+   "q": "Is pCB soldering and rework collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 158,
+ "media": {
+  "hero": "/media/seo/seo-task-electronics-soldering-rework-hero.jpg",
+  "objects": "/media/seo/seo-task-soldering-rework-objects.jpg",
+  "videos": {
+   "main": "seo-task-electronics-soldering-rework-video"
+  }
+ }
+}

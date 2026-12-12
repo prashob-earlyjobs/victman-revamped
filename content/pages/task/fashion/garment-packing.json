@@ -1,0 +1,145 @@
+{
+ "kind": "task",
+ "path": "/tasks/fashion/garment-packing",
+ "slug": "fashion/garment-packing",
+ "number": 191,
+ "name": "Garment packing",
+ "primaryKeyword": "garment packing video data",
+ "secondaryKeywords": [
+  "garment packing dataset",
+  "garment packing training data",
+  "egocentric garment packing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Garment packing Data Collection | Victaman",
+ "metaDescription": "Garment packing recorded in real garment exporter or warehouse settings in India: fold garment, tag, bag. Scoped per project with consent.",
+ "h1": "Garment packing data collection",
+ "angle": "Step-level protocol for garment packing: Folding plus bagging deformables",
+ "sections": [
+  "Direct answer",
+  "What the garment packing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/tasks/fashion/shoemaking",
+   "label": "Shoemaking"
+  },
+  {
+   "href": "/tasks/fashion/hanging-ironing-clothes",
+   "label": "Hanging and ironing clothes"
+  },
+  {
+   "href": "/tasks/fashion/bridal-dress-jewellery-cleaning",
+   "label": "Cleaning bridal dresses and jewellery"
+  },
+  {
+   "href": "/tasks/fashion/leather-goods-non-stitch",
+   "label": "Leather goods manufacturing without stitching"
+  },
+  {
+   "href": "/tasks/fashion/fabric-assembly",
+   "label": "Fabric assembly"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/footwear-leather",
+   "label": "Footwear and Leather"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Fashion and Garment Manufacturing",
+ "data": {
+  "name": "Garment packing",
+  "category": {
+   "slug": "fashion",
+   "name": "Fashion and Garment Manufacturing"
+  },
+  "businessType": "Garment exporter or warehouse",
+  "environment": "packing tables",
+  "objects": [
+   "polybags",
+   "tags",
+   "cartons"
+  ],
+  "steps": [
+   "fold garment",
+   "tag",
+   "bag",
+   "carton by size ratio"
+  ],
+  "captureNote": "Folding plus bagging deformables",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Fashion",
+   "task": "Garment packing"
+  }
+ },
+ "directAnswer": "Victaman records garment packing in real garment exporter or warehouse settings in India (packing tables): fold garment, tag, bag and carton by size ratio.",
+ "faqs": [
+  {
+   "q": "What does one episode of garment packing data look like?",
+   "a": "One episode covers the full activity from start to finish: fold garment, tag, bag and carton by size ratio. It is recorded as egocentric video and close-range video, with polybags, tags and cartons in frame."
+  },
+  {
+   "q": "Where is garment packing recorded?",
+   "a": "In real garment exporter or warehouse settings in India, typically a packing tables."
+  },
+  {
+   "q": "Is garment packing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 184,
+ "media": {
+  "hero": "/media/seo/seo-task-fashion-garment-packing-hero.jpg",
+  "objects": "/media/seo/seo-task-garment-packing-objects.jpg",
+  "videos": {
+   "main": "seo-task-fashion-garment-packing-video"
+  }
+ }
+}

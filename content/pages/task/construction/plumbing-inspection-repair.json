@@ -1,0 +1,148 @@
+{
+ "kind": "task",
+ "path": "/tasks/construction/plumbing-inspection-repair",
+ "slug": "construction/plumbing-inspection-repair",
+ "number": 151,
+ "name": "Plumbing inspection and repair",
+ "primaryKeyword": "plumbing inspection and repair video data",
+ "secondaryKeywords": [
+  "plumbing inspection and repair dataset",
+  "plumbing inspection and repair training data",
+  "egocentric plumbing inspection and repair video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Plumbing inspection and repair Data Collection | Victaman",
+ "metaDescription": "Plumbing inspection and repair recorded in real plumbing contractor settings in India: inspect for leaks, isolate, replace fitting. Scoped per project with…",
+ "h1": "Plumbing inspection and repair data collection",
+ "angle": "Step-level protocol for plumbing inspection and repair: Appears twice in the source PDF; merged into one page while both rows stay prese",
+ "sections": [
+  "Direct answer",
+  "What the plumbing inspection and repair activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  },
+  {
+   "href": "/industries/heavy-equipment",
+   "label": "Construction and Heavy Equipment"
+  },
+  {
+   "href": "/industries/construction-real-estate",
+   "label": "Construction and Real Estate"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Construction and Skilled Trades",
+ "data": {
+  "name": "Plumbing inspection and repair",
+  "category": {
+   "slug": "construction",
+   "name": "Construction and Skilled Trades"
+  },
+  "businessType": "Plumbing contractor",
+  "environment": "bathrooms; kitchens; utility areas",
+  "objects": [
+   "torch",
+   "pipe wrench",
+   "sealant",
+   "replacement fittings"
+  ],
+  "steps": [
+   "inspect for leaks",
+   "isolate",
+   "replace fitting",
+   "reseal",
+   "pressure check"
+  ],
+  "captureNote": "Appears twice in the source PDF; merged into one page while both rows stay preserved",
+  "source": "PDF",
+  "equipment": [
+   "helmet-mounted camera",
+   "chest mount",
+   "ruggedised phones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Construction and Hardware",
+   "task": "Plumbing repair and inspection"
+  }
+ },
+ "directAnswer": "Victaman records plumbing inspection and repair in real plumbing contractor settings in India (bathrooms; kitchens; utility areas): inspect for leaks, isolate, replace fitting, reseal and pressure check.",
+ "faqs": [
+  {
+   "q": "What does one episode of plumbing inspection and repair data look like?",
+   "a": "One episode covers the full activity from start to finish: inspect for leaks, isolate, replace fitting, reseal and pressure check. It is recorded as egocentric video and third-person video, with torch, pipe wrench and sealant in frame."
+  },
+  {
+   "q": "Where is plumbing inspection and repair recorded?",
+   "a": "In real plumbing contractor settings in India, typically a bathrooms; kitchens; utility areas."
+  },
+  {
+   "q": "Is plumbing inspection and repair collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 160,
+ "media": {
+  "hero": "/media/seo/seo-task-construction-plumbing-inspection-repair-hero.jpg",
+  "objects": "/media/seo/seo-task-plumbing-inspection-repair-objects.jpg",
+  "videos": {
+   "main": "seo-task-construction-plumbing-inspection-repair-video"
+  }
+ }
+}

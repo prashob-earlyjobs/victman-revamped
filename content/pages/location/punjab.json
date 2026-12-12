@@ -1,0 +1,128 @@
+{
+ "kind": "location",
+ "path": "/locations/punjab",
+ "slug": "punjab",
+ "number": 423,
+ "name": "Punjab",
+ "primaryKeyword": "data collection punjab",
+ "secondaryKeywords": [
+  "AI data collection punjab",
+  "video data collection punjab",
+  "punjabi speech data punjab"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Punjab | Victaman",
+ "metaDescription": "Real-world AI data collection in Punjab: bicycles and hosiery (Ludhiana), sports goods (Jalandhar); speech in Punjabi.",
+ "h1": "AI data collection in Punjab",
+ "angle": "State page anchored on real clusters: bicycles and hosiery (Ludhiana)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Punjab, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-types/punjabi-speech-data",
+   "label": "Punjabi Speech Data"
+  },
+  {
+   "href": "/locations/ludhiana",
+   "label": "Ludhiana"
+  },
+  {
+   "href": "/locations/jalandhar",
+   "label": "Jalandhar"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Punjab",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "bicycles and hosiery (Ludhiana)",
+   "sports goods (Jalandhar)",
+   "wheat and rice farming"
+  ],
+  "languages": [
+   "Punjabi"
+  ],
+  "children": [
+   {
+    "slug": "ludhiana",
+    "name": "Ludhiana"
+   },
+   {
+    "slug": "jalandhar",
+    "name": "Jalandhar"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Punjab, around bicycles and hosiery (Ludhiana), sports goods (Jalandhar), wheat and rice farming; speech projects can cover Punjabi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Punjab?",
+   "a": "Partner coverage in Punjab is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Punjab?",
+   "a": "Work linked to bicycles and hosiery (Ludhiana), sports goods (Jalandhar), wheat and rice farming, plus speech in Punjabi."
+  }
+ ],
+ "live": true,
+ "rank": 11,
+ "media": {
+  "hero": "/media/seo/seo-loc-punjab-hero.jpg",
+  "cluster": "/media/seo/seo-loc-punjab-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-punjab-task-0.jpg",
+   "/media/seo/seo-loc-punjab-task-1.jpg",
+   "/media/seo/seo-loc-punjab-task-2.jpg",
+   "/media/seo/seo-loc-punjab-task-3.jpg",
+   "/media/seo/seo-loc-punjab-task-4.jpg",
+   "/media/seo/seo-loc-punjab-task-5.jpg"
+  ]
+ }
+}

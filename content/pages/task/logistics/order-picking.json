@@ -1,0 +1,143 @@
+{
+ "kind": "task",
+ "path": "/tasks/logistics/order-picking",
+ "slug": "logistics/order-picking",
+ "number": 258,
+ "name": "Order picking",
+ "primaryKeyword": "order picking video data",
+ "secondaryKeywords": [
+  "order picking dataset",
+  "order picking training data",
+  "egocentric order picking video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Order picking Data Collection | Victaman",
+ "metaDescription": "Order picking recorded in real e-commerce fulfilment centre settings in India: read order, walk to bin, scan. Scoped per project with consent.",
+ "h1": "Order picking data collection",
+ "angle": "Step-level protocol for order picking: Most requested warehouse task for robotics buyers",
+ "sections": [
+  "Direct answer",
+  "What the order picking activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "ceiling-mounted video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/tasks/logistics/outbound-truck-loading",
+   "label": "Loading outbound trucks"
+  },
+  {
+   "href": "/tasks/logistics/packing-labelling",
+   "label": "Packing and labelling"
+  },
+  {
+   "href": "/tasks/logistics/receiving-unloading",
+   "label": "Receiving and unloading"
+  },
+  {
+   "href": "/tasks/logistics/sorting-organising-items",
+   "label": "Sorting and organising items"
+  },
+  {
+   "href": "/industries/ecommerce-fulfilment",
+   "label": "E-commerce Fulfilment"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/third-party-logistics",
+   "label": "Third-Party Logistics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Logistics and Warehousing",
+ "data": {
+  "name": "Order picking",
+  "category": {
+   "slug": "logistics",
+   "name": "Logistics and Warehousing"
+  },
+  "businessType": "E-commerce fulfilment centre",
+  "environment": "racked aisles",
+  "objects": [
+   "totes",
+   "handheld scanner",
+   "pick list"
+  ],
+  "steps": [
+   "read order",
+   "walk to bin",
+   "scan",
+   "pick",
+   "place in tote"
+  ],
+  "captureNote": "Most requested warehouse task for robotics buyers",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead cameras",
+   "handheld scanners' event export"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Logistics and Warehousing",
+   "task": "Order picking"
+  }
+ },
+ "directAnswer": "Victaman records order picking in real e-commerce fulfilment centre settings in India (racked aisles): read order, walk to bin, scan, pick and place in tote.",
+ "faqs": [
+  {
+   "q": "What does one episode of order picking data look like?",
+   "a": "One episode covers the full activity from start to finish: read order, walk to bin, scan, pick and place in tote. It is recorded as egocentric video and ceiling-mounted video, with totes, handheld scanner and pick list in frame."
+  },
+  {
+   "q": "Where is order picking recorded?",
+   "a": "In real e-commerce fulfilment centre settings in India, typically a racked aisles."
+  },
+  {
+   "q": "Is order picking collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 43,
+ "media": {
+  "hero": "/media/seo/seo-task-logistics-order-picking-hero.jpg",
+  "objects": "/media/seo/seo-task-order-picking-objects.jpg",
+  "videos": {
+   "main": "seo-task-logistics-order-picking-video"
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "kind": "task",
+ "path": "/tasks/healthcare/hand-hygiene-ppe-donning",
+ "slug": "healthcare/hand-hygiene-ppe-donning",
+ "number": 208,
+ "name": "Hand hygiene and PPE donning",
+ "primaryKeyword": "hand hygiene and PPE donning video data",
+ "secondaryKeywords": [
+  "hand hygiene and PPE donning dataset",
+  "hand hygiene and PPE donning training data",
+  "hand hygiene and PPE donning image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hand hygiene and PPE donning Data Collection | Victaman",
+ "metaDescription": "Hand hygiene and PPE donning recorded in real training institute settings in India: wash hands, don gown, mask. Scoped per project with consent.",
+ "h1": "Hand hygiene and PPE donning data collection",
+ "angle": "Step-level protocol for hand hygiene and PPE donning: Procedure-compliance models",
+ "sections": [
+  "Direct answer",
+  "What the hand hygiene and PPE donning activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/tasks/healthcare/hospital-supply-restocking",
+   "label": "Hospital supply restocking"
+  },
+  {
+   "href": "/tasks/healthcare/instrument-tray-prep-simulated",
+   "label": "Surgical instrument tray preparation (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/pharmacy-dispensing",
+   "label": "Pharmacy shelf picking and dispensing"
+  },
+  {
+   "href": "/tasks/healthcare/wheelchair-assistance-simulated",
+   "label": "Mobility assistance (simulated)"
+  },
+  {
+   "href": "/industries/hospitals",
+   "label": "Hospitals (Non-Clinical Operations)"
+  },
+  {
+   "href": "/industries/care-training",
+   "label": "Care and Nursing Training"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Healthcare and Life Sciences",
+ "data": {
+  "name": "Hand hygiene and PPE donning",
+  "category": {
+   "slug": "healthcare",
+   "name": "Healthcare and Life Sciences"
+  },
+  "businessType": "Training institute",
+  "environment": "training room",
+  "objects": [
+   "sanitiser",
+   "gloves",
+   "gowns",
+   "masks"
+  ],
+  "steps": [
+   "wash hands",
+   "don gown",
+   "mask",
+   "gloves",
+   "doff in order"
+  ],
+  "captureNote": "Procedure-compliance models",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records hand hygiene and PPE donning in real training institute settings in India (training room): wash hands, don gown, mask, gloves and doff in order.",
+ "faqs": [
+  {
+   "q": "What does one episode of hand hygiene and PPE donning data look like?",
+   "a": "One episode covers the full activity from start to finish: wash hands, don gown, mask, gloves and doff in order. It is recorded as video and images, with sanitiser, gloves and gowns in frame."
+  },
+  {
+   "q": "Where is hand hygiene and PPE donning recorded?",
+   "a": "In real training institute settings in India, typically a training room."
+  },
+  {
+   "q": "Is hand hygiene and PPE donning collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 169,
+ "media": {
+  "hero": "/media/seo/seo-task-healthcare-hand-hygiene-ppe-donning-hero.jpg",
+  "objects": "/media/seo/seo-task-hand-hygiene-ppe-donning-objects.jpg",
+  "videos": {
+   "main": "seo-task-healthcare-hand-hygiene-ppe-donning-video"
+  }
+ }
+}

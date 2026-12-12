@@ -1,0 +1,118 @@
+{
+ "kind": "solution",
+ "path": "/solutions/world-model-training-data",
+ "slug": "world-model-training-data",
+ "number": 500,
+ "name": "World Model Training Data",
+ "primaryKeyword": "world model training data",
+ "secondaryKeywords": [
+  "long-horizon video for world model developers",
+  "world model developers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "world model developers",
+ "seoTitle": "World Model Training Data | Victaman",
+ "metaDescription": "World Model Training Data from India for world model developers: long-horizon video; multi-view, collected with consent and validated against agreed criteria.",
+ "h1": "World Model Training Data",
+ "angle": "Problem-first: need long, diverse, physically rich video",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "long-horizon video; multi-view"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "World Model Training Data",
+  "buyer": "world model developers",
+  "problem": "need long, diverse, physically rich video",
+  "dataMix": [
+   "long-horizon video",
+   "multi-view"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "transport",
+    "name": "Transportation and Public Infrastructure"
+   }
+  ]
+ },
+ "directAnswer": "For world model developers who need long, diverse, physically rich video, Victaman collects long-horizon video and multi-view in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help world model developers?",
+   "a": "World model developers need long, diverse, physically rich video. We scope and collect long-horizon video and multi-view in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first world model training data delivery contain?",
+   "a": "A pilot batch of long-horizon video and multi-view with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 16,
+ "media": {
+  "hero": "/media/seo/seo-sol-world-model-training-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-world-model-training-data-origin-0.jpg",
+   "/media/seo/seo-sol-world-model-training-data-origin-1.jpg",
+   "/media/seo/seo-sol-world-model-training-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-world-model-training-data-video",
+   "dataMix": "seo-sol-world-model-training-data-mix"
+  }
+ }
+}

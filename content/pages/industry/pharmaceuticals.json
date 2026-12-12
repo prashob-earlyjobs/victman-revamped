@@ -1,0 +1,131 @@
+{
+ "kind": "industry",
+ "path": "/industries/pharmaceuticals",
+ "slug": "pharmaceuticals",
+ "number": 109,
+ "name": "Pharmaceuticals",
+ "primaryKeyword": "pharmaceuticals AI training data",
+ "secondaryKeywords": [
+  "pharmaceuticals data collection",
+  "pharmaceuticals computer vision data",
+  "AI data for pharmaceuticals"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in pharmaceuticals",
+ "seoTitle": "AI Training Data for Pharmaceuticals | Victaman",
+ "metaDescription": "Real-world AI training data for pharmaceuticals: packing-line and lab-automation models. Collected in India with consent and QA.",
+ "h1": "AI training data for pharmaceuticals",
+ "angle": "Buyer-industry view: packing-line and lab-automation models; India context: Hyderabad, Ahmedabad and Baddi host large pharma clusters",
+ "sections": [
+  "Direct answer",
+  "What Pharmaceuticals teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/tasks/lab/pipetting-sample-prep",
+   "label": "Pipetting and sample preparation"
+  },
+  {
+   "href": "/tasks/lab/blister-pack-packing",
+   "label": "Blister pack packing"
+  },
+  {
+   "href": "/tasks/lab/microscope-slide-prep",
+   "label": "Microscope slide preparation"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Pharmaceuticals",
+  "buyersBuild": "packing-line and lab-automation models",
+  "goals": [
+   "packing-line",
+   "lab-automation models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "lab",
+    "name": "Laboratory and Pharmaceutical Operations"
+   }
+  ],
+  "indiaContext": "Hyderabad, Ahmedabad and Baddi host large pharma clusters",
+  "modalities": [
+   "video",
+   "images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "lab/pipetting-sample-prep",
+    "name": "Pipetting and sample preparation",
+    "businessType": "Teaching or partner lab"
+   },
+   {
+    "key": "lab/blister-pack-packing",
+    "name": "Blister pack packing",
+    "businessType": "Pharma packing unit (permitted)"
+   },
+   {
+    "key": "lab/microscope-slide-prep",
+    "name": "Microscope slide preparation",
+    "businessType": "Teaching lab"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for pharmaceuticals teams building packing-line and lab-automation models. Hyderabad, Ahmedabad and Baddi host large pharma clusters.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside pharmaceuticals workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Hyderabad, Ahmedabad and Baddi host large pharma clusters."
+  },
+  {
+   "q": "What data do pharmaceuticals AI teams usually request?",
+   "a": "Projects are scoped around packing-line and lab-automation models, usually as video and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 35,
+ "media": {
+  "hero": "/media/seo/seo-ind-pharmaceuticals-hero.jpg",
+  "image": "/media/seo/seo-ind-pharmaceuticals-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-pharmaceuticals-video"
+  }
+ }
+}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { coreMetadata, corePage, locations } from "@/lib/core";
 import { BreadcrumbJsonLd } from "@/components/core/BreadcrumbJsonLd";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
 import { PageHero } from "@/components/core/PageHero";
 import { SectionHead } from "@/components/core/SectionHead";
 import { CtaPair } from "@/components/CtaPair";
@@ -8,6 +9,7 @@ import { ChildTiles } from "@/components/collection/ChildTiles";
 import { CompareTable } from "@/components/collection/CompareTable";
 import { IconRows } from "@/components/collection/IconRows";
 import { TagMarquee } from "@/components/collection/TagMarquee";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/locations");
 
@@ -25,6 +27,18 @@ const relatedLinks = [
   { href: "/ai-data-collection-india", title: "Why collect in India" },
   { href: "/collection-partners", title: "Become a partner" },
 ] as const;
+
+// Generated tiles in public/media; places without one fall back to the placeholder.
+const locationTileImages: Record<string, string> = {
+  maharashtra: "/media/locations-tile-maharashtra.jpg",
+  karnataka: "/media/locations-tile-karnataka.jpg",
+  "tamil-nadu": "/media/locations-tile-tamil-nadu.jpg",
+  gujarat: "/media/locations-tile-gujarat.jpg",
+  telangana: "/media/locations-tile-telangana.jpg",
+  "andhra-pradesh": "/media/locations-tile-andhra-pradesh.jpg",
+  kerala: "/media/locations-tile-kerala.jpg",
+  "west-bengal": "/media/locations-tile-west-bengal.jpg",
+};
 
 export default function LocationsPage() {
   const page = corePage("/locations");
@@ -50,7 +64,10 @@ export default function LocationsPage() {
     .slice(0, 8)
     .map((l) => ({
       title: l.name,
-      href: `/${l.slug}`,
+      href: `/locations/${l.slug}`,
+      image: locationTileImages[l.slug]
+        ? mediaUrl(locationTileImages[l.slug])
+        : undefined,
     }));
 
   const languageTags = languages.slice(0, 8).map((lang) => {
@@ -104,25 +121,16 @@ export default function LocationsPage() {
       <PageHero
         eyebrow="Locations"
         h1={page.h1}
-        lead="We recruit contributors by state, city and language, and capture where the work actually happens."
+        lead="We recruit contributors by state, city and language to capture AI training data where the work actually happens."
         tint="mint"
-        variant="compact"
-        meta={
-          <>
-            <a href="#browse" className="hover:text-ink">
-              Browse
-            </a>
-            <a href="#coverage" className="hover:text-ink">
-              Coverage
-            </a>
-            <a href="#languages" className="hover:text-ink">
-              Languages
-            </a>
-            <a href="#focus" className="hover:text-ink">
-              Focus
-            </a>
-          </>
-        }
+        variant="collage"
+        images={[
+          {
+            src: mediaUrl("/media/locations-tile-india.jpg"),
+            alt: "Commuters walking along a busy Indian railway platform",
+            annotations: { ratio: 1920 / 1440, tag: "Exocentric video · crowd flow" },
+          },
+        ]}
       />
 
       <section
@@ -190,14 +198,15 @@ export default function LocationsPage() {
           />
           <div className="mt-10 grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-12">
             <div className="overflow-hidden rounded-3xl border border-line bg-ink">
-              <div className="aspect-[4/3]">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://placehold.co/1024x768?text=img"
-                  alt="Image placeholder"
+                  src={mediaUrl("/media/locations-focus.jpg")}
+                  alt="Field coordinator handing a camera rig to a weaver in Coimbatore"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />
+                <MediaAnnotations ratio={4 / 3} tag="Kit handover · handloom capture" />
               </div>
             </div>
             <IconRows items={featuredRows} />
@@ -210,14 +219,15 @@ export default function LocationsPage() {
           <SectionHead eyebrow="Explore" title="Related links" tone="butter" />
           <div className="mt-8 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
             <div className="overflow-hidden rounded-3xl border border-line bg-ink">
-              <div className="aspect-[4/3]">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://placehold.co/1024x768?text=img"
-                  alt="Image placeholder"
+                  src={mediaUrl("/media/locations-related.jpg")}
+                  alt="Collector walking through a Siliguri tea garden"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />
+                <MediaAnnotations ratio={4 / 3} tag="Egocentric video · tea plucking" />
               </div>
             </div>
             <ul className="divide-y divide-line">

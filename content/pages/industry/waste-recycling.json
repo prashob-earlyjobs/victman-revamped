@@ -1,0 +1,131 @@
+{
+ "kind": "industry",
+ "path": "/industries/waste-recycling",
+ "slug": "waste-recycling",
+ "number": 125,
+ "name": "Waste and Recycling",
+ "primaryKeyword": "waste and recycling AI training data",
+ "secondaryKeywords": [
+  "waste and recycling data collection",
+  "waste and recycling computer vision data",
+  "AI data for waste and recycling"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in waste and recycling",
+ "seoTitle": "AI Training Data for Waste and Recycling | Victaman",
+ "metaDescription": "Real-world AI training data for waste and recycling: sorting robots and material classification. Collected in India with consent and QA.",
+ "h1": "AI training data for waste and recycling",
+ "angle": "Buyer-industry view: sorting robots and material classification; India context: formal MRFs and informal scrap networks coexist",
+ "sections": [
+  "Direct answer",
+  "What Waste and Recycling teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/waste",
+   "label": "Waste Management and Recycling"
+  },
+  {
+   "href": "/tasks/waste/recycling-container-hauling",
+   "label": "Recycling container hauling"
+  },
+  {
+   "href": "/tasks/waste/dry-waste-segregation",
+   "label": "Dry waste segregation"
+  },
+  {
+   "href": "/tasks/waste/scrap-sorting",
+   "label": "Scrap metal and plastic sorting"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Waste and Recycling",
+  "buyersBuild": "sorting robots and material classification",
+  "goals": [
+   "sorting robots",
+   "material classification"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "waste",
+    "name": "Waste Management and Recycling"
+   }
+  ],
+  "indiaContext": "formal MRFs and informal scrap networks coexist",
+  "modalities": [
+   "egocentric video",
+   "images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "waste/recycling-container-hauling",
+    "name": "Recycling container hauling",
+    "businessType": "Waste management company"
+   },
+   {
+    "key": "waste/dry-waste-segregation",
+    "name": "Dry waste segregation",
+    "businessType": "Material recovery facility"
+   },
+   {
+    "key": "waste/scrap-sorting",
+    "name": "Scrap metal and plastic sorting",
+    "businessType": "Scrap dealer (kabadiwala)"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for waste and recycling teams building sorting robots and material classification. Formal MRFs and informal scrap networks coexist.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside waste and recycling workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Formal MRFs and informal scrap networks coexist."
+  },
+  {
+   "q": "What data do waste and recycling AI teams usually request?",
+   "a": "Projects are scoped around sorting robots and material classification, usually as egocentric video and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 49,
+ "media": {
+  "hero": "/media/seo/seo-ind-waste-recycling-hero.jpg",
+  "image": "/media/seo/seo-ind-waste-recycling-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-waste-recycling-video"
+  }
+ }
+}

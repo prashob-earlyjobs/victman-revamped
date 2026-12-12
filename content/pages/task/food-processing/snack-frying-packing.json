@@ -1,0 +1,139 @@
+{
+ "kind": "task",
+ "path": "/tasks/food-processing/snack-frying-packing",
+ "slug": "food-processing/snack-frying-packing",
+ "number": 198,
+ "name": "Namkeen frying and packing",
+ "primaryKeyword": "namkeen frying and packing video data",
+ "secondaryKeywords": [
+  "namkeen frying and packing dataset",
+  "namkeen frying and packing training data",
+  "egocentric namkeen frying and packing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Namkeen frying and packing Data Collection | Victaman",
+ "metaDescription": "Namkeen frying and packing recorded in real snack manufacturer settings in India: fry batches, drain, season. Scoped per project with consent.",
+ "h1": "Namkeen frying and packing data collection",
+ "angle": "Step-level protocol for namkeen frying and packing: Regional snack makers provide high diversity",
+ "sections": [
+  "Direct answer",
+  "What the namkeen frying and packing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/industries/process-manufacturing",
+   "label": "Process Manufacturing"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/packaged-foods",
+   "label": "Packaged Foods"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Processing and Packaging",
+ "data": {
+  "name": "Namkeen frying and packing",
+  "category": {
+   "slug": "food-processing",
+   "name": "Food Processing and Packaging"
+  },
+  "businessType": "Snack manufacturer",
+  "environment": "fryer and packing area",
+  "objects": [
+   "fryers",
+   "sieves",
+   "packing machines"
+  ],
+  "steps": [
+   "fry batches",
+   "drain",
+   "season",
+   "cool",
+   "pack"
+  ],
+  "captureNote": "Regional snack makers provide high diversity",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "fixed line cameras",
+   "hygienic mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records namkeen frying and packing in real snack manufacturer settings in India (fryer and packing area): fry batches, drain, season, cool and pack.",
+ "faqs": [
+  {
+   "q": "What does one episode of namkeen frying and packing data look like?",
+   "a": "One episode covers the full activity from start to finish: fry batches, drain, season, cool and pack. It is recorded as egocentric video and fixed line video, with fryers, sieves and packing machines in frame."
+  },
+  {
+   "q": "Where is namkeen frying and packing recorded?",
+   "a": "In real snack manufacturer settings in India, typically a fryer and packing area."
+  },
+  {
+   "q": "Is namkeen frying and packing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 126,
+ "media": {
+  "hero": "/media/seo/seo-task-food-processing-snack-frying-packing-hero.jpg",
+  "objects": "/media/seo/seo-task-snack-frying-packing-objects.jpg",
+  "videos": {
+   "main": "seo-task-food-processing-snack-frying-packing-video"
+  }
+ }
+}

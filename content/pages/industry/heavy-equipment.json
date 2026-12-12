@@ -1,0 +1,232 @@
+{
+ "kind": "industry",
+ "path": "/industries/heavy-equipment",
+ "slug": "heavy-equipment",
+ "number": 95,
+ "name": "Construction and Heavy Equipment",
+ "primaryKeyword": "construction and heavy equipment AI training data",
+ "secondaryKeywords": [
+  "construction and heavy equipment data collection",
+  "construction and heavy equipment computer vision data",
+  "AI data for construction and heavy equipment"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in construction and heavy equipment",
+ "seoTitle": "AI Training Data for Construction and Heavy Equipment | Victaman",
+ "metaDescription": "Real-world AI training data for construction and heavy equipment: operator-assist and site-monitoring models. Collected in India with consent and QA.",
+ "h1": "AI training data for construction and heavy equipment",
+ "angle": "Buyer-industry view: operator-assist and site-monitoring models; India context: India's infrastructure build-out creates abundant site activity",
+ "sections": [
+  "Direct answer",
+  "What Construction and Heavy Equipment teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/construction/drain-clearing-cleanup",
+   "label": "Drain clearing and cleanup"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  },
+  {
+   "href": "/solutions/industrial-safety-ppe-data",
+   "label": "Industrial Safety and PPE Data"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Construction and Heavy Equipment",
+  "buyersBuild": "operator-assist and site-monitoring models",
+  "goals": [
+   "operator-assist",
+   "site-monitoring models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ],
+  "indiaContext": "India's infrastructure build-out creates abundant site activity",
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio narration",
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio narration",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "aerial images",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "orthomosaics",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "construction/drain-clearing-cleanup",
+    "name": "Drain clearing and cleanup",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/hvac-equipment-installation",
+    "name": "HVAC equipment installation",
+    "businessType": "HVAC contractor"
+   },
+   {
+    "key": "construction/outlet-fixture-wiring",
+    "name": "Outlet and fixture wiring",
+    "businessType": "Electrical contractor"
+   },
+   {
+    "key": "construction/plumbing-fixture-installation",
+    "name": "Plumbing fixture installation",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/plumbing-inspection-repair",
+    "name": "Plumbing inspection and repair",
+    "businessType": "Plumbing contractor"
+   },
+   {
+    "key": "construction/wall-plastering",
+    "name": "Wall plastering",
+    "businessType": "Masonry contractor"
+   },
+   {
+    "key": "drone/agricultural-drone-survey",
+    "name": "Agricultural drone survey",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/construction-progress-capture",
+    "name": "Construction progress aerial capture",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/solar-park-inspection",
+    "name": "Solar park drone inspection",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/infrastructure-corridor-mapping",
+    "name": "Infrastructure corridor mapping",
+    "businessType": "Licensed drone operator"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for construction and heavy equipment teams building operator-assist and site-monitoring models. India's infrastructure build-out creates abundant site activity.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside construction and heavy equipment workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. India's infrastructure build-out creates abundant site activity."
+  },
+  {
+   "q": "What data do construction and heavy equipment AI teams usually request?",
+   "a": "Projects are scoped around operator-assist and site-monitoring models, usually as egocentric video, third-person video, audio narration and aerial images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 5,
+ "media": {
+  "hero": "/media/seo/seo-ind-heavy-equipment-hero.jpg",
+  "image": "/media/seo/seo-ind-heavy-equipment-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-heavy-equipment-video"
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/events/stage-setup-teardown",
+ "slug": "events/stage-setup-teardown",
+ "number": 182,
+ "name": "Stage and equipment setup and teardown",
+ "primaryKeyword": "stage and equipment setup and teardown video data",
+ "secondaryKeywords": [
+  "stage and equipment setup and teardown dataset",
+  "stage and equipment setup and teardown training data",
+  "egocentric stage and equipment setup and teardown video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Stage and equipment setup and teardown Data Collection | Victaman",
+ "metaDescription": "Stage and equipment setup and teardown recorded in real event production company settings in India: unload, assemble platforms, rig lights. Scoped per…",
+ "h1": "Stage and equipment setup and teardown data collection",
+ "angle": "Step-level protocol for stage and equipment setup and teardown: Multi-person heavy assembly",
+ "sections": [
+  "Direct answer",
+  "What the stage and equipment setup and teardown activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "time-lapse video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/tasks/events/av-cable-management",
+   "label": "AV and cable management"
+  },
+  {
+   "href": "/tasks/events/event-restroom-sanitation",
+   "label": "Event restroom sanitation"
+  },
+  {
+   "href": "/tasks/events/table-chair-arrangement",
+   "label": "Event table and chair arrangement"
+  },
+  {
+   "href": "/tasks/events/wedding-decor-setup",
+   "label": "Wedding decor setup"
+  },
+  {
+   "href": "/industries/events-venues",
+   "label": "Events and Venues"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Events and Entertainment",
+ "data": {
+  "name": "Stage and equipment setup and teardown",
+  "category": {
+   "slug": "events",
+   "name": "Events and Entertainment"
+  },
+  "businessType": "Event production company",
+  "environment": "venues",
+  "objects": [
+   "truss",
+   "platforms",
+   "lighting"
+  ],
+  "steps": [
+   "unload",
+   "assemble platforms",
+   "rig lights",
+   "reverse at teardown"
+  ],
+  "captureNote": "Multi-person heavy assembly",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "time-lapse cameras"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Events and Entertainment",
+   "task": "Stage and equipment setup / teardown"
+  }
+ },
+ "directAnswer": "Victaman records stage and equipment setup and teardown in real event production company settings in India (venues): unload, assemble platforms, rig lights and reverse at teardown.",
+ "faqs": [
+  {
+   "q": "What does one episode of stage and equipment setup and teardown data look like?",
+   "a": "One episode covers the full activity from start to finish: unload, assemble platforms, rig lights and reverse at teardown. It is recorded as egocentric video and time-lapse video, with truss, platforms and lighting in frame."
+  },
+  {
+   "q": "Where is stage and equipment setup and teardown recorded?",
+   "a": "In real event production company settings in India, typically a venues."
+  },
+  {
+   "q": "Is stage and equipment setup and teardown collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 138,
+ "media": {
+  "hero": "/media/seo/seo-task-events-stage-setup-teardown-hero.jpg",
+  "objects": "/media/seo/seo-task-stage-setup-teardown-objects.jpg",
+  "videos": {
+   "main": "seo-task-events-stage-setup-teardown-video"
+  }
+ }
+}

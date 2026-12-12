@@ -1,0 +1,149 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/egocentric-video",
+ "slug": "egocentric-video",
+ "number": 334,
+ "name": "Egocentric (First-Person) Video",
+ "primaryKeyword": "egocentric first-person video data collection",
+ "secondaryKeywords": [
+  "egocentric first-person video dataset",
+  "egocentric first-person video training data",
+  "egocentric first-person video India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Egocentric (First-Person) Video Collection in India | Victaman",
+ "metaDescription": "Egocentric (First-Person) Video collected in India: head- or chest-mounted, wide FOV, hands-in-frame rate tracked, 1080p–4K, 30–60 fps. Delivered as MP4…",
+ "h1": "Egocentric (First-Person) Video collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Egocentric (First-Person) Video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Egocentric (First-Person) Video",
+  "group": "modality",
+  "spec": [
+   "head- or chest-mounted",
+   "wide FOV",
+   "hands-in-frame rate tracked",
+   "1080p–4K",
+   "30–60 fps"
+  ],
+  "specText": "head- or chest-mounted, wide FOV, hands-in-frame rate tracked, 1080p–4K, 30–60 fps",
+  "equipment": [
+   "head-mounted phone rigs",
+   "action cameras",
+   "smart glasses where provided"
+  ],
+  "delivery": "MP4 plus per-episode JSON; optional IMU sidecar",
+  "usedBy": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   },
+   {
+    "slug": "logistics",
+    "name": "Logistics and Warehousing"
+   },
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   },
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   },
+   {
+    "slug": "hospitality",
+    "name": "Hospitality and Housekeeping"
+   },
+   {
+    "slug": "laundry",
+    "name": "Laundry Services"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects egocentric (First-Person) video in India to your specification: head- or chest-mounted, wide FOV, hands-in-frame rate tracked, 1080p–4K, 30–60 fps. Delivered as MP4 plus per-episode JSON; optional IMU sidecar.",
+ "faqs": [
+  {
+   "q": "What specification do you use for egocentric (first-person) video?",
+   "a": "Head- or chest-mounted, wide FOV, hands-in-frame rate tracked, 1080p–4K, 30–60 fps. Equipment is usually head-mounted phone rigs, action cameras or smart glasses where provided. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is egocentric (first-person) video delivered?",
+   "a": "MP4 plus per-episode JSON; optional IMU sidecar."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 1,
+ "media": {
+  "hero": "/media/seo/seo-dt-ego-hero.jpg",
+  "videos": {
+   "main": "seo-dt-ego-video",
+   "rig": "seo-dt-ego-rig"
+  }
+ }
+}

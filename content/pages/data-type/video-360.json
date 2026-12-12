@@ -1,0 +1,76 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/video-360",
+ "slug": "video-360",
+ "number": 374,
+ "name": "360-Degree Video",
+ "primaryKeyword": "360-degree video data collection",
+ "secondaryKeywords": [
+  "360-degree video dataset",
+  "360-degree video training data",
+  "360-degree video India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "360-Degree Video Collection in India | Victaman",
+ "metaDescription": "360-Degree Video collected in India: equirectangular capture of full scenes. Delivered as MP4 equirectangular.",
+ "h1": "360-Degree Video collection",
+ "angle": "Specialist specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "360-Degree Video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "360-Degree Video",
+  "group": "specialist",
+  "spec": [
+   "equirectangular capture of full scenes"
+  ],
+  "specText": "equirectangular capture of full scenes",
+  "equipment": [
+   "360 cameras"
+  ],
+  "delivery": "MP4 equirectangular",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects 360-degree video in India to your specification: equirectangular capture of full scenes. Delivered as MP4 equirectangular.",
+ "faqs": [
+  {
+   "q": "What specification do you use for 360-degree video?",
+   "a": "Equirectangular capture of full scenes. Equipment is usually 360 cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is 360-degree video delivered?",
+   "a": "MP4 equirectangular."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 23,
+ "media": {
+  "hero": "/media/seo/seo-dt-video-360-hero.jpg",
+  "videos": {
+   "main": "seo-dt-video-360-video",
+   "rig": "seo-dt-video-360-rig"
+  }
+ }
+}

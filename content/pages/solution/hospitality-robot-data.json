@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/hospitality-robot-data",
+ "slug": "hospitality-robot-data",
+ "number": 466,
+ "name": "Hospitality Robot Training Data",
+ "primaryKeyword": "hospitality robot training data",
+ "secondaryKeywords": [
+  "egocentric video for service robot teams",
+  "service robot teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "service robot teams",
+ "seoTitle": "Hospitality Robot Training Data | Victaman",
+ "metaDescription": "Hospitality Robot Training Data from India for service robot teams: egocentric video, collected with consent and validated against agreed criteria.",
+ "h1": "Hospitality Robot Training Data",
+ "angle": "Problem-first: need housekeeping and service workflows",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/tasks/hospitality/amenity-restocking",
+   "label": "Hotel amenity restocking"
+  },
+  {
+   "href": "/tasks/hospitality/bathroom-deep-cleaning",
+   "label": "Hotel bathroom deep cleaning"
+  },
+  {
+   "href": "/tasks/hospitality/pool-spa-maintenance",
+   "label": "Hotel pool and spa maintenance"
+  },
+  {
+   "href": "/tasks/hospitality/luggage-handling",
+   "label": "Luggage handling"
+  },
+  {
+   "href": "/tasks/laundry/industrial-washer-dryer-operation",
+   "label": "Industrial washer and dryer operation"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Hospitality Robot Training Data",
+  "buyer": "service robot teams",
+  "problem": "need housekeeping and service workflows",
+  "dataMix": [
+   "egocentric video"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "hospitality",
+    "name": "Hospitality and Housekeeping"
+   },
+   {
+    "slug": "laundry",
+    "name": "Laundry Services"
+   }
+  ]
+ },
+ "directAnswer": "For service robot teams who need housekeeping and service workflows, Victaman collects egocentric video in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help service robot teams?",
+   "a": "Service robot teams need housekeeping and service workflows. We scope and collect egocentric video in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first hospitality robot training data delivery contain?",
+   "a": "A pilot batch of egocentric video with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 63,
+ "media": {
+  "hero": "/media/seo/seo-sol-hospitality-robot-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-hospitality-robot-data-origin-0.jpg",
+   "/media/seo/seo-sol-hospitality-robot-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-hospitality-robot-data-video",
+   "dataMix": "seo-sol-hospitality-robot-data-mix"
+  }
+ }
+}

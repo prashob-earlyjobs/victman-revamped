@@ -1,0 +1,211 @@
+{
+ "kind": "category",
+ "path": "/data-collection/transport",
+ "slug": "transport",
+ "number": 52,
+ "name": "Transportation and Public Infrastructure Data Collection",
+ "primaryKeyword": "transportation public infrastructure data collection",
+ "secondaryKeywords": [
+  "transportation training data",
+  "transportation video dataset India",
+  "dashcam video transportation"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Transportation and Public Infrastructure Data Collection in…",
+ "metaDescription": "Transportation and Public Infrastructure data collection in India: driving, two-wheeler riding, transit operations and road scenes. 4 tasks, recorded as…",
+ "h1": "Transportation and Public Infrastructure data collection",
+ "angle": "Hub for 4 transportation and public infrastructure tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What transportation and public infrastructure data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video",
+  "GPS",
+  "IMU"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/transport/dashcam-urban-driving",
+   "label": "Urban dashcam driving"
+  },
+  {
+   "href": "/tasks/transport/bus-depot-operations",
+   "label": "Bus depot operations"
+  },
+  {
+   "href": "/tasks/transport/parking-operations",
+   "label": "Parking facility operations"
+  },
+  {
+   "href": "/tasks/transport/auto-rickshaw-operations",
+   "label": "Auto-rickshaw daily operations"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/railways-metro",
+   "label": "Railways and Metro"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/industries/autonomous-vehicles",
+   "label": "Autonomous and Assisted Driving"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/geospatial-data",
+   "label": "Geospatial Data"
+  },
+  {
+   "href": "/data-types/imu-sensor-data",
+   "label": "IMU Sensor Data"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/adas-indian-roads-data",
+   "label": "ADAS Data for Indian Roads"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Transportation and Public Infrastructure",
+  "recorded": "driving, two-wheeler riding, transit operations and road scenes",
+  "environments": [
+   "Indian roads",
+   "bus depots",
+   "railway yards (permitted)",
+   "parking facilities"
+  ],
+  "modalities": [
+   "dashcam video",
+   "GPS",
+   "IMU",
+   "images"
+  ],
+  "equipment": [
+   "dashcams",
+   "helmet cameras",
+   "GPS loggers"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "transport/dashcam-urban-driving",
+    "name": "Urban dashcam driving",
+    "businessType": "Fleet and cab partners",
+    "environment": "city roads"
+   },
+   {
+    "key": "transport/bus-depot-operations",
+    "name": "Bus depot operations",
+    "businessType": "Transport operator (permitted)",
+    "environment": "bus depot"
+   },
+   {
+    "key": "transport/parking-operations",
+    "name": "Parking facility operations",
+    "businessType": "Parking operator",
+    "environment": "parking lots"
+   },
+   {
+    "key": "transport/auto-rickshaw-operations",
+    "name": "Auto-rickshaw daily operations",
+    "businessType": "Auto-rickshaw drivers (consented)",
+    "environment": "city roads and stands"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "dashcam video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects transportation and public infrastructure data in India: driving, two-wheeler riding, transit operations and road scenes, recorded as dashcam video, GPS and IMU in real Indian roads and bus depots.",
+ "faqs": [
+  {
+   "q": "What kind of transportation and public infrastructure data can Victaman collect?",
+   "a": "Driving, two-wheeler riding, transit operations and road scenes, recorded as dashcam video, GPS, IMU and images."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 23,
+ "media": {
+  "hero": "/media/seo/seo-dc-transport-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-transport-env-0.jpg",
+   "/media/seo/seo-dc-transport-env-1.jpg",
+   "/media/seo/seo-dc-transport-env-2.jpg",
+   "/media/seo/seo-dc-transport-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-transport-video",
+   "taskExplorer": "seo-dc-transport-task"
+  }
+ }
+}

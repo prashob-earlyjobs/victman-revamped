@@ -1,0 +1,225 @@
+{
+ "kind": "industry",
+ "path": "/industries/government-services",
+ "slug": "government-services",
+ "number": 93,
+ "name": "Government and Public Services",
+ "primaryKeyword": "government and public services AI training data",
+ "secondaryKeywords": [
+  "government and public services data collection",
+  "government and public services computer vision data",
+  "AI data for government and public services"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in government and public services",
+ "seoTitle": "AI Training Data for Government and Public Services | Victaman",
+ "metaDescription": "Real-world AI training data for government and public services: multilingual citizen-service models. Collected in India with consent and QA.",
+ "h1": "AI training data for government and public services",
+ "angle": "Buyer-industry view: multilingual citizen-service models; India context: 22 scheduled languages create a large need for multilingual AI",
+ "sections": [
+  "Direct answer",
+  "What Government and Public Services teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech audio",
+  "transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/solutions/ai-research-labs",
+   "label": "Data Collection for AI Research Labs"
+  },
+  {
+   "href": "/solutions/foundation-model-developers",
+   "label": "Data Collection for Foundation Model Developers"
+  },
+  {
+   "href": "/solutions/generative-ai-companies",
+   "label": "Data Collection for Generative AI Companies"
+  },
+  {
+   "href": "/solutions/machine-learning-teams",
+   "label": "Custom Datasets for Machine Learning Teams"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Government and Public Services",
+  "buyersBuild": "multilingual citizen-service models",
+  "goals": [
+   "multilingual citizen-service models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   },
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ],
+  "indiaContext": "22 scheduled languages create a large need for multilingual AI",
+  "modalities": [
+   "speech audio",
+   "transcripts",
+   "ambient audio",
+   "screen recordings",
+   "document images",
+   "egocentric video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "speech audio",
+    "dataType": "speech-data",
+    "spec": "16–48 kHz, speaker metadata"
+   },
+   {
+    "name": "transcripts",
+    "dataType": "transcribed-speech-corpus",
+    "spec": "verbatim or clean transcripts, timestamps"
+   },
+   {
+    "name": "ambient audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "screen recordings",
+    "dataType": "screen-recording-data",
+    "spec": "desktop and mobile screen capture of consented workflows with input events, PII redacted"
+   },
+   {
+    "name": "document images",
+    "dataType": "ocr-document-data",
+    "spec": "synthetic or consented documents, layouts"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "office/document-scanning",
+    "name": "Document scanning and digitisation",
+    "businessType": "Back-office or digitisation agency"
+   },
+   {
+    "key": "office/form-filling-handwritten",
+    "name": "Handwritten form filling",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "office/mailroom-sorting",
+    "name": "Mailroom sorting",
+    "businessType": "Corporate mailroom"
+   },
+   {
+    "key": "office/desk-computer-workflows",
+    "name": "Desk computer workflows",
+    "businessType": "Office teams (consented)"
+   },
+   {
+    "key": "office/cash-counting-simulated",
+    "name": "Cash handling (simulated)",
+    "businessType": "Training institute"
+   },
+   {
+    "key": "speech-audio/read-speech-recording",
+    "name": "Scripted read speech recording",
+    "businessType": "Consented speakers"
+   },
+   {
+    "key": "speech-audio/conversational-speech",
+    "name": "Two-party conversational speech",
+    "businessType": "Consented speaker pairs"
+   },
+   {
+    "key": "speech-audio/scripted-call-roleplay",
+    "name": "Scripted customer-service role-play",
+    "businessType": "Consented speakers"
+   },
+   {
+    "key": "speech-audio/noisy-environment-speech",
+    "name": "Speech in noisy environments",
+    "businessType": "Consented speakers"
+   },
+   {
+    "key": "speech-audio/wake-word-commands",
+    "name": "Wake-word and command recording",
+    "businessType": "Consented speakers"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for government and public services teams building multilingual citizen-service models. 22 scheduled languages create a large need for multilingual AI.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside government and public services workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. 22 scheduled languages create a large need for multilingual AI."
+  },
+  {
+   "q": "What data do government and public services AI teams usually request?",
+   "a": "Projects are scoped around multilingual citizen-service models, usually as speech audio, transcripts, ambient audio and screen recordings."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 59,
+ "media": {
+  "hero": "/media/seo/seo-ind-government-services-hero.jpg",
+  "image": "/media/seo/seo-ind-government-services-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-government-services-video"
+  }
+ }
+}

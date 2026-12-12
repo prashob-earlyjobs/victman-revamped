@@ -1,0 +1,140 @@
+{
+ "kind": "task",
+ "path": "/tasks/manufacturing/machine-tending",
+ "slug": "manufacturing/machine-tending",
+ "number": 266,
+ "name": "CNC machine tending",
+ "primaryKeyword": "cNC machine tending video data",
+ "secondaryKeywords": [
+  "cNC machine tending dataset",
+  "cNC machine tending training data",
+  "egocentric cNC machine tending video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "CNC machine tending Data Collection | Victaman",
+ "metaDescription": "CNC machine tending recorded in real machine shop settings in India: load blank, clamp, start cycle. Scoped per project with consent.",
+ "h1": "CNC machine tending data collection",
+ "angle": "Step-level protocol for cNC machine tending: Core target task for industrial humanoids",
+ "sections": [
+  "Direct answer",
+  "What the cNC machine tending activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Manufacturing and Industrial Operations",
+ "data": {
+  "name": "CNC machine tending",
+  "category": {
+   "slug": "manufacturing",
+   "name": "Manufacturing and Industrial Operations"
+  },
+  "businessType": "Machine shop",
+  "environment": "CNC cell",
+  "objects": [
+   "blanks",
+   "fixtures",
+   "gauges"
+  ],
+  "steps": [
+   "load blank",
+   "clamp",
+   "start cycle",
+   "unload",
+   "gauge part"
+  ],
+  "captureNote": "Core target task for industrial humanoids",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "overhead fixed cameras",
+   "RGB-D cameras",
+   "wrist IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records CNC machine tending in real machine shop settings in India (CNC cell): load blank, clamp, start cycle, unload and gauge part.",
+ "faqs": [
+  {
+   "q": "What does one episode of cNC machine tending data look like?",
+   "a": "One episode covers the full activity from start to finish: load blank, clamp, start cycle, unload and gauge part. It is recorded as egocentric video and fixed multi-view video, with blanks, fixtures and gauges in frame."
+  },
+  {
+   "q": "Where is cNC machine tending recorded?",
+   "a": "In real machine shop settings in India, typically a CNC cell."
+  },
+  {
+   "q": "Is cNC machine tending collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 157,
+ "media": {
+  "hero": "/media/seo/seo-task-manufacturing-machine-tending-hero.jpg",
+  "objects": "/media/seo/seo-task-machine-tending-objects.jpg",
+  "videos": {
+   "main": "seo-task-manufacturing-machine-tending-video"
+  }
+ }
+}

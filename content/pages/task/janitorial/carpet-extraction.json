@@ -1,0 +1,141 @@
+{
+ "kind": "task",
+ "path": "/tasks/janitorial/carpet-extraction",
+ "slug": "janitorial/carpet-extraction",
+ "number": 228,
+ "name": "Carpet extraction",
+ "primaryKeyword": "carpet extraction video data",
+ "secondaryKeywords": [
+  "carpet extraction dataset",
+  "carpet extraction training data",
+  "egocentric carpet extraction video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Carpet extraction Data Collection | Victaman",
+ "metaDescription": "Carpet extraction recorded in real facility management company settings in India: pre-vacuum, pre-spray, extract. Scoped per project with consent.",
+ "h1": "Carpet extraction data collection",
+ "angle": "Step-level protocol for carpet extraction: Large-machine pushing patterns",
+ "sections": [
+  "Direct answer",
+  "What the carpet extraction activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/tasks/janitorial/commercial-cleaning",
+   "label": "Commercial cleaning and janitorial work"
+  },
+  {
+   "href": "/tasks/janitorial/floor-stripping-waxing",
+   "label": "Floor stripping and waxing"
+  },
+  {
+   "href": "/tasks/janitorial/kitchen-trash-recycling",
+   "label": "Kitchen trash and recycling"
+  },
+  {
+   "href": "/tasks/janitorial/lobby-common-area-cleaning",
+   "label": "Lobby and common-area cleaning"
+  },
+  {
+   "href": "/tasks/janitorial/site-cleanup",
+   "label": "Site cleanup"
+  },
+  {
+   "href": "/tasks/janitorial/window-glass-cleaning",
+   "label": "Window and glass cleaning"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Janitorial and Sanitation",
+ "data": {
+  "name": "Carpet extraction",
+  "category": {
+   "slug": "janitorial",
+   "name": "Janitorial and Sanitation"
+  },
+  "businessType": "Facility management company",
+  "environment": "offices and hotels",
+  "objects": [
+   "extractor",
+   "pre-spray",
+   "wand"
+  ],
+  "steps": [
+   "pre-vacuum",
+   "pre-spray",
+   "extract",
+   "dry"
+  ],
+  "captureNote": "Large-machine pushing patterns",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Janitorial and Sanitation",
+   "task": "Carpet extraction"
+  }
+ },
+ "directAnswer": "Victaman records carpet extraction in real facility management company settings in India (offices and hotels): pre-vacuum, pre-spray, extract and dry.",
+ "faqs": [
+  {
+   "q": "What does one episode of carpet extraction data look like?",
+   "a": "One episode covers the full activity from start to finish: pre-vacuum, pre-spray, extract and dry. It is recorded as egocentric video and third-person video, with extractor, pre-spray and wand in frame."
+  },
+  {
+   "q": "Where is carpet extraction recorded?",
+   "a": "In real facility management company settings in India, typically a offices and hotels."
+  },
+  {
+   "q": "Is carpet extraction collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 10,
+ "media": {
+  "hero": "/media/seo/seo-task-janitorial-carpet-extraction-hero.jpg",
+  "objects": "/media/seo/seo-task-carpet-extraction-objects.jpg",
+  "videos": {
+   "main": "seo-task-janitorial-carpet-extraction-video"
+  }
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "kind": "industry",
+ "path": "/industries/agritech",
+ "slug": "agritech",
+ "number": 57,
+ "name": "Agritech",
+ "primaryKeyword": "agritech AI training data",
+ "secondaryKeywords": [
+  "agritech data collection",
+  "agritech computer vision data",
+  "AI data for agritech"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in agritech",
+ "seoTitle": "AI Training Data for Agritech | Victaman",
+ "metaDescription": "Real-world AI training data for agritech: advisory apps and yield models. Collected in India with consent and QA.",
+ "h1": "AI training data for agritech",
+ "angle": "Buyer-industry view: advisory apps and yield models; India context: agritech platforms need field-verified images",
+ "sections": [
+  "Direct answer",
+  "What Agritech teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/solutions/crop-disease-image-data",
+   "label": "Crop Disease Image Data"
+  },
+  {
+   "href": "/solutions/agriculture-robotics-data",
+   "label": "Agricultural Robotics Data"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Agritech",
+  "buyersBuild": "advisory apps and yield models",
+  "goals": [
+   "advisory apps",
+   "yield models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ],
+  "indiaContext": "agritech platforms need field-verified images",
+  "modalities": [
+   "images",
+   "egocentric video",
+   "drone imagery",
+   "geotagged metadata",
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS"
+  ],
+  "modalityInfo": [
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "drone imagery",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "geotagged metadata",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "aerial images",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "orthomosaics",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "agriculture/manual-harvesting",
+    "name": "Manual crop harvesting",
+    "businessType": "Farm"
+   },
+   {
+    "key": "agriculture/transplanting-seedlings",
+    "name": "Seedling transplanting",
+    "businessType": "Farm or nursery"
+   },
+   {
+    "key": "agriculture/fruit-grading-packhouse",
+    "name": "Fruit grading in pack-house",
+    "businessType": "Pack-house"
+   },
+   {
+    "key": "agriculture/crop-disease-imaging",
+    "name": "Crop disease field imaging",
+    "businessType": "Agronomy partner farms"
+   },
+   {
+    "key": "agriculture/polyhouse-operations",
+    "name": "Polyhouse and greenhouse operations",
+    "businessType": "Polyhouse grower"
+   },
+   {
+    "key": "drone/agricultural-drone-survey",
+    "name": "Agricultural drone survey",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/construction-progress-capture",
+    "name": "Construction progress aerial capture",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/solar-park-inspection",
+    "name": "Solar park drone inspection",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/infrastructure-corridor-mapping",
+    "name": "Infrastructure corridor mapping",
+    "businessType": "Licensed drone operator"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for agritech teams building advisory apps and yield models. Agritech platforms need field-verified images.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside agritech workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Agritech platforms need field-verified images."
+  },
+  {
+   "q": "What data do agritech AI teams usually request?",
+   "a": "Projects are scoped around advisory apps and yield models, usually as images, egocentric video, drone imagery and geotagged metadata."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 41,
+ "media": {
+  "hero": "/media/seo/seo-ind-agritech-hero.jpg",
+  "image": "/media/seo/seo-ind-agritech-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-agritech-video"
+  }
+ }
+}

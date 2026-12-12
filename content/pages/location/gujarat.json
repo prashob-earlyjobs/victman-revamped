@@ -1,0 +1,140 @@
+{
+ "kind": "location",
+ "path": "/locations/gujarat",
+ "slug": "gujarat",
+ "number": 388,
+ "name": "Gujarat",
+ "primaryKeyword": "data collection gujarat",
+ "secondaryKeywords": [
+  "AI data collection gujarat",
+  "video data collection gujarat",
+  "gujarati speech data gujarat"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Gujarat | Victaman",
+ "metaDescription": "Real-world AI data collection in Gujarat: diamonds and textiles (Surat), ceramics (Morbi); speech in Gujarati, Hindi.",
+ "h1": "AI data collection in Gujarat",
+ "angle": "State page anchored on real clusters: diamonds and textiles (Surat)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Gujarat, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/gujarati-speech-data",
+   "label": "Gujarati Speech Data"
+  },
+  {
+   "href": "/locations/ahmedabad",
+   "label": "Ahmedabad"
+  },
+  {
+   "href": "/locations/surat",
+   "label": "Surat"
+  },
+  {
+   "href": "/locations/rajkot",
+   "label": "Rajkot"
+  },
+  {
+   "href": "/locations/morbi",
+   "label": "Morbi"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Gujarat",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "diamonds and textiles (Surat)",
+   "ceramics (Morbi)",
+   "engineering (Rajkot)",
+   "chemicals (Vadodara–Bharuch)"
+  ],
+  "languages": [
+   "Gujarati",
+   "Hindi"
+  ],
+  "children": [
+   {
+    "slug": "ahmedabad",
+    "name": "Ahmedabad"
+   },
+   {
+    "slug": "surat",
+    "name": "Surat"
+   },
+   {
+    "slug": "rajkot",
+    "name": "Rajkot"
+   },
+   {
+    "slug": "morbi",
+    "name": "Morbi"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Gujarat, around diamonds and textiles (Surat), ceramics (Morbi), engineering (Rajkot), chemicals (Vadodara–Bharuch); speech projects can cover Gujarati and Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Gujarat?",
+   "a": "Partner coverage in Gujarat is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Gujarat?",
+   "a": "Work linked to diamonds and textiles (Surat), ceramics (Morbi), engineering (Rajkot), chemicals (Vadodara–Bharuch), plus speech in Gujarati and Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 4,
+ "media": {
+  "hero": "/media/seo/seo-loc-gujarat-hero.jpg",
+  "cluster": "/media/seo/seo-loc-gujarat-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-gujarat-task-0.jpg",
+   "/media/seo/seo-loc-gujarat-task-1.jpg",
+   "/media/seo/seo-loc-gujarat-task-2.jpg",
+   "/media/seo/seo-loc-gujarat-task-3.jpg"
+  ]
+ }
+}

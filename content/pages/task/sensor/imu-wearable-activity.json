@@ -1,0 +1,131 @@
+{
+ "kind": "task",
+ "path": "/tasks/sensor/imu-wearable-activity",
+ "slug": "sensor/imu-wearable-activity",
+ "number": 292,
+ "name": "Wearable IMU activity recording",
+ "primaryKeyword": "wearable IMU activity recording video data",
+ "secondaryKeywords": [
+  "wearable IMU activity recording dataset",
+  "wearable IMU activity recording training data",
+  "wearable IMU activity recording image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Wearable IMU activity recording Data Collection | Victaman",
+ "metaDescription": "Wearable IMU activity recording recorded in real consented contributors settings in India: wear sensors, perform activities, log events. Scoped per project…",
+ "h1": "Wearable IMU activity recording data collection",
+ "angle": "Step-level protocol for wearable IMU activity recording: Activity recognition and gait data",
+ "sections": [
+  "Direct answer",
+  "What the wearable IMU activity recording activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "IMU",
+  "LiDAR"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/sensor/multisensor-sync-recording",
+   "label": "Time-synchronised multi-sensor recording"
+  },
+  {
+   "href": "/tasks/sensor/tactile-glove-recording",
+   "label": "Tactile glove recording"
+  },
+  {
+   "href": "/tasks/sensor/vehicle-lidar-capture",
+   "label": "Vehicle LiDAR capture"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/industries/mining",
+   "label": "Mining (Permitted Surface Operations)"
+  },
+  {
+   "href": "/industries/autonomous-vehicles",
+   "label": "Autonomous and Assisted Driving"
+  },
+  {
+   "href": "/data-types/imu-sensor-data",
+   "label": "IMU Sensor Data"
+  },
+  {
+   "href": "/data-types/lidar-data",
+   "label": "LiDAR Data"
+  }
+ ],
+ "parent": "Sensor and Teleoperation Data",
+ "data": {
+  "name": "Wearable IMU activity recording",
+  "category": {
+   "slug": "sensor",
+   "name": "Sensor and Teleoperation Data"
+  },
+  "businessType": "Consented contributors",
+  "environment": "homes and workplaces",
+  "objects": [
+   "wrist and body IMUs",
+   "phone"
+  ],
+  "steps": [
+   "wear sensors",
+   "perform activities",
+   "log events"
+  ],
+  "captureNote": "Activity recognition and gait data",
+  "source": "Expansion",
+  "equipment": [
+   "sensor kits (planned)",
+   "time-sync hardware (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records wearable IMU activity recording in real consented contributors settings in India (homes and workplaces): wear sensors, perform activities and log events.",
+ "faqs": [
+  {
+   "q": "What does one episode of wearable IMU activity recording data look like?",
+   "a": "One episode covers the full activity from start to finish: wear sensors, perform activities and log events. It is recorded as IMU and LiDAR, with wrist and body IMUs and phone in frame."
+  },
+  {
+   "q": "Where is wearable IMU activity recording recorded?",
+   "a": "In real consented contributors settings in India, typically a homes and workplaces."
+  },
+  {
+   "q": "Is wearable IMU activity recording collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 70,
+ "media": {
+  "hero": "/media/seo/seo-task-sensor-imu-wearable-activity-hero.jpg",
+  "objects": "/media/seo/seo-task-imu-wearable-activity-objects.jpg",
+  "videos": {
+   "main": "seo-task-sensor-imu-wearable-activity-video"
+  }
+ }
+}

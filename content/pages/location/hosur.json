@@ -1,0 +1,100 @@
+{
+ "kind": "location",
+ "path": "/locations/hosur",
+ "slug": "hosur",
+ "number": 393,
+ "name": "Hosur",
+ "primaryKeyword": "data collection hosur",
+ "secondaryKeywords": [
+  "AI data collection hosur",
+  "video data collection hosur",
+  "tamil speech data hosur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Hosur | Victaman",
+ "metaDescription": "Real-world AI data collection in Hosur: two-wheelers, EV and auto components; speech in Tamil, Kannada.",
+ "h1": "AI data collection in Hosur",
+ "angle": "City page anchored on real clusters: two-wheelers",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Hosur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/tamil-nadu",
+   "label": "Tamil Nadu"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-types/telugu-speech-data",
+   "label": "Telugu Speech Data"
+  },
+  {
+   "href": "/data-types/tamil-speech-data",
+   "label": "Tamil Speech Data"
+  },
+  {
+   "href": "/data-types/kannada-speech-data",
+   "label": "Kannada Speech Data"
+  }
+ ],
+ "parent": "Tamil Nadu",
+ "data": {
+  "name": "Hosur",
+  "type": "city",
+  "parent": {
+   "slug": "tamil-nadu",
+   "name": "Tamil Nadu"
+  },
+  "clusters": [
+   "two-wheelers",
+   "EV and auto components"
+  ],
+  "languages": [
+   "Tamil",
+   "Kannada",
+   "Telugu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Hosur, around two-wheelers, EV and auto components; speech projects can cover Tamil, Kannada and Telugu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Hosur?",
+   "a": "Partner coverage in Hosur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Hosur?",
+   "a": "Work linked to two-wheelers, EV and auto components, plus speech in Tamil, Kannada and Telugu."
+  }
+ ],
+ "live": true,
+ "rank": 51,
+ "media": {
+  "hero": "/media/seo/seo-loc-hosur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-hosur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-hosur-task-0.jpg",
+   "/media/seo/seo-loc-hosur-task-1.jpg"
+  ]
+ }
+}

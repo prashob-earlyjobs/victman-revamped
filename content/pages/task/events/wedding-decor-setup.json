@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/events/wedding-decor-setup",
+ "slug": "events/wedding-decor-setup",
+ "number": 184,
+ "name": "Wedding decor setup",
+ "primaryKeyword": "wedding decor setup video data",
+ "secondaryKeywords": [
+  "wedding decor setup dataset",
+  "wedding decor setup training data",
+  "egocentric wedding decor setup video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Wedding decor setup Data Collection | Victaman",
+ "metaDescription": "Wedding decor setup recorded in real decorator settings in India: build frames, drape, arrange flowers. Scoped per project with consent.",
+ "h1": "Wedding decor setup data collection",
+ "angle": "Step-level protocol for wedding decor setup: Highly varied, culturally specific scenes",
+ "sections": [
+  "Direct answer",
+  "What the wedding decor setup activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "time-lapse video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/tasks/events/av-cable-management",
+   "label": "AV and cable management"
+  },
+  {
+   "href": "/tasks/events/event-restroom-sanitation",
+   "label": "Event restroom sanitation"
+  },
+  {
+   "href": "/tasks/events/table-chair-arrangement",
+   "label": "Event table and chair arrangement"
+  },
+  {
+   "href": "/tasks/events/stage-setup-teardown",
+   "label": "Stage and equipment setup and teardown"
+  },
+  {
+   "href": "/industries/events-venues",
+   "label": "Events and Venues"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Events and Entertainment",
+ "data": {
+  "name": "Wedding decor setup",
+  "category": {
+   "slug": "events",
+   "name": "Events and Entertainment"
+  },
+  "businessType": "Decorator",
+  "environment": "wedding venues",
+  "objects": [
+   "flowers",
+   "drapes",
+   "frames"
+  ],
+  "steps": [
+   "build frames",
+   "drape",
+   "arrange flowers",
+   "light"
+  ],
+  "captureNote": "Highly varied, culturally specific scenes",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "time-lapse cameras"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records wedding decor setup in real decorator settings in India (wedding venues): build frames, drape, arrange flowers and light.",
+ "faqs": [
+  {
+   "q": "What does one episode of wedding decor setup data look like?",
+   "a": "One episode covers the full activity from start to finish: build frames, drape, arrange flowers and light. It is recorded as egocentric video and time-lapse video, with flowers, drapes and frames in frame."
+  },
+  {
+   "q": "Where is wedding decor setup recorded?",
+   "a": "In real decorator settings in India, typically a wedding venues."
+  },
+  {
+   "q": "Is wedding decor setup collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 171,
+ "media": {
+  "hero": "/media/seo/seo-task-events-wedding-decor-setup-hero.jpg",
+  "objects": "/media/seo/seo-task-wedding-decor-setup-objects.jpg",
+  "videos": {
+   "main": "seo-task-events-wedding-decor-setup-video"
+  }
+ }
+}

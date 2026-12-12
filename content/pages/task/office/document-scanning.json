@@ -1,0 +1,139 @@
+{
+ "kind": "task",
+ "path": "/tasks/office/document-scanning",
+ "slug": "office/document-scanning",
+ "number": 274,
+ "name": "Document scanning and digitisation",
+ "primaryKeyword": "document scanning and digitisation video data",
+ "secondaryKeywords": [
+  "document scanning and digitisation dataset",
+  "document scanning and digitisation training data",
+  "egocentric document scanning and digitisation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Document scanning and digitisation Data Collection | Victaman",
+ "metaDescription": "Document scanning and digitisation recorded in real back-office or digitisation agency settings in India: de-staple, sort, scan. Scoped per project with…",
+ "h1": "Document scanning and digitisation data collection",
+ "angle": "Step-level protocol for document scanning and digitisation: Pairs physical handling with resulting images",
+ "sections": [
+  "Direct answer",
+  "What the document scanning and digitisation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/bpo-back-office",
+   "label": "BPO and Back Office"
+  },
+  {
+   "href": "/data-types/ocr-document-data",
+   "label": "OCR and Document Data"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Finance, Office and Document Operations",
+ "data": {
+  "name": "Document scanning and digitisation",
+  "category": {
+   "slug": "office",
+   "name": "Finance, Office and Document Operations"
+  },
+  "businessType": "Back-office or digitisation agency",
+  "environment": "scanning room",
+  "objects": [
+   "documents",
+   "scanners",
+   "staplers"
+  ],
+  "steps": [
+   "de-staple",
+   "sort",
+   "scan",
+   "QC",
+   "re-file"
+  ],
+  "captureNote": "Pairs physical handling with resulting images",
+  "source": "Expansion",
+  "equipment": [
+   "document cameras",
+   "scanners",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records document scanning and digitisation in real back-office or digitisation agency settings in India (scanning room): de-staple, sort, scan, QC and re-file.",
+ "faqs": [
+  {
+   "q": "What does one episode of document scanning and digitisation data look like?",
+   "a": "One episode covers the full activity from start to finish: de-staple, sort, scan, QC and re-file. It is recorded as screen recordings and document images, with documents, scanners and staplers in frame."
+  },
+  {
+   "q": "Where is document scanning and digitisation recorded?",
+   "a": "In real back-office or digitisation agency settings in India, typically a scanning room."
+  },
+  {
+   "q": "Is document scanning and digitisation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 24,
+ "media": {
+  "hero": "/media/seo/seo-task-office-document-scanning-hero.jpg",
+  "objects": "/media/seo/seo-task-document-scanning-objects.jpg",
+  "videos": {
+   "main": "seo-task-office-document-scanning-video"
+  }
+ }
+}

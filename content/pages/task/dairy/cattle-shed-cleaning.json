@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/dairy/cattle-shed-cleaning",
+ "slug": "dairy/cattle-shed-cleaning",
+ "number": 153,
+ "name": "Cattle shed cleaning",
+ "primaryKeyword": "cattle shed cleaning video data",
+ "secondaryKeywords": [
+  "cattle shed cleaning dataset",
+  "cattle shed cleaning training data",
+  "egocentric cattle shed cleaning video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Cattle shed cleaning Data Collection | Victaman",
+ "metaDescription": "Cattle shed cleaning recorded in real dairy farm settings in India: remove dung, wash floor, lay bedding. Scoped per project with consent.",
+ "h1": "Cattle shed cleaning data collection",
+ "angle": "Step-level protocol for cattle shed cleaning: Animal-present environment",
+ "sections": [
+  "Direct answer",
+  "What the cattle shed cleaning activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/tasks/dairy/milking-operations",
+   "label": "Milking operations"
+  },
+  {
+   "href": "/tasks/dairy/fodder-preparation",
+   "label": "Fodder chopping and feeding"
+  },
+  {
+   "href": "/tasks/dairy/milk-collection-centre",
+   "label": "Milk collection centre operations"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/dairy-industry",
+   "label": "Dairy"
+  },
+  {
+   "href": "/industries/poultry-livestock",
+   "label": "Poultry and Livestock"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Animal Husbandry and Dairy",
+ "data": {
+  "name": "Cattle shed cleaning",
+  "category": {
+   "slug": "dairy",
+   "name": "Animal Husbandry and Dairy"
+  },
+  "businessType": "Dairy farm",
+  "environment": "cattle shed",
+  "objects": [
+   "shovels",
+   "brooms",
+   "water"
+  ],
+  "steps": [
+   "remove dung",
+   "wash floor",
+   "lay bedding"
+  ],
+  "captureNote": "Animal-present environment",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records cattle shed cleaning in real dairy farm settings in India (cattle shed): remove dung, wash floor and lay bedding.",
+ "faqs": [
+  {
+   "q": "What does one episode of cattle shed cleaning data look like?",
+   "a": "One episode covers the full activity from start to finish: remove dung, wash floor and lay bedding. It is recorded as egocentric video and images, with shovels, brooms and water in frame."
+  },
+  {
+   "q": "Where is cattle shed cleaning recorded?",
+   "a": "In real dairy farm settings in India, typically a cattle shed."
+  },
+  {
+   "q": "Is cattle shed cleaning collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 155,
+ "media": {
+  "hero": "/media/seo/seo-task-dairy-cattle-shed-cleaning-hero.jpg",
+  "objects": "/media/seo/seo-task-cattle-shed-cleaning-objects.jpg",
+  "videos": {
+   "main": "seo-task-dairy-cattle-shed-cleaning-video"
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/transport/auto-rickshaw-operations",
+ "slug": "transport/auto-rickshaw-operations",
+ "number": 309,
+ "name": "Auto-rickshaw daily operations",
+ "primaryKeyword": "auto-rickshaw daily operations video data",
+ "secondaryKeywords": [
+  "auto-rickshaw daily operations dataset",
+  "auto-rickshaw daily operations training data",
+  "auto-rickshaw daily operations image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Auto-rickshaw daily operations Data Collection | Victaman",
+ "metaDescription": "Auto-rickshaw daily operations recorded in real auto-rickshaw drivers (consented) settings in India: start, navigate, stop. Scoped per project with consent.",
+ "h1": "Auto-rickshaw daily operations data collection",
+ "angle": "Step-level protocol for auto-rickshaw daily operations: Distinct Indian three-wheeler driving data",
+ "sections": [
+  "Direct answer",
+  "What the auto-rickshaw daily operations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video",
+  "GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/tasks/transport/dashcam-urban-driving",
+   "label": "Urban dashcam driving"
+  },
+  {
+   "href": "/tasks/transport/bus-depot-operations",
+   "label": "Bus depot operations"
+  },
+  {
+   "href": "/tasks/transport/parking-operations",
+   "label": "Parking facility operations"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/railways-metro",
+   "label": "Railways and Metro"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/geospatial-data",
+   "label": "Geospatial Data"
+  }
+ ],
+ "parent": "Transportation and Public Infrastructure",
+ "data": {
+  "name": "Auto-rickshaw daily operations",
+  "category": {
+   "slug": "transport",
+   "name": "Transportation and Public Infrastructure"
+  },
+  "businessType": "Auto-rickshaw drivers (consented)",
+  "environment": "city roads and stands",
+  "objects": [
+   "three-wheeler",
+   "meter"
+  ],
+  "steps": [
+   "start",
+   "navigate",
+   "stop",
+   "fare interaction"
+  ],
+  "captureNote": "Distinct Indian three-wheeler driving data",
+  "source": "Expansion",
+  "equipment": [
+   "dashcams",
+   "helmet cameras",
+   "GPS loggers"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records auto-rickshaw daily operations in real auto-rickshaw drivers (consented) settings in India (city roads and stands): start, navigate, stop and fare interaction.",
+ "faqs": [
+  {
+   "q": "What does one episode of auto-rickshaw daily operations data look like?",
+   "a": "One episode covers the full activity from start to finish: start, navigate, stop and fare interaction. It is recorded as dashcam video and GPS, with three-wheeler and meter in frame."
+  },
+  {
+   "q": "Where is auto-rickshaw daily operations recorded?",
+   "a": "In real auto-rickshaw drivers (consented) settings in India, typically a city roads and stands."
+  },
+  {
+   "q": "Is auto-rickshaw daily operations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 141,
+ "media": {
+  "hero": "/media/seo/seo-task-transport-auto-rickshaw-operations-hero.jpg",
+  "objects": "/media/seo/seo-task-auto-rickshaw-operations-objects.jpg",
+  "videos": {
+   "main": "seo-task-transport-auto-rickshaw-operations-video"
+  }
+ }
+}

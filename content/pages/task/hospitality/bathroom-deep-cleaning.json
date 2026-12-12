@@ -1,0 +1,138 @@
+{
+ "kind": "task",
+ "path": "/tasks/hospitality/bathroom-deep-cleaning",
+ "slug": "hospitality/bathroom-deep-cleaning",
+ "number": 219,
+ "name": "Hotel bathroom deep cleaning",
+ "primaryKeyword": "hotel bathroom deep cleaning video data",
+ "secondaryKeywords": [
+  "hotel bathroom deep cleaning dataset",
+  "hotel bathroom deep cleaning training data",
+  "egocentric hotel bathroom deep cleaning video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hotel bathroom deep cleaning Data Collection | Victaman",
+ "metaDescription": "Hotel bathroom deep cleaning recorded in real hotel settings in India: apply cleaner, scrub tiles, clean fixtures. Scoped per project with consent.",
+ "h1": "Hotel bathroom deep cleaning data collection",
+ "angle": "Step-level protocol for hotel bathroom deep cleaning: Reflective wet surfaces challenge perception models",
+ "sections": [
+  "Direct answer",
+  "What the hotel bathroom deep cleaning activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/room-housekeeping",
+   "label": "Hotel room housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/amenity-restocking",
+   "label": "Hotel amenity restocking"
+  },
+  {
+   "href": "/tasks/hospitality/pool-spa-maintenance",
+   "label": "Hotel pool and spa maintenance"
+  },
+  {
+   "href": "/tasks/hospitality/luggage-handling",
+   "label": "Luggage handling"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Hospitality and Housekeeping",
+ "data": {
+  "name": "Hotel bathroom deep cleaning",
+  "category": {
+   "slug": "hospitality",
+   "name": "Hospitality and Housekeeping"
+  },
+  "businessType": "Hotel",
+  "environment": "guest bathrooms",
+  "objects": [
+   "scrubbers",
+   "chemicals",
+   "squeegee"
+  ],
+  "steps": [
+   "apply cleaner",
+   "scrub tiles",
+   "clean fixtures",
+   "dry",
+   "check"
+  ],
+  "captureNote": "Reflective wet surfaces challenge perception models",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Hospitality and Housekeeping",
+   "task": "Hotel bathroom deep cleaning"
+  }
+ },
+ "directAnswer": "Victaman records hotel bathroom deep cleaning in real hotel settings in India (guest bathrooms): apply cleaner, scrub tiles, clean fixtures, dry and check.",
+ "faqs": [
+  {
+   "q": "What does one episode of hotel bathroom deep cleaning data look like?",
+   "a": "One episode covers the full activity from start to finish: apply cleaner, scrub tiles, clean fixtures, dry and check. It is recorded as egocentric video and third-person video, with scrubbers, chemicals and squeegee in frame."
+  },
+  {
+   "q": "Where is hotel bathroom deep cleaning recorded?",
+   "a": "In real hotel settings in India, typically a guest bathrooms."
+  },
+  {
+   "q": "Is hotel bathroom deep cleaning collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 88,
+ "media": {
+  "hero": "/media/seo/seo-task-hospitality-bathroom-deep-cleaning-hero.jpg",
+  "objects": "/media/seo/seo-task-bathroom-deep-cleaning-objects.jpg",
+  "videos": {
+   "main": "seo-task-hospitality-bathroom-deep-cleaning-video"
+  }
+ }
+}

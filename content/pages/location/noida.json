@@ -1,0 +1,90 @@
+{
+ "kind": "location",
+ "path": "/locations/noida",
+ "slug": "noida",
+ "number": 418,
+ "name": "Noida",
+ "primaryKeyword": "data collection noida",
+ "secondaryKeywords": [
+  "AI data collection noida",
+  "video data collection noida",
+  "hindi speech data noida"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Noida | Victaman",
+ "metaDescription": "Real-world AI data collection in Noida: mobile phone and electronics assembly, apparel; speech in Hindi.",
+ "h1": "AI data collection in Noida",
+ "angle": "City page anchored on real clusters: mobile phone and electronics assembly",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Noida, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/uttar-pradesh",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Uttar Pradesh",
+ "data": {
+  "name": "Noida",
+  "type": "city",
+  "parent": {
+   "slug": "uttar-pradesh",
+   "name": "Uttar Pradesh"
+  },
+  "clusters": [
+   "mobile phone and electronics assembly",
+   "apparel"
+  ],
+  "languages": [
+   "Hindi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Noida, around mobile phone and electronics assembly, apparel; speech projects can cover Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Noida?",
+   "a": "Partner coverage in Noida is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Noida?",
+   "a": "Work linked to mobile phone and electronics assembly, apparel, plus speech in Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 40,
+ "media": {
+  "hero": "/media/seo/seo-loc-noida-hero.jpg",
+  "cluster": "/media/seo/seo-loc-noida-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-noida-task-0.jpg",
+   "/media/seo/seo-loc-noida-task-1.jpg"
+  ]
+ }
+}

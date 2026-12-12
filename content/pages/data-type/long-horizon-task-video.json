@@ -1,0 +1,76 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/long-horizon-task-video",
+ "slug": "long-horizon-task-video",
+ "number": 347,
+ "name": "Long-Horizon Task Video",
+ "primaryKeyword": "long-horizon task video data collection",
+ "secondaryKeywords": [
+  "long-horizon task video dataset",
+  "long-horizon task video training data",
+  "long-horizon task video India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Long-Horizon Task Video Collection in India | Victaman",
+ "metaDescription": "Long-Horizon Task Video collected in India: continuous 30–120 min episodes with step boundaries. Delivered as MP4 plus step-level segment JSON.",
+ "h1": "Long-Horizon Task Video collection",
+ "angle": "Specialist specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Long-Horizon Task Video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Long-Horizon Task Video",
+  "group": "specialist",
+  "spec": [
+   "continuous 30–120 min episodes with step boundaries"
+  ],
+  "specText": "continuous 30–120 min episodes with step boundaries",
+  "equipment": [
+   "head-mounted rigs"
+  ],
+  "delivery": "MP4 plus step-level segment JSON",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects Long-Horizon task video in India to your specification: continuous 30–120 min episodes with step boundaries. Delivered as MP4 plus step-level segment JSON.",
+ "faqs": [
+  {
+   "q": "What specification do you use for long-horizon task video?",
+   "a": "Continuous 30–120 min episodes with step boundaries. Equipment is usually head-mounted rigs. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is long-horizon task video delivered?",
+   "a": "MP4 plus step-level segment JSON."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 29,
+ "media": {
+  "hero": "/media/seo/seo-dt-long-horizon-task-video-hero.jpg",
+  "videos": {
+   "main": "seo-dt-long-horizon-task-video-video",
+   "rig": "seo-dt-long-horizon-task-video-rig"
+  }
+ }
+}

@@ -1,6 +1,11 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { LazyVideo } from "@/components/LazyVideo";
+import {
+  MediaAnnotations,
+  type Annotations,
+} from "@/components/core/MediaAnnotations";
+import { mediaUrl } from "@/lib/media";
 import { site } from "@/lib/site";
 
 const tintFrom = {
@@ -39,7 +44,19 @@ export type CollageImage = {
   alt: string;
   kind?: "img" | "video";
   poster?: string;
+  annotations?: Annotations;
 };
+
+// Server-safe copy of the object-position helper (MediaAnnotations is a client module).
+function focusStyle(a?: Pick<Annotations, "focus">) {
+  return { objectPosition: `${a?.focus?.x ?? 50}% ${a?.focus?.y ?? 50}%` };
+}
+
+// Moving footage: static boxes/keypoints would sit still while the video moves, so keep only the HUD and chip.
+function overlayFor(item: CollageImage): Annotations {
+  const a = item.annotations as Annotations;
+  return item.kind === "video" ? { ...a, boxes: undefined, points: undefined } : a;
+}
 
 function Breadcrumb({ h1 }: { h1: string }) {
   return (
@@ -113,6 +130,7 @@ function BandMediaFill({ media }: { media: BandMedia }) {
   if (media.kind === "video") {
     return (
       <LazyVideo
+        eager
         src={media.src}
         poster={media.poster}
         className="media-vivid absolute inset-0 h-full w-full object-cover"
@@ -122,7 +140,7 @@ function BandMediaFill({ media }: { media: BandMedia }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={media.src}
+      src={mediaUrl(media.src)}
       alt=""
       className="media-vivid absolute inset-0 h-full w-full object-cover"
     />
@@ -141,7 +159,7 @@ function StripTile({ item }: { item: StripItem }) {
       ) : (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={item.src}
+          src={mediaUrl(item.src)}
           alt=""
           className="media-vivid h-full w-full object-cover"
         />
@@ -192,51 +210,29 @@ function MediaStrip({ items }: { items: StripItem[] }) {
 }
 
 function CollageGrid({ images }: { images: CollageImage[] }) {
-  const [tall, ...rest] = images;
+  // One large media tile only; extra images in the array are ignored.
+  const [tall] = images;
   if (!tall) return null;
 
   return (
-    <div className="relative mx-auto grid max-w-lg grid-cols-2 gap-3 sm:max-w-none sm:grid-cols-[1.15fr_0.85fr] sm:gap-4 lg:gap-5">
-      <div className="relative col-span-1 row-span-2 min-h-[14rem] overflow-hidden rounded-3xl border border-line bg-ink sm:min-h-[22rem] sm:rotate-[-1.5deg]">
-        {tall.kind === "video" ? (
-          <LazyVideo
-            src={tall.src}
-            poster={tall.poster}
-            className="media-vivid absolute inset-0 h-full w-full object-cover"
-          />
-        ) : (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={tall.src}
-            alt={tall.alt}
-            className="media-vivid h-full w-full object-cover"
-          />
-        )}
-      </div>
-      <div className="flex flex-col gap-3 sm:gap-4">
-        {rest.slice(0, 4).map((img, i) => (
-          <div
-            key={`${img.src}-${i}`}
-            className={`relative overflow-hidden rounded-2xl border border-line bg-ink ${
-              i === 0
-                ? "aspect-[4/3] sm:rotate-[2deg]"
-                : i === 1
-                  ? "aspect-[5/4] sm:-rotate-[1deg] sm:-translate-x-2"
-                  : i === 2
-                    ? "aspect-[4/3] sm:rotate-[1.5deg]"
-                    : "aspect-[5/3] sm:-rotate-[2deg]"
-            }`}
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={img.src}
-              alt={img.alt}
-              className="media-vivid h-full w-full object-cover"
-              loading="lazy"
-            />
-          </div>
-        ))}
-      </div>
+    <div className="relative h-[26rem] overflow-hidden rounded-3xl bg-ink ring-1 ring-line sm:h-[30rem] lg:h-[32rem]">
+      {tall.kind === "video" ? (
+        <LazyVideo
+          eager
+          src={tall.src}
+          poster={tall.poster}
+          className="media-vivid absolute inset-0 h-full w-full object-cover"
+        />
+      ) : (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={mediaUrl(tall.src)}
+          alt={tall.alt}
+          className="media-vivid absolute inset-0 h-full w-full object-cover"
+          style={focusStyle(tall.annotations)}
+        />
+      )}
+      {tall.annotations ? <MediaAnnotations {...overlayFor(tall)} /> : null}
     </div>
   );
 }
@@ -251,7 +247,6 @@ export function PageHero({
   media,
   items,
   images,
-  meta,
 }: {
   eyebrow: string;
   h1: string;
@@ -262,7 +257,6 @@ export function PageHero({
   media?: BandMedia;
   items?: StripItem[];
   images?: CollageImage[];
-  meta?: ReactNode;
 }) {
   const from = tint ? tintFrom[tint] : "from-accent-tint";
 
@@ -319,11 +313,6 @@ export function PageHero({
           <div className="mt-6 max-w-3xl">
             <CopyBlock eyebrow={eyebrow} h1={h1} lead={lead} compact />
             <CtaButtons className="mt-6 flex min-w-0 flex-wrap items-center gap-3" />
-            {meta ? (
-              <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">
-                {meta}
-              </div>
-            ) : null}
           </div>
         </div>
       </section>
@@ -342,7 +331,7 @@ export function PageHero({
         <Breadcrumb h1={h1} />
 
         <div
-          className={`mt-8 grid min-w-0 items-start gap-10 ${showRight ? "lg:grid-cols-2 lg:gap-12" : ""}`}
+          className={`mt-8 grid min-w-0 items-start gap-10 lg:items-center ${showRight ? "lg:grid-cols-2 lg:gap-12" : ""}`}
         >
           <div className="min-w-0">
             <CopyBlock eyebrow={eyebrow} h1={h1} lead={lead} />

@@ -1,12 +1,15 @@
 import Link from "next/link";
+import { seoHref } from "@/lib/seo-pages";
 import { categories, coreMetadata, corePage, tasks } from "@/lib/core";
 import { BreadcrumbJsonLd } from "@/components/core/BreadcrumbJsonLd";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
 import { PageHero } from "@/components/core/PageHero";
 import { SectionHead } from "@/components/core/SectionHead";
 import { CtaPair } from "@/components/CtaPair";
 import { ChildTiles } from "@/components/collection/ChildTiles";
 import { ClusterMap } from "@/components/collection/ClusterMap";
 import { SegmentCompare } from "@/components/collection/SegmentCompare";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/tasks");
 
@@ -29,6 +32,18 @@ function categoryName(slug: string) {
   return categories.find((c) => c.slug === slug)?.name ?? slug;
 }
 
+// Generated tiles in public/media, in task-list order.
+const taskTileImages = [
+  "/media/tasks-tile-battery.jpg",
+  "/media/tasks-tile-brake-service.jpg",
+  "/media/tasks-tile-hand-drying.jpg",
+  "/media/tasks-tile-interior-vacuum.jpg",
+  "/media/tasks-tile-oil-change.jpg",
+  "/media/tasks-tile-tyre-mount.jpg",
+  "/media/tasks-tile-tyre-pressure.jpg",
+  "/media/tasks-tile-wheel-balancing.jpg",
+];
+
 export default function TasksPage() {
   const page = corePage("/tasks");
 
@@ -43,9 +58,10 @@ export default function TasksPage() {
     (a, b) => b[1].length - a[1].length,
   );
 
-  const taskTiles = tasks.slice(0, 8).map((t) => ({
+  const taskTiles = tasks.slice(0, 8).map((t, i) => ({
     title: t.task,
-    href: `/${t.key}`,
+    href: `/tasks/${t.key}`,
+    image: mediaUrl(taskTileImages[i]),
   }));
 
   const deskTasks = tasks.filter((t) => deskSlugs.has(t.category));
@@ -106,7 +122,7 @@ export default function TasksPage() {
       count: list.length,
       chips: list.slice(0, chipsPerGroup).map((t) => ({
         label: t.task,
-        href: `/${t.key}`,
+        href: seoHref(`/tasks/${t.key}`) ?? "",
       })),
     };
   });
@@ -118,25 +134,16 @@ export default function TasksPage() {
       <PageHero
         eyebrow="Tasks"
         h1={page.h1}
-        lead="Specific jobs we can scope for capture, from brake servicing and order picking to momo making, handloom weaving and desk workflows."
+        lead="Specific jobs we can scope for AI training data capture, from brake servicing and order picking to momo making, handloom weaving and desk workflows."
         tint="butter"
-        variant="compact"
-        meta={
-          <>
-            <a href="#browse" className="hover:text-ink">
-              Browse
-            </a>
-            <a href="#compare" className="hover:text-ink">
-              Compare
-            </a>
-            <a href="#focus" className="hover:text-ink">
-              Categories
-            </a>
-            <a href="#explore" className="hover:text-ink">
-              Related
-            </a>
-          </>
-        }
+        variant="collage"
+        images={[
+          {
+            src: mediaUrl("/media/tasks-focus.jpg"),
+            alt: "Mechanics servicing cars in a workshop bay",
+            annotations: { ratio: 1920 / 1440, tag: "Egocentric video · car servicing" },
+          },
+        ]}
       />
 
       <section
@@ -145,14 +152,15 @@ export default function TasksPage() {
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-10 overflow-hidden rounded-3xl border border-line bg-ink">
-            <div className="aspect-[21/9] sm:aspect-[3/1]">
+            <div className="relative aspect-[21/9] overflow-hidden sm:aspect-[3/1]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/hero/32.jpg"
+                src={mediaUrl("/hero/32.jpg")}
                 alt="Field capture"
                 className="media-vivid h-full w-full object-cover"
                 loading="lazy"
               />
+              <MediaAnnotations ratio={21 / 9} tag="Egocentric video · field tasks" />
             </div>
           </div>
           <ChildTiles eyebrow="Browse" title="Tasks" items={taskTiles} />

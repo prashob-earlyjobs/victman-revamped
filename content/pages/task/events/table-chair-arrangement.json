@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/events/table-chair-arrangement",
+ "slug": "events/table-chair-arrangement",
+ "number": 183,
+ "name": "Event table and chair arrangement",
+ "primaryKeyword": "event table and chair arrangement video data",
+ "secondaryKeywords": [
+  "event table and chair arrangement dataset",
+  "event table and chair arrangement training data",
+  "egocentric event table and chair arrangement video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Event table and chair arrangement Data Collection | Victaman",
+ "metaDescription": "Event table and chair arrangement recorded in real event venue settings in India: follow layout, place tables, align chairs. Scoped per project with consent.",
+ "h1": "Event table and chair arrangement data collection",
+ "angle": "Step-level protocol for event table and chair arrangement: Layout-to-execution spatial reasoning",
+ "sections": [
+  "Direct answer",
+  "What the event table and chair arrangement activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "time-lapse video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/tasks/events/av-cable-management",
+   "label": "AV and cable management"
+  },
+  {
+   "href": "/tasks/events/event-restroom-sanitation",
+   "label": "Event restroom sanitation"
+  },
+  {
+   "href": "/tasks/events/stage-setup-teardown",
+   "label": "Stage and equipment setup and teardown"
+  },
+  {
+   "href": "/tasks/events/wedding-decor-setup",
+   "label": "Wedding decor setup"
+  },
+  {
+   "href": "/industries/events-venues",
+   "label": "Events and Venues"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Events and Entertainment",
+ "data": {
+  "name": "Event table and chair arrangement",
+  "category": {
+   "slug": "events",
+   "name": "Events and Entertainment"
+  },
+  "businessType": "Event venue",
+  "environment": "halls and lawns",
+  "objects": [
+   "banquet tables",
+   "chairs",
+   "covers"
+  ],
+  "steps": [
+   "follow layout",
+   "place tables",
+   "align chairs",
+   "dress"
+  ],
+  "captureNote": "Layout-to-execution spatial reasoning",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "time-lapse cameras"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Events and Entertainment",
+   "task": "Event table and chair arrangement"
+  }
+ },
+ "directAnswer": "Victaman records event table and chair arrangement in real event venue settings in India (halls and lawns): follow layout, place tables, align chairs and dress.",
+ "faqs": [
+  {
+   "q": "What does one episode of event table and chair arrangement data look like?",
+   "a": "One episode covers the full activity from start to finish: follow layout, place tables, align chairs and dress. It is recorded as egocentric video and time-lapse video, with banquet tables, chairs and covers in frame."
+  },
+  {
+   "q": "Where is event table and chair arrangement recorded?",
+   "a": "In real event venue settings in India, typically a halls and lawns."
+  },
+  {
+   "q": "Is event table and chair arrangement collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 99,
+ "media": {
+  "hero": "/media/seo/seo-task-events-table-chair-arrangement-hero.jpg",
+  "objects": "/media/seo/seo-task-table-chair-arrangement-objects.jpg",
+  "videos": {
+   "main": "seo-task-events-table-chair-arrangement-video"
+  }
+ }
+}

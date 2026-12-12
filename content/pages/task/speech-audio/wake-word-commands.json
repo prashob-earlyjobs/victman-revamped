@@ -1,0 +1,131 @@
+{
+ "kind": "task",
+ "path": "/tasks/speech-audio/wake-word-commands",
+ "slug": "speech-audio/wake-word-commands",
+ "number": 300,
+ "name": "Wake-word and command recording",
+ "primaryKeyword": "wake-word and command recording video data",
+ "secondaryKeywords": [
+  "wake-word and command recording dataset",
+  "wake-word and command recording training data",
+  "wake-word and command recording image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Wake-word and command recording Data Collection | Victaman",
+ "metaDescription": "Wake-word and command recording recorded in real consented speakers settings in India: say wake word, issue commands, vary distance. Scoped per project with…",
+ "h1": "Wake-word and command recording data collection",
+ "angle": "Step-level protocol for wake-word and command recording: Far-field and accent coverage",
+ "sections": [
+  "Direct answer",
+  "What the wake-word and command recording activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech audio",
+  "transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/government-services",
+   "label": "Government and Public Services"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/data-types/transcribed-speech-corpus",
+   "label": "Transcribed Speech Corpora"
+  }
+ ],
+ "parent": "Language, Speech and Audio",
+ "data": {
+  "name": "Wake-word and command recording",
+  "category": {
+   "slug": "speech-audio",
+   "name": "Language, Speech and Audio"
+  },
+  "businessType": "Consented speakers",
+  "environment": "homes",
+  "objects": [
+   "smartphones at set distances"
+  ],
+  "steps": [
+   "say wake word",
+   "issue commands",
+   "vary distance"
+  ],
+  "captureNote": "Far-field and accent coverage",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "USB studio microphones",
+   "lavalier mics"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records wake-word and command recording in real consented speakers settings in India (homes): say wake word, issue commands and vary distance.",
+ "faqs": [
+  {
+   "q": "What does one episode of wake-word and command recording data look like?",
+   "a": "One episode covers the full activity from start to finish: say wake word, issue commands and vary distance. It is recorded as speech audio and transcripts, with smartphones at set distances in frame."
+  },
+  {
+   "q": "Where is wake-word and command recording recorded?",
+   "a": "In real consented speakers settings in India, typically a homes."
+  },
+  {
+   "q": "Is wake-word and command recording collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 175,
+ "media": {
+  "hero": "/media/seo/seo-task-speech-audio-wake-word-commands-hero.jpg",
+  "objects": "/media/seo/seo-task-wake-word-commands-objects.jpg",
+  "videos": {
+   "main": "seo-task-speech-audio-wake-word-commands-video"
+  }
+ }
+}

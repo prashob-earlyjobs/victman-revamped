@@ -2,6 +2,7 @@
 export const site = {
   name: "Victaman",
   legalName: "Victaman Services Pvt. Ltd.",
+  cin: "U93090KA2018PTC119862",
   url: "https://www.victaman.com",
   email: "info@victaman.com",
   locality: "Bengaluru",
@@ -15,8 +16,8 @@ export const site = {
   },
   copyrightYear: 2026,
   ctas: {
-    buyer: { label: "Request Data Collection", href: "/request-data" },
-    partner: { label: "Become a Collection Partner", href: "/collection-partners" },
+    buyer: { label: "Request Data Collection", href: "/request-data#form" },
+    partner: { label: "Become a Collection Partner", href: "/collection-partners#form" },
   },
 } as const;
 
@@ -24,5 +25,4 @@ export const nav = [
   { label: "What we collect", href: "/data-collection" },
   { label: "Industries", href: "/industries" },
   { label: "How it works", href: "/data-operations" },
-  { label: "FAQ", href: "/faq" },
 ];

@@ -13,6 +13,7 @@ import { CtaPair } from "@/components/CtaPair";
 import { RequestForms } from "@/components/RequestForms";
 import { CompareTable } from "@/components/collection/CompareTable";
 import { FlowDiagram } from "@/components/collection/FlowDiagram";
+import { mediaUrl } from "@/lib/media";
 import { SplitChecklist } from "@/components/collection/SplitChecklist";
 
 export const metadata = coreMetadata("/request-data");
@@ -93,28 +94,12 @@ export default function RequestDataPage() {
         lead="Describe the task, data type, volume and timeline, even if it is not in our catalogue, and get a scoped response."
         tint="peach"
         variant="compact"
-        meta={
-          <>
-            <a href="#form" className="hover:text-ink">
-              Form
-            </a>
-            <a href="#brief" className="hover:text-ink">
-              Brief
-            </a>
-            <a href="#process" className="hover:text-ink">
-              Next steps
-            </a>
-            <a href="#compare" className="hover:text-ink">
-              Catalogue
-            </a>
-          </>
-        }
       />
 
       <RequestForms
         only="data"
         id="form"
-        image="https://placehold.co/1024x512?text=img"
+        image={mediaUrl("/media/request-data-form.jpg")}
       />
 
       <section
@@ -132,8 +117,8 @@ export default function RequestDataPage() {
             <SplitChecklist
               items={checklistItems}
               media={{
-                src: "https://placehold.co/1024x768?text=img",
-                alt: "Image placeholder",
+                src: mediaUrl("/media/request-data-brief.jpg"),
+                alt: "Project brief on a table with a head-mounted camera and lapel mic",
                 kind: "img",
               }}
             />
@@ -178,8 +163,8 @@ export default function RequestDataPage() {
               <div className="aspect-[4/3]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://placehold.co/1024x768?text=img"
-                  alt="Image placeholder"
+                  src={mediaUrl("/media/request-data-related.jpg")}
+                  alt="Founder reviewing a sample video with a colleague in Chennai"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />

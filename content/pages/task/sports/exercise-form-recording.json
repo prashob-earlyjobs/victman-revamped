@@ -1,0 +1,126 @@
+{
+ "kind": "task",
+ "path": "/tasks/sports/exercise-form-recording",
+ "slug": "sports/exercise-form-recording",
+ "number": 301,
+ "name": "Exercise form recording",
+ "primaryKeyword": "exercise form recording video data",
+ "secondaryKeywords": [
+  "exercise form recording dataset",
+  "exercise form recording training data",
+  "exercise form recording image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Exercise form recording Data Collection | Victaman",
+ "metaDescription": "Exercise form recording recorded in real gym or fitness studio settings in India: perform reps, vary tempo, rest. Scoped per project with consent.",
+ "h1": "Exercise form recording data collection",
+ "angle": "Step-level protocol for exercise form recording: Pose-estimation and form-correction models",
+ "sections": [
+  "Direct answer",
+  "What the exercise form recording activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "multi-view video",
+  "pose data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/tasks/sports/gym-equipment-setup",
+   "label": "Gym equipment setup and handling"
+  },
+  {
+   "href": "/tasks/sports/sports-ground-maintenance",
+   "label": "Sports ground maintenance"
+  },
+  {
+   "href": "/industries/fitness",
+   "label": "Fitness and Wellness"
+  },
+  {
+   "href": "/industries/sports-goods",
+   "label": "Sports Goods"
+  },
+  {
+   "href": "/industries/gaming-avatars",
+   "label": "Gaming, Animation and Avatars"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  },
+  {
+   "href": "/data-types/pose-data",
+   "label": "2D and 3D Pose Data"
+  }
+ ],
+ "parent": "Sports, Fitness and Recreation",
+ "data": {
+  "name": "Exercise form recording",
+  "category": {
+   "slug": "sports",
+   "name": "Sports, Fitness and Recreation"
+  },
+  "businessType": "Gym or fitness studio",
+  "environment": "gym floor",
+  "objects": [
+   "bodyweight and free weights"
+  ],
+  "steps": [
+   "perform reps",
+   "vary tempo",
+   "rest"
+  ],
+  "captureNote": "Pose-estimation and form-correction models",
+  "source": "Expansion",
+  "equipment": [
+   "tripod multi-view rigs",
+   "wearable IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records exercise form recording in real gym or fitness studio settings in India (gym floor): perform reps, vary tempo and rest.",
+ "faqs": [
+  {
+   "q": "What does one episode of exercise form recording data look like?",
+   "a": "One episode covers the full activity from start to finish: perform reps, vary tempo and rest. It is recorded as multi-view video and pose data, with bodyweight and free weights in frame."
+  },
+  {
+   "q": "Where is exercise form recording recorded?",
+   "a": "In real gym or fitness studio settings in India, typically a gym floor."
+  },
+  {
+   "q": "Is exercise form recording collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 58,
+ "media": {
+  "hero": "/media/seo/seo-task-sports-exercise-form-recording-hero.jpg",
+  "objects": "/media/seo/seo-task-exercise-form-recording-objects.jpg",
+  "videos": {
+   "main": "seo-task-sports-exercise-form-recording-video"
+  }
+ }
+}

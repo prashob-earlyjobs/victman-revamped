@@ -1,0 +1,149 @@
+{
+ "kind": "industry",
+ "path": "/industries/home-services-platforms",
+ "slug": "home-services-platforms",
+ "number": 96,
+ "name": "Home Services Platforms",
+ "primaryKeyword": "home services platforms AI training data",
+ "secondaryKeywords": [
+  "home services platforms data collection",
+  "home services platforms computer vision data",
+  "AI data for home services platforms"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in home services platforms",
+ "seoTitle": "AI Training Data for Home Services Platforms | Victaman",
+ "metaDescription": "Real-world AI training data for home services platforms: technician-assist and quality-audit models. Collected in India with consent and QA.",
+ "h1": "AI training data for home services platforms",
+ "angle": "Buyer-industry view: technician-assist and quality-audit models; India context: consented in-home jobs across categories",
+ "sections": [
+  "Direct answer",
+  "What Home Services Platforms teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio narration"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/home-services/ac-servicing-at-home",
+   "label": "AC servicing at home"
+  },
+  {
+   "href": "/tasks/home-services/ro-purifier-servicing",
+   "label": "Water purifier servicing"
+  },
+  {
+   "href": "/tasks/home-services/pest-control-treatment",
+   "label": "Pest control treatment"
+  },
+  {
+   "href": "/tasks/home-services/home-carpentry-repair",
+   "label": "Home carpentry repair"
+  },
+  {
+   "href": "/tasks/home-services/electrical-fault-repair",
+   "label": "Home electrical fault repair"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Home Services Platforms",
+  "buyersBuild": "technician-assist and quality-audit models",
+  "goals": [
+   "technician-assist",
+   "quality-audit models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "home-services",
+    "name": "Home Services and Repairs"
+   }
+  ],
+  "indiaContext": "consented in-home jobs across categories",
+  "modalities": [
+   "egocentric video",
+   "audio narration"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "audio narration",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "home-services/ac-servicing-at-home",
+    "name": "AC servicing at home",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/ro-purifier-servicing",
+    "name": "Water purifier servicing",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/pest-control-treatment",
+    "name": "Pest control treatment",
+    "businessType": "Pest control company"
+   },
+   {
+    "key": "home-services/home-carpentry-repair",
+    "name": "Home carpentry repair",
+    "businessType": "Home services provider"
+   },
+   {
+    "key": "home-services/electrical-fault-repair",
+    "name": "Home electrical fault repair",
+    "businessType": "Home services provider"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for home services platforms teams building technician-assist and quality-audit models. Consented in-home jobs across categories.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside home services platforms workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Consented in-home jobs across categories."
+  },
+  {
+   "q": "What data do home services platforms AI teams usually request?",
+   "a": "Projects are scoped around technician-assist and quality-audit models, usually as egocentric video and audio narration."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 60,
+ "media": {
+  "hero": "/media/seo/seo-ind-home-services-platforms-hero.jpg",
+  "image": "/media/seo/seo-ind-home-services-platforms-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-home-services-platforms-video"
+  }
+ }
+}

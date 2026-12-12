@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/hand-pose-datasets",
+ "slug": "hand-pose-datasets",
+ "number": 464,
+ "name": "Hand Pose Datasets",
+ "primaryKeyword": "hand pose datasets",
+ "secondaryKeywords": [
+  "multi-view video for hand-tracking teams",
+  "hand-tracking teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "hand-tracking teams",
+ "seoTitle": "Hand Pose Datasets | Victaman",
+ "metaDescription": "Hand Pose Datasets from India for hand-tracking teams: multi-view video; keypoints, collected with consent and validated against agreed criteria.",
+ "h1": "Hand Pose Datasets",
+ "angle": "Problem-first: need diverse hands and grasps",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "multi-view video; keypoints"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/motion-capture/markerless-multiview",
+   "label": "Markerless multi-view capture"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Hand Pose Datasets",
+  "buyer": "hand-tracking teams",
+  "problem": "need diverse hands and grasps",
+  "dataMix": [
+   "multi-view video",
+   "keypoints"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   },
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   }
+  ]
+ },
+ "directAnswer": "For hand-tracking teams who need diverse hands and grasps, Victaman collects multi-view video and keypoints in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help hand-tracking teams?",
+   "a": "Hand-tracking teams need diverse hands and grasps. We scope and collect multi-view video and keypoints in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first hand pose datasets delivery contain?",
+   "a": "A pilot batch of multi-view video and keypoints with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 52,
+ "media": {
+  "hero": "/media/seo/seo-sol-hand-pose-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-hand-pose-datasets-origin-0.jpg",
+   "/media/seo/seo-sol-hand-pose-datasets-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-hand-pose-datasets-video",
+   "dataMix": "seo-sol-hand-pose-datasets-mix"
+  }
+ }
+}

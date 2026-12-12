@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
+import { mediaUrl } from "@/lib/media";
 
 type LayerId = "raw" | "labels" | "steps" | "delivered";
 
@@ -139,8 +141,8 @@ export function LayeredCapture({ src, kind, poster }: LayeredCaptureProps) {
       >
         {kind === "video" ? (
           <video
-            src={src}
-            poster={poster}
+            src={mediaUrl(src)}
+            poster={poster ? mediaUrl(poster) : undefined}
             autoPlay
             muted
             loop
@@ -150,7 +152,7 @@ export function LayeredCapture({ src, kind, poster }: LayeredCaptureProps) {
         ) : (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={src}
+            src={mediaUrl(src)}
             alt="First-person view of gloved hands assembling an electronic housing"
             className="media-vivid absolute inset-0 h-full w-full object-cover"
           />
@@ -242,6 +244,8 @@ export function LayeredCapture({ src, kind, poster }: LayeredCaptureProps) {
             {"}"}
           </pre>
         </div>
+
+        <MediaAnnotations ratio={16 / 9} tag="Video · egocentric" />
       </div>
 
       <p className="mt-4 max-w-2xl text-lg text-muted">{CAPTIONS[active]}</p>

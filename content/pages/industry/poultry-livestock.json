@@ -1,0 +1,211 @@
+{
+ "kind": "industry",
+ "path": "/industries/poultry-livestock",
+ "slug": "poultry-livestock",
+ "number": 110,
+ "name": "Poultry and Livestock",
+ "primaryKeyword": "poultry and livestock AI training data",
+ "secondaryKeywords": [
+  "poultry and livestock data collection",
+  "poultry and livestock computer vision data",
+  "AI data for poultry and livestock"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in poultry and livestock",
+ "seoTitle": "AI Training Data for Poultry and Livestock | Victaman",
+ "metaDescription": "Real-world AI training data for poultry and livestock: welfare monitoring and handling models. Collected in India with consent and QA.",
+ "h1": "AI training data for poultry and livestock",
+ "angle": "Buyer-industry view: welfare monitoring and handling models; India context: operations range from backyard to integrated farms",
+ "sections": [
+  "Direct answer",
+  "What Poultry and Livestock teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/dairy/milking-operations",
+   "label": "Milking operations"
+  },
+  {
+   "href": "/tasks/dairy/fodder-preparation",
+   "label": "Fodder chopping and feeding"
+  },
+  {
+   "href": "/tasks/dairy/milk-collection-centre",
+   "label": "Milk collection centre operations"
+  },
+  {
+   "href": "/tasks/dairy/cattle-shed-cleaning",
+   "label": "Cattle shed cleaning"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/solutions/livestock-monitoring-data",
+   "label": "Livestock Monitoring Data"
+  },
+  {
+   "href": "/solutions/crop-disease-image-data",
+   "label": "Crop Disease Image Data"
+  },
+  {
+   "href": "/solutions/agriculture-robotics-data",
+   "label": "Agricultural Robotics Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Poultry and Livestock",
+  "buyersBuild": "welfare monitoring and handling models",
+  "goals": [
+   "welfare monitoring",
+   "handling models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "dairy",
+    "name": "Animal Husbandry and Dairy"
+   },
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   }
+  ],
+  "indiaContext": "operations range from backyard to integrated farms",
+  "modalities": [
+   "egocentric video",
+   "images",
+   "audio",
+   "drone imagery",
+   "geotagged metadata"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "drone imagery",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "geotagged metadata",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "agriculture/manual-harvesting",
+    "name": "Manual crop harvesting",
+    "businessType": "Farm"
+   },
+   {
+    "key": "agriculture/transplanting-seedlings",
+    "name": "Seedling transplanting",
+    "businessType": "Farm or nursery"
+   },
+   {
+    "key": "agriculture/fruit-grading-packhouse",
+    "name": "Fruit grading in pack-house",
+    "businessType": "Pack-house"
+   },
+   {
+    "key": "agriculture/crop-disease-imaging",
+    "name": "Crop disease field imaging",
+    "businessType": "Agronomy partner farms"
+   },
+   {
+    "key": "agriculture/polyhouse-operations",
+    "name": "Polyhouse and greenhouse operations",
+    "businessType": "Polyhouse grower"
+   },
+   {
+    "key": "dairy/milking-operations",
+    "name": "Milking operations",
+    "businessType": "Dairy farm"
+   },
+   {
+    "key": "dairy/fodder-preparation",
+    "name": "Fodder chopping and feeding",
+    "businessType": "Dairy farm"
+   },
+   {
+    "key": "dairy/milk-collection-centre",
+    "name": "Milk collection centre operations",
+    "businessType": "Dairy cooperative"
+   },
+   {
+    "key": "dairy/cattle-shed-cleaning",
+    "name": "Cattle shed cleaning",
+    "businessType": "Dairy farm"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for poultry and livestock teams building welfare monitoring and handling models. Operations range from backyard to integrated farms.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside poultry and livestock workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Operations range from backyard to integrated farms."
+  },
+  {
+   "q": "What data do poultry and livestock AI teams usually request?",
+   "a": "Projects are scoped around welfare monitoring and handling models, usually as egocentric video, images, audio and drone imagery."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 43,
+ "media": {
+  "hero": "/media/seo/seo-ind-poultry-livestock-hero.jpg",
+  "image": "/media/seo/seo-ind-poultry-livestock-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-poultry-livestock-video"
+  }
+ }
+}

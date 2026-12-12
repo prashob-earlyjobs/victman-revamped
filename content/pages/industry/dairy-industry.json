@@ -1,0 +1,208 @@
+{
+ "kind": "industry",
+ "path": "/industries/dairy-industry",
+ "slug": "dairy-industry",
+ "number": 76,
+ "name": "Dairy",
+ "primaryKeyword": "dairy AI training data",
+ "secondaryKeywords": [
+  "dairy data collection",
+  "dairy computer vision data",
+  "AI data for dairy"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in dairy",
+ "seoTitle": "AI Training Data for Dairy | Victaman",
+ "metaDescription": "Real-world AI training data for dairy: milking, collection and processing automation. Collected in India with consent and QA.",
+ "h1": "AI training data for dairy",
+ "angle": "Buyer-industry view: milking, collection and processing automation; India context: cooperative dairies run village-level collection networks",
+ "sections": [
+  "Direct answer",
+  "What Dairy teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/dairy/milking-operations",
+   "label": "Milking operations"
+  },
+  {
+   "href": "/tasks/dairy/fodder-preparation",
+   "label": "Fodder chopping and feeding"
+  },
+  {
+   "href": "/tasks/dairy/milk-collection-centre",
+   "label": "Milk collection centre operations"
+  },
+  {
+   "href": "/tasks/dairy/cattle-shed-cleaning",
+   "label": "Cattle shed cleaning"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/solutions/livestock-monitoring-data",
+   "label": "Livestock Monitoring Data"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Dairy",
+  "buyersBuild": "milking, collection and processing automation",
+  "goals": [
+   "milking",
+   "collection",
+   "processing automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "dairy",
+    "name": "Animal Husbandry and Dairy"
+   },
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   }
+  ],
+  "indiaContext": "cooperative dairies run village-level collection networks",
+  "modalities": [
+   "egocentric video",
+   "images",
+   "audio",
+   "fixed line video",
+   "image sets"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "food-processing/production-line-operation",
+    "name": "Food production line operation",
+    "businessType": "Food processing plant"
+   },
+   {
+    "key": "food-processing/momo-dumpling-making",
+    "name": "Dumpling and momo making",
+    "businessType": "Momo store or production kitchen"
+   },
+   {
+    "key": "food-processing/food-item-packing",
+    "name": "Packing food items",
+    "businessType": "Food packing unit"
+   },
+   {
+    "key": "food-processing/snack-frying-packing",
+    "name": "Namkeen frying and packing",
+    "businessType": "Snack manufacturer"
+   },
+   {
+    "key": "food-processing/spice-grinding-packing",
+    "name": "Spice grinding and packing",
+    "businessType": "Spice processing unit"
+   },
+   {
+    "key": "dairy/milking-operations",
+    "name": "Milking operations",
+    "businessType": "Dairy farm"
+   },
+   {
+    "key": "dairy/fodder-preparation",
+    "name": "Fodder chopping and feeding",
+    "businessType": "Dairy farm"
+   },
+   {
+    "key": "dairy/milk-collection-centre",
+    "name": "Milk collection centre operations",
+    "businessType": "Dairy cooperative"
+   },
+   {
+    "key": "dairy/cattle-shed-cleaning",
+    "name": "Cattle shed cleaning",
+    "businessType": "Dairy farm"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for dairy teams building milking, collection and processing automation. Cooperative dairies run village-level collection networks.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside dairy workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Cooperative dairies run village-level collection networks."
+  },
+  {
+   "q": "What data do dairy AI teams usually request?",
+   "a": "Projects are scoped around milking, collection and processing automation, usually as egocentric video, images, audio and fixed line video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 20,
+ "media": {
+  "hero": "/media/seo/seo-ind-dairy-industry-hero.jpg",
+  "image": "/media/seo/seo-ind-dairy-industry-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-dairy-industry-video"
+  }
+ }
+}

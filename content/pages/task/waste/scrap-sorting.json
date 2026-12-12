@@ -1,0 +1,121 @@
+{
+ "kind": "task",
+ "path": "/tasks/waste/scrap-sorting",
+ "slug": "waste/scrap-sorting",
+ "number": 320,
+ "name": "Scrap metal and plastic sorting",
+ "primaryKeyword": "scrap metal and plastic sorting video data",
+ "secondaryKeywords": [
+  "scrap metal and plastic sorting dataset",
+  "scrap metal and plastic sorting training data",
+  "egocentric scrap metal and plastic sorting video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Scrap metal and plastic sorting Data Collection | Victaman",
+ "metaDescription": "Scrap metal and plastic sorting recorded in real scrap dealer (kabadiwala) settings in India: weigh, separate by material, bundle. Scoped per project with…",
+ "h1": "Scrap metal and plastic sorting data collection",
+ "angle": "Step-level protocol for scrap metal and plastic sorting: Informal-sector diversity rarely found in datasets",
+ "sections": [
+  "Direct answer",
+  "What the scrap metal and plastic sorting activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/waste",
+   "label": "Waste Management and Recycling"
+  },
+  {
+   "href": "/tasks/waste/recycling-container-hauling",
+   "label": "Recycling container hauling"
+  },
+  {
+   "href": "/tasks/waste/dry-waste-segregation",
+   "label": "Dry waste segregation"
+  },
+  {
+   "href": "/industries/waste-recycling",
+   "label": "Waste and Recycling"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Waste Management and Recycling",
+ "data": {
+  "name": "Scrap metal and plastic sorting",
+  "category": {
+   "slug": "waste",
+   "name": "Waste Management and Recycling"
+  },
+  "businessType": "Scrap dealer (kabadiwala)",
+  "environment": "scrap yard",
+  "objects": [
+   "scrap items",
+   "scales",
+   "sacks"
+  ],
+  "steps": [
+   "weigh",
+   "separate by material",
+   "bundle",
+   "record"
+  ],
+  "captureNote": "Informal-sector diversity rarely found in datasets",
+  "source": "Expansion",
+  "equipment": [
+   "ruggedised head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records scrap metal and plastic sorting in real scrap dealer (kabadiwala) settings in India (scrap yard): weigh, separate by material, bundle and record.",
+ "faqs": [
+  {
+   "q": "What does one episode of scrap metal and plastic sorting data look like?",
+   "a": "One episode covers the full activity from start to finish: weigh, separate by material, bundle and record. It is recorded as egocentric video and images, with scrap items, scales and sacks in frame."
+  },
+  {
+   "q": "Where is scrap metal and plastic sorting recorded?",
+   "a": "In real scrap dealer (kabadiwala) settings in India, typically a scrap yard."
+  },
+  {
+   "q": "Is scrap metal and plastic sorting collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 100,
+ "media": {
+  "hero": "/media/seo/seo-task-waste-scrap-sorting-hero.jpg",
+  "objects": "/media/seo/seo-task-scrap-sorting-objects.jpg",
+  "videos": {
+   "main": "seo-task-waste-scrap-sorting-video"
+  }
+ }
+}

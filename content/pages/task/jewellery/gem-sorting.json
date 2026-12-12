@@ -1,0 +1,122 @@
+{
+ "kind": "task",
+ "path": "/tasks/jewellery/gem-sorting",
+ "slug": "jewellery/gem-sorting",
+ "number": 235,
+ "name": "Gem sorting and grading",
+ "primaryKeyword": "gem sorting and grading video data",
+ "secondaryKeywords": [
+  "gem sorting and grading dataset",
+  "gem sorting and grading training data",
+  "gem sorting and grading image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Gem sorting and grading Data Collection | Victaman",
+ "metaDescription": "Gem sorting and grading recorded in real gem sorting unit settings in India: pick stone, inspect, grade. Scoped per project with consent.",
+ "h1": "Gem sorting and grading data collection",
+ "angle": "Step-level protocol for gem sorting and grading: Tweezers-level precision; Surat and Jaipur clusters",
+ "sections": [
+  "Direct answer",
+  "What the gem sorting and grading activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "macro video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/tasks/jewellery/jewellery-polishing",
+   "label": "Jewellery polishing"
+  },
+  {
+   "href": "/tasks/jewellery/stone-setting",
+   "label": "Stone setting"
+  },
+  {
+   "href": "/industries/jewellery-gems",
+   "label": "Jewellery and Gems"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Jewellery, Gems and Precision Handwork",
+ "data": {
+  "name": "Gem sorting and grading",
+  "category": {
+   "slug": "jewellery",
+   "name": "Jewellery, Gems and Precision Handwork"
+  },
+  "businessType": "Gem sorting unit",
+  "environment": "sorting table",
+  "objects": [
+   "tweezers",
+   "loupe",
+   "trays"
+  ],
+  "steps": [
+   "pick stone",
+   "inspect",
+   "grade",
+   "place in tray"
+  ],
+  "captureNote": "Tweezers-level precision; Surat and Jaipur clusters",
+  "source": "Expansion",
+  "equipment": [
+   "macro lenses",
+   "ring lights",
+   "top-down rigs"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records gem sorting and grading in real gem sorting unit settings in India (sorting table): pick stone, inspect, grade and place in tray.",
+ "faqs": [
+  {
+   "q": "What does one episode of gem sorting and grading data look like?",
+   "a": "One episode covers the full activity from start to finish: pick stone, inspect, grade and place in tray. It is recorded as macro video and high-resolution images, with tweezers, loupe and trays in frame."
+  },
+  {
+   "q": "Where is gem sorting and grading recorded?",
+   "a": "In real gem sorting unit settings in India, typically a sorting table."
+  },
+  {
+   "q": "Is gem sorting and grading collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 74,
+ "media": {
+  "hero": "/media/seo/seo-task-jewellery-gem-sorting-hero.jpg",
+  "objects": "/media/seo/seo-task-gem-sorting-objects.jpg",
+  "videos": {
+   "main": "seo-task-jewellery-gem-sorting-video"
+  }
+ }
+}

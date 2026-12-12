@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/robotics/robot-evaluation-runs",
+ "slug": "robotics/robot-evaluation-runs",
+ "number": 288,
+ "name": "Robot policy evaluation runs",
+ "primaryKeyword": "robot policy evaluation runs video data",
+ "secondaryKeywords": [
+  "robot policy evaluation runs dataset",
+  "robot policy evaluation runs training data",
+  "egocentric robot policy evaluation runs video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Robot policy evaluation runs Data Collection | Victaman",
+ "metaDescription": "Robot policy evaluation runs recorded in real partner robotics lab settings in India: reset scene, run policy, score outcome. Scoped per project with consent.",
+ "h1": "Robot policy evaluation runs data collection",
+ "angle": "Step-level protocol for robot policy evaluation runs: Independent, repeatable evaluation in Indian homes",
+ "sections": [
+  "Direct answer",
+  "What the robot policy evaluation runs activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "teleoperation logs"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/industries/industrial-robotics",
+   "label": "Industrial Robotics and Automation"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/teleoperation-recordings",
+   "label": "Teleoperation Recordings"
+  }
+ ],
+ "parent": "Robotics and Physical AI",
+ "data": {
+  "name": "Robot policy evaluation runs",
+  "category": {
+   "slug": "robotics",
+   "name": "Robotics and Physical AI"
+  },
+  "businessType": "Partner robotics lab",
+  "environment": "test scenes",
+  "objects": [
+   "buyer robot",
+   "scoring sheet"
+  ],
+  "steps": [
+   "reset scene",
+   "run policy",
+   "score outcome"
+  ],
+  "captureNote": "Independent, repeatable evaluation in Indian homes",
+  "source": "Expansion",
+  "equipment": [
+   "demonstration rigs",
+   "teleoperation setups (planned)",
+   "RGB-D"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records robot policy evaluation runs in real partner robotics lab settings in India (test scenes): reset scene, run policy and score outcome.",
+ "faqs": [
+  {
+   "q": "What does one episode of robot policy evaluation runs data look like?",
+   "a": "One episode covers the full activity from start to finish: reset scene, run policy and score outcome. It is recorded as egocentric video and teleoperation logs, with buyer robot and scoring sheet in frame."
+  },
+  {
+   "q": "Where is robot policy evaluation runs recorded?",
+   "a": "In real partner robotics lab settings in India, typically a test scenes."
+  },
+  {
+   "q": "Is robot policy evaluation runs collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 177,
+ "media": {
+  "hero": "/media/seo/seo-task-robotics-robot-evaluation-runs-hero.jpg",
+  "objects": "/media/seo/seo-task-robot-evaluation-runs-objects.jpg",
+  "videos": {
+   "main": "seo-task-robotics-robot-evaluation-runs-video"
+  }
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "kind": "category",
+ "path": "/data-collection/kitchen",
+ "slug": "kitchen",
+ "number": 38,
+ "name": "Food Preparation and Kitchen Data Collection",
+ "primaryKeyword": "food preparation kitchen data collection",
+ "secondaryKeywords": [
+  "food preparation training data",
+  "food preparation video dataset India",
+  "egocentric video food preparation"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Food Preparation and Kitchen Data Collection in India | Victaman",
+ "metaDescription": "Food Preparation and Kitchen data collection in India: cutting, cooking, baking, dishwashing and kitchen hygiene workflows. 13 tasks, recorded as egocentric…",
+ "h1": "Food Preparation and Kitchen data collection",
+ "angle": "Hub for 13 food preparation and kitchen tasks with environments, equipment and consent level (low sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What food preparation and kitchen data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/tasks/kitchen/line-setup-breakdown",
+   "label": "Restaurant line setup and breakdown"
+  },
+  {
+   "href": "/tasks/kitchen/cooking-mixing",
+   "label": "Cooking and mixing food items"
+  },
+  {
+   "href": "/tasks/kitchen/cake-decoration",
+   "label": "Cake decoration"
+  },
+  {
+   "href": "/tasks/kitchen/pastry-making",
+   "label": "Pastry making"
+  },
+  {
+   "href": "/tasks/kitchen/fruit-peeling-juice",
+   "label": "Fruit peeling and juice preparation"
+  },
+  {
+   "href": "/tasks/kitchen/vegetable-prep-cooking",
+   "label": "Vegetable preparation and cooking"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/industries/beverages",
+   "label": "Beverages"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  },
+  {
+   "href": "/solutions/food-recognition-data",
+   "label": "Food Recognition Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Food Preparation and Kitchen",
+  "recorded": "cutting, cooking, baking, dishwashing and kitchen hygiene workflows",
+  "environments": [
+   "restaurant kitchens",
+   "cloud kitchens",
+   "bakeries",
+   "home kitchens",
+   "hotel banquets"
+  ],
+  "modalities": [
+   "egocentric video",
+   "top-down video",
+   "audio",
+   "hand pose"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "kitchen/butcher-meat-cutting",
+    "name": "Butcher meat cutting",
+    "businessType": "Butcher shop or meat processing kitchen",
+    "environment": "butcher counter"
+   },
+   {
+    "key": "kitchen/commercial-line-cooking",
+    "name": "Commercial cooking and line cooking",
+    "businessType": "Restaurant",
+    "environment": "hot line"
+   },
+   {
+    "key": "kitchen/mise-en-place-food-prep",
+    "name": "Food preparation and mise en place",
+    "businessType": "Restaurant or hotel kitchen",
+    "environment": "prep station"
+   },
+   {
+    "key": "kitchen/meal-preparation",
+    "name": "Meal preparation",
+    "businessType": "Home kitchen or tiffin service",
+    "environment": "home kitchen"
+   },
+   {
+    "key": "kitchen/restaurant-dishwashing",
+    "name": "Restaurant dishwashing",
+    "businessType": "Restaurant",
+    "environment": "dish pit"
+   },
+   {
+    "key": "kitchen/kitchen-deep-cleaning",
+    "name": "Restaurant kitchen deep cleaning",
+    "businessType": "Restaurant",
+    "environment": "full kitchen after service"
+   },
+   {
+    "key": "kitchen/line-setup-breakdown",
+    "name": "Restaurant line setup and breakdown",
+    "businessType": "Restaurant",
+    "environment": "hot and cold lines"
+   },
+   {
+    "key": "kitchen/cooking-mixing",
+    "name": "Cooking and mixing food items",
+    "businessType": "Food business kitchen",
+    "environment": "cooking station"
+   },
+   {
+    "key": "kitchen/cake-decoration",
+    "name": "Cake decoration",
+    "businessType": "Bakery",
+    "environment": "decorating table"
+   },
+   {
+    "key": "kitchen/pastry-making",
+    "name": "Pastry making",
+    "businessType": "Bakery or patisserie",
+    "environment": "pastry bench"
+   },
+   {
+    "key": "kitchen/fruit-peeling-juice",
+    "name": "Fruit peeling and juice preparation",
+    "businessType": "Juice bar",
+    "environment": "juice counter"
+   },
+   {
+    "key": "kitchen/vegetable-prep-cooking",
+    "name": "Vegetable preparation and cooking",
+    "businessType": "Restaurant or home kitchen",
+    "environment": "prep and cooking stations"
+   },
+   {
+    "key": "kitchen/dough-preparation",
+    "name": "Dough preparation",
+    "businessType": "Bakery or roti kitchen",
+    "environment": "dough station"
+   }
+  ],
+  "where": [
+   {
+    "slug": "bihar",
+    "name": "Bihar",
+    "type": "state",
+    "cluster": "food processing"
+   },
+   {
+    "slug": "kolkata",
+    "name": "Kolkata",
+    "type": "city",
+    "cluster": "food and sweets"
+   },
+   {
+    "slug": "indore",
+    "name": "Indore",
+    "type": "city",
+    "cluster": "food processing"
+   },
+   {
+    "slug": "lucknow",
+    "name": "Lucknow",
+    "type": "city",
+    "cluster": "food"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "top-down video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects food preparation and kitchen data in India: cutting, cooking, baking, dishwashing and kitchen hygiene workflows, recorded as egocentric video, top-down video and audio in real restaurant kitchens and cloud kitchens.",
+ "faqs": [
+  {
+   "q": "What kind of food preparation and kitchen data can Victaman collect?",
+   "a": "Cutting, cooking, baking, dishwashing and kitchen hygiene workflows, recorded as egocentric video, top-down video, audio and hand pose."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent from everyone recorded."
+  }
+ ],
+ "live": true,
+ "rank": 5,
+ "media": {
+  "hero": "/media/seo/seo-dc-kitchen-hero.jpg",
+  "videos": {
+   "cover": "seo-dc-kitchen-video",
+   "taskExplorer": "seo-dc-kitchen-task"
+  },
+  "environments": [
+   "/media/seo/seo-dc-kitchen-env-0.jpg",
+   "/media/seo/seo-dc-kitchen-env-1.jpg",
+   "/media/seo/seo-dc-kitchen-env-2.jpg",
+   "/media/seo/seo-dc-kitchen-env-3.jpg",
+   "/media/seo/seo-dc-kitchen-env-4.jpg"
+  ]
+ }
+}

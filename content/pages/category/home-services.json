@@ -1,0 +1,179 @@
+{
+ "kind": "category",
+ "path": "/data-collection/home-services",
+ "slug": "home-services",
+ "number": 33,
+ "name": "Home Services and Repairs Data Collection",
+ "primaryKeyword": "home services repairs data collection",
+ "secondaryKeywords": [
+  "home services training data",
+  "home services video dataset India",
+  "egocentric video home services"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Home Services and Repairs Data Collection in India | Victaman",
+ "metaDescription": "Home Services and Repairs data collection in India: appliance repair, pest control, carpentry and painting in homes. 5 tasks, recorded as egocentric video…",
+ "h1": "Home Services and Repairs data collection",
+ "angle": "Hub for 5 home services and repairs tasks with environments, equipment and consent level (high sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What home services and repairs data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio narration"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/tasks/home-services/ac-servicing-at-home",
+   "label": "AC servicing at home"
+  },
+  {
+   "href": "/tasks/home-services/ro-purifier-servicing",
+   "label": "Water purifier servicing"
+  },
+  {
+   "href": "/tasks/home-services/pest-control-treatment",
+   "label": "Pest control treatment"
+  },
+  {
+   "href": "/tasks/home-services/home-carpentry-repair",
+   "label": "Home carpentry repair"
+  },
+  {
+   "href": "/tasks/home-services/electrical-fault-repair",
+   "label": "Home electrical fault repair"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/industries/telecom",
+   "label": "Telecom and Broadband"
+  },
+  {
+   "href": "/industries/home-services-platforms",
+   "label": "Home Services Platforms"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Home Services and Repairs",
+  "recorded": "appliance repair, pest control, carpentry and painting in homes",
+  "environments": [
+   "customer homes (with occupant consent)",
+   "service centres"
+  ],
+  "modalities": [
+   "egocentric video",
+   "audio narration"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "home-services/ac-servicing-at-home",
+    "name": "AC servicing at home",
+    "businessType": "Home services provider",
+    "environment": "customer home"
+   },
+   {
+    "key": "home-services/ro-purifier-servicing",
+    "name": "Water purifier servicing",
+    "businessType": "Home services provider",
+    "environment": "customer kitchen"
+   },
+   {
+    "key": "home-services/pest-control-treatment",
+    "name": "Pest control treatment",
+    "businessType": "Pest control company",
+    "environment": "homes and offices"
+   },
+   {
+    "key": "home-services/home-carpentry-repair",
+    "name": "Home carpentry repair",
+    "businessType": "Home services provider",
+    "environment": "customer home"
+   },
+   {
+    "key": "home-services/electrical-fault-repair",
+    "name": "Home electrical fault repair",
+    "businessType": "Home services provider",
+    "environment": "customer home"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "audio narration",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects home services and repairs data in India: appliance repair, pest control, carpentry and painting in homes, recorded as egocentric video and audio narration in real customer homes (with occupant consent) and service centres.",
+ "faqs": [
+  {
+   "q": "What kind of home services and repairs data can Victaman collect?",
+   "a": "Appliance repair, pest control, carpentry and painting in homes, recorded as egocentric video and audio narration."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture."
+  }
+ ],
+ "live": true,
+ "rank": 22,
+ "media": {
+  "hero": "/media/seo/seo-dc-home-services-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-home-services-env-0.jpg",
+   "/media/seo/seo-dc-home-services-env-1.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-home-services-video",
+   "taskExplorer": "seo-dc-home-services-task"
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "kind": "location",
+ "path": "/locations/uttarakhand",
+ "slug": "uttarakhand",
+ "number": 432,
+ "name": "Uttarakhand",
+ "primaryKeyword": "data collection uttarakhand",
+ "secondaryKeywords": [
+  "AI data collection uttarakhand",
+  "video data collection uttarakhand",
+  "hindi speech data uttarakhand"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Uttarakhand | Victaman",
+ "metaDescription": "Real-world AI data collection in Uttarakhand: manufacturing (Haridwar, Pantnagar); speech in Hindi, Garhwali.",
+ "h1": "AI data collection in Uttarakhand",
+ "angle": "State page anchored on real clusters: manufacturing (Haridwar",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Uttarakhand, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Uttarakhand",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "manufacturing (Haridwar, Pantnagar)",
+   "hospitality and tourism"
+  ],
+  "languages": [
+   "Hindi",
+   "Garhwali",
+   "Kumaoni"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Uttarakhand, around manufacturing (Haridwar, Pantnagar), hospitality and tourism; speech projects can cover Hindi, Garhwali and Kumaoni.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Uttarakhand?",
+   "a": "Partner coverage in Uttarakhand is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Uttarakhand?",
+   "a": "Work linked to manufacturing (Haridwar, Pantnagar), hospitality and tourism, plus speech in Hindi, Garhwali and Kumaoni."
+  }
+ ],
+ "live": true,
+ "rank": 19,
+ "media": {
+  "hero": "/media/seo/seo-loc-uttarakhand-hero.jpg",
+  "cluster": "/media/seo/seo-loc-uttarakhand-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-uttarakhand-task-0.jpg",
+   "/media/seo/seo-loc-uttarakhand-task-1.jpg",
+   "/media/seo/seo-loc-uttarakhand-task-2.jpg",
+   "/media/seo/seo-loc-uttarakhand-task-3.jpg",
+   "/media/seo/seo-loc-uttarakhand-task-4.jpg",
+   "/media/seo/seo-loc-uttarakhand-task-5.jpg"
+  ]
+ }
+}

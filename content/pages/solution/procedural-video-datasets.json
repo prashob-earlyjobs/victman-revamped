@@ -1,0 +1,118 @@
+{
+ "kind": "solution",
+ "path": "/solutions/procedural-video-datasets",
+ "slug": "procedural-video-datasets",
+ "number": 482,
+ "name": "Procedural and Skill Video Datasets",
+ "primaryKeyword": "procedural skill video datasets",
+ "secondaryKeywords": [
+  "video for skill-assessment and tutoring teams",
+  "skill-assessment and tutoring teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "skill-assessment and tutoring teams",
+ "seoTitle": "Procedural and Skill Video Datasets | Victaman",
+ "metaDescription": "Procedural and Skill Video Datasets from India for skill-assessment and tutoring teams: video; step labels, collected with consent and validated against…",
+ "h1": "Procedural and Skill Video Datasets",
+ "angle": "Problem-first: need step-by-step expert procedures",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; step labels"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/construction/hvac-equipment-installation",
+   "label": "HVAC equipment installation"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Procedural and Skill Video Datasets",
+  "buyer": "skill-assessment and tutoring teams",
+  "problem": "need step-by-step expert procedures",
+  "dataMix": [
+   "video",
+   "step labels"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   }
+  ]
+ },
+ "directAnswer": "For skill-assessment and tutoring teams who need step-by-step expert procedures, Victaman collects video and step labels in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help skill-assessment and tutoring teams?",
+   "a": "Skill-assessment and tutoring teams need step-by-step expert procedures. We scope and collect video and step labels in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first procedural and skill video datasets delivery contain?",
+   "a": "A pilot batch of video and step labels with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 44,
+ "media": {
+  "hero": "/media/seo/seo-sol-procedural-video-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-procedural-video-datasets-origin-0.jpg",
+   "/media/seo/seo-sol-procedural-video-datasets-origin-1.jpg",
+   "/media/seo/seo-sol-procedural-video-datasets-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-procedural-video-datasets-video",
+   "dataMix": "seo-sol-procedural-video-datasets-mix"
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "kind": "location",
+ "path": "/locations/bengaluru",
+ "slug": "bengaluru",
+ "number": 380,
+ "name": "Bengaluru",
+ "primaryKeyword": "data collection bengaluru",
+ "secondaryKeywords": [
+  "AI data collection bengaluru",
+  "video data collection bengaluru",
+  "kannada speech data bengaluru"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Bengaluru | Victaman",
+ "metaDescription": "Real-world AI data collection in Bengaluru: electronics, robotics start-ups; speech in Kannada, English.",
+ "h1": "AI data collection in Bengaluru",
+ "angle": "City page anchored on real clusters: electronics",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Bengaluru, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/karnataka",
+   "label": "Karnataka"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/telugu-speech-data",
+   "label": "Telugu Speech Data"
+  },
+  {
+   "href": "/data-types/tamil-speech-data",
+   "label": "Tamil Speech Data"
+  }
+ ],
+ "parent": "Karnataka",
+ "data": {
+  "name": "Bengaluru",
+  "type": "city",
+  "parent": {
+   "slug": "karnataka",
+   "name": "Karnataka"
+  },
+  "clusters": [
+   "electronics",
+   "robotics start-ups",
+   "apparel factories",
+   "research institutions"
+  ],
+  "languages": [
+   "Kannada",
+   "English",
+   "Tamil",
+   "Telugu",
+   "Hindi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Bengaluru, around electronics, robotics start-ups, apparel factories, research institutions; speech projects can cover Kannada, English, Tamil and Telugu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Bengaluru?",
+   "a": "Partner coverage in Bengaluru is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Bengaluru?",
+   "a": "Work linked to electronics, robotics start-ups, apparel factories, research institutions, plus speech in Kannada, English, Tamil, Telugu and Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 24,
+ "media": {
+  "hero": "/media/seo/seo-loc-bengaluru-hero.jpg",
+  "cluster": "/media/seo/seo-loc-bengaluru-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-bengaluru-task-0.jpg",
+   "/media/seo/seo-loc-bengaluru-task-1.jpg",
+   "/media/seo/seo-loc-bengaluru-task-2.jpg",
+   "/media/seo/seo-loc-bengaluru-task-3.jpg",
+   "/media/seo/seo-loc-bengaluru-task-4.jpg"
+  ]
+ }
+}

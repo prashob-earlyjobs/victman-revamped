@@ -1,0 +1,236 @@
+{
+ "kind": "industry",
+ "path": "/industries/beverages",
+ "slug": "beverages",
+ "number": 65,
+ "name": "Beverages",
+ "primaryKeyword": "beverages AI training data",
+ "secondaryKeywords": [
+  "beverages data collection",
+  "beverages computer vision data",
+  "AI data for beverages"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in beverages",
+ "seoTitle": "AI Training Data for Beverages | Victaman",
+ "metaDescription": "Real-world AI training data for beverages: line monitoring and bar-preparation models. Collected in India with consent and QA.",
+ "h1": "AI training data for beverages",
+ "angle": "Buyer-industry view: line monitoring and bar-preparation models; India context: juice bars and bottling units are widespread",
+ "sections": [
+  "Direct answer",
+  "What Beverages teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  },
+  {
+   "href": "/solutions/food-recognition-data",
+   "label": "Food Recognition Data"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Beverages",
+  "buyersBuild": "line monitoring and bar-preparation models",
+  "goals": [
+   "line monitoring",
+   "bar-preparation models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   }
+  ],
+  "indiaContext": "juice bars and bottling units are widespread",
+  "modalities": [
+   "egocentric video",
+   "fixed line video",
+   "image sets",
+   "top-down video",
+   "audio",
+   "hand pose"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "top-down video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "kitchen/butcher-meat-cutting",
+    "name": "Butcher meat cutting",
+    "businessType": "Butcher shop or meat processing kitchen"
+   },
+   {
+    "key": "kitchen/commercial-line-cooking",
+    "name": "Commercial cooking and line cooking",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/mise-en-place-food-prep",
+    "name": "Food preparation and mise en place",
+    "businessType": "Restaurant or hotel kitchen"
+   },
+   {
+    "key": "kitchen/meal-preparation",
+    "name": "Meal preparation",
+    "businessType": "Home kitchen or tiffin service"
+   },
+   {
+    "key": "kitchen/restaurant-dishwashing",
+    "name": "Restaurant dishwashing",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/kitchen-deep-cleaning",
+    "name": "Restaurant kitchen deep cleaning",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/line-setup-breakdown",
+    "name": "Restaurant line setup and breakdown",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/cooking-mixing",
+    "name": "Cooking and mixing food items",
+    "businessType": "Food business kitchen"
+   },
+   {
+    "key": "kitchen/cake-decoration",
+    "name": "Cake decoration",
+    "businessType": "Bakery"
+   },
+   {
+    "key": "kitchen/pastry-making",
+    "name": "Pastry making",
+    "businessType": "Bakery or patisserie"
+   },
+   {
+    "key": "kitchen/fruit-peeling-juice",
+    "name": "Fruit peeling and juice preparation",
+    "businessType": "Juice bar"
+   },
+   {
+    "key": "kitchen/vegetable-prep-cooking",
+    "name": "Vegetable preparation and cooking",
+    "businessType": "Restaurant or home kitchen"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for beverages teams building line monitoring and bar-preparation models. Juice bars and bottling units are widespread.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside beverages workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Juice bars and bottling units are widespread."
+  },
+  {
+   "q": "What data do beverages AI teams usually request?",
+   "a": "Projects are scoped around line monitoring and bar-preparation models, usually as egocentric video, fixed line video, image sets and top-down video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 22,
+ "media": {
+  "hero": "/media/seo/seo-ind-beverages-hero.jpg",
+  "image": "/media/seo/seo-ind-beverages-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-beverages-video"
+  }
+ }
+}

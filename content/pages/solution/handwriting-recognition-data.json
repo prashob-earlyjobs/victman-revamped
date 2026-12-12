@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/handwriting-recognition-data",
+ "slug": "handwriting-recognition-data",
+ "number": 465,
+ "name": "Handwriting Recognition Data",
+ "primaryKeyword": "handwriting recognition data",
+ "secondaryKeywords": [
+  "scanned handwriting for HTR teams",
+  "HTR teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "HTR teams",
+ "seoTitle": "Handwriting Recognition Data | Victaman",
+ "metaDescription": "Handwriting Recognition Data from India for HTR teams: scanned handwriting, collected with consent and validated against agreed criteria.",
+ "h1": "Handwriting Recognition Data",
+ "angle": "Problem-first: need multi-script handwriting at scale",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "scanned handwriting"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Handwriting Recognition Data",
+  "buyer": "HTR teams",
+  "problem": "need multi-script handwriting at scale",
+  "dataMix": [
+   "scanned handwriting"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   },
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   }
+  ]
+ },
+ "directAnswer": "For HTR teams who need multi-script handwriting at scale, Victaman collects scanned handwriting in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help HTR teams?",
+   "a": "HTR teams need multi-script handwriting at scale. We scope and collect scanned handwriting in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first handwriting recognition data delivery contain?",
+   "a": "A pilot batch of scanned handwriting with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 33,
+ "media": {
+  "hero": "/media/seo/seo-sol-handwriting-recognition-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-handwriting-recognition-data-origin-0.jpg",
+   "/media/seo/seo-sol-handwriting-recognition-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-handwriting-recognition-data-video",
+   "dataMix": "seo-sol-handwriting-recognition-data-mix"
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "kind": "solution",
+ "path": "/solutions/indic-tts-voice-data",
+ "slug": "indic-tts-voice-data",
+ "number": 471,
+ "name": "Indic TTS Voice Data",
+ "primaryKeyword": "indic tts voice data",
+ "secondaryKeywords": [
+  "studio speech for text-to-speech teams",
+  "text-to-speech teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "text-to-speech teams",
+ "seoTitle": "Indic TTS Voice Data | Victaman",
+ "metaDescription": "Indic TTS Voice Data from India for text-to-speech teams: studio speech, collected with consent and validated against agreed criteria.",
+ "h1": "Indic TTS Voice Data",
+ "angle": "Problem-first: need studio-quality single-speaker recordings",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "studio speech"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Indic TTS Voice Data",
+  "buyer": "text-to-speech teams",
+  "problem": "need studio-quality single-speaker recordings",
+  "dataMix": [
+   "studio speech"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For text-to-speech teams who need studio-quality single-speaker recordings, Victaman collects studio speech in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help text-to-speech teams?",
+   "a": "Text-to-speech teams need studio-quality single-speaker recordings. We scope and collect studio speech in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first indic tts voice data delivery contain?",
+   "a": "A pilot batch of studio speech with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 27,
+ "media": {
+  "hero": "/media/seo/seo-sol-indic-tts-voice-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-indic-tts-voice-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-indic-tts-voice-data-video",
+   "dataMix": "seo-sol-indic-tts-voice-data-mix"
+  }
+ }
+}

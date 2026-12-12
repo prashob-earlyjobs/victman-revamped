@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/robotics/teleoperation-sessions",
+ "slug": "robotics/teleoperation-sessions",
+ "number": 290,
+ "name": "Robot teleoperation sessions",
+ "primaryKeyword": "robot teleoperation sessions video data",
+ "secondaryKeywords": [
+  "robot teleoperation sessions dataset",
+  "robot teleoperation sessions training data",
+  "egocentric robot teleoperation sessions video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Robot teleoperation sessions Data Collection | Victaman",
+ "metaDescription": "Robot teleoperation sessions recorded in real partner robotics lab settings in India: operator controls robot, complete task, log states. Scoped per project…",
+ "h1": "Robot teleoperation sessions data collection",
+ "angle": "Step-level protocol for robot teleoperation sessions: Requires buyer-supplied or partner robots",
+ "sections": [
+  "Direct answer",
+  "What the robot teleoperation sessions activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "teleoperation logs"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/industries/industrial-robotics",
+   "label": "Industrial Robotics and Automation"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/teleoperation-recordings",
+   "label": "Teleoperation Recordings"
+  }
+ ],
+ "parent": "Robotics and Physical AI",
+ "data": {
+  "name": "Robot teleoperation sessions",
+  "category": {
+   "slug": "robotics",
+   "name": "Robotics and Physical AI"
+  },
+  "businessType": "Partner robotics lab",
+  "environment": "robot cell",
+  "objects": [
+   "robot arm",
+   "teleop rig"
+  ],
+  "steps": [
+   "operator controls robot",
+   "complete task",
+   "log states"
+  ],
+  "captureNote": "Requires buyer-supplied or partner robots",
+  "source": "Expansion",
+  "equipment": [
+   "demonstration rigs",
+   "teleoperation setups (planned)",
+   "RGB-D"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records robot teleoperation sessions in real partner robotics lab settings in India (robot cell): operator controls robot, complete task and log states.",
+ "faqs": [
+  {
+   "q": "What does one episode of robot teleoperation sessions data look like?",
+   "a": "One episode covers the full activity from start to finish: operator controls robot, complete task and log states. It is recorded as egocentric video and teleoperation logs, with robot arm and teleop rig in frame."
+  },
+  {
+   "q": "Where is robot teleoperation sessions recorded?",
+   "a": "In real partner robotics lab settings in India, typically a robot cell."
+  },
+  {
+   "q": "Is robot teleoperation sessions collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 146,
+ "media": {
+  "hero": "/media/seo/seo-task-robotics-teleoperation-sessions-hero.jpg",
+  "objects": "/media/seo/seo-task-teleoperation-sessions-objects.jpg",
+  "videos": {
+   "main": "seo-task-robotics-teleoperation-sessions-video"
+  }
+ }
+}

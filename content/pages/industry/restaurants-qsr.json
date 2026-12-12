@@ -1,0 +1,216 @@
+{
+ "kind": "industry",
+ "path": "/industries/restaurants-qsr",
+ "slug": "restaurants-qsr",
+ "number": 117,
+ "name": "Restaurants and QSR",
+ "primaryKeyword": "restaurants and qsr AI training data",
+ "secondaryKeywords": [
+  "restaurants and qsr data collection",
+  "restaurants and qsr computer vision data",
+  "AI data for restaurants and qsr"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in restaurants and qsr",
+ "seoTitle": "AI Training Data for Restaurants and QSR | Victaman",
+ "metaDescription": "Real-world AI training data for restaurants and qsr: kitchen automation and food-safety compliance models. Collected in India with consent and QA.",
+ "h1": "AI training data for restaurants and qsr",
+ "angle": "Buyer-industry view: kitchen automation and food-safety compliance models; India context: India's restaurant density supports broad cuisine coverage",
+ "sections": [
+  "Direct answer",
+  "What Restaurants and QSR teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  },
+  {
+   "href": "/solutions/food-recognition-data",
+   "label": "Food Recognition Data"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Restaurants and QSR",
+  "buyersBuild": "kitchen automation and food-safety compliance models",
+  "goals": [
+   "kitchen automation",
+   "food-safety compliance models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   }
+  ],
+  "indiaContext": "India's restaurant density supports broad cuisine coverage",
+  "modalities": [
+   "egocentric video",
+   "top-down video",
+   "audio",
+   "hand pose"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "top-down video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "kitchen/butcher-meat-cutting",
+    "name": "Butcher meat cutting",
+    "businessType": "Butcher shop or meat processing kitchen"
+   },
+   {
+    "key": "kitchen/commercial-line-cooking",
+    "name": "Commercial cooking and line cooking",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/mise-en-place-food-prep",
+    "name": "Food preparation and mise en place",
+    "businessType": "Restaurant or hotel kitchen"
+   },
+   {
+    "key": "kitchen/meal-preparation",
+    "name": "Meal preparation",
+    "businessType": "Home kitchen or tiffin service"
+   },
+   {
+    "key": "kitchen/restaurant-dishwashing",
+    "name": "Restaurant dishwashing",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/kitchen-deep-cleaning",
+    "name": "Restaurant kitchen deep cleaning",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/line-setup-breakdown",
+    "name": "Restaurant line setup and breakdown",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/cooking-mixing",
+    "name": "Cooking and mixing food items",
+    "businessType": "Food business kitchen"
+   },
+   {
+    "key": "kitchen/cake-decoration",
+    "name": "Cake decoration",
+    "businessType": "Bakery"
+   },
+   {
+    "key": "kitchen/pastry-making",
+    "name": "Pastry making",
+    "businessType": "Bakery or patisserie"
+   },
+   {
+    "key": "kitchen/fruit-peeling-juice",
+    "name": "Fruit peeling and juice preparation",
+    "businessType": "Juice bar"
+   },
+   {
+    "key": "kitchen/vegetable-prep-cooking",
+    "name": "Vegetable preparation and cooking",
+    "businessType": "Restaurant or home kitchen"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for restaurants and QSR teams building kitchen automation and food-safety compliance models. India's restaurant density supports broad cuisine coverage.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside restaurants and qsr workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. India's restaurant density supports broad cuisine coverage."
+  },
+  {
+   "q": "What data do restaurants and qsr AI teams usually request?",
+   "a": "Projects are scoped around kitchen automation and food-safety compliance models, usually as egocentric video, top-down video, audio and hand pose."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 17,
+ "media": {
+  "hero": "/media/seo/seo-ind-restaurants-qsr-hero.jpg",
+  "image": "/media/seo/seo-ind-restaurants-qsr-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-restaurants-qsr-video"
+  }
+ }
+}

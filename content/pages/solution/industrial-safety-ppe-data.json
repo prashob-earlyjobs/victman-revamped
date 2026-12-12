@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/industrial-safety-ppe-data",
+ "slug": "industrial-safety-ppe-data",
+ "number": 472,
+ "name": "Industrial Safety and PPE Data",
+ "primaryKeyword": "industrial safety ppe data",
+ "secondaryKeywords": [
+  "video for EHS AI teams",
+  "EHS AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "EHS AI teams",
+ "seoTitle": "Industrial Safety and PPE Data | Victaman",
+ "metaDescription": "Industrial Safety and PPE Data from India for EHS AI teams: video; images, collected with consent and validated against agreed criteria.",
+ "h1": "Industrial Safety and PPE Data",
+ "angle": "Problem-first: need staged and consented safety scenarios",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/construction/outlet-fixture-wiring",
+   "label": "Outlet and fixture wiring"
+  },
+  {
+   "href": "/tasks/construction/plumbing-fixture-installation",
+   "label": "Plumbing fixture installation"
+  },
+  {
+   "href": "/tasks/construction/plumbing-inspection-repair",
+   "label": "Plumbing inspection and repair"
+  },
+  {
+   "href": "/tasks/construction/wall-plastering",
+   "label": "Wall plastering"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Industrial Safety and PPE Data",
+  "buyer": "EHS AI teams",
+  "problem": "need staged and consented safety scenarios",
+  "dataMix": [
+   "video",
+   "images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ]
+ },
+ "directAnswer": "For EHS AI teams who need staged and consented safety scenarios, Victaman collects video and images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help EHS AI teams?",
+   "a": "EHS AI teams need staged and consented safety scenarios. We scope and collect video and images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first industrial safety and ppe data delivery contain?",
+   "a": "A pilot batch of video and images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 45,
+ "media": {
+  "hero": "/media/seo/seo-sol-industrial-safety-ppe-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-industrial-safety-ppe-data-origin-0.jpg",
+   "/media/seo/seo-sol-industrial-safety-ppe-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-industrial-safety-ppe-data-video",
+   "dataMix": "seo-sol-industrial-safety-ppe-data-mix"
+  }
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/home-services/electrical-fault-repair",
+ "slug": "home-services/electrical-fault-repair",
+ "number": 214,
+ "name": "Home electrical fault repair",
+ "primaryKeyword": "home electrical fault repair video data",
+ "secondaryKeywords": [
+  "home electrical fault repair dataset",
+  "home electrical fault repair training data",
+  "egocentric home electrical fault repair video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Home electrical fault repair Data Collection | Victaman",
+ "metaDescription": "Home electrical fault repair recorded in real home services provider settings in India: isolate, diagnose, replace switch. Scoped per project with consent.",
+ "h1": "Home electrical fault repair data collection",
+ "angle": "Step-level protocol for home electrical fault repair: Certified electricians only",
+ "sections": [
+  "Direct answer",
+  "What the home electrical fault repair activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio narration"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/home-services/ac-servicing-at-home",
+   "label": "AC servicing at home"
+  },
+  {
+   "href": "/tasks/home-services/ro-purifier-servicing",
+   "label": "Water purifier servicing"
+  },
+  {
+   "href": "/tasks/home-services/pest-control-treatment",
+   "label": "Pest control treatment"
+  },
+  {
+   "href": "/tasks/home-services/home-carpentry-repair",
+   "label": "Home carpentry repair"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/industries/telecom",
+   "label": "Telecom and Broadband"
+  },
+  {
+   "href": "/industries/home-services-platforms",
+   "label": "Home Services Platforms"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Home Services and Repairs",
+ "data": {
+  "name": "Home electrical fault repair",
+  "category": {
+   "slug": "home-services",
+   "name": "Home Services and Repairs"
+  },
+  "businessType": "Home services provider",
+  "environment": "customer home",
+  "objects": [
+   "tester",
+   "switches",
+   "wires"
+  ],
+  "steps": [
+   "isolate",
+   "diagnose",
+   "replace switch",
+   "test"
+  ],
+  "captureNote": "Certified electricians only",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records home electrical fault repair in real home services provider settings in India (customer home): isolate, diagnose, replace switch and test.",
+ "faqs": [
+  {
+   "q": "What does one episode of home electrical fault repair data look like?",
+   "a": "One episode covers the full activity from start to finish: isolate, diagnose, replace switch and test. It is recorded as egocentric video and audio narration, with tester, switches and wires in frame."
+  },
+  {
+   "q": "Where is home electrical fault repair recorded?",
+   "a": "In real home services provider settings in India, typically a customer home."
+  },
+  {
+   "q": "Is home electrical fault repair collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 173,
+ "media": {
+  "hero": "/media/seo/seo-task-home-services-electrical-fault-repair-hero.jpg",
+  "objects": "/media/seo/seo-task-electrical-fault-repair-objects.jpg",
+  "videos": {
+   "main": "seo-task-home-services-electrical-fault-repair-video"
+  }
+ }
+}

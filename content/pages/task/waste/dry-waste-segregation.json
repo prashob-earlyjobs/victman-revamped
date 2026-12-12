@@ -1,0 +1,119 @@
+{
+ "kind": "task",
+ "path": "/tasks/waste/dry-waste-segregation",
+ "slug": "waste/dry-waste-segregation",
+ "number": 318,
+ "name": "Dry waste segregation",
+ "primaryKeyword": "dry waste segregation video data",
+ "secondaryKeywords": [
+  "dry waste segregation dataset",
+  "dry waste segregation training data",
+  "egocentric dry waste segregation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Dry waste segregation Data Collection | Victaman",
+ "metaDescription": "Dry waste segregation recorded in real material recovery facility settings in India: pick from belt, classify plastics and paper, drop in bins. Scoped per…",
+ "h1": "Dry waste segregation data collection",
+ "angle": "Step-level protocol for dry waste segregation: Material classification under clutter",
+ "sections": [
+  "Direct answer",
+  "What the dry waste segregation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/waste",
+   "label": "Waste Management and Recycling"
+  },
+  {
+   "href": "/tasks/waste/recycling-container-hauling",
+   "label": "Recycling container hauling"
+  },
+  {
+   "href": "/tasks/waste/scrap-sorting",
+   "label": "Scrap metal and plastic sorting"
+  },
+  {
+   "href": "/industries/waste-recycling",
+   "label": "Waste and Recycling"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Waste Management and Recycling",
+ "data": {
+  "name": "Dry waste segregation",
+  "category": {
+   "slug": "waste",
+   "name": "Waste Management and Recycling"
+  },
+  "businessType": "Material recovery facility",
+  "environment": "sorting line",
+  "objects": [
+   "mixed dry waste",
+   "bins"
+  ],
+  "steps": [
+   "pick from belt",
+   "classify plastics and paper",
+   "drop in bins"
+  ],
+  "captureNote": "Material classification under clutter",
+  "source": "Expansion",
+  "equipment": [
+   "ruggedised head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records dry waste segregation in real material recovery facility settings in India (sorting line): pick from belt, classify plastics and paper and drop in bins.",
+ "faqs": [
+  {
+   "q": "What does one episode of dry waste segregation data look like?",
+   "a": "One episode covers the full activity from start to finish: pick from belt, classify plastics and paper and drop in bins. It is recorded as egocentric video and images, with mixed dry waste and bins in frame."
+  },
+  {
+   "q": "Where is dry waste segregation recorded?",
+   "a": "In real material recovery facility settings in India, typically a sorting line."
+  },
+  {
+   "q": "Is dry waste segregation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 60,
+ "media": {
+  "hero": "/media/seo/seo-task-waste-dry-waste-segregation-hero.jpg",
+  "objects": "/media/seo/seo-task-dry-waste-segregation-objects.jpg",
+  "videos": {
+   "main": "seo-task-waste-dry-waste-segregation-video"
+  }
+ }
+}

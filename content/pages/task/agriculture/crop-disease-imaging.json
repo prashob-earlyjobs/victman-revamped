@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/agriculture/crop-disease-imaging",
+ "slug": "agriculture/crop-disease-imaging",
+ "number": 126,
+ "name": "Crop disease field imaging",
+ "primaryKeyword": "crop disease field imaging video data",
+ "secondaryKeywords": [
+  "crop disease field imaging dataset",
+  "crop disease field imaging training data",
+  "egocentric crop disease field imaging video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Crop disease field imaging Data Collection | Victaman",
+ "metaDescription": "Crop disease field imaging recorded in real agronomy partner farms settings in India: select plants, photograph leaves per protocol, tag symptom. Scoped per…",
+ "h1": "Crop disease field imaging data collection",
+ "angle": "Step-level protocol for crop disease field imaging: Image protocol with agronomist labels",
+ "sections": [
+  "Direct answer",
+  "What the crop disease field imaging activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/industries/horticulture",
+   "label": "Horticulture"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Agriculture and Horticulture",
+ "data": {
+  "name": "Crop disease field imaging",
+  "category": {
+   "slug": "agriculture",
+   "name": "Agriculture and Horticulture"
+  },
+  "businessType": "Agronomy partner farms",
+  "environment": "fields",
+  "objects": [
+   "smartphones with GPS"
+  ],
+  "steps": [
+   "select plants",
+   "photograph leaves per protocol",
+   "tag symptom",
+   "geotag"
+  ],
+  "captureNote": "Image protocol with agronomist labels",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones with GPS",
+   "head-mounted camera",
+   "drones via licensed operators"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records crop disease field imaging in real agronomy partner farms settings in India (fields): select plants, photograph leaves per protocol, tag symptom and geotag.",
+ "faqs": [
+  {
+   "q": "What does one episode of crop disease field imaging data look like?",
+   "a": "One episode covers the full activity from start to finish: select plants, photograph leaves per protocol, tag symptom and geotag. It is recorded as images and egocentric video, with smartphones with GPS in frame."
+  },
+  {
+   "q": "Where is crop disease field imaging recorded?",
+   "a": "In real agronomy partner farms settings in India, typically a fields."
+  },
+  {
+   "q": "Is crop disease field imaging collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 127,
+ "media": {
+  "hero": "/media/seo/seo-task-agriculture-crop-disease-imaging-hero.jpg",
+  "objects": "/media/seo/seo-task-crop-disease-imaging-objects.jpg",
+  "videos": {
+   "main": "seo-task-agriculture-crop-disease-imaging-video"
+  }
+ }
+}

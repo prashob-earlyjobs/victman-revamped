@@ -1,0 +1,128 @@
+{
+ "kind": "task",
+ "path": "/tasks/drone/construction-progress-capture",
+ "slug": "drone/construction-progress-capture",
+ "number": 162,
+ "name": "Construction progress aerial capture",
+ "primaryKeyword": "construction progress aerial capture video data",
+ "secondaryKeywords": [
+  "construction progress aerial capture dataset",
+  "construction progress aerial capture training data",
+  "construction progress aerial capture image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Construction progress aerial capture Data Collection | Victaman",
+ "metaDescription": "Construction progress aerial capture recorded in real licensed drone operator settings in India: fly repeat missions, capture orthomosaic. Scoped per…",
+ "h1": "Construction progress aerial capture data collection",
+ "angle": "Step-level protocol for construction progress aerial capture: Repeat-pass change detection",
+ "sections": [
+  "Direct answer",
+  "What the construction progress aerial capture activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "aerial images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  },
+  {
+   "href": "/tasks/drone/infrastructure-corridor-mapping",
+   "label": "Infrastructure corridor mapping"
+  },
+  {
+   "href": "/industries/heavy-equipment",
+   "label": "Construction and Heavy Equipment"
+  },
+  {
+   "href": "/industries/construction-real-estate",
+   "label": "Construction and Real Estate"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Drone, Aerial and Geospatial Data",
+ "data": {
+  "name": "Construction progress aerial capture",
+  "category": {
+   "slug": "drone",
+   "name": "Drone, Aerial and Geospatial Data"
+  },
+  "businessType": "Licensed drone operator",
+  "environment": "construction sites",
+  "objects": [
+   "RGB drone"
+  ],
+  "steps": [
+   "fly repeat missions",
+   "capture orthomosaic"
+  ],
+  "captureNote": "Repeat-pass change detection",
+  "source": "Expansion",
+  "equipment": [
+   "DGCA-compliant drones via licensed remote pilots"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records construction progress aerial capture in real licensed drone operator settings in India (construction sites): fly repeat missions and capture orthomosaic.",
+ "faqs": [
+  {
+   "q": "What does one episode of construction progress aerial capture data look like?",
+   "a": "One episode covers the full activity from start to finish: fly repeat missions and capture orthomosaic. It is recorded as aerial images and video, with RGB drone in frame."
+  },
+  {
+   "q": "Where is construction progress aerial capture recorded?",
+   "a": "In real licensed drone operator settings in India, typically a construction sites."
+  },
+  {
+   "q": "Is construction progress aerial capture collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 71,
+ "media": {
+  "hero": "/media/seo/seo-task-drone-construction-progress-capture-hero.jpg",
+  "objects": "/media/seo/seo-task-construction-progress-capture-objects.jpg",
+  "videos": {
+   "main": "seo-task-drone-construction-progress-capture-video"
+  }
+ }
+}

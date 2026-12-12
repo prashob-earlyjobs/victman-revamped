@@ -1,0 +1,148 @@
+{
+ "kind": "location",
+ "path": "/locations/tamil-nadu",
+ "slug": "tamil-nadu",
+ "number": 428,
+ "name": "Tamil Nadu",
+ "primaryKeyword": "data collection tamil nadu",
+ "secondaryKeywords": [
+  "AI data collection tamil nadu",
+  "video data collection tamil nadu",
+  "tamil speech data tamil nadu"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Tamil Nadu | Victaman",
+ "metaDescription": "Real-world AI data collection in Tamil Nadu: automotive (Chennai, Hosur); speech in Tamil.",
+ "h1": "AI data collection in Tamil Nadu",
+ "angle": "State page anchored on real clusters: automotive (Chennai",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Tamil Nadu, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/tamil-speech-data",
+   "label": "Tamil Speech Data"
+  },
+  {
+   "href": "/locations/chennai",
+   "label": "Chennai"
+  },
+  {
+   "href": "/locations/coimbatore",
+   "label": "Coimbatore"
+  },
+  {
+   "href": "/locations/tiruppur",
+   "label": "Tiruppur"
+  },
+  {
+   "href": "/locations/hosur",
+   "label": "Hosur"
+  },
+  {
+   "href": "/locations/karur",
+   "label": "Karur"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Tamil Nadu",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "automotive (Chennai, Hosur)",
+   "knitwear (Tiruppur)",
+   "pumps and textiles (Coimbatore)",
+   "leather (Vellore, Ambur)"
+  ],
+  "languages": [
+   "Tamil"
+  ],
+  "children": [
+   {
+    "slug": "chennai",
+    "name": "Chennai"
+   },
+   {
+    "slug": "coimbatore",
+    "name": "Coimbatore"
+   },
+   {
+    "slug": "tiruppur",
+    "name": "Tiruppur"
+   },
+   {
+    "slug": "hosur",
+    "name": "Hosur"
+   },
+   {
+    "slug": "karur",
+    "name": "Karur"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Tamil Nadu, around automotive (Chennai, Hosur), knitwear (Tiruppur), pumps and textiles (Coimbatore), leather (Vellore, Ambur); speech projects can cover Tamil.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Tamil Nadu?",
+   "a": "Partner coverage in Tamil Nadu is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Tamil Nadu?",
+   "a": "Work linked to automotive (Chennai, Hosur), knitwear (Tiruppur), pumps and textiles (Coimbatore), leather (Vellore, Ambur), plus speech in Tamil."
+  }
+ ],
+ "live": true,
+ "rank": 3,
+ "media": {
+  "hero": "/media/seo/seo-loc-tamil-nadu-hero.jpg",
+  "cluster": "/media/seo/seo-loc-tamil-nadu-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-tamil-nadu-task-0.jpg",
+   "/media/seo/seo-loc-tamil-nadu-task-1.jpg",
+   "/media/seo/seo-loc-tamil-nadu-task-2.jpg",
+   "/media/seo/seo-loc-tamil-nadu-task-3.jpg",
+   "/media/seo/seo-loc-tamil-nadu-task-4.jpg"
+  ]
+ }
+}

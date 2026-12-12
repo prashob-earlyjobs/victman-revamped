@@ -1,0 +1,106 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/standard-video",
+ "slug": "standard-video",
+ "number": 363,
+ "name": "Standard Video",
+ "primaryKeyword": "standard video data collection",
+ "secondaryKeywords": [
+  "standard video dataset",
+  "standard video training data",
+  "standard video India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Standard Video Collection in India | Victaman",
+ "metaDescription": "Standard Video collected in India: 1080p–4K at 30–60 fps, locked exposure where possible, per-episode metadata. Delivered as MP4 (H.264/H.265) with JSON or…",
+ "h1": "Standard Video collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Standard Video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Standard Video",
+  "group": "modality",
+  "spec": [
+   "1080p–4K at 30–60 fps",
+   "locked exposure where possible",
+   "per-episode metadata"
+  ],
+  "specText": "1080p–4K at 30–60 fps, locked exposure where possible, per-episode metadata",
+  "equipment": [
+   "smartphones",
+   "action cameras",
+   "mirrorless cameras"
+  ],
+  "delivery": "MP4 (H.264/H.265) with JSON or CSV metadata",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects standard video in India to your specification: 1080p–4K at 30–60 fps, locked exposure where possible, per-episode metadata. Delivered as MP4 (H.264/H.265) with JSON or CSV metadata.",
+ "faqs": [
+  {
+   "q": "What specification do you use for standard video?",
+   "a": "1080p–4K at 30–60 fps, locked exposure where possible, per-episode metadata. Equipment is usually smartphones, action cameras or mirrorless cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is standard video delivered?",
+   "a": "MP4 (H.264/H.265) with JSON or CSV metadata."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 0,
+ "media": {
+  "hero": "/media/seo/seo-dt-standard-video-hero.jpg",
+  "videos": {
+   "main": "seo-dt-standard-video-video",
+   "rig": "seo-dt-standard-video-rig"
+  }
+ }
+}

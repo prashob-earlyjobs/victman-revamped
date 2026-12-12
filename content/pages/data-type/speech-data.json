@@ -1,0 +1,86 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/speech-data",
+ "slug": "speech-data",
+ "number": 362,
+ "name": "Speech Data",
+ "primaryKeyword": "speech data collection",
+ "secondaryKeywords": [
+  "speech dataset",
+  "speech training data",
+  "speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Speech Data Collection in India | Victaman",
+ "metaDescription": "Speech Data collected in India: 16–48 kHz, speaker metadata, prompt or spontaneous, transcription optional. Delivered as WAV plus transcripts (TXT/JSON) and…",
+ "h1": "Speech Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Speech Data",
+  "group": "modality",
+  "spec": [
+   "16–48 kHz",
+   "speaker metadata",
+   "prompt or spontaneous",
+   "transcription optional"
+  ],
+  "specText": "16–48 kHz, speaker metadata, prompt or spontaneous, transcription optional",
+  "equipment": [
+   "smartphones",
+   "USB mics",
+   "lavaliers"
+  ],
+  "delivery": "WAV plus transcripts (TXT/JSON) and speaker sheets",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects speech data in India to your specification: 16–48 kHz, speaker metadata, prompt or spontaneous, transcription optional. Delivered as WAV plus transcripts (TXT/JSON) and speaker sheets.",
+ "faqs": [
+  {
+   "q": "What specification do you use for speech data?",
+   "a": "16–48 kHz, speaker metadata, prompt or spontaneous, transcription optional. Equipment is usually smartphones, USB mics or lavaliers. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is speech data delivered?",
+   "a": "WAV plus transcripts (TXT/JSON) and speaker sheets."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 4,
+ "media": {
+  "hero": "/media/seo/seo-dt-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-speech-data-video",
+   "rig": "seo-dt-speech-data-rig"
+  }
+ }
+}

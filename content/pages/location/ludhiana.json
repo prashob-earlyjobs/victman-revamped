@@ -1,0 +1,101 @@
+{
+ "kind": "location",
+ "path": "/locations/ludhiana",
+ "slug": "ludhiana",
+ "number": 409,
+ "name": "Ludhiana",
+ "primaryKeyword": "data collection ludhiana",
+ "secondaryKeywords": [
+  "AI data collection ludhiana",
+  "video data collection ludhiana",
+  "punjabi speech data ludhiana"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Ludhiana | Victaman",
+ "metaDescription": "Real-world AI data collection in Ludhiana: bicycles and parts, hosiery; speech in Punjabi.",
+ "h1": "AI data collection in Ludhiana",
+ "angle": "City page anchored on real clusters: bicycles and parts",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Ludhiana, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/punjab",
+   "label": "Punjab"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-types/punjabi-speech-data",
+   "label": "Punjabi Speech Data"
+  }
+ ],
+ "parent": "Punjab",
+ "data": {
+  "name": "Ludhiana",
+  "type": "city",
+  "parent": {
+   "slug": "punjab",
+   "name": "Punjab"
+  },
+  "clusters": [
+   "bicycles and parts",
+   "hosiery",
+   "machine tools"
+  ],
+  "languages": [
+   "Punjabi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Ludhiana, around bicycles and parts, hosiery, machine tools; speech projects can cover Punjabi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Ludhiana?",
+   "a": "Partner coverage in Ludhiana is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Ludhiana?",
+   "a": "Work linked to bicycles and parts, hosiery, machine tools, plus speech in Punjabi."
+  }
+ ],
+ "live": true,
+ "rank": 35,
+ "media": {
+  "hero": "/media/seo/seo-loc-ludhiana-hero.jpg",
+  "cluster": "/media/seo/seo-loc-ludhiana-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-ludhiana-task-0.jpg",
+   "/media/seo/seo-loc-ludhiana-task-1.jpg",
+   "/media/seo/seo-loc-ludhiana-task-2.jpg",
+   "/media/seo/seo-loc-ludhiana-task-3.jpg"
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "kind": "task",
+ "path": "/tasks/janitorial/kitchen-trash-recycling",
+ "slug": "janitorial/kitchen-trash-recycling",
+ "number": 231,
+ "name": "Kitchen trash and recycling",
+ "primaryKeyword": "kitchen trash and recycling video data",
+ "secondaryKeywords": [
+  "kitchen trash and recycling dataset",
+  "kitchen trash and recycling training data",
+  "egocentric kitchen trash and recycling video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Kitchen trash and recycling Data Collection | Victaman",
+ "metaDescription": "Kitchen trash and recycling recorded in real restaurant or office pantry settings in India: segregate, tie bags, replace liners. Scoped per project with…",
+ "h1": "Kitchen trash and recycling data collection",
+ "angle": "Step-level protocol for kitchen trash and recycling: Waste segregation aligns with India's dry/wet segregation norms",
+ "sections": [
+  "Direct answer",
+  "What the kitchen trash and recycling activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/tasks/janitorial/carpet-extraction",
+   "label": "Carpet extraction"
+  },
+  {
+   "href": "/tasks/janitorial/commercial-cleaning",
+   "label": "Commercial cleaning and janitorial work"
+  },
+  {
+   "href": "/tasks/janitorial/floor-stripping-waxing",
+   "label": "Floor stripping and waxing"
+  },
+  {
+   "href": "/tasks/janitorial/lobby-common-area-cleaning",
+   "label": "Lobby and common-area cleaning"
+  },
+  {
+   "href": "/tasks/janitorial/site-cleanup",
+   "label": "Site cleanup"
+  },
+  {
+   "href": "/tasks/janitorial/window-glass-cleaning",
+   "label": "Window and glass cleaning"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Janitorial and Sanitation",
+ "data": {
+  "name": "Kitchen trash and recycling",
+  "category": {
+   "slug": "janitorial",
+   "name": "Janitorial and Sanitation"
+  },
+  "businessType": "Restaurant or office pantry",
+  "environment": "bin area",
+  "objects": [
+   "bins",
+   "liners",
+   "segregation containers"
+  ],
+  "steps": [
+   "segregate",
+   "tie bags",
+   "replace liners",
+   "move to collection"
+  ],
+  "captureNote": "Waste segregation aligns with India's dry/wet segregation norms",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Janitorial and Sanitation",
+   "task": "Kitchen trash and recycling"
+  }
+ },
+ "directAnswer": "Victaman records kitchen trash and recycling in real restaurant or office pantry settings in India (bin area): segregate, tie bags, replace liners and move to collection.",
+ "faqs": [
+  {
+   "q": "What does one episode of kitchen trash and recycling data look like?",
+   "a": "One episode covers the full activity from start to finish: segregate, tie bags, replace liners and move to collection. It is recorded as egocentric video and third-person video, with bins, liners and segregation containers in frame."
+  },
+  {
+   "q": "Where is kitchen trash and recycling recorded?",
+   "a": "In real restaurant or office pantry settings in India, typically a bin area."
+  },
+  {
+   "q": "Is kitchen trash and recycling collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 130,
+ "media": {
+  "hero": "/media/seo/seo-task-janitorial-kitchen-trash-recycling-hero.jpg",
+  "objects": "/media/seo/seo-task-kitchen-trash-recycling-objects.jpg",
+  "videos": {
+   "main": "seo-task-janitorial-kitchen-trash-recycling-video"
+  }
+ }
+}

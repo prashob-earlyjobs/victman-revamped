@@ -1,0 +1,124 @@
+{
+ "kind": "task",
+ "path": "/tasks/beauty/hair-styling-blowdry",
+ "slug": "beauty/hair-styling-blowdry",
+ "number": 143,
+ "name": "Hair styling and blow-dry",
+ "primaryKeyword": "hair styling and blow-dry video data",
+ "secondaryKeywords": [
+  "hair styling and blow-dry dataset",
+  "hair styling and blow-dry training data",
+  "egocentric hair styling and blow-dry video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Hair styling and blow-dry Data Collection | Victaman",
+ "metaDescription": "Hair styling and blow-dry recorded in real salon settings in India: section, blow-dry, style. Scoped per project with consent.",
+ "h1": "Hair styling and blow-dry data collection",
+ "angle": "Step-level protocol for hair styling and blow-dry: Bimanual tool coordination",
+ "sections": [
+  "Direct answer",
+  "What the hair styling and blow-dry activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/tasks/beauty/haircut-barber",
+   "label": "Haircut at barber shop"
+  },
+  {
+   "href": "/tasks/beauty/manicure-pedicure",
+   "label": "Manicure and pedicure"
+  },
+  {
+   "href": "/tasks/beauty/mehendi-application",
+   "label": "Mehendi application"
+  },
+  {
+   "href": "/industries/beauty-wellness",
+   "label": "Beauty and Wellness"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Beauty, Salon and Grooming",
+ "data": {
+  "name": "Hair styling and blow-dry",
+  "category": {
+   "slug": "beauty",
+   "name": "Beauty, Salon and Grooming"
+  },
+  "businessType": "Salon",
+  "environment": "styling chair",
+  "objects": [
+   "blow dryer",
+   "brushes"
+  ],
+  "steps": [
+   "section",
+   "blow-dry",
+   "style",
+   "finish"
+  ],
+  "captureNote": "Bimanual tool coordination",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records hair styling and blow-dry in real salon settings in India (styling chair): section, blow-dry, style and finish.",
+ "faqs": [
+  {
+   "q": "What does one episode of hair styling and blow-dry data look like?",
+   "a": "One episode covers the full activity from start to finish: section, blow-dry, style and finish. It is recorded as third-person video and egocentric video, with blow dryer and brushes in frame."
+  },
+  {
+   "q": "Where is hair styling and blow-dry recorded?",
+   "a": "In real salon settings in India, typically a styling chair."
+  },
+  {
+   "q": "Is hair styling and blow-dry collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 116,
+ "media": {
+  "hero": "/media/seo/seo-task-beauty-hair-styling-blowdry-hero.jpg",
+  "objects": "/media/seo/seo-task-hair-styling-blowdry-objects.jpg",
+  "videos": {
+   "main": "seo-task-beauty-hair-styling-blowdry-video"
+  }
+ }
+}

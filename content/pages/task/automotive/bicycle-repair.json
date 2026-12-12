@@ -1,0 +1,153 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/bicycle-repair",
+ "slug": "automotive/bicycle-repair",
+ "number": 132,
+ "name": "Bicycle repairing",
+ "primaryKeyword": "bicycle repairing video data",
+ "secondaryKeywords": [
+  "bicycle repairing dataset",
+  "bicycle repairing training data",
+  "egocentric bicycle repairing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Bicycle repairing Data Collection | Victaman",
+ "metaDescription": "Bicycle repairing recorded in real roadside or shop bicycle mechanic settings in India: remove wheel, locate puncture, patch tube. Scoped per project with…",
+ "h1": "Bicycle repairing data collection",
+ "angle": "Step-level protocol for bicycle repairing: Informal roadside settings add real-world diversity missing from lab datasets",
+ "sections": [
+  "Direct answer",
+  "What the bicycle repairing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Bicycle repairing",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Roadside or shop bicycle mechanic",
+  "environment": "repair stand or roadside stall",
+  "objects": [
+   "puncture kit",
+   "chain tool",
+   "spanners",
+   "pump"
+  ],
+  "steps": [
+   "remove wheel",
+   "locate puncture",
+   "patch tube",
+   "adjust chain",
+   "reinstall and test"
+  ],
+  "captureNote": "Informal roadside settings add real-world diversity missing from lab datasets",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive and Transport",
+   "task": "Bicycle repairing"
+  }
+ },
+ "directAnswer": "Victaman records bicycle repairing in real roadside or shop bicycle mechanic settings in India (repair stand or roadside stall): remove wheel, locate puncture, patch tube, adjust chain and reinstall and test.",
+ "faqs": [
+  {
+   "q": "What does one episode of bicycle repairing data look like?",
+   "a": "One episode covers the full activity from start to finish: remove wheel, locate puncture, patch tube, adjust chain and reinstall and test. It is recorded as egocentric video and multi-view video, with puncture kit, chain tool and spanners in frame."
+  },
+  {
+   "q": "Where is bicycle repairing recorded?",
+   "a": "In real roadside or shop bicycle mechanic settings in India, typically a repair stand or roadside stall."
+  },
+  {
+   "q": "Is bicycle repairing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 197,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-bicycle-repair-hero.jpg",
+  "objects": "/media/seo/seo-task-bicycle-repair-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-bicycle-repair-video"
+  }
+ }
+}

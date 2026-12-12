@@ -1,0 +1,122 @@
+{
+ "kind": "location",
+ "path": "/locations/west-bengal",
+ "slug": "west-bengal",
+ "number": 435,
+ "name": "West Bengal",
+ "primaryKeyword": "data collection west bengal",
+ "secondaryKeywords": [
+  "AI data collection west bengal",
+  "video data collection west bengal",
+  "bengali speech data west bengal"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in West Bengal | Victaman",
+ "metaDescription": "Real-world AI data collection in West Bengal: jute, leather (Kolkata); speech in Bengali, Nepali.",
+ "h1": "AI data collection in West Bengal",
+ "angle": "State page anchored on real clusters: jute",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "West Bengal, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-types/bengali-speech-data",
+   "label": "Bengali Speech Data"
+  },
+  {
+   "href": "/locations/kolkata",
+   "label": "Kolkata"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "West Bengal",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "jute",
+   "leather (Kolkata)",
+   "tea (Darjeeling)",
+   "logistics via Kolkata port"
+  ],
+  "languages": [
+   "Bengali",
+   "Nepali"
+  ],
+  "children": [
+   {
+    "slug": "kolkata",
+    "name": "Kolkata"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in West Bengal, around jute, leather (Kolkata), tea (Darjeeling), logistics via Kolkata port; speech projects can cover Bengali and Nepali.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in West Bengal?",
+   "a": "Partner coverage in West Bengal is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in West Bengal?",
+   "a": "Work linked to jute, leather (Kolkata), tea (Darjeeling), logistics via Kolkata port, plus speech in Bengali and Nepali."
+  }
+ ],
+ "live": true,
+ "rank": 8,
+ "media": {
+  "hero": "/media/seo/seo-loc-west-bengal-hero.jpg",
+  "cluster": "/media/seo/seo-loc-west-bengal-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-west-bengal-task-0.jpg",
+   "/media/seo/seo-loc-west-bengal-task-1.jpg",
+   "/media/seo/seo-loc-west-bengal-task-2.jpg",
+   "/media/seo/seo-loc-west-bengal-task-3.jpg",
+   "/media/seo/seo-loc-west-bengal-task-4.jpg",
+   "/media/seo/seo-loc-west-bengal-task-5.jpg"
+  ]
+ }
+}

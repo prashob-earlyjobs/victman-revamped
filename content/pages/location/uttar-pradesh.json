@@ -1,0 +1,172 @@
+{
+ "kind": "location",
+ "path": "/locations/uttar-pradesh",
+ "slug": "uttar-pradesh",
+ "number": 431,
+ "name": "Uttar Pradesh",
+ "primaryKeyword": "data collection uttar pradesh",
+ "secondaryKeywords": [
+  "AI data collection uttar pradesh",
+  "video data collection uttar pradesh",
+  "hindi speech data uttar pradesh"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Uttar Pradesh | Victaman",
+ "metaDescription": "Real-world AI data collection in Uttar Pradesh: electronics (Noida), leather (Kanpur; speech in Hindi, Urdu.",
+ "h1": "AI data collection in Uttar Pradesh",
+ "angle": "State page anchored on real clusters: electronics (Noida)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Uttar Pradesh, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/urdu-speech-data",
+   "label": "Urdu Speech Data"
+  },
+  {
+   "href": "/data-types/bhojpuri-speech-data",
+   "label": "Bhojpuri Speech Data"
+  },
+  {
+   "href": "/locations/kanpur",
+   "label": "Kanpur"
+  },
+  {
+   "href": "/locations/agra",
+   "label": "Agra"
+  },
+  {
+   "href": "/locations/moradabad",
+   "label": "Moradabad"
+  },
+  {
+   "href": "/locations/noida",
+   "label": "Noida"
+  },
+  {
+   "href": "/locations/lucknow",
+   "label": "Lucknow"
+  },
+  {
+   "href": "/locations/varanasi",
+   "label": "Varanasi"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Uttar Pradesh",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "electronics (Noida)",
+   "leather (Kanpur, Agra)",
+   "brassware (Moradabad)",
+   "locks (Aligarh)",
+   "silk (Varanasi)"
+  ],
+  "languages": [
+   "Hindi",
+   "Urdu",
+   "Awadhi",
+   "Bhojpuri"
+  ],
+  "children": [
+   {
+    "slug": "kanpur",
+    "name": "Kanpur"
+   },
+   {
+    "slug": "agra",
+    "name": "Agra"
+   },
+   {
+    "slug": "moradabad",
+    "name": "Moradabad"
+   },
+   {
+    "slug": "noida",
+    "name": "Noida"
+   },
+   {
+    "slug": "lucknow",
+    "name": "Lucknow"
+   },
+   {
+    "slug": "varanasi",
+    "name": "Varanasi"
+   },
+   {
+    "slug": "saharanpur",
+    "name": "Saharanpur"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Uttar Pradesh, around electronics (Noida), leather (Kanpur, Agra), brassware (Moradabad), locks (Aligarh), silk (Varanasi); speech projects can cover Hindi, Urdu, Awadhi and Bhojpuri.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Uttar Pradesh?",
+   "a": "Partner coverage in Uttar Pradesh is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Uttar Pradesh?",
+   "a": "Work linked to electronics (Noida), leather (Kanpur, Agra), brassware (Moradabad), locks (Aligarh), silk (Varanasi), plus speech in Hindi, Urdu, Awadhi and Bhojpuri."
+  }
+ ],
+ "live": true,
+ "rank": 9,
+ "media": {
+  "hero": "/media/seo/seo-loc-uttar-pradesh-hero.jpg",
+  "cluster": "/media/seo/seo-loc-uttar-pradesh-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-uttar-pradesh-task-0.jpg",
+   "/media/seo/seo-loc-uttar-pradesh-task-1.jpg",
+   "/media/seo/seo-loc-uttar-pradesh-task-2.jpg",
+   "/media/seo/seo-loc-uttar-pradesh-task-3.jpg",
+   "/media/seo/seo-loc-uttar-pradesh-task-4.jpg"
+  ]
+ }
+}

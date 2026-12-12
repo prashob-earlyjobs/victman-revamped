@@ -1,0 +1,122 @@
+{
+ "kind": "task",
+ "path": "/tasks/beauty/mehendi-application",
+ "slug": "beauty/mehendi-application",
+ "number": 146,
+ "name": "Mehendi application",
+ "primaryKeyword": "mehendi application video data",
+ "secondaryKeywords": [
+  "mehendi application dataset",
+  "mehendi application training data",
+  "egocentric mehendi application video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Mehendi application Data Collection | Victaman",
+ "metaDescription": "Mehendi application recorded in real mehendi artist settings in India: plan design, apply lines, fill patterns. Scoped per project with consent.",
+ "h1": "Mehendi application data collection",
+ "angle": "Step-level protocol for mehendi application: Precise freehand trajectories; culturally unique",
+ "sections": [
+  "Direct answer",
+  "What the mehendi application activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/tasks/beauty/haircut-barber",
+   "label": "Haircut at barber shop"
+  },
+  {
+   "href": "/tasks/beauty/manicure-pedicure",
+   "label": "Manicure and pedicure"
+  },
+  {
+   "href": "/tasks/beauty/hair-styling-blowdry",
+   "label": "Hair styling and blow-dry"
+  },
+  {
+   "href": "/industries/beauty-wellness",
+   "label": "Beauty and Wellness"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Beauty, Salon and Grooming",
+ "data": {
+  "name": "Mehendi application",
+  "category": {
+   "slug": "beauty",
+   "name": "Beauty, Salon and Grooming"
+  },
+  "businessType": "Mehendi artist",
+  "environment": "client seating",
+  "objects": [
+   "henna cone"
+  ],
+  "steps": [
+   "plan design",
+   "apply lines",
+   "fill patterns"
+  ],
+  "captureNote": "Precise freehand trajectories; culturally unique",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records mehendi application in real mehendi artist settings in India (client seating): plan design, apply lines and fill patterns.",
+ "faqs": [
+  {
+   "q": "What does one episode of mehendi application data look like?",
+   "a": "One episode covers the full activity from start to finish: plan design, apply lines and fill patterns. It is recorded as third-person video and egocentric video, with henna cone in frame."
+  },
+  {
+   "q": "Where is mehendi application recorded?",
+   "a": "In real mehendi artist settings in India, typically a client seating."
+  },
+  {
+   "q": "Is mehendi application collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 152,
+ "media": {
+  "hero": "/media/seo/seo-task-beauty-mehendi-application-hero.jpg",
+  "objects": "/media/seo/seo-task-mehendi-application-objects.jpg",
+  "videos": {
+   "main": "seo-task-beauty-mehendi-application-video"
+  }
+ }
+}

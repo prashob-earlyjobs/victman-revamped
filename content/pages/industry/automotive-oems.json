@@ -1,0 +1,263 @@
+{
+ "kind": "industry",
+ "path": "/industries/automotive-oems",
+ "slug": "automotive-oems",
+ "number": 61,
+ "name": "Automotive OEMs",
+ "primaryKeyword": "automotive oems AI training data",
+ "secondaryKeywords": [
+  "automotive oems data collection",
+  "automotive oems computer vision data",
+  "AI data for automotive oems"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in automotive oems",
+ "seoTitle": "AI Training Data for Automotive OEMs | Victaman",
+ "metaDescription": "Real-world AI training data for automotive oems: in-plant assembly assistance, assembly verification and humanoid pilots. Collected in India with consent…",
+ "h1": "AI training data for automotive oems",
+ "angle": "Buyer-industry view: in-plant assembly assistance, assembly verification and humanoid pilots; India context: Chennai, Pune, Gurugram-Manesar and Sanand host large OEM and supplier",
+ "sections": [
+  "Direct answer",
+  "What Automotive OEMs teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Automotive OEMs",
+  "buyersBuild": "in-plant assembly assistance, assembly verification and humanoid pilots",
+  "goals": [
+   "in-plant assembly assistance",
+   "assembly verification",
+   "humanoid pilots"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   }
+  ],
+  "indiaContext": "Chennai, Pune, Gurugram-Manesar and Sanand host large OEM and supplier clusters",
+  "modalities": [
+   "egocentric video",
+   "fixed multi-view video",
+   "depth",
+   "IMU",
+   "multi-view video",
+   "hand pose",
+   "audio",
+   "close-range video",
+   "macro images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "close-range video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "macro images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "automotive/battery-testing-replacement",
+    "name": "Battery testing and replacement",
+    "businessType": "Multi-brand car workshop"
+   },
+   {
+    "key": "automotive/brake-pad-rotor-service",
+    "name": "Brake pad and rotor service",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/car-hand-drying-buffing",
+    "name": "Car hand drying and buffing",
+    "businessType": "Car wash and detailing studio"
+   },
+   {
+    "key": "automotive/car-interior-vacuuming",
+    "name": "Car interior vacuuming",
+    "businessType": "Car detailing studio"
+   },
+   {
+    "key": "automotive/oil-fluid-change",
+    "name": "Oil and fluid change",
+    "businessType": "Quick-service workshop"
+   },
+   {
+    "key": "automotive/tyre-dismount-mount",
+    "name": "Tyre dismount and mount",
+    "businessType": "Tyre shop"
+   },
+   {
+    "key": "automotive/tyre-rotation-pressure-check",
+    "name": "Tyre rotation and pressure check",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/wheel-balancing",
+    "name": "Wheel balancing",
+    "businessType": "Tyre and alignment shop"
+   },
+   {
+    "key": "automotive/motorcycle-cleaning",
+    "name": "Motorcycle cleaning",
+    "businessType": "Two-wheeler service centre"
+   },
+   {
+    "key": "automotive/engine-cleaning",
+    "name": "Engine cleaning",
+    "businessType": "Detailing workshop"
+   },
+   {
+    "key": "automotive/car-washing-polishing",
+    "name": "Car washing and polishing",
+    "businessType": "Car wash"
+   },
+   {
+    "key": "automotive/bicycle-repair",
+    "name": "Bicycle repairing",
+    "businessType": "Roadside or shop bicycle mechanic"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for automotive OEMs teams building in-plant assembly assistance, assembly verification and humanoid pilots. Chennai, Pune, Gurugram-Manesar and Sanand host large OEM and supplier clusters.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside automotive oems workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Chennai, Pune, Gurugram-Manesar and Sanand host large OEM and supplier clusters."
+  },
+  {
+   "q": "What data do automotive oems AI teams usually request?",
+   "a": "Projects are scoped around in-plant assembly assistance, assembly verification and humanoid pilots, usually as egocentric video, fixed multi-view video, depth and IMU."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 0,
+ "media": {
+  "hero": "/media/seo/seo-ind-oem-hero.jpg",
+  "image": "/media/seo/seo-ind-oem-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-automotive-oems-video"
+  }
+ }
+}

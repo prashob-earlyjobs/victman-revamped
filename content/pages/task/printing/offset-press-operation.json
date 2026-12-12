@@ -1,0 +1,127 @@
+{
+ "kind": "task",
+ "path": "/tasks/printing/offset-press-operation",
+ "slug": "printing/offset-press-operation",
+ "number": 278,
+ "name": "Offset press operation",
+ "primaryKeyword": "offset press operation video data",
+ "secondaryKeywords": [
+  "offset press operation dataset",
+  "offset press operation training data",
+  "offset press operation image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Offset press operation Data Collection | Victaman",
+ "metaDescription": "Offset press operation recorded in real commercial printer settings in India: mount plates, ink up, run proof. Scoped per project with consent.",
+ "h1": "Offset press operation data collection",
+ "angle": "Step-level protocol for offset press operation: Industrial machine interaction",
+ "sections": [
+  "Direct answer",
+  "What the offset press operation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  },
+  {
+   "href": "/tasks/printing/print-finishing-binding",
+   "label": "Print finishing and binding"
+  },
+  {
+   "href": "/tasks/printing/flex-banner-printing",
+   "label": "Flex banner printing and mounting"
+  },
+  {
+   "href": "/tasks/printing/screen-printing",
+   "label": "Screen printing"
+  },
+  {
+   "href": "/industries/printing-packaging",
+   "label": "Printing and Packaging"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Printing and Design",
+ "data": {
+  "name": "Offset press operation",
+  "category": {
+   "slug": "printing",
+   "name": "Printing and Design"
+  },
+  "businessType": "Commercial printer",
+  "environment": "press room",
+  "objects": [
+   "offset press",
+   "plates",
+   "ink"
+  ],
+  "steps": [
+   "mount plates",
+   "ink up",
+   "run proof",
+   "adjust",
+   "run job"
+  ],
+  "captureNote": "Industrial machine interaction",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera",
+   "colour-calibrated lighting"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records offset press operation in real commercial printer settings in India (press room): mount plates, ink up, run proof, adjust and run job.",
+ "faqs": [
+  {
+   "q": "What does one episode of offset press operation data look like?",
+   "a": "One episode covers the full activity from start to finish: mount plates, ink up, run proof, adjust and run job. It is recorded as video and high-resolution images, with offset press, plates and ink in frame."
+  },
+  {
+   "q": "Where is offset press operation recorded?",
+   "a": "In real commercial printer settings in India, typically a press room."
+  },
+  {
+   "q": "Is offset press operation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 13,
+ "media": {
+  "hero": "/media/seo/seo-task-printing-offset-press-operation-hero.jpg",
+  "objects": "/media/seo/seo-task-offset-press-operation-objects.jpg",
+  "videos": {
+   "main": "seo-task-printing-offset-press-operation-video"
+  }
+ }
+}

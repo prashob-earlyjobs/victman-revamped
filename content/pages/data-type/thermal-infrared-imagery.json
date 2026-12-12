@@ -1,0 +1,91 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/thermal-infrared-imagery",
+ "slug": "thermal-infrared-imagery",
+ "number": 370,
+ "name": "Thermal and Infrared Imagery",
+ "primaryKeyword": "thermal and infrared imagery data collection",
+ "secondaryKeywords": [
+  "thermal and infrared imagery dataset",
+  "thermal and infrared imagery training data",
+  "thermal and infrared imagery India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Thermal and Infrared Imagery Collection in India | Victaman",
+ "metaDescription": "Thermal and Infrared Imagery collected in India: radiometric thermal with emissivity notes. Delivered as radiometric JPEG/TIFF.",
+ "h1": "Thermal and Infrared Imagery collection",
+ "angle": "Modality specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Thermal and Infrared Imagery"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Thermal and Infrared Imagery",
+  "group": "modality",
+  "spec": [
+   "radiometric thermal with emissivity notes"
+  ],
+  "specText": "radiometric thermal with emissivity notes",
+  "equipment": [
+   "thermal cameras via partners"
+  ],
+  "delivery": "radiometric JPEG/TIFF",
+  "usedBy": [
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   },
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects thermal and infrared imagery in India to your specification: radiometric thermal with emissivity notes. Delivered as radiometric JPEG/TIFF.",
+ "faqs": [
+  {
+   "q": "What specification do you use for thermal and infrared imagery?",
+   "a": "Radiometric thermal with emissivity notes. Equipment is usually thermal cameras via partners. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is thermal and infrared imagery delivered?",
+   "a": "Radiometric JPEG/TIFF."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 21,
+ "media": {
+  "hero": "/media/seo/seo-dt-thermal-infrared-imagery-hero.jpg",
+  "videos": {
+   "main": "seo-dt-thermal-infrared-imagery-video",
+   "rig": "seo-dt-thermal-infrared-imagery-rig"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "kind": "task",
+ "path": "/tasks/jewellery/jewellery-polishing",
+ "slug": "jewellery/jewellery-polishing",
+ "number": 236,
+ "name": "Jewellery polishing",
+ "primaryKeyword": "jewellery polishing video data",
+ "secondaryKeywords": [
+  "jewellery polishing dataset",
+  "jewellery polishing training data",
+  "jewellery polishing image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Jewellery polishing Data Collection | Victaman",
+ "metaDescription": "Jewellery polishing recorded in real jewellery workshop settings in India: hold piece, polish, inspect. Scoped per project with consent.",
+ "h1": "Jewellery polishing data collection",
+ "angle": "Step-level protocol for jewellery polishing: Small reflective objects at macro scale",
+ "sections": [
+  "Direct answer",
+  "What the jewellery polishing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "macro video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/tasks/jewellery/gem-sorting",
+   "label": "Gem sorting and grading"
+  },
+  {
+   "href": "/tasks/jewellery/stone-setting",
+   "label": "Stone setting"
+  },
+  {
+   "href": "/industries/jewellery-gems",
+   "label": "Jewellery and Gems"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Jewellery, Gems and Precision Handwork",
+ "data": {
+  "name": "Jewellery polishing",
+  "category": {
+   "slug": "jewellery",
+   "name": "Jewellery, Gems and Precision Handwork"
+  },
+  "businessType": "Jewellery workshop",
+  "environment": "polishing bench",
+  "objects": [
+   "polishing motor",
+   "compounds"
+  ],
+  "steps": [
+   "hold piece",
+   "polish",
+   "inspect",
+   "clean"
+  ],
+  "captureNote": "Small reflective objects at macro scale",
+  "source": "Expansion",
+  "equipment": [
+   "macro lenses",
+   "ring lights",
+   "top-down rigs"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records jewellery polishing in real jewellery workshop settings in India (polishing bench): hold piece, polish, inspect and clean.",
+ "faqs": [
+  {
+   "q": "What does one episode of jewellery polishing data look like?",
+   "a": "One episode covers the full activity from start to finish: hold piece, polish, inspect and clean. It is recorded as macro video and high-resolution images, with polishing motor and compounds in frame."
+  },
+  {
+   "q": "Where is jewellery polishing recorded?",
+   "a": "In real jewellery workshop settings in India, typically a polishing bench."
+  },
+  {
+   "q": "Is jewellery polishing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 34,
+ "media": {
+  "hero": "/media/seo/seo-task-jewellery-jewellery-polishing-hero.jpg",
+  "objects": "/media/seo/seo-task-jewellery-polishing-objects.jpg",
+  "videos": {
+   "main": "seo-task-jewellery-jewellery-polishing-video"
+  }
+ }
+}

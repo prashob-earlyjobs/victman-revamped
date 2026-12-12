@@ -1,0 +1,99 @@
+{
+ "kind": "solution",
+ "path": "/solutions/dataset-provenance-licensing",
+ "slug": "dataset-provenance-licensing",
+ "number": 452,
+ "name": "Data Provenance and Licensing Support",
+ "primaryKeyword": "data provenance licensing support",
+ "secondaryKeywords": [
+  "documentation for legal and data governance teams",
+  "legal and data governance teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "legal and data governance teams",
+ "seoTitle": "Data Provenance and Licensing Support | Victaman",
+ "metaDescription": "Data Provenance and Licensing Support from India for legal and data governance teams: documentation, collected with consent and validated against agreed…",
+ "h1": "Data Provenance and Licensing Support",
+ "angle": "Problem-first: need consent records and licence chains",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "documentation"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data Provenance and Licensing Support",
+  "buyer": "legal and data governance teams",
+  "problem": "need consent records and licence chains",
+  "dataMix": [
+   "documentation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ]
+ },
+ "directAnswer": "For legal and data governance teams who need consent records and licence chains, Victaman collects documentation in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help legal and data governance teams?",
+   "a": "Legal and data governance teams need consent records and licence chains. We scope and collect documentation in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data provenance and licensing support delivery contain?",
+   "a": "A pilot batch of documentation with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 61,
+ "media": {
+  "hero": "/media/seo/seo-sol-dataset-provenance-licensing-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-dataset-provenance-licensing-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-dataset-provenance-licensing-video",
+   "dataMix": "seo-sol-dataset-provenance-licensing-mix"
+  }
+ }
+}

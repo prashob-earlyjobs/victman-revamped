@@ -1,0 +1,153 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/motorcycle-cleaning",
+ "slug": "automotive/motorcycle-cleaning",
+ "number": 138,
+ "name": "Motorcycle cleaning",
+ "primaryKeyword": "motorcycle cleaning video data",
+ "secondaryKeywords": [
+  "motorcycle cleaning dataset",
+  "motorcycle cleaning training data",
+  "egocentric motorcycle cleaning video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Motorcycle cleaning Data Collection | Victaman",
+ "metaDescription": "Motorcycle cleaning recorded in real two-wheeler service centre settings in India: pre-rinse, apply degreaser, scrub chain and wheels. Scoped per project…",
+ "h1": "Motorcycle cleaning data collection",
+ "angle": "Step-level protocol for motorcycle cleaning: India's two-wheeler density makes this one of the most locally available tasks",
+ "sections": [
+  "Direct answer",
+  "What the motorcycle cleaning activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Motorcycle cleaning",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Two-wheeler service centre",
+  "environment": "wash area",
+  "objects": [
+   "pressure washer",
+   "degreaser",
+   "brushes",
+   "cloths"
+  ],
+  "steps": [
+   "pre-rinse",
+   "apply degreaser",
+   "scrub chain and wheels",
+   "rinse",
+   "dry and polish"
+  ],
+  "captureNote": "India's two-wheeler density makes this one of the most locally available tasks",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive and Transport",
+   "task": "Motorcycle cleaning"
+  }
+ },
+ "directAnswer": "Victaman records motorcycle cleaning in real two-wheeler service centre settings in India (wash area): pre-rinse, apply degreaser, scrub chain and wheels, rinse and dry and polish.",
+ "faqs": [
+  {
+   "q": "What does one episode of motorcycle cleaning data look like?",
+   "a": "One episode covers the full activity from start to finish: pre-rinse, apply degreaser, scrub chain and wheels, rinse and dry and polish. It is recorded as egocentric video and multi-view video, with pressure washer, degreaser and brushes in frame."
+  },
+  {
+   "q": "Where is motorcycle cleaning recorded?",
+   "a": "In real two-wheeler service centre settings in India, typically a wash area."
+  },
+  {
+   "q": "Is motorcycle cleaning collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 191,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-motorcycle-cleaning-hero.jpg",
+  "objects": "/media/seo/seo-task-motorcycle-cleaning-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-motorcycle-cleaning-video"
+  }
+ }
+}

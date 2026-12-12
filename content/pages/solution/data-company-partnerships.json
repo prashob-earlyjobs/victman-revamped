@@ -1,0 +1,110 @@
+{
+ "kind": "solution",
+ "path": "/solutions/data-company-partnerships",
+ "slug": "data-company-partnerships",
+ "number": 450,
+ "name": "Collection Capacity for Data Companies",
+ "primaryKeyword": "collection capacity for data companies",
+ "secondaryKeywords": [
+  "video for data companies and marketplaces",
+  "data companies and marketplaces data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "data companies and marketplaces",
+ "seoTitle": "Collection Capacity for Data Companies | Victaman",
+ "metaDescription": "Collection Capacity for Data Companies from India for data companies and marketplaces: video; speech; images, collected with consent and validated against…",
+ "h1": "Collection Capacity for Data Companies",
+ "angle": "Problem-first: need overflow field capacity in India",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; speech; images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Collection Capacity for Data Companies",
+  "buyer": "data companies and marketplaces",
+  "problem": "need overflow field capacity in India",
+  "dataMix": [
+   "video",
+   "speech",
+   "images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For data companies and marketplaces who need overflow field capacity in India, Victaman collects video, speech and images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help data companies and marketplaces?",
+   "a": "Data companies and marketplaces need overflow field capacity in India. We scope and collect video, speech and images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first collection capacity for data companies delivery contain?",
+   "a": "A pilot batch of video, speech and images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 11,
+ "media": {
+  "hero": "/media/seo/seo-sol-data-company-partnerships-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-data-company-partnerships-origin-0.jpg",
+   "/media/seo/seo-sol-data-company-partnerships-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-data-company-partnerships-video",
+   "dataMix": "seo-sol-data-company-partnerships-mix"
+  }
+ }
+}

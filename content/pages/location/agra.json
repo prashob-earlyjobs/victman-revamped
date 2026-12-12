@@ -1,0 +1,111 @@
+{
+ "kind": "location",
+ "path": "/locations/agra",
+ "slug": "agra",
+ "number": 376,
+ "name": "Agra",
+ "primaryKeyword": "data collection agra",
+ "secondaryKeywords": [
+  "AI data collection agra",
+  "video data collection agra",
+  "hindi speech data agra"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Agra | Victaman",
+ "metaDescription": "Real-world AI data collection in Agra: footwear manufacturing, marble inlay; speech in Hindi.",
+ "h1": "AI data collection in Agra",
+ "angle": "City page anchored on real clusters: footwear manufacturing",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Agra, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/uttar-pradesh",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Uttar Pradesh",
+ "data": {
+  "name": "Agra",
+  "type": "city",
+  "parent": {
+   "slug": "uttar-pradesh",
+   "name": "Uttar Pradesh"
+  },
+  "clusters": [
+   "footwear manufacturing",
+   "marble inlay",
+   "tourism"
+  ],
+  "languages": [
+   "Hindi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Agra, around footwear manufacturing, marble inlay, tourism; speech projects can cover Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Agra?",
+   "a": "Partner coverage in Agra is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Agra?",
+   "a": "Work linked to footwear manufacturing, marble inlay, tourism, plus speech in Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 38,
+ "media": {
+  "hero": "/media/seo/seo-loc-agra-hero.jpg",
+  "cluster": "/media/seo/seo-loc-agra-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-agra-task-0.jpg",
+   "/media/seo/seo-loc-agra-task-1.jpg",
+   "/media/seo/seo-loc-agra-task-2.jpg",
+   "/media/seo/seo-loc-agra-task-3.jpg",
+   "/media/seo/seo-loc-agra-task-4.jpg",
+   "/media/seo/seo-loc-agra-task-5.jpg"
+  ]
+ }
+}

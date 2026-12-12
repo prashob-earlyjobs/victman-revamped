@@ -1,0 +1,171 @@
+{
+ "kind": "industry",
+ "path": "/industries/bpo-back-office",
+ "slug": "bpo-back-office",
+ "number": 67,
+ "name": "BPO and Back Office",
+ "primaryKeyword": "bpo and back office AI training data",
+ "secondaryKeywords": [
+  "bpo and back office data collection",
+  "bpo and back office computer vision data",
+  "AI data for bpo and back office"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in bpo and back office",
+ "seoTitle": "AI Training Data for BPO and Back Office | Victaman",
+ "metaDescription": "Real-world AI training data for bpo and back office: computer-use agents and document workflows. Collected in India with consent and QA.",
+ "h1": "AI training data for bpo and back office",
+ "angle": "Buyer-industry view: computer-use agents and document workflows; India context: large consented workforces suit desk-workflow capture",
+ "sections": [
+  "Direct answer",
+  "What BPO and Back Office teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "screen recordings",
+  "document images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/tasks/office/form-filling-handwritten",
+   "label": "Handwritten form filling"
+  },
+  {
+   "href": "/tasks/office/mailroom-sorting",
+   "label": "Mailroom sorting"
+  },
+  {
+   "href": "/tasks/office/desk-computer-workflows",
+   "label": "Desk computer workflows"
+  },
+  {
+   "href": "/tasks/office/cash-counting-simulated",
+   "label": "Cash handling (simulated)"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/multilingual-llm-evaluation",
+   "label": "Multilingual LLM Evaluation Data"
+  },
+  {
+   "href": "/solutions/ocr-indic-scripts",
+   "label": "OCR Data for Indic Scripts"
+  },
+  {
+   "href": "/solutions/handwriting-recognition-data",
+   "label": "Handwriting Recognition Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "BPO and Back Office",
+  "buyersBuild": "computer-use agents and document workflows",
+  "goals": [
+   "computer-use agents",
+   "document workflows"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ],
+  "indiaContext": "large consented workforces suit desk-workflow capture",
+  "modalities": [
+   "screen recordings",
+   "document images",
+   "egocentric video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "screen recordings",
+    "dataType": "screen-recording-data",
+    "spec": "desktop and mobile screen capture of consented workflows with input events, PII redacted"
+   },
+   {
+    "name": "document images",
+    "dataType": "ocr-document-data",
+    "spec": "synthetic or consented documents, layouts"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "office/document-scanning",
+    "name": "Document scanning and digitisation",
+    "businessType": "Back-office or digitisation agency"
+   },
+   {
+    "key": "office/form-filling-handwritten",
+    "name": "Handwritten form filling",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "office/mailroom-sorting",
+    "name": "Mailroom sorting",
+    "businessType": "Corporate mailroom"
+   },
+   {
+    "key": "office/desk-computer-workflows",
+    "name": "Desk computer workflows",
+    "businessType": "Office teams (consented)"
+   },
+   {
+    "key": "office/cash-counting-simulated",
+    "name": "Cash handling (simulated)",
+    "businessType": "Training institute"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for BPO and back office teams building computer-use agents and document workflows. Large consented workforces suit desk-workflow capture.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside bpo and back office workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Large consented workforces suit desk-workflow capture."
+  },
+  {
+   "q": "What data do bpo and back office AI teams usually request?",
+   "a": "Projects are scoped around computer-use agents and document workflows, usually as screen recordings, document images and egocentric video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 58,
+ "media": {
+  "hero": "/media/seo/seo-ind-bpo-back-office-hero.jpg",
+  "image": "/media/seo/seo-ind-bpo-back-office-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-bpo-back-office-video"
+  }
+ }
+}

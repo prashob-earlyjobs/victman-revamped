@@ -1,3 +1,6 @@
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
+import { mediaUrl } from "@/lib/media";
+
 const features = [
   {
     title: "Scripted tasks",
@@ -66,7 +69,7 @@ function CaptureCard() {
       <div className="relative aspect-video overflow-hidden bg-accent-tint">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/hero/12.jpg"
+          src={mediaUrl("/hero/12.jpg")}
           alt=""
           className="media-vivid h-full w-full object-cover"
           loading="lazy"
@@ -75,6 +78,7 @@ function CaptureCard() {
           <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
           REC 00:42
         </span>
+        <MediaAnnotations ratio={16 / 9} tag="Video · egocentric" />
       </div>
       <dl className="grid grid-cols-2 gap-px border-t border-line bg-line">
         {meta.map((m) => (

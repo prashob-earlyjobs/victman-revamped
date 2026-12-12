@@ -1,0 +1,195 @@
+{
+ "kind": "category",
+ "path": "/data-collection/household",
+ "slug": "household",
+ "number": 35,
+ "name": "Household Chores and Home Activities Data Collection",
+ "primaryKeyword": "household chores home activities data collection",
+ "secondaryKeywords": [
+  "household chores training data",
+  "household chores video dataset India",
+  "egocentric video household chores"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Household Chores and Home Activities Data Collection in India |…",
+ "metaDescription": "Household Chores and Home Activities data collection in India: cleaning, laundry, cooking, tidying and organising inside real homes. 5 tasks, recorded as…",
+ "h1": "Household Chores and Home Activities data collection",
+ "angle": "Hub for 5 household chores and home activities tasks with environments, equipment and consent level (high sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What household chores and home activities data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  },
+  {
+   "href": "/tasks/household/floor-sweeping-mopping",
+   "label": "Floor sweeping and mopping"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  },
+  {
+   "href": "/tasks/household/bed-making-home",
+   "label": "Bed making at home"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/solutions/ai-research-labs",
+   "label": "Data Collection for AI Research Labs"
+  },
+  {
+   "href": "/solutions/humanoid-robot-training-data",
+   "label": "Humanoid Robot Training Data"
+  },
+  {
+   "href": "/solutions/wearables-ar-data",
+   "label": "Data for Smart Glasses and AR Assistants"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Household Chores and Home Activities",
+  "recorded": "cleaning, laundry, cooking, tidying and organising inside real homes",
+  "environments": [
+   "apartments",
+   "independent houses",
+   "shared homes (all with occupant consent)"
+  ],
+  "modalities": [
+   "egocentric video",
+   "hand pose",
+   "audio"
+  ],
+  "equipment": [
+   "head-mounted phone rigs",
+   "chest mounts"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "household/laundry-folding-home",
+    "name": "Home laundry folding",
+    "businessType": "Households (consented)",
+    "environment": "bedrooms and living rooms"
+   },
+   {
+    "key": "household/dishwashing-home",
+    "name": "Home dishwashing",
+    "businessType": "Households (consented)",
+    "environment": "home kitchen sink"
+   },
+   {
+    "key": "household/floor-sweeping-mopping",
+    "name": "Floor sweeping and mopping",
+    "businessType": "Households (consented)",
+    "environment": "home floors"
+   },
+   {
+    "key": "household/tidying-decluttering",
+    "name": "Tidying and decluttering",
+    "businessType": "Households (consented)",
+    "environment": "living rooms and bedrooms"
+   },
+   {
+    "key": "household/bed-making-home",
+    "name": "Bed making at home",
+    "businessType": "Households (consented)",
+    "environment": "bedrooms"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects household chores and home activities data in India: cleaning, laundry, cooking, tidying and organising inside real homes, recorded as egocentric video, hand pose and audio in real apartments and independent houses.",
+ "faqs": [
+  {
+   "q": "What kind of household chores and home activities data can Victaman collect?",
+   "a": "Cleaning, laundry, cooking, tidying and organising inside real homes, recorded as egocentric video, hand pose and audio."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture."
+  }
+ ],
+ "live": true,
+ "rank": 32,
+ "media": {
+  "hero": "/media/seo/seo-dc-household-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-household-env-0.jpg",
+   "/media/seo/seo-dc-household-env-1.jpg",
+   "/media/seo/seo-dc-household-env-2.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-household-video",
+   "taskExplorer": "seo-dc-household-task"
+  }
+ }
+}

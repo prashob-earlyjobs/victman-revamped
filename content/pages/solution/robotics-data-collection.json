@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/robotics-data-collection",
+ "slug": "robotics-data-collection",
+ "number": 488,
+ "name": "Robotics Data Collection",
+ "primaryKeyword": "robotics data collection",
+ "secondaryKeywords": [
+  "egocentric video for robotics companies",
+  "robotics companies data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "robotics companies",
+ "seoTitle": "Robotics Data Collection | Victaman",
+ "metaDescription": "Robotics Data Collection from India for robotics companies: egocentric video; demonstrations; depth, collected with consent and validated against agreed…",
+ "h1": "Robotics Data Collection",
+ "angle": "Problem-first: need human demonstrations of real tasks in real environments",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; demonstrations; depth"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Robotics Data Collection",
+  "buyer": "robotics companies",
+  "problem": "need human demonstrations of real tasks in real environments",
+  "dataMix": [
+   "egocentric video",
+   "demonstrations",
+   "depth"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ]
+ },
+ "directAnswer": "For robotics companies who need human demonstrations of real tasks in real environments, Victaman collects egocentric video, demonstrations and depth in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help robotics companies?",
+   "a": "Robotics companies need human demonstrations of real tasks in real environments. We scope and collect egocentric video, demonstrations and depth in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first robotics data collection delivery contain?",
+   "a": "A pilot batch of egocentric video, demonstrations and depth with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 3,
+ "media": {
+  "hero": "/media/seo/seo-sol-robot-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-robot-origin-0.jpg",
+   "/media/seo/seo-sol-robot-origin-1.jpg",
+   "/media/seo/seo-sol-robot-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-robot-video",
+   "dataMix": "seo-sol-robot-mix"
+  }
+ }
+}

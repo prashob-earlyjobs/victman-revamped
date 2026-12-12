@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/lab/pipetting-sample-prep",
+ "slug": "lab/pipetting-sample-prep",
+ "number": 253,
+ "name": "Pipetting and sample preparation",
+ "primaryKeyword": "pipetting and sample preparation video data",
+ "secondaryKeywords": [
+  "pipetting and sample preparation dataset",
+  "pipetting and sample preparation training data",
+  "pipetting and sample preparation image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Pipetting and sample preparation Data Collection | Victaman",
+ "metaDescription": "Pipetting and sample preparation recorded in real teaching or partner lab settings in India: aspirate, dispense, cap. Scoped per project with consent.",
+ "h1": "Pipetting and sample preparation data collection",
+ "angle": "Step-level protocol for pipetting and sample preparation: Lab-automation demonstrations",
+ "sections": [
+  "Direct answer",
+  "What the pipetting and sample preparation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/tasks/lab/blister-pack-packing",
+   "label": "Blister pack packing"
+  },
+  {
+   "href": "/tasks/lab/microscope-slide-prep",
+   "label": "Microscope slide preparation"
+  },
+  {
+   "href": "/industries/pharmaceuticals",
+   "label": "Pharmaceuticals"
+  },
+  {
+   "href": "/industries/diagnostics-labs",
+   "label": "Diagnostics and Research Labs"
+  },
+  {
+   "href": "/industries/chemicals",
+   "label": "Chemicals and Materials"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Laboratory and Pharmaceutical Operations",
+ "data": {
+  "name": "Pipetting and sample preparation",
+  "category": {
+   "slug": "lab",
+   "name": "Laboratory and Pharmaceutical Operations"
+  },
+  "businessType": "Teaching or partner lab",
+  "environment": "lab bench",
+  "objects": [
+   "pipettes",
+   "tubes",
+   "racks"
+  ],
+  "steps": [
+   "aspirate",
+   "dispense",
+   "cap",
+   "label"
+  ],
+  "captureNote": "Lab-automation demonstrations",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records pipetting and sample preparation in real teaching or partner lab settings in India (lab bench): aspirate, dispense, cap and label.",
+ "faqs": [
+  {
+   "q": "What does one episode of pipetting and sample preparation data look like?",
+   "a": "One episode covers the full activity from start to finish: aspirate, dispense, cap and label. It is recorded as video and images, with pipettes, tubes and racks in frame."
+  },
+  {
+   "q": "Where is pipetting and sample preparation recorded?",
+   "a": "In real teaching or partner lab settings in India, typically a lab bench."
+  },
+  {
+   "q": "Is pipetting and sample preparation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 35,
+ "media": {
+  "hero": "/media/seo/seo-task-lab-pipetting-sample-prep-hero.jpg",
+  "objects": "/media/seo/seo-task-pipetting-sample-prep-objects.jpg",
+  "videos": {
+   "main": "seo-task-lab-pipetting-sample-prep-video"
+  }
+ }
+}

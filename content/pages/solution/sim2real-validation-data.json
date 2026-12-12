@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/sim2real-validation-data",
+ "slug": "sim2real-validation-data",
+ "number": 489,
+ "name": "Sim-to-Real Validation Data",
+ "primaryKeyword": "sim-to-real validation data",
+ "secondaryKeywords": [
+  "demonstrations for sim2real researchers",
+  "sim2real researchers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "sim2real researchers",
+ "seoTitle": "Sim-to-Real Validation Data | Victaman",
+ "metaDescription": "Sim-to-Real Validation Data from India for sim2real researchers: demonstrations; scans, collected with consent and validated against agreed criteria.",
+ "h1": "Sim-to-Real Validation Data",
+ "angle": "Problem-first: need matched real episodes for simulated tasks",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "demonstrations; scans"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Sim-to-Real Validation Data",
+  "buyer": "sim2real researchers",
+  "problem": "need matched real episodes for simulated tasks",
+  "dataMix": [
+   "demonstrations",
+   "scans"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ]
+ },
+ "directAnswer": "For sim2real researchers who need matched real episodes for simulated tasks, Victaman collects demonstrations and scans in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help sim2real researchers?",
+   "a": "Sim2real researchers need matched real episodes for simulated tasks. We scope and collect demonstrations and scans in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first sim-to-real validation data delivery contain?",
+   "a": "A pilot batch of demonstrations and scans with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 56,
+ "media": {
+  "hero": "/media/seo/seo-sol-sim2real-validation-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-sim2real-validation-data-origin-0.jpg",
+   "/media/seo/seo-sol-sim2real-validation-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-sim2real-validation-data-video",
+   "dataMix": "seo-sol-sim2real-validation-data-mix"
+  }
+ }
+}

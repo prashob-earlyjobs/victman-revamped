@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/model-evaluation-test-sets",
+ "slug": "model-evaluation-test-sets",
+ "number": 477,
+ "name": "Held-Out Evaluation Test Sets",
+ "primaryKeyword": "held-out evaluation test sets",
+ "secondaryKeywords": [
+  "any modality for model evaluation teams",
+  "model evaluation teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "model evaluation teams",
+ "seoTitle": "Held-Out Evaluation Test Sets | Victaman",
+ "metaDescription": "Held-Out Evaluation Test Sets from India for model evaluation teams: any modality, collected with consent and validated against agreed criteria.",
+ "h1": "Held-Out Evaluation Test Sets",
+ "angle": "Problem-first: need fresh, never-published test data",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "any modality"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Held-Out Evaluation Test Sets",
+  "buyer": "model evaluation teams",
+  "problem": "need fresh, never-published test data",
+  "dataMix": [
+   "any modality"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For model evaluation teams who need fresh, never-published test data, Victaman collects any modality in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help model evaluation teams?",
+   "a": "Model evaluation teams need fresh, never-published test data. We scope and collect any modality in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first held-out evaluation test sets delivery contain?",
+   "a": "A pilot batch of any modality with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 58,
+ "media": {
+  "hero": "/media/seo/seo-sol-model-evaluation-test-sets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-model-evaluation-test-sets-origin-0.jpg",
+   "/media/seo/seo-sol-model-evaluation-test-sets-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-model-evaluation-test-sets-video",
+   "dataMix": "seo-sol-model-evaluation-test-sets-mix"
+  }
+ }
+}

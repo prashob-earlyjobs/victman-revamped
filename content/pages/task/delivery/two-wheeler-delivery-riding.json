@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/delivery/two-wheeler-delivery-riding",
+ "slug": "delivery/two-wheeler-delivery-riding",
+ "number": 160,
+ "name": "Two-wheeler delivery riding",
+ "primaryKeyword": "two-wheeler delivery riding video data",
+ "secondaryKeywords": [
+  "two-wheeler delivery riding dataset",
+  "two-wheeler delivery riding training data",
+  "egocentric two-wheeler delivery riding video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Two-wheeler delivery riding Data Collection | Victaman",
+ "metaDescription": "Two-wheeler delivery riding recorded in real delivery partner settings in India: navigate route, handle traffic, park. Scoped per project with consent.",
+ "h1": "Two-wheeler delivery riding data collection",
+ "angle": "Step-level protocol for two-wheeler delivery riding: Dense mixed traffic data with GPS and IMU",
+ "sections": [
+  "Direct answer",
+  "What the two-wheeler delivery riding activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "helmet video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/tasks/delivery/parcel-delivery-handover",
+   "label": "Parcel delivery and handover"
+  },
+  {
+   "href": "/tasks/delivery/food-delivery-pickup",
+   "label": "Food order pickup at restaurant"
+  },
+  {
+   "href": "/tasks/delivery/field-technician-visit",
+   "label": "Field technician installation visit"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Delivery, Last-Mile and Field Service",
+ "data": {
+  "name": "Two-wheeler delivery riding",
+  "category": {
+   "slug": "delivery",
+   "name": "Delivery, Last-Mile and Field Service"
+  },
+  "businessType": "Delivery partner",
+  "environment": "city roads",
+  "objects": [
+   "scooter",
+   "helmet camera",
+   "GPS"
+  ],
+  "steps": [
+   "navigate route",
+   "handle traffic",
+   "park"
+  ],
+  "captureNote": "Dense mixed traffic data with GPS and IMU",
+  "source": "Expansion",
+  "equipment": [
+   "helmet cameras",
+   "smartphones",
+   "GPS loggers"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records two-wheeler delivery riding in real delivery partner settings in India (city roads): navigate route, handle traffic and park.",
+ "faqs": [
+  {
+   "q": "What does one episode of two-wheeler delivery riding data look like?",
+   "a": "One episode covers the full activity from start to finish: navigate route, handle traffic and park. It is recorded as helmet video and egocentric video, with scooter, helmet camera and GPS in frame."
+  },
+  {
+   "q": "Where is two-wheeler delivery riding recorded?",
+   "a": "In real delivery partner settings in India, typically a city roads."
+  },
+  {
+   "q": "Is two-wheeler delivery riding collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 117,
+ "media": {
+  "hero": "/media/seo/seo-task-delivery-two-wheeler-delivery-riding-hero.jpg",
+  "objects": "/media/seo/seo-task-two-wheeler-delivery-riding-objects.jpg",
+  "videos": {
+   "main": "seo-task-delivery-two-wheeler-delivery-riding-video"
+  }
+ }
+}

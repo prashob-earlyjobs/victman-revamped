@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/healthcare/pharmacy-dispensing",
+ "slug": "healthcare/pharmacy-dispensing",
+ "number": 211,
+ "name": "Pharmacy shelf picking and dispensing",
+ "primaryKeyword": "pharmacy shelf picking and dispensing video data",
+ "secondaryKeywords": [
+  "pharmacy shelf picking and dispensing dataset",
+  "pharmacy shelf picking and dispensing training data",
+  "pharmacy shelf picking and dispensing image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Pharmacy shelf picking and dispensing Data Collection | Victaman",
+ "metaDescription": "Pharmacy shelf picking and dispensing recorded in real retail pharmacy settings in India: read prescription (redacted), locate SKU, pick. Scoped per project…",
+ "h1": "Pharmacy shelf picking and dispensing data collection",
+ "angle": "Step-level protocol for pharmacy shelf picking and dispensing: No patient identifiers may be captured",
+ "sections": [
+  "Direct answer",
+  "What the pharmacy shelf picking and dispensing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/tasks/healthcare/hospital-supply-restocking",
+   "label": "Hospital supply restocking"
+  },
+  {
+   "href": "/tasks/healthcare/instrument-tray-prep-simulated",
+   "label": "Surgical instrument tray preparation (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/wheelchair-assistance-simulated",
+   "label": "Mobility assistance (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/hand-hygiene-ppe-donning",
+   "label": "Hand hygiene and PPE donning"
+  },
+  {
+   "href": "/industries/hospitals",
+   "label": "Hospitals (Non-Clinical Operations)"
+  },
+  {
+   "href": "/industries/care-training",
+   "label": "Care and Nursing Training"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Healthcare and Life Sciences",
+ "data": {
+  "name": "Pharmacy shelf picking and dispensing",
+  "category": {
+   "slug": "healthcare",
+   "name": "Healthcare and Life Sciences"
+  },
+  "businessType": "Retail pharmacy",
+  "environment": "pharmacy counter",
+  "objects": [
+   "medicine packs",
+   "shelves"
+  ],
+  "steps": [
+   "read prescription (redacted)",
+   "locate SKU",
+   "pick",
+   "pack"
+  ],
+  "captureNote": "No patient identifiers may be captured",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records pharmacy shelf picking and dispensing in real retail pharmacy settings in India (pharmacy counter): read prescription (redacted), locate SKU, pick and pack.",
+ "faqs": [
+  {
+   "q": "What does one episode of pharmacy shelf picking and dispensing data look like?",
+   "a": "One episode covers the full activity from start to finish: read prescription (redacted), locate SKU, pick and pack. It is recorded as video and images, with medicine packs and shelves in frame."
+  },
+  {
+   "q": "Where is pharmacy shelf picking and dispensing recorded?",
+   "a": "In real retail pharmacy settings in India, typically a pharmacy counter."
+  },
+  {
+   "q": "Is pharmacy shelf picking and dispensing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 96,
+ "media": {
+  "hero": "/media/seo/seo-task-healthcare-pharmacy-dispensing-hero.jpg",
+  "objects": "/media/seo/seo-task-pharmacy-dispensing-objects.jpg",
+  "videos": {
+   "main": "seo-task-healthcare-pharmacy-dispensing-video"
+  }
+ }
+}

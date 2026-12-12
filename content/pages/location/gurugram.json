@@ -1,0 +1,102 @@
+{
+ "kind": "location",
+ "path": "/locations/gurugram",
+ "slug": "gurugram",
+ "number": 389,
+ "name": "Gurugram",
+ "primaryKeyword": "data collection gurugram",
+ "secondaryKeywords": [
+  "AI data collection gurugram",
+  "video data collection gurugram",
+  "hindi speech data gurugram"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Gurugram | Victaman",
+ "metaDescription": "Real-world AI data collection in Gurugram: automotive (Manesar), corporate offices; speech in Hindi, Haryanvi.",
+ "h1": "AI data collection in Gurugram",
+ "angle": "City page anchored on real clusters: automotive (Manesar)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Gurugram, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/haryana",
+   "label": "Haryana"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Haryana",
+ "data": {
+  "name": "Gurugram",
+  "type": "city",
+  "parent": {
+   "slug": "haryana",
+   "name": "Haryana"
+  },
+  "clusters": [
+   "automotive (Manesar)",
+   "corporate offices",
+   "logistics"
+  ],
+  "languages": [
+   "Hindi",
+   "Haryanvi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Gurugram, around automotive (Manesar), corporate offices, logistics; speech projects can cover Hindi and Haryanvi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Gurugram?",
+   "a": "Partner coverage in Gurugram is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Gurugram?",
+   "a": "Work linked to automotive (Manesar), corporate offices, logistics, plus speech in Hindi and Haryanvi."
+  }
+ ],
+ "live": true,
+ "rank": 41,
+ "media": {
+  "hero": "/media/seo/seo-loc-gurugram-hero.jpg",
+  "cluster": "/media/seo/seo-loc-gurugram-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-gurugram-task-0.jpg",
+   "/media/seo/seo-loc-gurugram-task-1.jpg",
+   "/media/seo/seo-loc-gurugram-task-2.jpg",
+   "/media/seo/seo-loc-gurugram-task-3.jpg"
+  ]
+ }
+}

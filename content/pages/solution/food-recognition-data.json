@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/food-recognition-data",
+ "slug": "food-recognition-data",
+ "number": 459,
+ "name": "Food Recognition Data",
+ "primaryKeyword": "food recognition data",
+ "secondaryKeywords": [
+  "food images for nutrition and food AI teams",
+  "nutrition and food AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "nutrition and food AI teams",
+ "seoTitle": "Food Recognition Data | Victaman",
+ "metaDescription": "Food Recognition Data from India for nutrition and food AI teams: food images, collected with consent and validated against agreed criteria.",
+ "h1": "Food Recognition Data",
+ "angle": "Problem-first: need regional dishes photographed consistently",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "food images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Food Recognition Data",
+  "buyer": "nutrition and food AI teams",
+  "problem": "need regional dishes photographed consistently",
+  "dataMix": [
+   "food images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   }
+  ]
+ },
+ "directAnswer": "For nutrition and food AI teams who need regional dishes photographed consistently, Victaman collects food images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help nutrition and food AI teams?",
+   "a": "Nutrition and food AI teams need regional dishes photographed consistently. We scope and collect food images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first food recognition data delivery contain?",
+   "a": "A pilot batch of food images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 37,
+ "media": {
+  "hero": "/media/seo/seo-sol-food-recognition-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-food-recognition-data-origin-0.jpg",
+   "/media/seo/seo-sol-food-recognition-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-food-recognition-data-video",
+   "dataMix": "seo-sol-food-recognition-data-mix"
+  }
+ }
+}

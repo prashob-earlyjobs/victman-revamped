@@ -1,0 +1,100 @@
+{
+ "kind": "solution",
+ "path": "/solutions/code-mixed-speech-data",
+ "slug": "code-mixed-speech-data",
+ "number": 444,
+ "name": "Code-Mixed Speech Data",
+ "primaryKeyword": "code-mixed speech data",
+ "secondaryKeywords": [
+  "speech for conversational AI teams",
+  "conversational AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "conversational AI teams",
+ "seoTitle": "Code-Mixed Speech Data | Victaman",
+ "metaDescription": "Code-Mixed Speech Data from India for conversational AI teams: speech; tagged transcripts, collected with consent and validated against agreed criteria.",
+ "h1": "Code-Mixed Speech Data",
+ "angle": "Problem-first: need natural Hinglish and other mixed speech",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech; tagged transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Code-Mixed Speech Data",
+  "buyer": "conversational AI teams",
+  "problem": "need natural Hinglish and other mixed speech",
+  "dataMix": [
+   "speech",
+   "tagged transcripts"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For conversational AI teams who need natural Hinglish and other mixed speech, Victaman collects speech and tagged transcripts in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help conversational AI teams?",
+   "a": "Conversational AI teams need natural Hinglish and other mixed speech. We scope and collect speech and tagged transcripts in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first code-mixed speech data delivery contain?",
+   "a": "A pilot batch of speech and tagged transcripts with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 28,
+ "media": {
+  "hero": "/media/seo/seo-sol-code-mixed-speech-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-code-mixed-speech-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-code-mixed-speech-data-video",
+   "dataMix": "seo-sol-code-mixed-speech-data-mix"
+  }
+ }
+}

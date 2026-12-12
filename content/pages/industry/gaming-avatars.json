@@ -1,0 +1,211 @@
+{
+ "kind": "industry",
+ "path": "/industries/gaming-avatars",
+ "slug": "gaming-avatars",
+ "number": 92,
+ "name": "Gaming, Animation and Avatars",
+ "primaryKeyword": "gaming, animation and avatars AI training data",
+ "secondaryKeywords": [
+  "gaming, animation and avatars data collection",
+  "gaming, animation and avatars computer vision data",
+  "AI data for gaming, animation and avatars"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in gaming, animation and avatars",
+ "seoTitle": "AI Training Data for Gaming, Animation and Avatars | Victaman",
+ "metaDescription": "Real-world AI training data for gaming, animation and avatars: motion and gesture data for character animation. Collected in India with consent and QA.",
+ "h1": "AI training data for gaming, animation and avatars",
+ "angle": "Buyer-industry view: motion and gesture data for character animation; India context: partner mocap studios available on request",
+ "sections": [
+  "Direct answer",
+  "What Gaming, Animation and Avatars teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "3D pose",
+  "marker/markerless mocap"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/tasks/motion-capture/full-body-mocap",
+   "label": "Full-body motion capture"
+  },
+  {
+   "href": "/tasks/motion-capture/markerless-multiview",
+   "label": "Markerless multi-view capture"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  },
+  {
+   "href": "/tasks/sports/gym-equipment-setup",
+   "label": "Gym equipment setup and handling"
+  },
+  {
+   "href": "/tasks/sports/exercise-form-recording",
+   "label": "Exercise form recording"
+  },
+  {
+   "href": "/solutions/humanoid-robot-training-data",
+   "label": "Humanoid Robot Training Data"
+  },
+  {
+   "href": "/solutions/simulation-reference-data",
+   "label": "Real-World Reference Data for Simulation Teams"
+  },
+  {
+   "href": "/solutions/hand-pose-datasets",
+   "label": "Hand Pose Datasets"
+  },
+  {
+   "href": "/solutions/full-body-motion-datasets",
+   "label": "Full-Body Motion Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Gaming, Animation and Avatars",
+  "buyersBuild": "motion and gesture data for character animation",
+  "goals": [
+   "motion",
+   "gesture data for character animation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   },
+   {
+    "slug": "sports",
+    "name": "Sports, Fitness and Recreation"
+   }
+  ],
+  "indiaContext": "partner mocap studios available on request",
+  "modalities": [
+   "3D pose",
+   "marker/markerless mocap",
+   "IMU suits",
+   "multi-view video",
+   "pose data",
+   "IMU"
+  ],
+  "modalityInfo": [
+   {
+    "name": "3D pose",
+    "dataType": "pose-data",
+    "spec": "keypoint sets (body, hand"
+   },
+   {
+    "name": "marker/markerless mocap",
+    "dataType": "motion-capture-data",
+    "spec": "marker or markerless, 100+ Hz optical where available"
+   },
+   {
+    "name": "IMU suits",
+    "dataType": "motion-capture-data",
+    "spec": "marker or markerless, 100+ Hz optical where available"
+   },
+   {
+    "name": "multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "pose data",
+    "dataType": "pose-data",
+    "spec": "keypoint sets (body, hand"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "sports/gym-equipment-setup",
+    "name": "Gym equipment setup and handling",
+    "businessType": "Gym"
+   },
+   {
+    "key": "sports/exercise-form-recording",
+    "name": "Exercise form recording",
+    "businessType": "Gym or fitness studio"
+   },
+   {
+    "key": "sports/sports-ground-maintenance",
+    "name": "Sports ground maintenance",
+    "businessType": "Sports academy"
+   },
+   {
+    "key": "motion-capture/full-body-mocap",
+    "name": "Full-body motion capture",
+    "businessType": "Partner mocap studio"
+   },
+   {
+    "key": "motion-capture/markerless-multiview",
+    "name": "Markerless multi-view capture",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "motion-capture/hand-pose-capture",
+    "name": "Hand pose capture",
+    "businessType": "Demonstration studio"
+   },
+   {
+    "key": "motion-capture/object-6dof-tracking",
+    "name": "Object 6-DoF tracking",
+    "businessType": "Demonstration studio"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for gaming, animation and avatars teams building motion and gesture data for character animation. Partner mocap studios available on request.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside gaming, animation and avatars workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Partner mocap studios available on request."
+  },
+  {
+   "q": "What data do gaming, animation and avatars AI teams usually request?",
+   "a": "Projects are scoped around motion and gesture data for character animation, usually as 3D pose, marker/markerless mocap, IMU suits and multi-view video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 68,
+ "media": {
+  "hero": "/media/seo/seo-ind-gaming-avatars-hero.jpg",
+  "image": "/media/seo/seo-ind-gaming-avatars-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-gaming-avatars-video"
+  }
+ }
+}

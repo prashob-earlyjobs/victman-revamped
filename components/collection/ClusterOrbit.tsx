@@ -1,5 +1,7 @@
 "use client";
 
+import { mediaUrl } from "@/lib/media";
+import { placeholderSrc } from "@/lib/placeholder";
 import {
   useEffect,
   useId,
@@ -20,6 +22,8 @@ export type ClusterOrbitCluster = {
   label: string;
   count: number;
   solutions: ClusterOrbitSolution[];
+  /** Tile image; falls back to a placeholder. */
+  image?: string;
 };
 
 function capitalise(s: string) {
@@ -115,7 +119,7 @@ function ClusterTile({
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="https://placehold.co/400x400?text=img"
+        src={mediaUrl(cluster.image ?? placeholderSrc(400, 400))}
         alt=""
         className={`${styles.tileImg} media-vivid`}
         loading="lazy"

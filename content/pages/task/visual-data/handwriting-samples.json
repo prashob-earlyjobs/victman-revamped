@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/visual-data/handwriting-samples",
+ "slug": "visual-data/handwriting-samples",
+ "number": 314,
+ "name": "Handwriting sample collection",
+ "primaryKeyword": "handwriting sample collection video data",
+ "secondaryKeywords": [
+  "handwriting sample collection dataset",
+  "handwriting sample collection training data",
+  "handwriting sample collection image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Handwriting sample collection Data Collection | Victaman",
+ "metaDescription": "Handwriting sample collection recorded in real consented writers settings in India: write prompted text, scan, tag script. Scoped per project with consent.",
+ "h1": "Handwriting sample collection data collection",
+ "angle": "Step-level protocol for handwriting sample collection: Indic-script handwriting",
+ "sections": [
+  "Direct answer",
+  "What the handwriting sample collection activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/insurance-claims",
+   "label": "Insurance Claims"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Image, Video and Visual Data",
+ "data": {
+  "name": "Handwriting sample collection",
+  "category": {
+   "slug": "visual-data",
+   "name": "Image, Video and Visual Data"
+  },
+  "businessType": "Consented writers",
+  "environment": "desks",
+  "objects": [
+   "forms",
+   "pens",
+   "scanner"
+  ],
+  "steps": [
+   "write prompted text",
+   "scan",
+   "tag script"
+  ],
+  "captureNote": "Indic-script handwriting",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "mirrorless cameras",
+   "lighting kits"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records handwriting sample collection in real consented writers settings in India (desks): write prompted text, scan and tag script.",
+ "faqs": [
+  {
+   "q": "What does one episode of handwriting sample collection data look like?",
+   "a": "One episode covers the full activity from start to finish: write prompted text, scan and tag script. It is recorded as images and video, with forms, pens and scanner in frame."
+  },
+  {
+   "q": "Where is handwriting sample collection recorded?",
+   "a": "In real consented writers settings in India, typically a desks."
+  },
+  {
+   "q": "Is handwriting sample collection collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 176,
+ "media": {
+  "hero": "/media/seo/seo-task-visual-data-handwriting-samples-hero.jpg",
+  "objects": "/media/seo/seo-task-handwriting-samples-objects.jpg",
+  "videos": {
+   "main": "seo-task-visual-data-handwriting-samples-video"
+  }
+ }
+}

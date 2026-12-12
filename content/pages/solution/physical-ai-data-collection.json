@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/physical-ai-data-collection",
+ "slug": "physical-ai-data-collection",
+ "number": 480,
+ "name": "Physical AI Data Collection",
+ "primaryKeyword": "physical ai data collection",
+ "secondaryKeywords": [
+  "egocentric video for physical AI developers",
+  "physical AI developers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "physical AI developers",
+ "seoTitle": "Physical AI Data Collection | Victaman",
+ "metaDescription": "Physical AI Data Collection from India for physical AI developers: egocentric video; sensor; multimodal, collected with consent and validated against agreed…",
+ "h1": "Physical AI Data Collection",
+ "angle": "Problem-first: need grounded data on how people act in the physical world",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; sensor; multimodal"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/tasks/robotics/failure-recovery-demos",
+   "label": "Failure and recovery demonstrations"
+  },
+  {
+   "href": "/tasks/sensor/multisensor-sync-recording",
+   "label": "Time-synchronised multi-sensor recording"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Physical AI Data Collection",
+  "buyer": "physical AI developers",
+  "problem": "need grounded data on how people act in the physical world",
+  "dataMix": [
+   "egocentric video",
+   "sensor",
+   "multimodal"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ]
+ },
+ "directAnswer": "For physical AI developers who need grounded data on how people act in the physical world, Victaman collects egocentric video, sensor and multimodal in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help physical AI developers?",
+   "a": "Physical AI developers need grounded data on how people act in the physical world. We scope and collect egocentric video, sensor and multimodal in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first physical ai data collection delivery contain?",
+   "a": "A pilot batch of egocentric video, sensor and multimodal with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 5,
+ "media": {
+  "hero": "/media/seo/seo-sol-physical-ai-data-collection-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-physical-ai-data-collection-origin-0.jpg",
+   "/media/seo/seo-sol-physical-ai-data-collection-origin-1.jpg",
+   "/media/seo/seo-sol-physical-ai-data-collection-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-physical-ai-data-collection-video",
+   "dataMix": "seo-sol-physical-ai-data-collection-mix"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/handwriting-data",
+ "slug": "handwriting-data",
+ "number": 339,
+ "name": "Handwriting Data",
+ "primaryKeyword": "handwriting data collection",
+ "secondaryKeywords": [
+  "handwriting dataset",
+  "handwriting training data",
+  "handwriting India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Handwriting Data Collection in India | Victaman",
+ "metaDescription": "Handwriting Data collected in India: prompted text across scripts, pens and paper types, 300–600 dpi scans. Delivered as PNG/TIFF with ground-truth text.",
+ "h1": "Handwriting Data collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Handwriting Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Handwriting Data",
+  "group": "modality",
+  "spec": [
+   "prompted text across scripts",
+   "pens and paper types",
+   "300–600 dpi scans"
+  ],
+  "specText": "prompted text across scripts, pens and paper types, 300–600 dpi scans",
+  "equipment": [
+   "scanners",
+   "smartphones"
+  ],
+  "delivery": "PNG/TIFF with ground-truth text",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects handwriting data in India to your specification: prompted text across scripts, pens and paper types, 300–600 dpi scans. Delivered as PNG/TIFF with ground-truth text.",
+ "faqs": [
+  {
+   "q": "What specification do you use for handwriting data?",
+   "a": "Prompted text across scripts, pens and paper types, 300–600 dpi scans. Equipment is usually scanners or smartphones. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is handwriting data delivered?",
+   "a": "PNG/TIFF with ground-truth text."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 7,
+ "media": {
+  "hero": "/media/seo/seo-dt-handwriting-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-handwriting-data-video",
+   "rig": "seo-dt-handwriting-data-rig"
+  }
+ }
+}

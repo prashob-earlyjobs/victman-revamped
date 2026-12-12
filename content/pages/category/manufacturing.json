@@ -1,0 +1,247 @@
+{
+ "kind": "category",
+ "path": "/data-collection/manufacturing",
+ "slug": "manufacturing",
+ "number": 42,
+ "name": "Manufacturing and Industrial Operations Data Collection",
+ "primaryKeyword": "manufacturing industrial operations data collection",
+ "secondaryKeywords": [
+  "manufacturing training data",
+  "manufacturing video dataset India",
+  "egocentric video manufacturing"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Manufacturing and Industrial Operations Data Collection in…",
+ "metaDescription": "Manufacturing and Industrial Operations data collection in India: assembly, machine tending, packaging and maintenance on production floors. 5 tasks…",
+ "h1": "Manufacturing and Industrial Operations data collection",
+ "angle": "Hub for 5 manufacturing and industrial operations tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What manufacturing and industrial operations data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed multi-view video",
+  "depth"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/industries/process-manufacturing",
+   "label": "Process Manufacturing"
+  },
+  {
+   "href": "/industries/printing-packaging",
+   "label": "Printing and Packaging"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  },
+  {
+   "href": "/data-types/depth-camera-data",
+   "label": "Depth Camera (RGB-D) Data"
+  },
+  {
+   "href": "/data-types/imu-sensor-data",
+   "label": "IMU Sensor Data"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Manufacturing and Industrial Operations",
+  "recorded": "assembly, machine tending, packaging and maintenance on production floors",
+  "environments": [
+   "MSME units",
+   "contract manufacturers",
+   "assembly cells",
+   "packaging lines",
+   "maintenance bays"
+  ],
+  "modalities": [
+   "egocentric video",
+   "fixed multi-view video",
+   "depth",
+   "IMU"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "overhead fixed cameras",
+   "RGB-D cameras",
+   "wrist IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team",
+    "environment": "machines and HVAC units"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor",
+    "environment": "assembly bench or site"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit",
+    "environment": "packing tables"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory",
+    "environment": "packing line"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop",
+    "environment": "CNC cell"
+   }
+  ],
+  "where": [
+   {
+    "slug": "andhra-pradesh",
+    "name": "Andhra Pradesh",
+    "type": "state",
+    "cluster": "electronics and manufacturing (Sri City)"
+   },
+   {
+    "slug": "uttarakhand",
+    "name": "Uttarakhand",
+    "type": "state",
+    "cluster": "manufacturing (Haridwar, Pantnagar)"
+   },
+   {
+    "slug": "agra",
+    "name": "Agra",
+    "type": "city",
+    "cluster": "footwear manufacturing"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects manufacturing and industrial operations data in India: assembly, machine tending, packaging and maintenance on production floors, recorded as egocentric video, fixed multi-view video and depth in real MSME units and contract manufacturers.",
+ "faqs": [
+  {
+   "q": "What kind of manufacturing and industrial operations data can Victaman collect?",
+   "a": "Assembly, machine tending, packaging and maintenance on production floors, recorded as egocentric video, fixed multi-view video, depth and IMU."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 1,
+ "media": {
+  "hero": "/media/seo/seo-dc-manufacturing-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-manufacturing-env-0.jpg",
+   "/media/seo/seo-dc-manufacturing-env-1.jpg",
+   "/media/seo/seo-dc-manufacturing-env-2.jpg",
+   "/media/seo/seo-dc-manufacturing-env-3.jpg",
+   "/media/seo/seo-dc-manufacturing-env-4.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-manufacturing-video",
+   "taskExplorer": "seo-dc-manufacturing-task"
+  }
+ }
+}

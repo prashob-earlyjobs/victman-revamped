@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/humanoid-robot-training-data",
+ "slug": "humanoid-robot-training-data",
+ "number": 468,
+ "name": "Humanoid Robot Training Data",
+ "primaryKeyword": "humanoid robot training data",
+ "secondaryKeywords": [
+  "egocentric video for humanoid robotics companies",
+  "humanoid robotics companies data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "humanoid robotics companies",
+ "seoTitle": "Humanoid Robot Training Data | Victaman",
+ "metaDescription": "Humanoid Robot Training Data from India for humanoid robotics companies: egocentric video; motion; demonstrations, collected with consent and validated…",
+ "h1": "Humanoid Robot Training Data",
+ "angle": "Problem-first: need whole-body and bimanual task data across homes and workplaces",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; motion; demonstrations"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  },
+  {
+   "href": "/tasks/household/bed-making-home",
+   "label": "Bed making at home"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Humanoid Robot Training Data",
+  "buyer": "humanoid robotics companies",
+  "problem": "need whole-body and bimanual task data across homes and workplaces",
+  "dataMix": [
+   "egocentric video",
+   "motion",
+   "demonstrations"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   }
+  ]
+ },
+ "directAnswer": "For humanoid robotics companies who need whole-body and bimanual task data across homes and workplaces, Victaman collects egocentric video, motion and demonstrations in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help humanoid robotics companies?",
+   "a": "Humanoid robotics companies need whole-body and bimanual task data across homes and workplaces. We scope and collect egocentric video, motion and demonstrations in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first humanoid robot training data delivery contain?",
+   "a": "A pilot batch of egocentric video, motion and demonstrations with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 4,
+ "media": {
+  "hero": "/media/seo/seo-sol-humanoid-robot-training-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-humanoid-robot-training-data-origin-0.jpg",
+   "/media/seo/seo-sol-humanoid-robot-training-data-origin-1.jpg",
+   "/media/seo/seo-sol-humanoid-robot-training-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-humanoid-robot-training-data-video",
+   "dataMix": "seo-sol-humanoid-robot-training-data-mix"
+  }
+ }
+}

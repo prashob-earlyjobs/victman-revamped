@@ -1,0 +1,86 @@
+{
+ "kind": "location",
+ "path": "/locations/karur",
+ "slug": "karur",
+ "number": 404,
+ "name": "Karur",
+ "primaryKeyword": "data collection karur",
+ "secondaryKeywords": [
+  "AI data collection karur",
+  "video data collection karur",
+  "tamil speech data karur"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Karur | Victaman",
+ "metaDescription": "Real-world AI data collection in Karur: home textiles, bus body building; speech in Tamil.",
+ "h1": "AI data collection in Karur",
+ "angle": "City page anchored on real clusters: home textiles",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Karur, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/tamil-nadu",
+   "label": "Tamil Nadu"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/tamil-speech-data",
+   "label": "Tamil Speech Data"
+  }
+ ],
+ "parent": "Tamil Nadu",
+ "data": {
+  "name": "Karur",
+  "type": "city",
+  "parent": {
+   "slug": "tamil-nadu",
+   "name": "Tamil Nadu"
+  },
+  "clusters": [
+   "home textiles",
+   "bus body building",
+   "AI data operations"
+  ],
+  "languages": [
+   "Tamil"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Karur, around home textiles, bus body building, AI data operations; speech projects can cover Tamil.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Karur?",
+   "a": "Partner coverage in Karur is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Karur?",
+   "a": "Work linked to home textiles, bus body building, AI data operations, plus speech in Tamil."
+  }
+ ],
+ "live": true,
+ "rank": 59,
+ "media": {
+  "hero": "/media/seo/seo-loc-karur-hero.jpg",
+  "cluster": "/media/seo/seo-loc-karur-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-karur-task-0.jpg"
+  ]
+ }
+}

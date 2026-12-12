@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/woodworking/wood-planing-shaping",
+ "slug": "woodworking/wood-planing-shaping",
+ "number": 325,
+ "name": "Wood planing and shaping",
+ "primaryKeyword": "wood planing and shaping video data",
+ "secondaryKeywords": [
+  "wood planing and shaping dataset",
+  "wood planing and shaping training data",
+  "egocentric wood planing and shaping video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Wood planing and shaping Data Collection | Victaman",
+ "metaDescription": "Wood planing and shaping recorded in real carpentry workshop settings in India: secure stock, plane, shape. Scoped per project with consent.",
+ "h1": "Wood planing and shaping data collection",
+ "angle": "Step-level protocol for wood planing and shaping: Force-modulated tool use",
+ "sections": [
+  "Direct answer",
+  "What the wood planing and shaping activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/tasks/woodworking/painting-priming",
+   "label": "Painting and priming"
+  },
+  {
+   "href": "/tasks/woodworking/general-woodworking",
+   "label": "Woodworking"
+  },
+  {
+   "href": "/tasks/woodworking/wood-carving-sawing",
+   "label": "Wood carving and sawing"
+  },
+  {
+   "href": "/tasks/woodworking/furniture-assembly",
+   "label": "Furniture assembly"
+  },
+  {
+   "href": "/industries/furniture",
+   "label": "Furniture"
+  },
+  {
+   "href": "/industries/steel-metals",
+   "label": "Steel and Metals"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Woodworking and Fabrication",
+ "data": {
+  "name": "Wood planing and shaping",
+  "category": {
+   "slug": "woodworking",
+   "name": "Woodworking and Fabrication"
+  },
+  "businessType": "Carpentry workshop",
+  "environment": "workbench",
+  "objects": [
+   "hand plane",
+   "spokeshave",
+   "rasp"
+  ],
+  "steps": [
+   "secure stock",
+   "plane",
+   "shape",
+   "check flatness"
+  ],
+  "captureNote": "Force-modulated tool use",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera with dust protection",
+   "tripod cameras"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Fabrication and Woodworking",
+   "task": "Wood planing and shaping"
+  }
+ },
+ "directAnswer": "Victaman records wood planing and shaping in real carpentry workshop settings in India (workbench): secure stock, plane, shape and check flatness.",
+ "faqs": [
+  {
+   "q": "What does one episode of wood planing and shaping data look like?",
+   "a": "One episode covers the full activity from start to finish: secure stock, plane, shape and check flatness. It is recorded as egocentric video and third-person video, with hand plane, spokeshave and rasp in frame."
+  },
+  {
+   "q": "Where is wood planing and shaping recorded?",
+   "a": "In real carpentry workshop settings in India, typically a workbench."
+  },
+  {
+   "q": "Is wood planing and shaping collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 135,
+ "media": {
+  "hero": "/media/seo/seo-task-woodworking-wood-planing-shaping-hero.jpg",
+  "objects": "/media/seo/seo-task-wood-planing-shaping-objects.jpg",
+  "videos": {
+   "main": "seo-task-woodworking-wood-planing-shaping-video"
+  }
+ }
+}

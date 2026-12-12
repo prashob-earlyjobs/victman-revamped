@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/car-interior-vacuuming",
+ "slug": "automotive/car-interior-vacuuming",
+ "number": 135,
+ "name": "Car interior vacuuming",
+ "primaryKeyword": "car interior vacuuming video data",
+ "secondaryKeywords": [
+  "car interior vacuuming dataset",
+  "car interior vacuuming training data",
+  "egocentric car interior vacuuming video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Car interior vacuuming Data Collection | Victaman",
+ "metaDescription": "Car interior vacuuming recorded in real car detailing studio settings in India: remove mats, vacuum seats, work crevice tool along rails. Scoped per project…",
+ "h1": "Car interior vacuuming data collection",
+ "angle": "Step-level protocol for car interior vacuuming: Cramped cabin posture produces unusual egocentric viewpoints valuable for mobile",
+ "sections": [
+  "Direct answer",
+  "What the car interior vacuuming activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/tasks/automotive/tyre-rotation-pressure-check",
+   "label": "Tyre rotation and pressure check"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Car interior vacuuming",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Car detailing studio",
+  "environment": "vehicle cabin",
+  "objects": [
+   "wet-dry vacuum",
+   "crevice tool",
+   "brushes"
+  ],
+  "steps": [
+   "remove mats",
+   "vacuum seats",
+   "work crevice tool along rails",
+   "brush and vacuum mats"
+  ],
+  "captureNote": "Cramped cabin posture produces unusual egocentric viewpoints valuable for mobile manipulation",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive",
+   "task": "Car interior vacuuming"
+  }
+ },
+ "directAnswer": "Victaman records car interior vacuuming in real car detailing studio settings in India (vehicle cabin): remove mats, vacuum seats, work crevice tool along rails and brush and vacuum mats.",
+ "faqs": [
+  {
+   "q": "What does one episode of car interior vacuuming data look like?",
+   "a": "One episode covers the full activity from start to finish: remove mats, vacuum seats, work crevice tool along rails and brush and vacuum mats. It is recorded as egocentric video and multi-view video, with wet-dry vacuum, crevice tool and brushes in frame."
+  },
+  {
+   "q": "Where is car interior vacuuming recorded?",
+   "a": "In real car detailing studio settings in India, typically a vehicle cabin."
+  },
+  {
+   "q": "Is car interior vacuuming collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 120,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-car-interior-vacuuming-hero.jpg",
+  "objects": "/media/seo/seo-task-car-interior-vacuuming-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-car-interior-vacuuming-video"
+  }
+ }
+}

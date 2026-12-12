@@ -1,0 +1,147 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/audio-recordings",
+ "slug": "audio-recordings",
+ "number": 329,
+ "name": "Audio Recordings",
+ "primaryKeyword": "audio recordings data collection",
+ "secondaryKeywords": [
+  "audio recordings dataset",
+  "audio recordings training data",
+  "audio recordings India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Audio Recordings Collection in India | Victaman",
+ "metaDescription": "Audio Recordings collected in India: 44.1–48 kHz WAV, 16/24-bit, noise-floor checks. Delivered as WAV/FLAC with metadata.",
+ "h1": "Audio Recordings collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Audio Recordings"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/construction",
+   "label": "Construction and Skilled Trades"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/woodworking",
+   "label": "Woodworking and Fabrication"
+  },
+  {
+   "href": "/data-collection/healthcare",
+   "label": "Healthcare and Life Sciences"
+  },
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Audio Recordings",
+  "group": "modality",
+  "spec": [
+   "44.1–48 kHz WAV",
+   "16/24-bit",
+   "noise-floor checks"
+  ],
+  "specText": "44.1–48 kHz WAV, 16/24-bit, noise-floor checks",
+  "equipment": [
+   "field recorders",
+   "USB mics",
+   "smartphones"
+  ],
+  "delivery": "WAV/FLAC with metadata",
+  "usedBy": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "construction",
+    "name": "Construction and Skilled Trades"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "woodworking",
+    "name": "Woodworking and Fabrication"
+   },
+   {
+    "slug": "healthcare",
+    "name": "Healthcare and Life Sciences"
+   },
+   {
+    "slug": "education",
+    "name": "Education, Training and Libraries"
+   },
+   {
+    "slug": "home-services",
+    "name": "Home Services and Repairs"
+   },
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   },
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects audio recordings in India to your specification: 44.1–48 kHz WAV, 16/24-bit, noise-floor checks. Delivered as WAV/FLAC with metadata.",
+ "faqs": [
+  {
+   "q": "What specification do you use for audio recordings?",
+   "a": "44.1–48 kHz WAV, 16/24-bit, noise-floor checks. Equipment is usually field recorders, USB mics or smartphones. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is audio recordings delivered?",
+   "a": "WAV/FLAC with metadata."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 3,
+ "media": {
+  "hero": "/media/seo/seo-dt-audio-recordings-hero.jpg",
+  "videos": {
+   "main": "seo-dt-audio-recordings-video",
+   "rig": "seo-dt-audio-recordings-rig"
+  }
+ }
+}

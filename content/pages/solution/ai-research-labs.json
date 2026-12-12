@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/ai-research-labs",
+ "slug": "ai-research-labs",
+ "number": 440,
+ "name": "Data Collection for AI Research Labs",
+ "primaryKeyword": "data collection for ai research labs",
+ "secondaryKeywords": [
+  "egocentric video for AI research laboratories",
+  "AI research laboratories data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI research laboratories",
+ "seoTitle": "Data Collection for AI Research Labs | Victaman",
+ "metaDescription": "Data Collection for AI Research Labs from India for AI research laboratories: egocentric video; speech; multimodal, collected with consent and validated…",
+ "h1": "Data Collection for AI Research Labs",
+ "angle": "Problem-first: need novel, rights-cleared real-world data beyond the open web",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; speech; multimodal"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data Collection for AI Research Labs",
+  "buyer": "AI research laboratories",
+  "problem": "need novel, rights-cleared real-world data beyond the open web",
+  "dataMix": [
+   "egocentric video",
+   "speech",
+   "multimodal"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For AI research laboratories who need novel, rights-cleared real-world data beyond the open web, Victaman collects egocentric video, speech and multimodal in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help AI research laboratories?",
+   "a": "AI research laboratories need novel, rights-cleared real-world data beyond the open web. We scope and collect egocentric video, speech and multimodal in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data collection for ai research labs delivery contain?",
+   "a": "A pilot batch of egocentric video, speech and multimodal with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 0,
+ "media": {
+  "hero": "/media/seo/seo-sol-ai-research-labs-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-ai-research-labs-origin-0.jpg",
+   "/media/seo/seo-sol-ai-research-labs-origin-1.jpg",
+   "/media/seo/seo-sol-ai-research-labs-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-ai-research-labs-video",
+   "dataMix": "seo-sol-ai-research-labs-mix"
+  }
+ }
+}

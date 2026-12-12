@@ -1,0 +1,122 @@
+{
+ "kind": "location",
+ "path": "/locations/madhya-pradesh",
+ "slug": "madhya-pradesh",
+ "number": 410,
+ "name": "Madhya Pradesh",
+ "primaryKeyword": "data collection madhya pradesh",
+ "secondaryKeywords": [
+  "AI data collection madhya pradesh",
+  "video data collection madhya pradesh",
+  "hindi speech data madhya pradesh"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Madhya Pradesh | Victaman",
+ "metaDescription": "Real-world AI data collection in Madhya Pradesh: automotive (Pithampur), soybean and wheat farming; speech in Hindi, Malvi.",
+ "h1": "AI data collection in Madhya Pradesh",
+ "angle": "State page anchored on real clusters: automotive (Pithampur)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Madhya Pradesh, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/locations/indore",
+   "label": "Indore"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Madhya Pradesh",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "automotive (Pithampur)",
+   "soybean and wheat farming",
+   "handloom (Chanderi, Maheshwar)"
+  ],
+  "languages": [
+   "Hindi",
+   "Malvi",
+   "Bundeli"
+  ],
+  "children": [
+   {
+    "slug": "indore",
+    "name": "Indore"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Madhya Pradesh, around automotive (Pithampur), soybean and wheat farming, handloom (Chanderi, Maheshwar); speech projects can cover Hindi, Malvi and Bundeli.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Madhya Pradesh?",
+   "a": "Partner coverage in Madhya Pradesh is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Madhya Pradesh?",
+   "a": "Work linked to automotive (Pithampur), soybean and wheat farming, handloom (Chanderi, Maheshwar), plus speech in Hindi, Malvi and Bundeli."
+  }
+ ],
+ "live": true,
+ "rank": 13,
+ "media": {
+  "hero": "/media/seo/seo-loc-madhya-pradesh-hero.jpg",
+  "cluster": "/media/seo/seo-loc-madhya-pradesh-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-madhya-pradesh-task-0.jpg",
+   "/media/seo/seo-loc-madhya-pradesh-task-1.jpg",
+   "/media/seo/seo-loc-madhya-pradesh-task-2.jpg",
+   "/media/seo/seo-loc-madhya-pradesh-task-3.jpg",
+   "/media/seo/seo-loc-madhya-pradesh-task-4.jpg",
+   "/media/seo/seo-loc-madhya-pradesh-task-5.jpg"
+  ]
+ }
+}

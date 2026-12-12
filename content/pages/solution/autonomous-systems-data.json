@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/autonomous-systems-data",
+ "slug": "autonomous-systems-data",
+ "number": 443,
+ "name": "Data for Autonomous Systems",
+ "primaryKeyword": "data for autonomous systems",
+ "secondaryKeywords": [
+  "dashcam video for autonomous systems developers",
+  "autonomous systems developers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "autonomous systems developers",
+ "seoTitle": "Data for Autonomous Systems | Victaman",
+ "metaDescription": "Data for Autonomous Systems from India for autonomous systems developers: dashcam video; LiDAR; GPS, collected with consent and validated against agreed…",
+ "h1": "Data for Autonomous Systems",
+ "angle": "Problem-first: need edge-case footage from unstructured environments",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video; LiDAR; GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/sensor/tactile-glove-recording",
+   "label": "Tactile glove recording"
+  },
+  {
+   "href": "/tasks/sensor/vehicle-lidar-capture",
+   "label": "Vehicle LiDAR capture"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/tasks/drone/construction-progress-capture",
+   "label": "Construction progress aerial capture"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data for Autonomous Systems",
+  "buyer": "autonomous systems developers",
+  "problem": "need edge-case footage from unstructured environments",
+  "dataMix": [
+   "dashcam video",
+   "LiDAR",
+   "GPS"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "transport",
+    "name": "Transportation and Public Infrastructure"
+   },
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ]
+ },
+ "directAnswer": "For autonomous systems developers who need edge-case footage from unstructured environments, Victaman collects dashcam video, LiDAR and GPS in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help autonomous systems developers?",
+   "a": "Autonomous systems developers need edge-case footage from unstructured environments. We scope and collect dashcam video, LiDAR and GPS in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data for autonomous systems delivery contain?",
+   "a": "A pilot batch of dashcam video, LiDAR and GPS with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 7,
+ "media": {
+  "hero": "/media/seo/seo-sol-autonomous-systems-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-autonomous-systems-data-origin-0.jpg",
+   "/media/seo/seo-sol-autonomous-systems-data-origin-1.jpg",
+   "/media/seo/seo-sol-autonomous-systems-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-autonomous-systems-data-video",
+   "dataMix": "seo-sol-autonomous-systems-data-mix"
+  }
+ }
+}

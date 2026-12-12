@@ -1,0 +1,112 @@
+{
+ "kind": "location",
+ "path": "/locations/jharkhand",
+ "slug": "jharkhand",
+ "number": 401,
+ "name": "Jharkhand",
+ "primaryKeyword": "data collection jharkhand",
+ "secondaryKeywords": [
+  "AI data collection jharkhand",
+  "video data collection jharkhand",
+  "hindi speech data jharkhand"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Jharkhand | Victaman",
+ "metaDescription": "Real-world AI data collection in Jharkhand: steel (Jamshedpur), mining; speech in Hindi, Santali.",
+ "h1": "AI data collection in Jharkhand",
+ "angle": "State page anchored on real clusters: steel (Jamshedpur)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Jharkhand, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/locations/jamshedpur",
+   "label": "Jamshedpur"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Jharkhand",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "steel (Jamshedpur)",
+   "mining",
+   "automotive components"
+  ],
+  "languages": [
+   "Hindi",
+   "Santali",
+   "Nagpuri"
+  ],
+  "children": [
+   {
+    "slug": "jamshedpur",
+    "name": "Jamshedpur"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Jharkhand, around steel (Jamshedpur), mining, automotive components; speech projects can cover Hindi, Santali and Nagpuri.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Jharkhand?",
+   "a": "Partner coverage in Jharkhand is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Jharkhand?",
+   "a": "Work linked to steel (Jamshedpur), mining, automotive components, plus speech in Hindi, Santali and Nagpuri."
+  }
+ ],
+ "live": true,
+ "rank": 16,
+ "media": {
+  "hero": "/media/seo/seo-loc-jharkhand-hero.jpg",
+  "cluster": "/media/seo/seo-loc-jharkhand-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-jharkhand-task-0.jpg",
+   "/media/seo/seo-loc-jharkhand-task-1.jpg",
+   "/media/seo/seo-loc-jharkhand-task-2.jpg",
+   "/media/seo/seo-loc-jharkhand-task-3.jpg"
+  ]
+ }
+}

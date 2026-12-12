@@ -1,0 +1,99 @@
+{
+ "kind": "solution",
+ "path": "/solutions/retail-store-operations-data",
+ "slug": "retail-store-operations-data",
+ "number": 486,
+ "name": "Retail Store Operations Data",
+ "primaryKeyword": "retail store operations data",
+ "secondaryKeywords": [
+  "egocentric video for retail robotics teams",
+  "retail robotics teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "retail robotics teams",
+ "seoTitle": "Retail Store Operations Data | Victaman",
+ "metaDescription": "Retail Store Operations Data from India for retail robotics teams: egocentric video, collected with consent and validated against agreed criteria.",
+ "h1": "Retail Store Operations Data",
+ "angle": "Problem-first: need in-store restocking and handling",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/mobile-phone-organising",
+   "label": "Organising mobile phones"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Retail Store Operations Data",
+  "buyer": "retail robotics teams",
+  "problem": "need in-store restocking and handling",
+  "dataMix": [
+   "egocentric video"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   }
+  ]
+ },
+ "directAnswer": "For retail robotics teams who need in-store restocking and handling, Victaman collects egocentric video in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help retail robotics teams?",
+   "a": "Retail robotics teams need in-store restocking and handling. We scope and collect egocentric video in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first retail store operations data delivery contain?",
+   "a": "A pilot batch of egocentric video with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 62,
+ "media": {
+  "hero": "/media/seo/seo-sol-retail-store-operations-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-retail-store-operations-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-retail-store-operations-data-video",
+   "dataMix": "seo-sol-retail-store-operations-data-mix"
+  }
+ }
+}

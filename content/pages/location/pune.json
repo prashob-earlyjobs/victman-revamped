@@ -1,0 +1,101 @@
+{
+ "kind": "location",
+ "path": "/locations/pune",
+ "slug": "pune",
+ "number": 422,
+ "name": "Pune",
+ "primaryKeyword": "data collection pune",
+ "secondaryKeywords": [
+  "AI data collection pune",
+  "video data collection pune",
+  "marathi speech data pune"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Pune | Victaman",
+ "metaDescription": "Real-world AI data collection in Pune: automotive OEMs and suppliers, engineering; speech in Marathi, Hindi.",
+ "h1": "AI data collection in Pune",
+ "angle": "City page anchored on real clusters: automotive OEMs and suppliers",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Pune, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/maharashtra",
+   "label": "Maharashtra"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/marathi-speech-data",
+   "label": "Marathi Speech Data"
+  }
+ ],
+ "parent": "Maharashtra",
+ "data": {
+  "name": "Pune",
+  "type": "city",
+  "parent": {
+   "slug": "maharashtra",
+   "name": "Maharashtra"
+  },
+  "clusters": [
+   "automotive OEMs and suppliers",
+   "engineering",
+   "education"
+  ],
+  "languages": [
+   "Marathi",
+   "Hindi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Pune, around automotive OEMs and suppliers, engineering, education; speech projects can cover Marathi and Hindi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Pune?",
+   "a": "Partner coverage in Pune is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Pune?",
+   "a": "Work linked to automotive OEMs and suppliers, engineering, education, plus speech in Marathi and Hindi."
+  }
+ ],
+ "live": true,
+ "rank": 26,
+ "media": {
+  "hero": "/media/seo/seo-loc-pune-hero.jpg",
+  "cluster": "/media/seo/seo-loc-pune-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-pune-task-0.jpg",
+   "/media/seo/seo-loc-pune-task-1.jpg",
+   "/media/seo/seo-loc-pune-task-2.jpg"
+  ]
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "kind": "industry",
+ "path": "/industries/chemicals",
+ "slug": "chemicals",
+ "number": 70,
+ "name": "Chemicals and Materials",
+ "primaryKeyword": "chemicals and materials AI training data",
+ "secondaryKeywords": [
+  "chemicals and materials data collection",
+  "chemicals and materials computer vision data",
+  "AI data for chemicals and materials"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in chemicals and materials",
+ "seoTitle": "AI Training Data for Chemicals and Materials | Victaman",
+ "metaDescription": "Real-world AI training data for chemicals and materials: lab and plant-round models. Collected in India with consent and QA.",
+ "h1": "AI training data for chemicals and materials",
+ "angle": "Buyer-industry view: lab and plant-round models; India context: Gujarat's chemical corridor is a major cluster",
+ "sections": [
+  "Direct answer",
+  "What Chemicals and Materials teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/tasks/lab/pipetting-sample-prep",
+   "label": "Pipetting and sample preparation"
+  },
+  {
+   "href": "/tasks/lab/blister-pack-packing",
+   "label": "Blister pack packing"
+  },
+  {
+   "href": "/tasks/lab/microscope-slide-prep",
+   "label": "Microscope slide preparation"
+  },
+  {
+   "href": "/tasks/manufacturing/filter-component-replacement",
+   "label": "Filter and component replacement"
+  },
+  {
+   "href": "/tasks/manufacturing/hardware-installation",
+   "label": "Hardware installation"
+  },
+  {
+   "href": "/tasks/manufacturing/packaging-assembly",
+   "label": "Packaging assembly"
+  },
+  {
+   "href": "/solutions/robotics-data-collection",
+   "label": "Robotics Data Collection"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Chemicals and Materials",
+  "buyersBuild": "lab and plant-round models",
+  "goals": [
+   "lab",
+   "plant-round models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "lab",
+    "name": "Laboratory and Pharmaceutical Operations"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   }
+  ],
+  "indiaContext": "Gujarat's chemical corridor is a major cluster",
+  "modalities": [
+   "video",
+   "images",
+   "egocentric video",
+   "fixed multi-view video",
+   "depth",
+   "IMU"
+  ],
+  "modalityInfo": [
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "depth",
+    "dataType": "depth-camera-data",
+    "spec": "aligned RGB and depth at 15–30 fps, intrinsics recorded"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "manufacturing/filter-component-replacement",
+    "name": "Filter and component replacement",
+    "businessType": "Plant maintenance team"
+   },
+   {
+    "key": "manufacturing/hardware-installation",
+    "name": "Hardware installation",
+    "businessType": "Assembly unit or fit-out contractor"
+   },
+   {
+    "key": "manufacturing/packaging-assembly",
+    "name": "Packaging assembly",
+    "businessType": "Packaging unit"
+   },
+   {
+    "key": "manufacturing/box-assembly-packing",
+    "name": "Box assembly and packing",
+    "businessType": "Warehouse or factory"
+   },
+   {
+    "key": "manufacturing/machine-tending",
+    "name": "CNC machine tending",
+    "businessType": "Machine shop"
+   },
+   {
+    "key": "lab/pipetting-sample-prep",
+    "name": "Pipetting and sample preparation",
+    "businessType": "Teaching or partner lab"
+   },
+   {
+    "key": "lab/blister-pack-packing",
+    "name": "Blister pack packing",
+    "businessType": "Pharma packing unit (permitted)"
+   },
+   {
+    "key": "lab/microscope-slide-prep",
+    "name": "Microscope slide preparation",
+    "businessType": "Teaching lab"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for chemicals and materials teams building lab and plant-round models. Gujarat's chemical corridor is a major cluster.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside chemicals and materials workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Gujarat's chemical corridor is a major cluster."
+  },
+  {
+   "q": "What data do chemicals and materials AI teams usually request?",
+   "a": "Projects are scoped around lab and plant-round models, usually as video, images, egocentric video and fixed multi-view video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 67,
+ "media": {
+  "hero": "/media/seo/seo-ind-chemicals-hero.jpg",
+  "image": "/media/seo/seo-ind-chemicals-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-chemicals-video"
+  }
+ }
+}

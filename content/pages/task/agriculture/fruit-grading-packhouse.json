@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/agriculture/fruit-grading-packhouse",
+ "slug": "agriculture/fruit-grading-packhouse",
+ "number": 127,
+ "name": "Fruit grading in pack-house",
+ "primaryKeyword": "fruit grading in pack-house video data",
+ "secondaryKeywords": [
+  "fruit grading in pack-house dataset",
+  "fruit grading in pack-house training data",
+  "egocentric fruit grading in pack-house video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Fruit grading in pack-house Data Collection | Victaman",
+ "metaDescription": "Fruit grading in pack-house recorded in real pack-house settings in India: inspect, grade by size and defect, pack crates. Scoped per project with consent.",
+ "h1": "Fruit grading in pack-house data collection",
+ "angle": "Step-level protocol for fruit grading in pack-house: Quality grading pairs actions with images",
+ "sections": [
+  "Direct answer",
+  "What the fruit grading in pack-house activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/industries/horticulture",
+   "label": "Horticulture"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Agriculture and Horticulture",
+ "data": {
+  "name": "Fruit grading in pack-house",
+  "category": {
+   "slug": "agriculture",
+   "name": "Agriculture and Horticulture"
+  },
+  "businessType": "Pack-house",
+  "environment": "grading tables",
+  "objects": [
+   "fruit",
+   "crates",
+   "grading guides"
+  ],
+  "steps": [
+   "inspect",
+   "grade by size and defect",
+   "pack crates"
+  ],
+  "captureNote": "Quality grading pairs actions with images",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones with GPS",
+   "head-mounted camera",
+   "drones via licensed operators"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records fruit grading in pack-house in real pack-house settings in India (grading tables): inspect, grade by size and defect and pack crates.",
+ "faqs": [
+  {
+   "q": "What does one episode of fruit grading in pack-house data look like?",
+   "a": "One episode covers the full activity from start to finish: inspect, grade by size and defect and pack crates. It is recorded as images and egocentric video, with fruit, crates and grading guides in frame."
+  },
+  {
+   "q": "Where is fruit grading in pack-house recorded?",
+   "a": "In real pack-house settings in India, typically a grading tables."
+  },
+  {
+   "q": "Is fruit grading in pack-house collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 87,
+ "media": {
+  "hero": "/media/seo/seo-task-agriculture-fruit-grading-packhouse-hero.jpg",
+  "objects": "/media/seo/seo-task-fruit-grading-packhouse-objects.jpg",
+  "videos": {
+   "main": "seo-task-agriculture-fruit-grading-packhouse-video"
+  }
+ }
+}

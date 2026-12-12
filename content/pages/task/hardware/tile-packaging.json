@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/hardware/tile-packaging",
+ "slug": "hardware/tile-packaging",
+ "number": 207,
+ "name": "Tile packaging",
+ "primaryKeyword": "tile packaging video data",
+ "secondaryKeywords": [
+  "tile packaging dataset",
+  "tile packaging training data",
+  "egocentric tile packaging video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Tile packaging Data Collection | Victaman",
+ "metaDescription": "Tile packaging recorded in real tile manufacturer or distributor settings in India: stack tiles, insert separators, carton. Scoped per project with consent.",
+ "h1": "Tile packaging data collection",
+ "angle": "Step-level protocol for tile packaging: Fragile flat-object handling; Morbi cluster relevant",
+ "sections": [
+  "Direct answer",
+  "What the tile packaging activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/tasks/hardware/hardware-sorting",
+   "label": "Sorting and organising hardware items"
+  },
+  {
+   "href": "/tasks/hardware/paint-tinting",
+   "label": "Paint tinting at dealer counter"
+  },
+  {
+   "href": "/tasks/hardware/cement-bag-handling",
+   "label": "Cement bag handling"
+  },
+  {
+   "href": "/industries/building-materials",
+   "label": "Building Materials and Ceramics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Hardware and Building Materials",
+ "data": {
+  "name": "Tile packaging",
+  "category": {
+   "slug": "hardware",
+   "name": "Hardware and Building Materials"
+  },
+  "businessType": "Tile manufacturer or distributor",
+  "environment": "packing area",
+  "objects": [
+   "tiles",
+   "cartons",
+   "strapping"
+  ],
+  "steps": [
+   "stack tiles",
+   "insert separators",
+   "carton",
+   "strap"
+  ],
+  "captureNote": "Fragile flat-object handling; Morbi cluster relevant",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Construction and Hardware",
+   "task": "Tile packaging"
+  }
+ },
+ "directAnswer": "Victaman records tile packaging in real tile manufacturer or distributor settings in India (packing area): stack tiles, insert separators, carton and strap.",
+ "faqs": [
+  {
+   "q": "What does one episode of tile packaging data look like?",
+   "a": "One episode covers the full activity from start to finish: stack tiles, insert separators, carton and strap. It is recorded as egocentric video and images, with tiles, cartons and strapping in frame."
+  },
+  {
+   "q": "Where is tile packaging recorded?",
+   "a": "In real tile manufacturer or distributor settings in India, typically a packing area."
+  },
+  {
+   "q": "Is tile packaging collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 54,
+ "media": {
+  "hero": "/media/seo/seo-task-hardware-tile-packaging-hero.jpg",
+  "objects": "/media/seo/seo-task-tile-packaging-objects.jpg",
+  "videos": {
+   "main": "seo-task-hardware-tile-packaging-video"
+  }
+ }
+}

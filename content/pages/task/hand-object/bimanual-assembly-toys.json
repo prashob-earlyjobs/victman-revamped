@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/hand-object/bimanual-assembly-toys",
+ "slug": "hand-object/bimanual-assembly-toys",
+ "number": 200,
+ "name": "Bimanual object assembly",
+ "primaryKeyword": "bimanual object assembly video data",
+ "secondaryKeywords": [
+  "bimanual object assembly dataset",
+  "bimanual object assembly training data",
+  "egocentric bimanual object assembly video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Bimanual object assembly Data Collection | Victaman",
+ "metaDescription": "Bimanual object assembly recorded in real demonstration studio settings in India: pick parts, align, insert. Scoped per project with consent.",
+ "h1": "Bimanual object assembly data collection",
+ "angle": "Step-level protocol for bimanual object assembly: Coordinated two-hand data",
+ "sections": [
+  "Direct answer",
+  "What the bimanual object assembly activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  },
+  {
+   "href": "/industries/discrete-manufacturing",
+   "label": "Discrete Manufacturing"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Hand-Object Interaction and Dexterous Manipulation",
+ "data": {
+  "name": "Bimanual object assembly",
+  "category": {
+   "slug": "hand-object",
+   "name": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "tabletop",
+  "objects": [
+   "construction sets",
+   "puzzles"
+  ],
+  "steps": [
+   "pick parts",
+   "align",
+   "insert",
+   "verify"
+  ],
+  "captureNote": "Coordinated two-hand data",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "RGB-D",
+   "hand-tracking rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records bimanual object assembly in real demonstration studio settings in India (tabletop): pick parts, align, insert and verify.",
+ "faqs": [
+  {
+   "q": "What does one episode of bimanual object assembly data look like?",
+   "a": "One episode covers the full activity from start to finish: pick parts, align, insert and verify. It is recorded as egocentric video and hand pose, with construction sets and puzzles in frame."
+  },
+  {
+   "q": "Where is bimanual object assembly recorded?",
+   "a": "In real demonstration studio settings in India, typically a tabletop."
+  },
+  {
+   "q": "Is bimanual object assembly collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 78,
+ "media": {
+  "hero": "/media/seo/seo-task-hand-object-bimanual-assembly-toys-hero.jpg",
+  "objects": "/media/seo/seo-task-bimanual-assembly-toys-objects.jpg",
+  "videos": {
+   "main": "seo-task-hand-object-bimanual-assembly-toys-video"
+  }
+ }
+}

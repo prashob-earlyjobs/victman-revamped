@@ -1,0 +1,203 @@
+{
+ "kind": "category",
+ "path": "/data-collection/healthcare",
+ "slug": "healthcare",
+ "number": 32,
+ "name": "Healthcare and Life Sciences Data Collection",
+ "primaryKeyword": "healthcare life sciences data collection",
+ "secondaryKeywords": [
+  "healthcare training data",
+  "healthcare video dataset India",
+  "video healthcare"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Healthcare and Life Sciences Data Collection in India | Victaman",
+ "metaDescription": "Healthcare and Life Sciences data collection in India: non-clinical and simulated workflows such as supply handling, sterilisation prep and training-lab…",
+ "h1": "Healthcare and Life Sciences data collection",
+ "angle": "Hub for 5 healthcare and life sciences tasks with environments, equipment and consent level (high sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What healthcare and life sciences data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/tasks/healthcare/hospital-supply-restocking",
+   "label": "Hospital supply restocking"
+  },
+  {
+   "href": "/tasks/healthcare/instrument-tray-prep-simulated",
+   "label": "Surgical instrument tray preparation (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/pharmacy-dispensing",
+   "label": "Pharmacy shelf picking and dispensing"
+  },
+  {
+   "href": "/tasks/healthcare/wheelchair-assistance-simulated",
+   "label": "Mobility assistance (simulated)"
+  },
+  {
+   "href": "/tasks/healthcare/hand-hygiene-ppe-donning",
+   "label": "Hand hygiene and PPE donning"
+  },
+  {
+   "href": "/industries/hospitals",
+   "label": "Hospitals (Non-Clinical Operations)"
+  },
+  {
+   "href": "/industries/care-training",
+   "label": "Care and Nursing Training"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Healthcare and Life Sciences",
+  "recorded": "non-clinical and simulated workflows such as supply handling, sterilisation prep and training-lab procedures",
+  "environments": [
+   "training labs",
+   "hospital stores",
+   "pharmacies",
+   "simulation centres"
+  ],
+  "modalities": [
+   "video",
+   "images",
+   "audio"
+  ],
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "healthcare/hospital-supply-restocking",
+    "name": "Hospital supply restocking",
+    "businessType": "Hospital stores (with approval)",
+    "environment": "supply rooms"
+   },
+   {
+    "key": "healthcare/instrument-tray-prep-simulated",
+    "name": "Surgical instrument tray preparation (simulated)",
+    "businessType": "Training lab or CSSD (with approval)",
+    "environment": "sterilisation prep area"
+   },
+   {
+    "key": "healthcare/pharmacy-dispensing",
+    "name": "Pharmacy shelf picking and dispensing",
+    "businessType": "Retail pharmacy",
+    "environment": "pharmacy counter"
+   },
+   {
+    "key": "healthcare/wheelchair-assistance-simulated",
+    "name": "Mobility assistance (simulated)",
+    "businessType": "Care training institute",
+    "environment": "training ward"
+   },
+   {
+    "key": "healthcare/hand-hygiene-ppe-donning",
+    "name": "Hand hygiene and PPE donning",
+    "businessType": "Training institute",
+    "environment": "training room"
+   }
+  ],
+  "where": [
+   {
+    "slug": "telangana",
+    "name": "Telangana",
+    "type": "state",
+    "cluster": "pharmaceuticals and life sciences (Hyderabad)"
+   },
+   {
+    "slug": "hyderabad",
+    "name": "Hyderabad",
+    "type": "city",
+    "cluster": "life sciences"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects healthcare and life sciences data in India: non-clinical and simulated workflows such as supply handling, sterilisation prep and training-lab procedures, recorded as video, images and audio in real training labs and hospital stores.",
+ "faqs": [
+  {
+   "q": "What kind of healthcare and life sciences data can Victaman collect?",
+   "a": "Non-clinical and simulated workflows such as supply handling, sterilisation prep and training-lab procedures, recorded as video, images and audio."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture."
+  }
+ ],
+ "live": true,
+ "rank": 16,
+ "media": {
+  "hero": "/media/seo/seo-dc-healthcare-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-healthcare-env-0.jpg",
+   "/media/seo/seo-dc-healthcare-env-1.jpg",
+   "/media/seo/seo-dc-healthcare-env-2.jpg",
+   "/media/seo/seo-dc-healthcare-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-healthcare-video",
+   "taskExplorer": "seo-dc-healthcare-task"
+  }
+ }
+}

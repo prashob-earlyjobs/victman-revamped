@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/university-research-data",
+ "slug": "university-research-data",
+ "number": 495,
+ "name": "Data Collection for Universities and Research Institutions",
+ "primaryKeyword": "data collection for universities research institutions",
+ "secondaryKeywords": [
+  "video for academic researchers",
+  "academic researchers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "academic researchers",
+ "seoTitle": "Data Collection for Universities and Research Institutions",
+ "metaDescription": "Data Collection for Universities and Research Institutions from India for academic researchers: video; speech; sensor, collected with consent and validated…",
+ "h1": "Data Collection for Universities and Research Institutions",
+ "angle": "Problem-first: need protocol-driven collection with ethics documentation",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; speech; sensor"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data Collection for Universities and Research Institutions",
+  "buyer": "academic researchers",
+  "problem": "need protocol-driven collection with ethics documentation",
+  "dataMix": [
+   "video",
+   "speech",
+   "sensor"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   },
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   }
+  ]
+ },
+ "directAnswer": "For academic researchers who need protocol-driven collection with ethics documentation, Victaman collects video, speech and sensor in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help academic researchers?",
+   "a": "Academic researchers need protocol-driven collection with ethics documentation. We scope and collect video, speech and sensor in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data collection for universities and research institutions delivery contain?",
+   "a": "A pilot batch of video, speech and sensor with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 10,
+ "media": {
+  "hero": "/media/seo/seo-sol-university-research-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-university-research-data-origin-0.jpg",
+   "/media/seo/seo-sol-university-research-data-origin-1.jpg",
+   "/media/seo/seo-sol-university-research-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-university-research-data-video",
+   "dataMix": "seo-sol-university-research-data-mix"
+  }
+ }
+}

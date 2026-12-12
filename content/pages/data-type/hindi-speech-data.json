@@ -1,0 +1,244 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/hindi-speech-data",
+ "slug": "hindi-speech-data",
+ "number": 340,
+ "name": "Hindi Speech Data",
+ "primaryKeyword": "hindi speech data collection",
+ "secondaryKeywords": [
+  "hindi speech dataset",
+  "hindi speech training data",
+  "hindi speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Hindi Speech Data Collection in India | Victaman",
+ "metaDescription": "Hindi Speech Data collected in India: largest Indian language by speakers; regional accent coverage across states. Delivered as WAV plus Devanagari…",
+ "h1": "Hindi Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Hindi speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Hindi Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Hindi Speech Data",
+  "group": "language",
+  "spec": [
+   "largest Indian language by speakers; regional accent coverage across states"
+  ],
+  "specText": "largest Indian language by speakers; regional accent coverage across states",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Devanagari transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Hindi",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "maharashtra",
+    "name": "Maharashtra",
+    "type": "state"
+   },
+   {
+    "slug": "gujarat",
+    "name": "Gujarat",
+    "type": "state"
+   },
+   {
+    "slug": "uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "type": "state"
+   },
+   {
+    "slug": "haryana",
+    "name": "Haryana",
+    "type": "state"
+   },
+   {
+    "slug": "rajasthan",
+    "name": "Rajasthan",
+    "type": "state"
+   },
+   {
+    "slug": "madhya-pradesh",
+    "name": "Madhya Pradesh",
+    "type": "state"
+   },
+   {
+    "slug": "bihar",
+    "name": "Bihar",
+    "type": "state"
+   },
+   {
+    "slug": "jharkhand",
+    "name": "Jharkhand",
+    "type": "state"
+   },
+   {
+    "slug": "delhi-ncr",
+    "name": "Delhi NCR",
+    "type": "region"
+   },
+   {
+    "slug": "uttarakhand",
+    "name": "Uttarakhand",
+    "type": "state"
+   },
+   {
+    "slug": "himachal-pradesh",
+    "name": "Himachal Pradesh",
+    "type": "state"
+   },
+   {
+    "slug": "chhattisgarh",
+    "name": "Chhattisgarh",
+    "type": "state"
+   },
+   {
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "type": "city"
+   },
+   {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "type": "city"
+   },
+   {
+    "slug": "pune",
+    "name": "Pune",
+    "type": "city"
+   },
+   {
+    "slug": "kolkata",
+    "name": "Kolkata",
+    "type": "city"
+   },
+   {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "type": "city"
+   },
+   {
+    "slug": "kanpur",
+    "name": "Kanpur",
+    "type": "city"
+   },
+   {
+    "slug": "agra",
+    "name": "Agra",
+    "type": "city"
+   },
+   {
+    "slug": "moradabad",
+    "name": "Moradabad",
+    "type": "city"
+   },
+   {
+    "slug": "noida",
+    "name": "Noida",
+    "type": "city"
+   },
+   {
+    "slug": "gurugram",
+    "name": "Gurugram",
+    "type": "city"
+   },
+   {
+    "slug": "indore",
+    "name": "Indore",
+    "type": "city"
+   },
+   {
+    "slug": "nagpur",
+    "name": "Nagpur",
+    "type": "city"
+   },
+   {
+    "slug": "lucknow",
+    "name": "Lucknow",
+    "type": "city"
+   },
+   {
+    "slug": "patna",
+    "name": "Patna",
+    "type": "city"
+   },
+   {
+    "slug": "panipat",
+    "name": "Panipat",
+    "type": "city"
+   },
+   {
+    "slug": "varanasi",
+    "name": "Varanasi",
+    "type": "city"
+   },
+   {
+    "slug": "jamshedpur",
+    "name": "Jamshedpur",
+    "type": "city"
+   },
+   {
+    "slug": "saharanpur",
+    "name": "Saharanpur",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects hindi speech data in India to your specification: largest Indian language by speakers; regional accent coverage across states. Delivered as WAV plus Devanagari transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for hindi speech data?",
+   "a": "Largest Indian language by speakers; regional accent coverage across states. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is hindi speech data delivered?",
+   "a": "WAV plus Devanagari transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 30,
+ "media": {
+  "hero": "/media/seo/seo-dt-hindi-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-hindi-speech-data-video",
+   "rig": "seo-dt-hindi-speech-data-rig"
+  }
+ }
+}

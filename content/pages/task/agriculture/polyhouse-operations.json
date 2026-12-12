@@ -1,0 +1,138 @@
+{
+ "kind": "task",
+ "path": "/tasks/agriculture/polyhouse-operations",
+ "slug": "agriculture/polyhouse-operations",
+ "number": 129,
+ "name": "Polyhouse and greenhouse operations",
+ "primaryKeyword": "polyhouse and greenhouse operations video data",
+ "secondaryKeywords": [
+  "polyhouse and greenhouse operations dataset",
+  "polyhouse and greenhouse operations training data",
+  "egocentric polyhouse and greenhouse operations video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Polyhouse and greenhouse operations Data Collection | Victaman",
+ "metaDescription": "Polyhouse and greenhouse operations recorded in real polyhouse grower settings in India: prune, train vines, check drip. Scoped per project with consent.",
+ "h1": "Polyhouse and greenhouse operations data collection",
+ "angle": "Step-level protocol for polyhouse and greenhouse operations: Controlled-environment agriculture",
+ "sections": [
+  "Direct answer",
+  "What the polyhouse and greenhouse operations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/industries/horticulture",
+   "label": "Horticulture"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Agriculture and Horticulture",
+ "data": {
+  "name": "Polyhouse and greenhouse operations",
+  "category": {
+   "slug": "agriculture",
+   "name": "Agriculture and Horticulture"
+  },
+  "businessType": "Polyhouse grower",
+  "environment": "polyhouses",
+  "objects": [
+   "trellises",
+   "drip lines",
+   "secateurs"
+  ],
+  "steps": [
+   "prune",
+   "train vines",
+   "check drip",
+   "harvest"
+  ],
+  "captureNote": "Controlled-environment agriculture",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones with GPS",
+   "head-mounted camera",
+   "drones via licensed operators"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records polyhouse and greenhouse operations in real polyhouse grower settings in India (polyhouses): prune, train vines, check drip and harvest.",
+ "faqs": [
+  {
+   "q": "What does one episode of polyhouse and greenhouse operations data look like?",
+   "a": "One episode covers the full activity from start to finish: prune, train vines, check drip and harvest. It is recorded as images and egocentric video, with trellises, drip lines and secateurs in frame."
+  },
+  {
+   "q": "Where is polyhouse and greenhouse operations recorded?",
+   "a": "In real polyhouse grower settings in India, typically a polyhouses."
+  },
+  {
+   "q": "Is polyhouse and greenhouse operations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 163,
+ "media": {
+  "hero": "/media/seo/seo-task-agriculture-polyhouse-operations-hero.jpg",
+  "objects": "/media/seo/seo-task-polyhouse-operations-objects.jpg",
+  "videos": {
+   "main": "seo-task-agriculture-polyhouse-operations-video"
+  }
+ }
+}

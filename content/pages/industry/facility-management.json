@@ -1,0 +1,204 @@
+{
+ "kind": "industry",
+ "path": "/industries/facility-management",
+ "slug": "facility-management",
+ "number": 86,
+ "name": "Facility Management",
+ "primaryKeyword": "facility management AI training data",
+ "secondaryKeywords": [
+  "facility management data collection",
+  "facility management computer vision data",
+  "AI data for facility management"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in facility management",
+ "seoTitle": "AI Training Data for Facility Management | Victaman",
+ "metaDescription": "Real-world AI training data for facility management: cleaning robots and service-quality monitoring. Collected in India with consent and QA.",
+ "h1": "AI training data for facility management",
+ "angle": "Buyer-industry view: cleaning robots and service-quality monitoring; India context: large FM providers operate across offices, malls and campuses",
+ "sections": [
+  "Direct answer",
+  "What Facility Management teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/tasks/janitorial/carpet-extraction",
+   "label": "Carpet extraction"
+  },
+  {
+   "href": "/tasks/janitorial/commercial-cleaning",
+   "label": "Commercial cleaning and janitorial work"
+  },
+  {
+   "href": "/tasks/janitorial/floor-stripping-waxing",
+   "label": "Floor stripping and waxing"
+  },
+  {
+   "href": "/tasks/janitorial/kitchen-trash-recycling",
+   "label": "Kitchen trash and recycling"
+  },
+  {
+   "href": "/tasks/janitorial/lobby-common-area-cleaning",
+   "label": "Lobby and common-area cleaning"
+  },
+  {
+   "href": "/tasks/janitorial/site-cleanup",
+   "label": "Site cleanup"
+  },
+  {
+   "href": "/solutions/mobile-manipulation-data",
+   "label": "Mobile Manipulation and Navigation Data"
+  },
+  {
+   "href": "/solutions/hospitality-robot-data",
+   "label": "Hospitality Robot Training Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Facility Management",
+  "buyersBuild": "cleaning robots and service-quality monitoring",
+  "goals": [
+   "cleaning robots",
+   "service-quality monitoring"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "janitorial",
+    "name": "Janitorial and Sanitation"
+   },
+   {
+    "slug": "hospitality",
+    "name": "Hospitality and Housekeeping"
+   }
+  ],
+  "indiaContext": "large FM providers operate across offices, malls and campuses",
+  "modalities": [
+   "egocentric video",
+   "third-person video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "hospitality/room-housekeeping",
+    "name": "Hotel room housekeeping",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "hospitality/amenity-restocking",
+    "name": "Hotel amenity restocking",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "hospitality/bathroom-deep-cleaning",
+    "name": "Hotel bathroom deep cleaning",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "hospitality/pool-spa-maintenance",
+    "name": "Hotel pool and spa maintenance",
+    "businessType": "Resort or hotel"
+   },
+   {
+    "key": "hospitality/luggage-handling",
+    "name": "Luggage handling",
+    "businessType": "Hotel"
+   },
+   {
+    "key": "janitorial/carpet-extraction",
+    "name": "Carpet extraction",
+    "businessType": "Facility management company"
+   },
+   {
+    "key": "janitorial/commercial-cleaning",
+    "name": "Commercial cleaning and janitorial work",
+    "businessType": "Facility management company"
+   },
+   {
+    "key": "janitorial/floor-stripping-waxing",
+    "name": "Floor stripping and waxing",
+    "businessType": "Facility management company"
+   },
+   {
+    "key": "janitorial/kitchen-trash-recycling",
+    "name": "Kitchen trash and recycling",
+    "businessType": "Restaurant or office pantry"
+   },
+   {
+    "key": "janitorial/lobby-common-area-cleaning",
+    "name": "Lobby and common-area cleaning",
+    "businessType": "Facility management company"
+   },
+   {
+    "key": "janitorial/site-cleanup",
+    "name": "Site cleanup",
+    "businessType": "Construction or event cleanup crew"
+   },
+   {
+    "key": "janitorial/window-glass-cleaning",
+    "name": "Window and glass cleaning",
+    "businessType": "Facility management company"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for facility management teams building cleaning robots and service-quality monitoring. Large FM providers operate across offices, malls and campuses.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside facility management workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Large FM providers operate across offices, malls and campuses."
+  },
+  {
+   "q": "What data do facility management AI teams usually request?",
+   "a": "Projects are scoped around cleaning robots and service-quality monitoring, usually as egocentric video and third-person video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 15,
+ "media": {
+  "hero": "/media/seo/seo-ind-facility-management-hero.jpg",
+  "image": "/media/seo/seo-ind-facility-management-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-facility-management-video"
+  }
+ }
+}

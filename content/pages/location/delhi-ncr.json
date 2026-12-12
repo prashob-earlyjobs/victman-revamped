@@ -1,0 +1,122 @@
+{
+ "kind": "location",
+ "path": "/locations/delhi-ncr",
+ "slug": "delhi-ncr",
+ "number": 386,
+ "name": "Delhi NCR",
+ "primaryKeyword": "data collection delhi ncr",
+ "secondaryKeywords": [
+  "AI data collection delhi ncr",
+  "video data collection delhi ncr",
+  "hindi speech data delhi ncr"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Delhi NCR | Victaman",
+ "metaDescription": "Real-world AI data collection in Delhi NCR: electronics (Noida), automotive (Manesar); speech in Hindi, Punjabi.",
+ "h1": "AI data collection in Delhi NCR",
+ "angle": "Region page anchored on real clusters: electronics (Noida)",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Delhi NCR, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/urdu-speech-data",
+   "label": "Urdu Speech Data"
+  },
+  {
+   "href": "/data-types/punjabi-speech-data",
+   "label": "Punjabi Speech Data"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Delhi NCR",
+  "type": "region",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "electronics (Noida)",
+   "automotive (Manesar)",
+   "apparel (Okhla)",
+   "wholesale markets"
+  ],
+  "languages": [
+   "Hindi",
+   "Punjabi",
+   "Urdu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Delhi NCR, around electronics (Noida), automotive (Manesar), apparel (Okhla), wholesale markets; speech projects can cover Hindi, Punjabi and Urdu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Delhi NCR?",
+   "a": "Partner coverage in Delhi NCR is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Delhi NCR?",
+   "a": "Work linked to electronics (Noida), automotive (Manesar), apparel (Okhla), wholesale markets, plus speech in Hindi, Punjabi and Urdu."
+  }
+ ],
+ "live": true,
+ "rank": 18,
+ "media": {
+  "hero": "/media/seo/seo-loc-delhi-ncr-hero.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-delhi-ncr-task-0.jpg",
+   "/media/seo/seo-loc-delhi-ncr-task-1.jpg",
+   "/media/seo/seo-loc-delhi-ncr-task-2.jpg",
+   "/media/seo/seo-loc-delhi-ncr-task-3.jpg",
+   "/media/seo/seo-loc-delhi-ncr-task-4.jpg",
+   "/media/seo/seo-loc-delhi-ncr-task-5.jpg"
+  ],
+  "cluster": "/media/seo/seo-loc-delhi-ncr-cluster.jpg"
+ }
+}

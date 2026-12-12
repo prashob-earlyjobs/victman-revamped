@@ -1,0 +1,100 @@
+{
+ "kind": "location",
+ "path": "/locations/varanasi",
+ "slug": "varanasi",
+ "number": 433,
+ "name": "Varanasi",
+ "primaryKeyword": "data collection varanasi",
+ "secondaryKeywords": [
+  "AI data collection varanasi",
+  "video data collection varanasi",
+  "hindi speech data varanasi"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Varanasi | Victaman",
+ "metaDescription": "Real-world AI data collection in Varanasi: silk saree weaving, handicrafts; speech in Hindi, Bhojpuri.",
+ "h1": "AI data collection in Varanasi",
+ "angle": "City page anchored on real clusters: silk saree weaving",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Varanasi, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/uttar-pradesh",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/bhojpuri-speech-data",
+   "label": "Bhojpuri Speech Data"
+  }
+ ],
+ "parent": "Uttar Pradesh",
+ "data": {
+  "name": "Varanasi",
+  "type": "city",
+  "parent": {
+   "slug": "uttar-pradesh",
+   "name": "Uttar Pradesh"
+  },
+  "clusters": [
+   "silk saree weaving",
+   "handicrafts"
+  ],
+  "languages": [
+   "Hindi",
+   "Bhojpuri"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Varanasi, around silk saree weaving, handicrafts; speech projects can cover Hindi and Bhojpuri.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Varanasi?",
+   "a": "Partner coverage in Varanasi is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Varanasi?",
+   "a": "Work linked to silk saree weaving, handicrafts, plus speech in Hindi and Bhojpuri."
+  }
+ ],
+ "live": true,
+ "rank": 55,
+ "media": {
+  "hero": "/media/seo/seo-loc-varanasi-hero.jpg",
+  "cluster": "/media/seo/seo-loc-varanasi-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-varanasi-task-0.jpg",
+   "/media/seo/seo-loc-varanasi-task-1.jpg",
+   "/media/seo/seo-loc-varanasi-task-2.jpg"
+  ]
+ }
+}

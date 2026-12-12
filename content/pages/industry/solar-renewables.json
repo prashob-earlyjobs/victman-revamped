@@ -1,0 +1,227 @@
+{
+ "kind": "industry",
+ "path": "/industries/solar-renewables",
+ "slug": "solar-renewables",
+ "number": 119,
+ "name": "Solar and Renewables",
+ "primaryKeyword": "solar and renewables AI training data",
+ "secondaryKeywords": [
+  "solar and renewables data collection",
+  "solar and renewables computer vision data",
+  "AI data for solar and renewables"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in solar and renewables",
+ "seoTitle": "AI Training Data for Solar and Renewables | Victaman",
+ "metaDescription": "Real-world AI training data for solar and renewables: panel-cleaning robots and inspection models. Collected in India with consent and QA.",
+ "h1": "AI training data for solar and renewables",
+ "angle": "Buyer-industry view: panel-cleaning robots and inspection models; India context: rooftop and utility-scale solar are expanding",
+ "sections": [
+  "Direct answer",
+  "What Solar and Renewables teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/solutions/thermal-inspection-data",
+   "label": "Thermal Inspection Data"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  },
+  {
+   "href": "/solutions/drone-inspection-imagery",
+   "label": "Drone Inspection Imagery"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Solar and Renewables",
+  "buyersBuild": "panel-cleaning robots and inspection models",
+  "goals": [
+   "panel-cleaning robots",
+   "inspection models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ],
+  "indiaContext": "rooftop and utility-scale solar are expanding",
+  "modalities": [
+   "egocentric video",
+   "images",
+   "thermal imagery",
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "thermal imagery",
+    "dataType": "thermal-infrared-imagery",
+    "spec": "radiometric thermal with emissivity notes"
+   },
+   {
+    "name": "aerial images",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "orthomosaics",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "energy/rooftop-solar-installation",
+    "name": "Rooftop solar installation",
+    "businessType": "Solar EPC installer"
+   },
+   {
+    "key": "energy/solar-panel-cleaning",
+    "name": "Solar panel cleaning",
+    "businessType": "Solar O&M provider"
+   },
+   {
+    "key": "energy/ev-battery-swapping",
+    "name": "EV battery swapping",
+    "businessType": "Battery-swap operator"
+   },
+   {
+    "key": "energy/ev-charger-connection",
+    "name": "EV charger connection",
+    "businessType": "Charging hub operator"
+   },
+   {
+    "key": "energy/meter-reading-installation",
+    "name": "Electricity meter installation",
+    "businessType": "Utility contractor"
+   },
+   {
+    "key": "drone/agricultural-drone-survey",
+    "name": "Agricultural drone survey",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/construction-progress-capture",
+    "name": "Construction progress aerial capture",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/solar-park-inspection",
+    "name": "Solar park drone inspection",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/infrastructure-corridor-mapping",
+    "name": "Infrastructure corridor mapping",
+    "businessType": "Licensed drone operator"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for solar and renewables teams building panel-cleaning robots and inspection models. Rooftop and utility-scale solar are expanding.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside solar and renewables workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Rooftop and utility-scale solar are expanding."
+  },
+  {
+   "q": "What data do solar and renewables AI teams usually request?",
+   "a": "Projects are scoped around panel-cleaning robots and inspection models, usually as egocentric video, images, thermal imagery and aerial images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 50,
+ "media": {
+  "hero": "/media/seo/seo-ind-solar-renewables-hero.jpg",
+  "image": "/media/seo/seo-ind-solar-renewables-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-solar-renewables-video"
+  }
+ }
+}

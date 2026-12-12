@@ -1,0 +1,126 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/marathi-speech-data",
+ "slug": "marathi-speech-data",
+ "number": 350,
+ "name": "Marathi Speech Data",
+ "primaryKeyword": "marathi speech data collection",
+ "secondaryKeywords": [
+  "marathi speech dataset",
+  "marathi speech training data",
+  "marathi speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Marathi Speech Data Collection in India | Victaman",
+ "metaDescription": "Marathi Speech Data collected in India: Pune, Mumbai, Vidarbha and Marathwada varieties. Delivered as WAV plus Devanagari transcripts.",
+ "h1": "Marathi Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Marathi speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Marathi Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Marathi Speech Data",
+  "group": "language",
+  "spec": [
+   "Pune",
+   "Mumbai",
+   "Vidarbha and Marathwada varieties"
+  ],
+  "specText": "Pune, Mumbai, Vidarbha and Marathwada varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Devanagari transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Marathi",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "maharashtra",
+    "name": "Maharashtra",
+    "type": "state"
+   },
+   {
+    "slug": "goa",
+    "name": "Goa",
+    "type": "state"
+   },
+   {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "type": "city"
+   },
+   {
+    "slug": "pune",
+    "name": "Pune",
+    "type": "city"
+   },
+   {
+    "slug": "nagpur",
+    "name": "Nagpur",
+    "type": "city"
+   },
+   {
+    "slug": "nashik",
+    "name": "Nashik",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects marathi speech data in India to your specification: Pune, Mumbai, Vidarbha and Marathwada varieties. Delivered as WAV plus Devanagari transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for marathi speech data?",
+   "a": "Pune, Mumbai, Vidarbha and Marathwada varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is marathi speech data delivered?",
+   "a": "WAV plus Devanagari transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 32,
+ "media": {
+  "hero": "/media/seo/seo-dt-marathi-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-marathi-speech-data-video",
+   "rig": "seo-dt-marathi-speech-data-rig"
+  }
+ }
+}

@@ -1,35 +1,45 @@
 import Link from "next/link";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
+import { mediaUrl } from "@/lib/media";
 import { modalities } from "@/lib/modalities";
 
 // Four modality entry points for the home page. Custom collection is omitted.
 const startingPoints = [
   {
     slug: "egocentric-video-data-collection",
+    href: "/data-types/egocentric-video",
     useCase: "First-person video of real tasks for activity and robotics models.",
     image: "/hero/15.jpg",
     tint: "bg-peach",
     iconClass: "text-peach-strong",
+    tag: "Video · egocentric",
   },
   {
     slug: "indian-language-speech-data",
+    href: "/data-types/indian-language-speech",
     useCase: "Scripted and conversational speech across Indian languages and places.",
     image: "/hero/16.jpg",
     tint: "bg-mint",
     iconClass: "text-mint-strong",
+    tag: "Speech · audio",
   },
   {
     slug: "image-data-collection",
+    href: "/data-types/image-data",
     useCase: "Photos of products, shelves, streets and documents on real phones.",
     image: "/hero/17.jpg",
     tint: "bg-sky",
     iconClass: "text-sky-strong",
+    tag: "Images · shelves + streets",
   },
   {
     slug: "robotics-demonstration-data",
+    href: "/data-types/robot-demonstration-data",
     useCase: "Human demonstrations of manipulation for imitation learning.",
     image: "/hero/18.jpg",
     tint: "bg-lilac",
     iconClass: "text-lilac-strong",
+    tag: "Video · demonstration",
   },
 ] as const;
 
@@ -75,17 +85,18 @@ export function StartHere() {
           {cards.map((c) => (
             <Link
               key={c.slug}
-              href={`/${c.slug}`}
+              href={c.href}
               className={`group flex flex-col overflow-hidden rounded-3xl ${c.tint} transition-transform duration-300 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0`}
             >
-              <div className="aspect-[4/3] overflow-hidden">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={c.image}
+                  src={mediaUrl(c.image)}
                   alt=""
                   className="media-vivid h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                   loading="lazy"
                 />
+                <MediaAnnotations ratio={16 / 9} tag={c.tag} />
               </div>
               <div className="flex flex-1 flex-col p-5">
                 <div className={`flex h-10 w-10 items-center justify-center rounded-full bg-surface ${c.iconClass}`}>

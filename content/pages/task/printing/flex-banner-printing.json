@@ -1,0 +1,127 @@
+{
+ "kind": "task",
+ "path": "/tasks/printing/flex-banner-printing",
+ "slug": "printing/flex-banner-printing",
+ "number": 277,
+ "name": "Flex banner printing and mounting",
+ "primaryKeyword": "flex banner printing and mounting video data",
+ "secondaryKeywords": [
+  "flex banner printing and mounting dataset",
+  "flex banner printing and mounting training data",
+  "flex banner printing and mounting image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Flex banner printing and mounting Data Collection | Victaman",
+ "metaDescription": "Flex banner printing and mounting recorded in real signage shop settings in India: print, trim, add eyelets. Scoped per project with consent.",
+ "h1": "Flex banner printing and mounting data collection",
+ "angle": "Step-level protocol for flex banner printing and mounting: Large deformable sheets",
+ "sections": [
+  "Direct answer",
+  "What the flex banner printing and mounting activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/printing",
+   "label": "Printing and Design"
+  },
+  {
+   "href": "/tasks/printing/offset-press-operation",
+   "label": "Offset press operation"
+  },
+  {
+   "href": "/tasks/printing/print-finishing-binding",
+   "label": "Print finishing and binding"
+  },
+  {
+   "href": "/tasks/printing/screen-printing",
+   "label": "Screen printing"
+  },
+  {
+   "href": "/industries/printing-packaging",
+   "label": "Printing and Packaging"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Printing and Design",
+ "data": {
+  "name": "Flex banner printing and mounting",
+  "category": {
+   "slug": "printing",
+   "name": "Printing and Design"
+  },
+  "businessType": "Signage shop",
+  "environment": "large-format printer and frame area",
+  "objects": [
+   "flex",
+   "printer",
+   "frames",
+   "eyelets"
+  ],
+  "steps": [
+   "print",
+   "trim",
+   "add eyelets",
+   "mount"
+  ],
+  "captureNote": "Large deformable sheets",
+  "source": "Expansion",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera",
+   "colour-calibrated lighting"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records flex banner printing and mounting in real signage shop settings in India (large-format printer and frame area): print, trim, add eyelets and mount.",
+ "faqs": [
+  {
+   "q": "What does one episode of flex banner printing and mounting data look like?",
+   "a": "One episode covers the full activity from start to finish: print, trim, add eyelets and mount. It is recorded as video and high-resolution images, with flex, printer and frames in frame."
+  },
+  {
+   "q": "Where is flex banner printing and mounting recorded?",
+   "a": "In real signage shop settings in India, typically a large-format printer and frame area."
+  },
+  {
+   "q": "Is flex banner printing and mounting collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 93,
+ "media": {
+  "hero": "/media/seo/seo-task-printing-flex-banner-printing-hero.jpg",
+  "objects": "/media/seo/seo-task-flex-banner-printing-objects.jpg",
+  "videos": {
+   "main": "seo-task-printing-flex-banner-printing-video"
+  }
+ }
+}

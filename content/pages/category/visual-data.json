@@ -1,0 +1,192 @@
+{
+ "kind": "category",
+ "path": "/data-collection/visual-data",
+ "slug": "visual-data",
+ "number": 53,
+ "name": "Image, Video and Visual Data Data Collection",
+ "primaryKeyword": "image, video visual data data collection",
+ "secondaryKeywords": [
+  "image, video training data",
+  "image, video video dataset India",
+  "images image, video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Image, Video and Visual Data Data Collection in India | Victaman",
+ "metaDescription": "Image, Video and Visual Data data collection in India: custom photographs and video of objects, scenes, products and documents. 5 tasks, recorded as images…",
+ "h1": "Image, Video and Visual Data data collection",
+ "angle": "Hub for 5 image, video and visual data tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What image, video and visual data data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/visual-data/product-photography",
+   "label": "Product image capture"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/industries/bfsi-documents",
+   "label": "Banking, Financial Services and Insurance"
+  },
+  {
+   "href": "/industries/insurance-claims",
+   "label": "Insurance Claims"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/solutions/foundation-model-developers",
+   "label": "Data Collection for Foundation Model Developers"
+  },
+  {
+   "href": "/solutions/generative-ai-companies",
+   "label": "Data Collection for Generative AI Companies"
+  },
+  {
+   "href": "/solutions/computer-vision-data-collection",
+   "label": "Computer Vision Data Collection"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Image, Video and Visual Data",
+  "recorded": "custom photographs and video of objects, scenes, products and documents",
+  "environments": [
+   "stores",
+   "streets",
+   "homes",
+   "studios"
+  ],
+  "modalities": [
+   "images",
+   "video"
+  ],
+  "equipment": [
+   "smartphones",
+   "mirrorless cameras",
+   "lighting kits"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "visual-data/product-photography",
+    "name": "Product image capture",
+    "businessType": "Retail and studio partners",
+    "environment": "stores and light tents"
+   },
+   {
+    "key": "visual-data/storefront-signage-images",
+    "name": "Storefront and signage imagery",
+    "businessType": "Field photographers",
+    "environment": "streets and markets"
+   },
+   {
+    "key": "visual-data/food-dish-photography",
+    "name": "Food dish photography",
+    "businessType": "Restaurants and home cooks",
+    "environment": "tables"
+   },
+   {
+    "key": "visual-data/indoor-scene-capture",
+    "name": "Indoor scene capture",
+    "businessType": "Consented households and businesses",
+    "environment": "rooms"
+   },
+   {
+    "key": "visual-data/handwriting-samples",
+    "name": "Handwriting sample collection",
+    "businessType": "Consented writers",
+    "environment": "desks"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects image, video and visual data data in India: custom photographs and video of objects, scenes, products and documents, recorded as images and video in real stores and streets.",
+ "faqs": [
+  {
+   "q": "What kind of image, video and visual data data can Victaman collect?",
+   "a": "Custom photographs and video of objects, scenes, products and documents, recorded as images and video."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 27,
+ "media": {
+  "hero": "/media/seo/seo-dc-visual-data-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-visual-data-env-0.jpg",
+   "/media/seo/seo-dc-visual-data-env-1.jpg",
+   "/media/seo/seo-dc-visual-data-env-2.jpg",
+   "/media/seo/seo-dc-visual-data-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-visual-data-video",
+   "taskExplorer": "seo-dc-visual-data-task"
+  }
+ }
+}

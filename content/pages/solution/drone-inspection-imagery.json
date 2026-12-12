@@ -1,0 +1,95 @@
+{
+ "kind": "solution",
+ "path": "/solutions/drone-inspection-imagery",
+ "slug": "drone-inspection-imagery",
+ "number": 455,
+ "name": "Drone Inspection Imagery",
+ "primaryKeyword": "drone inspection imagery",
+ "secondaryKeywords": [
+  "aerial images for inspection AI teams",
+  "inspection AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "inspection AI teams",
+ "seoTitle": "Drone Inspection Imagery | Victaman",
+ "metaDescription": "Drone Inspection Imagery from India for inspection AI teams: aerial images, collected with consent and validated against agreed criteria.",
+ "h1": "Drone Inspection Imagery",
+ "angle": "Problem-first: need asset imagery under permits",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "aerial images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/tasks/drone/construction-progress-capture",
+   "label": "Construction progress aerial capture"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  },
+  {
+   "href": "/tasks/drone/infrastructure-corridor-mapping",
+   "label": "Infrastructure corridor mapping"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Drone Inspection Imagery",
+  "buyer": "inspection AI teams",
+  "problem": "need asset imagery under permits",
+  "dataMix": [
+   "aerial images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ]
+ },
+ "directAnswer": "For inspection AI teams who need asset imagery under permits, Victaman collects aerial images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help inspection AI teams?",
+   "a": "Inspection AI teams need asset imagery under permits. We scope and collect aerial images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first drone inspection imagery delivery contain?",
+   "a": "A pilot batch of aerial images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 49,
+ "media": {
+  "hero": "/media/seo/seo-sol-drone-inspection-imagery-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-drone-inspection-imagery-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-drone-inspection-imagery-video",
+   "dataMix": "seo-sol-drone-inspection-imagery-mix"
+  }
+ }
+}

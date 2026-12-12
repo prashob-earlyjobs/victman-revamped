@@ -1,3 +1,5 @@
+import { placeholderSrc } from "@/lib/placeholder";
+import { mediaUrl } from "@/lib/media";
 import Link from "next/link";
 import { categories, coreMetadata, corePage, solutions } from "@/lib/core";
 import { BreadcrumbJsonLd } from "@/components/core/BreadcrumbJsonLd";
@@ -34,6 +36,18 @@ function categoryName(slug: string) {
   return categories.find((c) => c.slug === slug)?.name ?? slug;
 }
 
+// Generated orbit tiles in public/media, keyed by category cluster.
+const clusterImages: Record<string, string> = {
+  "visual-data": "/media/solutions-cluster-visual-data.jpg",
+  "everyday-life": "/media/solutions-cluster-everyday-life.jpg",
+  "speech-audio": "/media/solutions-cluster-speech-audio.jpg",
+  robotics: "/media/solutions-cluster-robotics.jpg",
+  household: "/media/solutions-cluster-household.jpg",
+  office: "/media/solutions-cluster-office-docs.jpg",
+  transport: "/media/solutions-cluster-transport.jpg",
+  "hand-object": "/media/solutions-cluster-dexterous.jpg",
+};
+
 export default function SolutionsPage() {
   const page = corePage("/solutions");
 
@@ -55,6 +69,7 @@ export default function SolutionsPage() {
       id: key,
       label: categoryName(key),
       count: list.length,
+      image: clusterImages[key] ? mediaUrl(clusterImages[key]) : undefined,
       solutions: list.slice(0, 4).map((s) => ({
         slug: s.slug,
         name: s.name,
@@ -65,7 +80,7 @@ export default function SolutionsPage() {
   const directAnswer = `Each solution names the problem and the mix of data we collect for it. ${solutions.length} solutions across ${rankedGroups.length} category clusters — for AI labs, robotics, speech, vision and document teams.`;
 
   const stripItems = rankedGroups.slice(0, 6).map(([key], i) => ({
-    src: `https://placehold.co/640x400?text=${i % 2 === 0 ? "video" : "img"}`,
+    src: placeholderSrc(640, 400, i % 2 === 0 ? "video" : "img"),
     kind: "img" as const,
     label: categoryName(key),
   }));
@@ -77,10 +92,16 @@ export default function SolutionsPage() {
       <PageHero
         eyebrow="Solutions"
         h1={page.h1}
-        lead="Pick the team you are on. Each solution names the problem and the mix of data we collect for it — for AI labs, robotics, speech, vision and document teams."
+        lead="Pick the team you are on. Each solution names the problem and the mix of data we collect for it, for AI labs, robotics, speech, vision and document teams."
         tint="lilac"
-        variant="strip"
-        items={stripItems}
+        variant="collage"
+        images={[
+          {
+            src: mediaUrl("/media/request-data-hero.jpg"),
+            alt: "Robotics engineer recording a robot arm demonstration in a lab",
+            annotations: { ratio: 1920 / 1440, tag: "Robotics · demo data" },
+          },
+        ]}
       />
 
       <section className="border-b border-line bg-sand py-16">

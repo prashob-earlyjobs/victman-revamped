@@ -1,0 +1,131 @@
+{
+ "kind": "location",
+ "path": "/locations/bihar",
+ "slug": "bihar",
+ "number": 382,
+ "name": "Bihar",
+ "primaryKeyword": "data collection bihar",
+ "secondaryKeywords": [
+  "AI data collection bihar",
+  "video data collection bihar",
+  "hindi speech data bihar"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Bihar | Victaman",
+ "metaDescription": "Real-world AI data collection in Bihar: agriculture (makhana, litchi); speech in Hindi, Bhojpuri.",
+ "h1": "AI data collection in Bihar",
+ "angle": "State page anchored on real clusters: agriculture (makhana",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Bihar, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/bhojpuri-speech-data",
+   "label": "Bhojpuri Speech Data"
+  },
+  {
+   "href": "/data-types/maithili-speech-data",
+   "label": "Maithili Speech Data"
+  },
+  {
+   "href": "/locations/patna",
+   "label": "Patna"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Bihar",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "agriculture (makhana, litchi)",
+   "food processing",
+   "rural services"
+  ],
+  "languages": [
+   "Hindi",
+   "Bhojpuri",
+   "Maithili",
+   "Magahi"
+  ],
+  "children": [
+   {
+    "slug": "patna",
+    "name": "Patna"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Bihar, around agriculture (makhana, litchi), food processing, rural services; speech projects can cover Hindi, Bhojpuri, Maithili and Magahi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Bihar?",
+   "a": "Partner coverage in Bihar is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Bihar?",
+   "a": "Work linked to agriculture (makhana, litchi), food processing, rural services, plus speech in Hindi, Bhojpuri, Maithili and Magahi."
+  }
+ ],
+ "live": true,
+ "rank": 15,
+ "media": {
+  "hero": "/media/seo/seo-loc-bihar-hero.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-bihar-task-0.jpg",
+   "/media/seo/seo-loc-bihar-task-1.jpg",
+   "/media/seo/seo-loc-bihar-task-2.jpg",
+   "/media/seo/seo-loc-bihar-task-3.jpg",
+   "/media/seo/seo-loc-bihar-task-4.jpg",
+   "/media/seo/seo-loc-bihar-task-5.jpg"
+  ],
+  "cluster": "/media/seo/seo-loc-bihar-cluster.jpg"
+ }
+}

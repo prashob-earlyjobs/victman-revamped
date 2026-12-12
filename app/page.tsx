@@ -12,7 +12,6 @@ import { HowItWorks } from "@/components/HowItWorks";
 import { InsideCapture } from "@/components/InsideCapture";
 import { Faq } from "@/components/Faq";
 import { StartHere } from "@/components/StartHere";
-import { RequestForms } from "@/components/RequestForms";
 import { RelatedLinks } from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/JsonLd";
 import { LazyVideo } from "@/components/LazyVideo";
@@ -20,6 +19,7 @@ import { ModalityAnnotations } from "@/components/ModalityAnnotations";
 import { DeskCapture } from "@/components/core/DeskCapture";
 import { LayeredCapture } from "@/components/LayeredCapture";
 import { organizationSchema, websiteSchema, serviceSchema, faqSchema } from "@/lib/schema";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata: Metadata = {
   title: home.seoTitle,
@@ -355,7 +355,7 @@ export default function Home() {
 
       <section className="border-b border-line bg-paper py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <LayeredCapture src="/hero/31.jpg" kind="image" />
+          <LayeredCapture src={mediaUrl("/hero/31.jpg")} kind="image" />
         </div>
       </section>
 
@@ -443,7 +443,7 @@ export default function Home() {
                             />
                           ) : (
                             // eslint-disable-next-line @next/next/no-img-element
-                            <img src={m.media.src} alt="" className="media-vivid h-full w-full object-cover" loading="lazy" />
+                            <img src={mediaUrl(m.media.src)} alt="" className="media-vivid h-full w-full object-cover" loading="lazy" />
                           )}
                           {m.media.kind !== "desk" && <ModalityAnnotations slug={m.slug} />}
                           <div
@@ -517,7 +517,6 @@ export default function Home() {
       <StartHere />
       <Faq items={home.faqs} />
       <RelatedLinks links={home.related} />
-      <RequestForms />
     </>
   );
 }

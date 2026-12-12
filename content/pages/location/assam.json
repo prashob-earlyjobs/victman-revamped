@@ -1,0 +1,111 @@
+{
+ "kind": "location",
+ "path": "/locations/assam",
+ "slug": "assam",
+ "number": 379,
+ "name": "Assam",
+ "primaryKeyword": "data collection assam",
+ "secondaryKeywords": [
+  "AI data collection assam",
+  "video data collection assam",
+  "assamese speech data assam"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Assam | Victaman",
+ "metaDescription": "Real-world AI data collection in Assam: tea plantations, silk (Sualkuchi); speech in Assamese, Bodo.",
+ "h1": "AI data collection in Assam",
+ "angle": "State page anchored on real clusters: tea plantations",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Assam, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/bengali-speech-data",
+   "label": "Bengali Speech Data"
+  },
+  {
+   "href": "/data-types/assamese-speech-data",
+   "label": "Assamese Speech Data"
+  },
+  {
+   "href": "/locations/guwahati",
+   "label": "Guwahati"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Assam",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "tea plantations",
+   "silk (Sualkuchi)",
+   "oil and gas"
+  ],
+  "languages": [
+   "Assamese",
+   "Bodo",
+   "Bengali"
+  ],
+  "children": [
+   {
+    "slug": "guwahati",
+    "name": "Guwahati"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Assam, around tea plantations, silk (Sualkuchi), oil and gas; speech projects can cover Assamese, Bodo and Bengali.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Assam?",
+   "a": "Partner coverage in Assam is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Assam?",
+   "a": "Work linked to tea plantations, silk (Sualkuchi), oil and gas, plus speech in Assamese, Bodo and Bengali."
+  }
+ ],
+ "live": true,
+ "rank": 17,
+ "media": {
+  "hero": "/media/seo/seo-loc-assam-hero.jpg",
+  "cluster": "/media/seo/seo-loc-assam-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-assam-task-0.jpg",
+   "/media/seo/seo-loc-assam-task-1.jpg",
+   "/media/seo/seo-loc-assam-task-2.jpg"
+  ]
+ }
+}

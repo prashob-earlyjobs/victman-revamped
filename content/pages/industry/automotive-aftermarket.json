@@ -1,0 +1,204 @@
+{
+ "kind": "industry",
+ "path": "/industries/automotive-aftermarket",
+ "slug": "automotive-aftermarket",
+ "number": 60,
+ "name": "Automotive Aftermarket and Workshops",
+ "primaryKeyword": "automotive aftermarket and workshops AI training data",
+ "secondaryKeywords": [
+  "automotive aftermarket and workshops data collection",
+  "automotive aftermarket and workshops computer vision data",
+  "AI data for automotive aftermarket and workshops"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in automotive aftermarket and workshops",
+ "seoTitle": "AI Training Data for Automotive Aftermarket and Workshops |…",
+ "metaDescription": "Real-world AI training data for automotive aftermarket and workshops: service-guidance assistants and workshop-robotics research. Collected in India with…",
+ "h1": "AI training data for automotive aftermarket and workshops",
+ "angle": "Buyer-industry view: service-guidance assistants and workshop-robotics research; India context: multi-brand workshops are spread across every Indian city and town",
+ "sections": [
+  "Direct answer",
+  "What Automotive Aftermarket and Workshops teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Automotive Aftermarket and Workshops",
+  "buyersBuild": "service-guidance assistants and workshop-robotics research",
+  "goals": [
+   "service-guidance assistants",
+   "workshop-robotics research"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   }
+  ],
+  "indiaContext": "multi-brand workshops are spread across every Indian city and town",
+  "modalities": [
+   "egocentric video",
+   "multi-view video",
+   "hand pose",
+   "audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "automotive/battery-testing-replacement",
+    "name": "Battery testing and replacement",
+    "businessType": "Multi-brand car workshop"
+   },
+   {
+    "key": "automotive/brake-pad-rotor-service",
+    "name": "Brake pad and rotor service",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/car-hand-drying-buffing",
+    "name": "Car hand drying and buffing",
+    "businessType": "Car wash and detailing studio"
+   },
+   {
+    "key": "automotive/car-interior-vacuuming",
+    "name": "Car interior vacuuming",
+    "businessType": "Car detailing studio"
+   },
+   {
+    "key": "automotive/oil-fluid-change",
+    "name": "Oil and fluid change",
+    "businessType": "Quick-service workshop"
+   },
+   {
+    "key": "automotive/tyre-dismount-mount",
+    "name": "Tyre dismount and mount",
+    "businessType": "Tyre shop"
+   },
+   {
+    "key": "automotive/tyre-rotation-pressure-check",
+    "name": "Tyre rotation and pressure check",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/wheel-balancing",
+    "name": "Wheel balancing",
+    "businessType": "Tyre and alignment shop"
+   },
+   {
+    "key": "automotive/motorcycle-cleaning",
+    "name": "Motorcycle cleaning",
+    "businessType": "Two-wheeler service centre"
+   },
+   {
+    "key": "automotive/engine-cleaning",
+    "name": "Engine cleaning",
+    "businessType": "Detailing workshop"
+   },
+   {
+    "key": "automotive/car-washing-polishing",
+    "name": "Car washing and polishing",
+    "businessType": "Car wash"
+   },
+   {
+    "key": "automotive/bicycle-repair",
+    "name": "Bicycle repairing",
+    "businessType": "Roadside or shop bicycle mechanic"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for automotive aftermarket and workshops teams building service-guidance assistants and workshop-robotics research. Multi-brand workshops are spread across every Indian city and town.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside automotive aftermarket and workshops workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Multi-brand workshops are spread across every Indian city and town."
+  },
+  {
+   "q": "What data do automotive aftermarket and workshops AI teams usually request?",
+   "a": "Projects are scoped around service-guidance assistants and workshop-robotics research, usually as egocentric video, multi-view video, hand pose and audio."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 1,
+ "media": {
+  "hero": "/media/seo/seo-ind-automotive-aftermarket-hero.jpg",
+  "image": "/media/seo/seo-ind-automotive-aftermarket-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-automotive-aftermarket-video"
+  }
+ }
+}

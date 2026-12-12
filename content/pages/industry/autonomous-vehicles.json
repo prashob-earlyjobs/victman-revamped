@@ -1,0 +1,227 @@
+{
+ "kind": "industry",
+ "path": "/industries/autonomous-vehicles",
+ "slug": "autonomous-vehicles",
+ "number": 62,
+ "name": "Autonomous and Assisted Driving",
+ "primaryKeyword": "autonomous and assisted driving AI training data",
+ "secondaryKeywords": [
+  "autonomous and assisted driving data collection",
+  "autonomous and assisted driving computer vision data",
+  "AI data for autonomous and assisted driving"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in autonomous and assisted driving",
+ "seoTitle": "AI Training Data for Autonomous and Assisted Driving | Victaman",
+ "metaDescription": "Real-world AI training data for autonomous and assisted driving: perception on unstructured roads. Collected in India with consent and QA.",
+ "h1": "AI training data for autonomous and assisted driving",
+ "angle": "Buyer-industry view: perception on unstructured roads; India context: mixed traffic with two-wheelers, animals and pedestrians",
+ "sections": [
+  "Direct answer",
+  "What Autonomous and Assisted Driving teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video",
+  "GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/transport/dashcam-urban-driving",
+   "label": "Urban dashcam driving"
+  },
+  {
+   "href": "/tasks/transport/bus-depot-operations",
+   "label": "Bus depot operations"
+  },
+  {
+   "href": "/tasks/transport/parking-operations",
+   "label": "Parking facility operations"
+  },
+  {
+   "href": "/tasks/transport/auto-rickshaw-operations",
+   "label": "Auto-rickshaw daily operations"
+  },
+  {
+   "href": "/tasks/sensor/multisensor-sync-recording",
+   "label": "Time-synchronised multi-sensor recording"
+  },
+  {
+   "href": "/tasks/sensor/imu-wearable-activity",
+   "label": "Wearable IMU activity recording"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/world-model-training-data",
+   "label": "World Model Training Data"
+  },
+  {
+   "href": "/solutions/adas-indian-roads-data",
+   "label": "ADAS Data for Indian Roads"
+  },
+  {
+   "href": "/solutions/two-wheeler-rider-data",
+   "label": "Two-Wheeler Rider Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Autonomous and Assisted Driving",
+  "buyersBuild": "perception on unstructured roads",
+  "goals": [
+   "perception on unstructured roads"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "transport",
+    "name": "Transportation and Public Infrastructure"
+   },
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   }
+  ],
+  "indiaContext": "mixed traffic with two-wheelers, animals and pedestrians",
+  "modalities": [
+   "dashcam video",
+   "GPS",
+   "IMU",
+   "images",
+   "LiDAR",
+   "tactile",
+   "force/torque",
+   "teleop logs"
+  ],
+  "modalityInfo": [
+   {
+    "name": "dashcam video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   },
+   {
+    "name": "IMU",
+    "dataType": "imu-sensor-data",
+    "spec": "accelerometer and gyroscope at 100–400 Hz, time-synced to video"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "LiDAR",
+    "dataType": "lidar-data",
+    "spec": "point clouds with calibration and GNSS/INS poses"
+   },
+   {
+    "name": "tactile",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "force/torque",
+    "dataType": "tactile-force-data",
+    "spec": "pressure maps and force/torque streams time-aligned with video"
+   },
+   {
+    "name": "teleop logs",
+    "dataType": "teleoperation-recordings",
+    "spec": "robot joint states, actions and synchronized camera views"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "transport/dashcam-urban-driving",
+    "name": "Urban dashcam driving",
+    "businessType": "Fleet and cab partners"
+   },
+   {
+    "key": "transport/bus-depot-operations",
+    "name": "Bus depot operations",
+    "businessType": "Transport operator (permitted)"
+   },
+   {
+    "key": "transport/parking-operations",
+    "name": "Parking facility operations",
+    "businessType": "Parking operator"
+   },
+   {
+    "key": "transport/auto-rickshaw-operations",
+    "name": "Auto-rickshaw daily operations",
+    "businessType": "Auto-rickshaw drivers (consented)"
+   },
+   {
+    "key": "sensor/multisensor-sync-recording",
+    "name": "Time-synchronised multi-sensor recording",
+    "businessType": "Partner lab"
+   },
+   {
+    "key": "sensor/imu-wearable-activity",
+    "name": "Wearable IMU activity recording",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "sensor/tactile-glove-recording",
+    "name": "Tactile glove recording",
+    "businessType": "Partner lab"
+   },
+   {
+    "key": "sensor/vehicle-lidar-capture",
+    "name": "Vehicle LiDAR capture",
+    "businessType": "Partner fleet"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for autonomous and assisted driving teams building perception on unstructured roads. Mixed traffic with two-wheelers, animals and pedestrians.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside autonomous and assisted driving workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Mixed traffic with two-wheelers, animals and pedestrians."
+  },
+  {
+   "q": "What data do autonomous and assisted driving AI teams usually request?",
+   "a": "Projects are scoped around perception on unstructured roads, usually as dashcam video, GPS, IMU and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 69,
+ "media": {
+  "hero": "/media/seo/seo-ind-autonomous-vehicles-hero.jpg",
+  "image": "/media/seo/seo-ind-autonomous-vehicles-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-autonomous-vehicles-video"
+  }
+ }
+}

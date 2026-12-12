@@ -1,0 +1,138 @@
+{
+ "kind": "task",
+ "path": "/tasks/energy/ev-charger-connection",
+ "slug": "energy/ev-charger-connection",
+ "number": 176,
+ "name": "EV charger connection",
+ "primaryKeyword": "eV charger connection video data",
+ "secondaryKeywords": [
+  "eV charger connection dataset",
+  "eV charger connection training data",
+  "egocentric eV charger connection video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "EV charger connection Data Collection | Victaman",
+ "metaDescription": "EV charger connection recorded in real charging hub operator settings in India: park, open port, plug connector. Scoped per project with consent.",
+ "h1": "EV charger connection data collection",
+ "angle": "Step-level protocol for eV charger connection: Connector insertion is a key robot task",
+ "sections": [
+  "Direct answer",
+  "What the eV charger connection activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/industries/electric-vehicles",
+   "label": "Electric Vehicles"
+  },
+  {
+   "href": "/industries/solar-renewables",
+   "label": "Solar and Renewables"
+  },
+  {
+   "href": "/industries/power-utilities",
+   "label": "Power and Utilities"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Energy, Utilities and EV Infrastructure",
+ "data": {
+  "name": "EV charger connection",
+  "category": {
+   "slug": "energy",
+   "name": "Energy, Utilities and EV Infrastructure"
+  },
+  "businessType": "Charging hub operator",
+  "environment": "charging bays",
+  "objects": [
+   "charging connectors",
+   "app"
+  ],
+  "steps": [
+   "park",
+   "open port",
+   "plug connector",
+   "start session",
+   "unplug"
+  ],
+  "captureNote": "Connector insertion is a key robot task",
+  "source": "Expansion",
+  "equipment": [
+   "helmet camera",
+   "smartphones",
+   "thermal camera (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records EV charger connection in real charging hub operator settings in India (charging bays): park, open port, plug connector, start session and unplug.",
+ "faqs": [
+  {
+   "q": "What does one episode of eV charger connection data look like?",
+   "a": "One episode covers the full activity from start to finish: park, open port, plug connector, start session and unplug. It is recorded as egocentric video and images, with charging connectors and app in frame."
+  },
+  {
+   "q": "Where is eV charger connection recorded?",
+   "a": "In real charging hub operator settings in India, typically a charging bays."
+  },
+  {
+   "q": "Is eV charger connection collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 139,
+ "media": {
+  "hero": "/media/seo/seo-task-energy-ev-charger-connection-hero.jpg",
+  "objects": "/media/seo/seo-task-ev-charger-connection-objects.jpg",
+  "videos": {
+   "main": "seo-task-energy-ev-charger-connection-video"
+  }
+ }
+}

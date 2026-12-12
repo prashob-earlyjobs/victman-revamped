@@ -6,6 +6,7 @@ import { site } from "@/lib/site";
 import { BreadcrumbJsonLd } from "@/components/core/BreadcrumbJsonLd";
 import { PageHero } from "@/components/core/PageHero";
 import { SectionHead } from "@/components/core/SectionHead";
+import { mediaUrl } from "@/lib/media";
 import { CtaPair } from "@/components/CtaPair";
 import { JsonLd } from "@/components/JsonLd";
 import { SearchAccordion } from "@/components/collection/SearchAccordion";
@@ -96,19 +97,6 @@ export default function FaqPage() {
         lead="Answers about collecting AI training data in India with Victaman: pilots, consent, formats and partners."
         tint="butter"
         variant="compact"
-        meta={
-          <>
-            <a href="#overview" className="hover:text-ink">
-              Overview
-            </a>
-            <a href="#faq" className="hover:text-ink">
-              Questions
-            </a>
-            <a href="#related" className="hover:text-ink">
-              Related
-            </a>
-          </>
-        }
       />
 
       <section
@@ -173,8 +161,8 @@ export default function FaqPage() {
               <div className="aspect-[4/3]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://placehold.co/1024x768?text=img"
-                  alt="Image placeholder"
+                  src={mediaUrl("/media/faq-related.jpg")}
+                  alt="Product manager on a video call in Gurugram"
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />

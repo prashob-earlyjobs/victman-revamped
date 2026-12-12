@@ -1,0 +1,87 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/lidar-data",
+ "slug": "lidar-data",
+ "number": 346,
+ "name": "LiDAR Data",
+ "primaryKeyword": "lidar data collection",
+ "secondaryKeywords": [
+  "lidar dataset",
+  "lidar training data",
+  "lidar India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "LiDAR Data Collection in India | Victaman",
+ "metaDescription": "LiDAR Data collected in India: point clouds with calibration and GNSS/INS poses. Delivered as PCD/LAS/ROS bags.",
+ "h1": "LiDAR Data collection",
+ "angle": "Modality specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "LiDAR Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "LiDAR Data",
+  "group": "modality",
+  "spec": [
+   "point clouds with calibration and GNSS/INS poses"
+  ],
+  "specText": "point clouds with calibration and GNSS/INS poses",
+  "equipment": [
+   "LiDAR units via partner rigs"
+  ],
+  "delivery": "PCD/LAS/ROS bags",
+  "usedBy": [
+   {
+    "slug": "sensor",
+    "name": "Sensor and Teleoperation Data"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects LiDAR data in India to your specification: point clouds with calibration and GNSS/INS poses. Delivered as PCD/LAS/ROS bags.",
+ "faqs": [
+  {
+   "q": "What specification do you use for lidar data?",
+   "a": "Point clouds with calibration and GNSS/INS poses. Equipment is usually LiDAR units via partner rigs. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is lidar data delivered?",
+   "a": "PCD/LAS/ROS bags."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 15,
+ "media": {
+  "hero": "/media/seo/seo-dt-lidar-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-lidar-data-video",
+   "rig": "seo-dt-lidar-data-rig"
+  }
+ }
+}

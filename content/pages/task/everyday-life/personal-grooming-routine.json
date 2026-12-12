@@ -1,0 +1,128 @@
+{
+ "kind": "task",
+ "path": "/tasks/everyday-life/personal-grooming-routine",
+ "slug": "everyday-life/personal-grooming-routine",
+ "number": 186,
+ "name": "Personal grooming routine",
+ "primaryKeyword": "personal grooming routine video data",
+ "secondaryKeywords": [
+  "personal grooming routine dataset",
+  "personal grooming routine training data",
+  "egocentric personal grooming routine video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Personal grooming routine Data Collection | Victaman",
+ "metaDescription": "Personal grooming routine recorded in real consented contributors settings in India: brush teeth, comb hair, prepare for day. Scoped per project with consent.",
+ "h1": "Personal grooming routine data collection",
+ "angle": "Step-level protocol for personal grooming routine: Private setting; strict consent and framing rules",
+ "sections": [
+  "Direct answer",
+  "What the personal grooming routine activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Human Activities and Everyday Life",
+ "data": {
+  "name": "Personal grooming routine",
+  "category": {
+   "slug": "everyday-life",
+   "name": "Human Activities and Everyday Life"
+  },
+  "businessType": "Consented contributors",
+  "environment": "homes",
+  "objects": [
+   "comb",
+   "toothbrush",
+   "mirror"
+  ],
+  "steps": [
+   "brush teeth",
+   "comb hair",
+   "prepare for day"
+  ],
+  "captureNote": "Private setting; strict consent and framing rules",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records personal grooming routine in real consented contributors settings in India (homes): brush teeth, comb hair and prepare for day.",
+ "faqs": [
+  {
+   "q": "What does one episode of personal grooming routine data look like?",
+   "a": "One episode covers the full activity from start to finish: brush teeth, comb hair and prepare for day. It is recorded as egocentric video and audio, with comb, toothbrush and mirror in frame."
+  },
+  {
+   "q": "Where is personal grooming routine recorded?",
+   "a": "In real consented contributors settings in India, typically a homes."
+  },
+  {
+   "q": "Is personal grooming routine collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 105,
+ "media": {
+  "hero": "/media/seo/seo-task-everyday-life-personal-grooming-routine-hero.jpg",
+  "objects": "/media/seo/seo-task-personal-grooming-routine-objects.jpg",
+  "videos": {
+   "main": "seo-task-everyday-life-personal-grooming-routine-video"
+  }
+ }
+}

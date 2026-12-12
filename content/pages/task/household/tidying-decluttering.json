@@ -1,0 +1,127 @@
+{
+ "kind": "task",
+ "path": "/tasks/household/tidying-decluttering",
+ "slug": "household/tidying-decluttering",
+ "number": 227,
+ "name": "Tidying and decluttering",
+ "primaryKeyword": "tidying and decluttering video data",
+ "secondaryKeywords": [
+  "tidying and decluttering dataset",
+  "tidying and decluttering training data",
+  "egocentric tidying and decluttering video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Tidying and decluttering Data Collection | Victaman",
+ "metaDescription": "Tidying and decluttering recorded in real households (consented) settings in India: pick up items, categorise, put away. Scoped per project with consent.",
+ "h1": "Tidying and decluttering data collection",
+ "angle": "Step-level protocol for tidying and decluttering: Open-vocabulary rearrangement",
+ "sections": [
+  "Direct answer",
+  "What the tidying and decluttering activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  },
+  {
+   "href": "/tasks/household/floor-sweeping-mopping",
+   "label": "Floor sweeping and mopping"
+  },
+  {
+   "href": "/tasks/household/bed-making-home",
+   "label": "Bed making at home"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Household Chores and Home Activities",
+ "data": {
+  "name": "Tidying and decluttering",
+  "category": {
+   "slug": "household",
+   "name": "Household Chores and Home Activities"
+  },
+  "businessType": "Households (consented)",
+  "environment": "living rooms and bedrooms",
+  "objects": [
+   "everyday objects",
+   "storage"
+  ],
+  "steps": [
+   "pick up items",
+   "categorise",
+   "put away"
+  ],
+  "captureNote": "Open-vocabulary rearrangement",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted phone rigs",
+   "chest mounts"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records tidying and decluttering in real households (consented) settings in India (living rooms and bedrooms): pick up items, categorise and put away.",
+ "faqs": [
+  {
+   "q": "What does one episode of tidying and decluttering data look like?",
+   "a": "One episode covers the full activity from start to finish: pick up items, categorise and put away. It is recorded as egocentric video and hand pose, with everyday objects and storage in frame."
+  },
+  {
+   "q": "Where is tidying and decluttering recorded?",
+   "a": "In real households (consented) settings in India, typically a living rooms and bedrooms."
+  },
+  {
+   "q": "Is tidying and decluttering collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 150,
+ "media": {
+  "hero": "/media/seo/seo-task-household-tidying-decluttering-hero.jpg",
+  "objects": "/media/seo/seo-task-tidying-decluttering-objects.jpg",
+  "videos": {
+   "main": "seo-task-household-tidying-decluttering-video"
+  }
+ }
+}

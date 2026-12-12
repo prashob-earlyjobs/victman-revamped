@@ -1,0 +1,99 @@
+{
+ "kind": "solution",
+ "path": "/solutions/crop-disease-image-data",
+ "slug": "crop-disease-image-data",
+ "number": 448,
+ "name": "Crop Disease Image Data",
+ "primaryKeyword": "crop disease image data",
+ "secondaryKeywords": [
+  "geotagged images for agri-AI teams",
+  "agri-AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "agri-AI teams",
+ "seoTitle": "Crop Disease Image Data | Victaman",
+ "metaDescription": "Crop Disease Image Data from India for agri-AI teams: geotagged images, collected with consent and validated against agreed criteria.",
+ "h1": "Crop Disease Image Data",
+ "angle": "Problem-first: need agronomist-verified field images",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "geotagged images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Crop Disease Image Data",
+  "buyer": "agri-AI teams",
+  "problem": "need agronomist-verified field images",
+  "dataMix": [
+   "geotagged images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   }
+  ]
+ },
+ "directAnswer": "For agri-AI teams who need agronomist-verified field images, Victaman collects geotagged images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help agri-AI teams?",
+   "a": "Agri-AI teams need agronomist-verified field images. We scope and collect geotagged images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first crop disease image data delivery contain?",
+   "a": "A pilot batch of geotagged images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 38,
+ "media": {
+  "hero": "/media/seo/seo-sol-crop-disease-image-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-crop-disease-image-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-crop-disease-image-data-video",
+   "dataMix": "seo-sol-crop-disease-image-data-mix"
+  }
+ }
+}

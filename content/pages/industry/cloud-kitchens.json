@@ -1,0 +1,256 @@
+{
+ "kind": "industry",
+ "path": "/industries/cloud-kitchens",
+ "slug": "cloud-kitchens",
+ "number": 71,
+ "name": "Cloud Kitchens",
+ "primaryKeyword": "cloud kitchens AI training data",
+ "secondaryKeywords": [
+  "cloud kitchens data collection",
+  "cloud kitchens computer vision data",
+  "AI data for cloud kitchens"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in cloud kitchens",
+ "seoTitle": "AI Training Data for Cloud Kitchens | Victaman",
+ "metaDescription": "Real-world AI training data for cloud kitchens: cooking-robot and order-assembly models. Collected in India with consent and QA.",
+ "h1": "AI training data for cloud kitchens",
+ "angle": "Buyer-industry view: cooking-robot and order-assembly models; India context: delivery-only kitchens operate at high order volumes",
+ "sections": [
+  "Direct answer",
+  "What Cloud Kitchens teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/solutions/egocentric-pretraining-datasets",
+   "label": "Egocentric Pretraining Datasets"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  },
+  {
+   "href": "/solutions/food-recognition-data",
+   "label": "Food Recognition Data"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Cloud Kitchens",
+  "buyersBuild": "cooking-robot and order-assembly models",
+  "goals": [
+   "cooking-robot",
+   "order-assembly models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   },
+   {
+    "slug": "delivery",
+    "name": "Delivery, Last-Mile and Field Service"
+   }
+  ],
+  "indiaContext": "delivery-only kitchens operate at high order volumes",
+  "modalities": [
+   "egocentric video",
+   "top-down video",
+   "audio",
+   "hand pose",
+   "fixed line video",
+   "image sets",
+   "helmet video",
+   "GPS"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "top-down video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "helmet video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "kitchen/butcher-meat-cutting",
+    "name": "Butcher meat cutting",
+    "businessType": "Butcher shop or meat processing kitchen"
+   },
+   {
+    "key": "kitchen/commercial-line-cooking",
+    "name": "Commercial cooking and line cooking",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/mise-en-place-food-prep",
+    "name": "Food preparation and mise en place",
+    "businessType": "Restaurant or hotel kitchen"
+   },
+   {
+    "key": "kitchen/meal-preparation",
+    "name": "Meal preparation",
+    "businessType": "Home kitchen or tiffin service"
+   },
+   {
+    "key": "kitchen/restaurant-dishwashing",
+    "name": "Restaurant dishwashing",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/kitchen-deep-cleaning",
+    "name": "Restaurant kitchen deep cleaning",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/line-setup-breakdown",
+    "name": "Restaurant line setup and breakdown",
+    "businessType": "Restaurant"
+   },
+   {
+    "key": "kitchen/cooking-mixing",
+    "name": "Cooking and mixing food items",
+    "businessType": "Food business kitchen"
+   },
+   {
+    "key": "kitchen/cake-decoration",
+    "name": "Cake decoration",
+    "businessType": "Bakery"
+   },
+   {
+    "key": "kitchen/pastry-making",
+    "name": "Pastry making",
+    "businessType": "Bakery or patisserie"
+   },
+   {
+    "key": "kitchen/fruit-peeling-juice",
+    "name": "Fruit peeling and juice preparation",
+    "businessType": "Juice bar"
+   },
+   {
+    "key": "kitchen/vegetable-prep-cooking",
+    "name": "Vegetable preparation and cooking",
+    "businessType": "Restaurant or home kitchen"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for cloud kitchens teams building cooking-robot and order-assembly models. Delivery-only kitchens operate at high order volumes.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside cloud kitchens workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Delivery-only kitchens operate at high order volumes."
+  },
+  {
+   "q": "What data do cloud kitchens AI teams usually request?",
+   "a": "Projects are scoped around cooking-robot and order-assembly models, usually as egocentric video, top-down video, audio and hand pose."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 18,
+ "media": {
+  "hero": "/media/seo/seo-ind-cloud-kitchens-hero.jpg",
+  "image": "/media/seo/seo-ind-cloud-kitchens-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-cloud-kitchens-video"
+  }
+ }
+}

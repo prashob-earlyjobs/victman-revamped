@@ -1,0 +1,120 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/hand-tracking-data",
+ "slug": "hand-tracking-data",
+ "number": 338,
+ "name": "Hand-Tracking Data",
+ "primaryKeyword": "hand-tracking data collection",
+ "secondaryKeywords": [
+  "hand-tracking dataset",
+  "hand-tracking training data",
+  "hand-tracking India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Hand-Tracking Data Collection in India | Victaman",
+ "metaDescription": "Hand-Tracking Data collected in India: per-frame 21-keypoint hand estimates with confidence. Delivered as JSON keypoints per frame.",
+ "h1": "Hand-Tracking Data collection",
+ "angle": "Specialist specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Hand-Tracking Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Hand-Tracking Data",
+  "group": "specialist",
+  "spec": [
+   "per-frame 21-keypoint hand estimates with confidence"
+  ],
+  "specText": "per-frame 21-keypoint hand estimates with confidence",
+  "equipment": [
+   "multi-view rigs",
+   "head-mounted cameras"
+  ],
+  "delivery": "JSON keypoints per frame",
+  "usedBy": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "laundry",
+    "name": "Laundry Services"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects Hand-Tracking data in India to your specification: per-frame 21-keypoint hand estimates with confidence. Delivered as JSON keypoints per frame.",
+ "faqs": [
+  {
+   "q": "What specification do you use for hand-tracking data?",
+   "a": "Per-frame 21-keypoint hand estimates with confidence. Equipment is usually multi-view rigs or head-mounted cameras. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is hand-tracking data delivered?",
+   "a": "JSON keypoints per frame."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 25,
+ "media": {
+  "hero": "/media/seo/seo-dt-hand-tracking-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-hand-tracking-data-video",
+   "rig": "seo-dt-hand-tracking-data-rig"
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/agriculture/transplanting-seedlings",
+ "slug": "agriculture/transplanting-seedlings",
+ "number": 130,
+ "name": "Seedling transplanting",
+ "primaryKeyword": "seedling transplanting video data",
+ "secondaryKeywords": [
+  "seedling transplanting dataset",
+  "seedling transplanting training data",
+  "egocentric seedling transplanting video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Seedling transplanting Data Collection | Victaman",
+ "metaDescription": "Seedling transplanting recorded in real farm or nursery settings in India: uproot from nursery, transplant in rows, firm soil. Scoped per project with…",
+ "h1": "Seedling transplanting data collection",
+ "angle": "Step-level protocol for seedling transplanting: Wet-field manipulation unique to paddy agriculture",
+ "sections": [
+  "Direct answer",
+  "What the seedling transplanting activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/agriculture-crops",
+   "label": "Field Crops Agriculture"
+  },
+  {
+   "href": "/industries/horticulture",
+   "label": "Horticulture"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Agriculture and Horticulture",
+ "data": {
+  "name": "Seedling transplanting",
+  "category": {
+   "slug": "agriculture",
+   "name": "Agriculture and Horticulture"
+  },
+  "businessType": "Farm or nursery",
+  "environment": "paddy fields and beds",
+  "objects": [
+   "seedlings",
+   "trays"
+  ],
+  "steps": [
+   "uproot from nursery",
+   "transplant in rows",
+   "firm soil"
+  ],
+  "captureNote": "Wet-field manipulation unique to paddy agriculture",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones with GPS",
+   "head-mounted camera",
+   "drones via licensed operators"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records seedling transplanting in real farm or nursery settings in India (paddy fields and beds): uproot from nursery, transplant in rows and firm soil.",
+ "faqs": [
+  {
+   "q": "What does one episode of seedling transplanting data look like?",
+   "a": "One episode covers the full activity from start to finish: uproot from nursery, transplant in rows and firm soil. It is recorded as images and egocentric video, with seedlings and trays in frame."
+  },
+  {
+   "q": "Where is seedling transplanting recorded?",
+   "a": "In real farm or nursery settings in India, typically a paddy fields and beds."
+  },
+  {
+   "q": "Is seedling transplanting collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 47,
+ "media": {
+  "hero": "/media/seo/seo-task-agriculture-transplanting-seedlings-hero.jpg",
+  "objects": "/media/seo/seo-task-transplanting-seedlings-objects.jpg",
+  "videos": {
+   "main": "seo-task-agriculture-transplanting-seedlings-video"
+  }
+ }
+}

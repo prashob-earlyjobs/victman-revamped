@@ -1,0 +1,130 @@
+{
+ "kind": "task",
+ "path": "/tasks/speech-audio/noisy-environment-speech",
+ "slug": "speech-audio/noisy-environment-speech",
+ "number": 297,
+ "name": "Speech in noisy environments",
+ "primaryKeyword": "speech in noisy environments video data",
+ "secondaryKeywords": [
+  "speech in noisy environments dataset",
+  "speech in noisy environments training data",
+  "speech in noisy environments image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Speech in noisy environments Data Collection | Victaman",
+ "metaDescription": "Speech in noisy environments recorded in real consented speakers settings in India: speak prompts amid ambient noise, log noise type. Scoped per project…",
+ "h1": "Speech in noisy environments data collection",
+ "angle": "Step-level protocol for speech in noisy environments: Robust ASR for real Indian soundscapes",
+ "sections": [
+  "Direct answer",
+  "What the speech in noisy environments activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech audio",
+  "transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/government-services",
+   "label": "Government and Public Services"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/data-types/transcribed-speech-corpus",
+   "label": "Transcribed Speech Corpora"
+  }
+ ],
+ "parent": "Language, Speech and Audio",
+ "data": {
+  "name": "Speech in noisy environments",
+  "category": {
+   "slug": "speech-audio",
+   "name": "Language, Speech and Audio"
+  },
+  "businessType": "Consented speakers",
+  "environment": "markets; traffic; kitchens",
+  "objects": [
+   "smartphones"
+  ],
+  "steps": [
+   "speak prompts amid ambient noise",
+   "log noise type"
+  ],
+  "captureNote": "Robust ASR for real Indian soundscapes",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "USB studio microphones",
+   "lavalier mics"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records speech in noisy environments in real consented speakers settings in India (markets; traffic; kitchens): speak prompts amid ambient noise and log noise type.",
+ "faqs": [
+  {
+   "q": "What does one episode of speech in noisy environments data look like?",
+   "a": "One episode covers the full activity from start to finish: speak prompts amid ambient noise and log noise type. It is recorded as speech audio and transcripts, with smartphones in frame."
+  },
+  {
+   "q": "Where is speech in noisy environments recorded?",
+   "a": "In real consented speakers settings in India, typically a markets; traffic; kitchens."
+  },
+  {
+   "q": "Is speech in noisy environments collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 144,
+ "media": {
+  "hero": "/media/seo/seo-task-speech-audio-noisy-environment-speech-hero.jpg",
+  "objects": "/media/seo/seo-task-noisy-environment-speech-objects.jpg",
+  "videos": {
+   "main": "seo-task-speech-audio-noisy-environment-speech-video"
+  }
+ }
+}

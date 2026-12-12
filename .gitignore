@@ -46,3 +46,12 @@ media-src/
 scripts/hand-pose/.venv/
 scripts/hand-pose/*.task
 
+
+# open-next / wrangler build output (legacy; ignore if present)
+.open-next/
+.wrangler/
+.dev.vars*
+/media-originals
+/media-tracked
+.image-pipeline/
+__pycache__/

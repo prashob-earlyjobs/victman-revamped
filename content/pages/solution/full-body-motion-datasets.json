@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/full-body-motion-datasets",
+ "slug": "full-body-motion-datasets",
+ "number": 461,
+ "name": "Full-Body Motion Datasets",
+ "primaryKeyword": "full-body motion datasets",
+ "secondaryKeywords": [
+  "mocap for animation and humanoid teams",
+  "animation and humanoid teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "animation and humanoid teams",
+ "seoTitle": "Full-Body Motion Datasets | Victaman",
+ "metaDescription": "Full-Body Motion Datasets from India for animation and humanoid teams: mocap; pose, collected with consent and validated against agreed criteria.",
+ "h1": "Full-Body Motion Datasets",
+ "angle": "Problem-first: need natural human motion",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "mocap; pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/motion-capture",
+   "label": "Motion Capture and Spatial Data"
+  },
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/tasks/sports/sports-ground-maintenance",
+   "label": "Sports ground maintenance"
+  },
+  {
+   "href": "/tasks/motion-capture/full-body-mocap",
+   "label": "Full-body motion capture"
+  },
+  {
+   "href": "/tasks/motion-capture/markerless-multiview",
+   "label": "Markerless multi-view capture"
+  },
+  {
+   "href": "/tasks/motion-capture/hand-pose-capture",
+   "label": "Hand pose capture"
+  },
+  {
+   "href": "/tasks/motion-capture/object-6dof-tracking",
+   "label": "Object 6-DoF tracking"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Full-Body Motion Datasets",
+  "buyer": "animation and humanoid teams",
+  "problem": "need natural human motion",
+  "dataMix": [
+   "mocap",
+   "pose"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "motion-capture",
+    "name": "Motion Capture and Spatial Data"
+   },
+   {
+    "slug": "sports",
+    "name": "Sports, Fitness and Recreation"
+   }
+  ]
+ },
+ "directAnswer": "For animation and humanoid teams who need natural human motion, Victaman collects mocap and pose in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help animation and humanoid teams?",
+   "a": "Animation and humanoid teams need natural human motion. We scope and collect mocap and pose in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first full-body motion datasets delivery contain?",
+   "a": "A pilot batch of mocap and pose with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 53,
+ "media": {
+  "hero": "/media/seo/seo-sol-full-body-motion-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-full-body-motion-datasets-origin-0.jpg",
+   "/media/seo/seo-sol-full-body-motion-datasets-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-full-body-motion-datasets-video",
+   "dataMix": "seo-sol-full-body-motion-datasets-mix"
+  }
+ }
+}

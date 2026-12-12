@@ -10,6 +10,7 @@ import { SectionHead } from "@/components/core/SectionHead";
 import { CtaPair } from "@/components/CtaPair";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/ai-data-collection-india");
 
@@ -89,15 +90,15 @@ export default function AiDataCollectionIndiaPage() {
         variant="collage"
         images={[
           {
-            src: "/media/ai-data-collection-india-hero.mp4",
-            poster: "/media/ai-data-collection-india-hero.jpg",
+            src: mediaUrl("/media/ai-data-collection-india-hero.mp4"),
+            poster: mediaUrl("/media/ai-data-collection-india-hero.jpg"),
             kind: "video",
             alt: "",
+            annotations: {
+              ratio: 720 / 900,
+              tag: "Video · street walk POV",
+            },
           },
-          { src: "https://placehold.co/640x480?text=img", alt: "" },
-          { src: "https://placehold.co/640x520?text=img", alt: "" },
-          { src: "https://placehold.co/640x400?text=img", alt: "" },
-          { src: "https://placehold.co/640x360?text=img", alt: "" },
         ]}
       />
 

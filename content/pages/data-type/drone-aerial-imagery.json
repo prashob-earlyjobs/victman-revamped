@@ -1,0 +1,97 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/drone-aerial-imagery",
+ "slug": "drone-aerial-imagery",
+ "number": 333,
+ "name": "Drone and Aerial Imagery",
+ "primaryKeyword": "drone and aerial imagery data collection",
+ "secondaryKeywords": [
+  "drone and aerial imagery dataset",
+  "drone and aerial imagery training data",
+  "drone and aerial imagery India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Drone and Aerial Imagery Collection in India | Victaman",
+ "metaDescription": "Drone and Aerial Imagery collected in India: nadir and oblique imagery, GSD targets, flight logs. Delivered as JPEG/TIFF, orthomosaics (GeoTIFF).",
+ "h1": "Drone and Aerial Imagery collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Drone and Aerial Imagery"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Drone and Aerial Imagery",
+  "group": "modality",
+  "spec": [
+   "nadir and oblique imagery",
+   "GSD targets",
+   "flight logs"
+  ],
+  "specText": "nadir and oblique imagery, GSD targets, flight logs",
+  "equipment": [
+   "DGCA-compliant drones via licensed pilots"
+  ],
+  "delivery": "JPEG/TIFF, orthomosaics (GeoTIFF)",
+  "usedBy": [
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   },
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   },
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects drone and aerial imagery in India to your specification: nadir and oblique imagery, GSD targets, flight logs. Delivered as JPEG/TIFF, orthomosaics (GeoTIFF).",
+ "faqs": [
+  {
+   "q": "What specification do you use for drone and aerial imagery?",
+   "a": "Nadir and oblique imagery, GSD targets, flight logs. Equipment is usually DGCA-compliant drones via licensed pilots. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is drone and aerial imagery delivered?",
+   "a": "JPEG/TIFF, orthomosaics (GeoTIFF)."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 20,
+ "media": {
+  "hero": "/media/seo/seo-dt-drone-aerial-imagery-hero.jpg",
+  "videos": {
+   "main": "seo-dt-drone-aerial-imagery-video",
+   "rig": "seo-dt-drone-aerial-imagery-rig"
+  }
+ }
+}

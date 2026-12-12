@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/kitchen/vegetable-prep-cooking",
+ "slug": "kitchen/vegetable-prep-cooking",
+ "number": 250,
+ "name": "Vegetable preparation and cooking",
+ "primaryKeyword": "vegetable preparation and cooking video data",
+ "secondaryKeywords": [
+  "vegetable preparation and cooking dataset",
+  "vegetable preparation and cooking training data",
+  "egocentric vegetable preparation and cooking video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Vegetable preparation and cooking Data Collection | Victaman",
+ "metaDescription": "Vegetable preparation and cooking recorded in real restaurant or home kitchen settings in India: wash, chop, temper spices. Scoped per project with consent.",
+ "h1": "Vegetable preparation and cooking data collection",
+ "angle": "Step-level protocol for vegetable preparation and cooking: Indian vegetable diversity gives long-tail object coverage",
+ "sections": [
+  "Direct answer",
+  "What the vegetable preparation and cooking activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "top-down video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/tasks/kitchen/butcher-meat-cutting",
+   "label": "Butcher meat cutting"
+  },
+  {
+   "href": "/tasks/kitchen/commercial-line-cooking",
+   "label": "Commercial cooking and line cooking"
+  },
+  {
+   "href": "/tasks/kitchen/mise-en-place-food-prep",
+   "label": "Food preparation and mise en place"
+  },
+  {
+   "href": "/tasks/kitchen/meal-preparation",
+   "label": "Meal preparation"
+  },
+  {
+   "href": "/tasks/kitchen/restaurant-dishwashing",
+   "label": "Restaurant dishwashing"
+  },
+  {
+   "href": "/tasks/kitchen/kitchen-deep-cleaning",
+   "label": "Restaurant kitchen deep cleaning"
+  },
+  {
+   "href": "/industries/restaurants-qsr",
+   "label": "Restaurants and QSR"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/bakery-confectionery",
+   "label": "Bakery and Confectionery"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Preparation and Kitchen",
+ "data": {
+  "name": "Vegetable preparation and cooking",
+  "category": {
+   "slug": "kitchen",
+   "name": "Food Preparation and Kitchen"
+  },
+  "businessType": "Restaurant or home kitchen",
+  "environment": "prep and cooking stations",
+  "objects": [
+   "knives",
+   "kadhai",
+   "spatula"
+  ],
+  "steps": [
+   "wash",
+   "chop",
+   "temper spices",
+   "cook",
+   "adjust seasoning"
+  ],
+  "captureNote": "Indian vegetable diversity gives long-tail object coverage",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead kitchen rig",
+   "splash-proof housings"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food and Beverage",
+   "task": "Vegetable preparation and cooking"
+  }
+ },
+ "directAnswer": "Victaman records vegetable preparation and cooking in real restaurant or home kitchen settings in India (prep and cooking stations): wash, chop, temper spices, cook and adjust seasoning.",
+ "faqs": [
+  {
+   "q": "What does one episode of vegetable preparation and cooking data look like?",
+   "a": "One episode covers the full activity from start to finish: wash, chop, temper spices, cook and adjust seasoning. It is recorded as egocentric video and top-down video, with knives, kadhai and spatula in frame."
+  },
+  {
+   "q": "Where is vegetable preparation and cooking recorded?",
+   "a": "In real restaurant or home kitchen settings in India, typically a prep and cooking stations."
+  },
+  {
+   "q": "Is vegetable preparation and cooking collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 198,
+ "media": {
+  "hero": "/media/seo/seo-task-kitchen-vegetable-prep-cooking-hero.jpg",
+  "objects": "/media/seo/seo-task-vegetable-prep-cooking-objects.jpg",
+  "videos": {
+   "main": "seo-task-kitchen-vegetable-prep-cooking-video"
+  }
+ }
+}

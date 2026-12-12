@@ -1,0 +1,151 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/wheel-balancing",
+ "slug": "automotive/wheel-balancing",
+ "number": 142,
+ "name": "Wheel balancing",
+ "primaryKeyword": "wheel balancing video data",
+ "secondaryKeywords": [
+  "wheel balancing dataset",
+  "wheel balancing training data",
+  "egocentric wheel balancing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Wheel balancing Data Collection | Victaman",
+ "metaDescription": "Wheel balancing recorded in real tyre and alignment shop settings in India: mount wheel, enter dimensions, spin. Scoped per project with consent.",
+ "h1": "Wheel balancing data collection",
+ "angle": "Step-level protocol for wheel balancing: Screen readouts pair naturally with video for multimodal state grounding",
+ "sections": [
+  "Direct answer",
+  "What the wheel balancing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Wheel balancing",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Tyre and alignment shop",
+  "environment": "wheel balancer station",
+  "objects": [
+   "wheel balancer",
+   "clip-on and stick-on weights"
+  ],
+  "steps": [
+   "mount wheel",
+   "enter dimensions",
+   "spin",
+   "place weights",
+   "re-spin to verify"
+  ],
+  "captureNote": "Screen readouts pair naturally with video for multimodal state grounding",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive",
+   "task": "Wheel balancing"
+  }
+ },
+ "directAnswer": "Victaman records wheel balancing in real tyre and alignment shop settings in India (wheel balancer station): mount wheel, enter dimensions, spin, place weights and re-spin to verify.",
+ "faqs": [
+  {
+   "q": "What does one episode of wheel balancing data look like?",
+   "a": "One episode covers the full activity from start to finish: mount wheel, enter dimensions, spin, place weights and re-spin to verify. It is recorded as egocentric video and multi-view video, with wheel balancer and clip-on and stick-on weights in frame."
+  },
+  {
+   "q": "Where is wheel balancing recorded?",
+   "a": "In real tyre and alignment shop settings in India, typically a wheel balancer station."
+  },
+  {
+   "q": "Is wheel balancing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 189,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-wheel-balancing-hero.jpg",
+  "objects": "/media/seo/seo-task-wheel-balancing-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-wheel-balancing-video"
+  }
+ }
+}

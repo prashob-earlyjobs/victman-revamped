@@ -1,15 +1,21 @@
 import Link from "next/link";
 import { corePaths } from "@/lib/core";
 import { pages } from "@/lib/pages";
+import { hasPage } from "@/lib/seo-pages";
+import { MediaAnnotations } from "@/components/core/MediaAnnotations";
+import { tileChips } from "@/lib/tileChips";
 import { SectionHead } from "@/components/core/SectionHead";
+import { mediaUrl } from "@/lib/media";
+import { placeholderSrc } from "@/lib/placeholder";
 
-const PLACEHOLDER = "https://placehold.co/600x600?text=img";
+const PLACEHOLDER = placeholderSrc(600, 600);
 
 function isLivePath(href: string) {
   return (
     href === "/" ||
     pages.some((p) => p.path === href) ||
-    corePaths.includes(href)
+    corePaths.includes(href) ||
+    hasPage(href)
   );
 }
 
@@ -31,16 +37,20 @@ export function ChildTiles({
         {tiles.map((item) => {
           const image = item.image ?? PLACEHOLDER;
           const live = isLivePath(item.href);
+          const tag = item.image ? tileChips[item.title] : undefined;
           const body = (
             <>
-              <div className="aspect-square overflow-hidden">
+              <div className="relative aspect-square overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={image}
+                  src={mediaUrl(image)}
                   alt={item.image ? item.title : "Image placeholder"}
                   className="media-vivid h-full w-full object-cover"
                   loading="lazy"
                 />
+                {tag ? (
+                  <MediaAnnotations ratio={1} tag={tag} compact />
+                ) : null}
               </div>
               <div className="flex min-h-[3.5rem] items-start p-4">
                 <p className="line-clamp-2 text-sm font-semibold leading-snug text-ink sm:text-base">

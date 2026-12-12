@@ -1,0 +1,170 @@
+{
+ "kind": "industry",
+ "path": "/industries/horticulture",
+ "slug": "horticulture",
+ "number": 98,
+ "name": "Horticulture",
+ "primaryKeyword": "horticulture AI training data",
+ "secondaryKeywords": [
+  "horticulture data collection",
+  "horticulture computer vision data",
+  "AI data for horticulture"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in horticulture",
+ "seoTitle": "AI Training Data for Horticulture | Victaman",
+ "metaDescription": "Real-world AI training data for horticulture: picking, grading and nursery automation. Collected in India with consent and QA.",
+ "h1": "AI training data for horticulture",
+ "angle": "Buyer-industry view: picking, grading and nursery automation; India context: Nashik grapes, Himachal apples and Ratnagiri mangoes are notable",
+ "sections": [
+  "Direct answer",
+  "What Horticulture teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  },
+  {
+   "href": "/solutions/crop-disease-image-data",
+   "label": "Crop Disease Image Data"
+  },
+  {
+   "href": "/solutions/agriculture-robotics-data",
+   "label": "Agricultural Robotics Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Horticulture",
+  "buyersBuild": "picking, grading and nursery automation",
+  "goals": [
+   "picking",
+   "grading",
+   "nursery automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   }
+  ],
+  "indiaContext": "Nashik grapes, Himachal apples and Ratnagiri mangoes are notable",
+  "modalities": [
+   "images",
+   "egocentric video",
+   "drone imagery",
+   "geotagged metadata"
+  ],
+  "modalityInfo": [
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "drone imagery",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "geotagged metadata",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "agriculture/manual-harvesting",
+    "name": "Manual crop harvesting",
+    "businessType": "Farm"
+   },
+   {
+    "key": "agriculture/transplanting-seedlings",
+    "name": "Seedling transplanting",
+    "businessType": "Farm or nursery"
+   },
+   {
+    "key": "agriculture/fruit-grading-packhouse",
+    "name": "Fruit grading in pack-house",
+    "businessType": "Pack-house"
+   },
+   {
+    "key": "agriculture/crop-disease-imaging",
+    "name": "Crop disease field imaging",
+    "businessType": "Agronomy partner farms"
+   },
+   {
+    "key": "agriculture/polyhouse-operations",
+    "name": "Polyhouse and greenhouse operations",
+    "businessType": "Polyhouse grower"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for horticulture teams building picking, grading and nursery automation. Nashik grapes, Himachal apples and Ratnagiri mangoes are notable.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside horticulture workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Nashik grapes, Himachal apples and Ratnagiri mangoes are notable."
+  },
+  {
+   "q": "What data do horticulture AI teams usually request?",
+   "a": "Projects are scoped around picking, grading and nursery automation, usually as images, egocentric video, drone imagery and geotagged metadata."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 40,
+ "media": {
+  "hero": "/media/seo/seo-ind-horticulture-hero.jpg",
+  "image": "/media/seo/seo-ind-horticulture-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-horticulture-video"
+  }
+ }
+}

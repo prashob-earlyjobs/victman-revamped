@@ -1,0 +1,111 @@
+{
+ "kind": "location",
+ "path": "/locations/patna",
+ "slug": "patna",
+ "number": 421,
+ "name": "Patna",
+ "primaryKeyword": "data collection patna",
+ "secondaryKeywords": [
+  "AI data collection patna",
+  "video data collection patna",
+  "hindi speech data patna"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Patna | Victaman",
+ "metaDescription": "Real-world AI data collection in Patna: agriculture trade, services; speech in Hindi, Magahi.",
+ "h1": "AI data collection in Patna",
+ "angle": "City page anchored on real clusters: agriculture trade",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Patna, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/bihar",
+   "label": "Bihar"
+  },
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/data-collection/dairy",
+   "label": "Animal Husbandry and Dairy"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/bhojpuri-speech-data",
+   "label": "Bhojpuri Speech Data"
+  }
+ ],
+ "parent": "Bihar",
+ "data": {
+  "name": "Patna",
+  "type": "city",
+  "parent": {
+   "slug": "bihar",
+   "name": "Bihar"
+  },
+  "clusters": [
+   "agriculture trade",
+   "services"
+  ],
+  "languages": [
+   "Hindi",
+   "Magahi",
+   "Bhojpuri"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Patna, around agriculture trade, services; speech projects can cover Hindi, Magahi and Bhojpuri.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Patna?",
+   "a": "Partner coverage in Patna is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Patna?",
+   "a": "Work linked to agriculture trade, services, plus speech in Hindi, Magahi and Bhojpuri."
+  }
+ ],
+ "live": true,
+ "rank": 47,
+ "media": {
+  "hero": "/media/seo/seo-loc-patna-hero.jpg",
+  "cluster": "/media/seo/seo-loc-patna-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-patna-task-0.jpg",
+   "/media/seo/seo-loc-patna-task-1.jpg",
+   "/media/seo/seo-loc-patna-task-2.jpg",
+   "/media/seo/seo-loc-patna-task-3.jpg",
+   "/media/seo/seo-loc-patna-task-4.jpg"
+  ]
+ }
+}

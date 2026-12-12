@@ -1,0 +1,94 @@
+{
+ "kind": "location",
+ "path": "/locations/moradabad",
+ "slug": "moradabad",
+ "number": 412,
+ "name": "Moradabad",
+ "primaryKeyword": "data collection moradabad",
+ "secondaryKeywords": [
+  "AI data collection moradabad",
+  "video data collection moradabad",
+  "hindi speech data moradabad"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Moradabad | Victaman",
+ "metaDescription": "Real-world AI data collection in Moradabad: brass and metal handicrafts; speech in Hindi, Urdu.",
+ "h1": "AI data collection in Moradabad",
+ "angle": "City page anchored on real clusters: brass and metal handicrafts",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Moradabad, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/uttar-pradesh",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  },
+  {
+   "href": "/data-types/urdu-speech-data",
+   "label": "Urdu Speech Data"
+  }
+ ],
+ "parent": "Uttar Pradesh",
+ "data": {
+  "name": "Moradabad",
+  "type": "city",
+  "parent": {
+   "slug": "uttar-pradesh",
+   "name": "Uttar Pradesh"
+  },
+  "clusters": [
+   "brass and metal handicrafts"
+  ],
+  "languages": [
+   "Hindi",
+   "Urdu"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Moradabad, around brass and metal handicrafts; speech projects can cover Hindi and Urdu.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Moradabad?",
+   "a": "Partner coverage in Moradabad is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Moradabad?",
+   "a": "Work linked to brass and metal handicrafts, plus speech in Hindi and Urdu."
+  }
+ ],
+ "live": true,
+ "rank": 39,
+ "media": {
+  "hero": "/media/seo/seo-loc-moradabad-hero.jpg",
+  "cluster": "/media/seo/seo-loc-moradabad-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-moradabad-task-0.jpg",
+   "/media/seo/seo-loc-moradabad-task-1.jpg"
+  ]
+ }
+}

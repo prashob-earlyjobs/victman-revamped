@@ -1,0 +1,141 @@
+{
+ "kind": "task",
+ "path": "/tasks/janitorial/window-glass-cleaning",
+ "slug": "janitorial/window-glass-cleaning",
+ "number": 234,
+ "name": "Window and glass cleaning",
+ "primaryKeyword": "window and glass cleaning video data",
+ "secondaryKeywords": [
+  "window and glass cleaning dataset",
+  "window and glass cleaning training data",
+  "egocentric window and glass cleaning video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Window and glass cleaning Data Collection | Victaman",
+ "metaDescription": "Window and glass cleaning recorded in real facility management company settings in India: wet glass, scrape, squeegee. Scoped per project with consent.",
+ "h1": "Window and glass cleaning data collection",
+ "angle": "Step-level protocol for window and glass cleaning: Transparent-surface perception",
+ "sections": [
+  "Direct answer",
+  "What the window and glass cleaning activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/janitorial",
+   "label": "Janitorial and Sanitation"
+  },
+  {
+   "href": "/tasks/janitorial/carpet-extraction",
+   "label": "Carpet extraction"
+  },
+  {
+   "href": "/tasks/janitorial/commercial-cleaning",
+   "label": "Commercial cleaning and janitorial work"
+  },
+  {
+   "href": "/tasks/janitorial/floor-stripping-waxing",
+   "label": "Floor stripping and waxing"
+  },
+  {
+   "href": "/tasks/janitorial/kitchen-trash-recycling",
+   "label": "Kitchen trash and recycling"
+  },
+  {
+   "href": "/tasks/janitorial/lobby-common-area-cleaning",
+   "label": "Lobby and common-area cleaning"
+  },
+  {
+   "href": "/tasks/janitorial/site-cleanup",
+   "label": "Site cleanup"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Janitorial and Sanitation",
+ "data": {
+  "name": "Window and glass cleaning",
+  "category": {
+   "slug": "janitorial",
+   "name": "Janitorial and Sanitation"
+  },
+  "businessType": "Facility management company",
+  "environment": "windows and partitions",
+  "objects": [
+   "squeegee",
+   "applicator",
+   "scraper"
+  ],
+  "steps": [
+   "wet glass",
+   "scrape",
+   "squeegee",
+   "detail edges"
+  ],
+  "captureNote": "Transparent-surface perception",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Janitorial and Sanitation",
+   "task": "Window and glass cleaning"
+  }
+ },
+ "directAnswer": "Victaman records window and glass cleaning in real facility management company settings in India (windows and partitions): wet glass, scrape, squeegee and detail edges.",
+ "faqs": [
+  {
+   "q": "What does one episode of window and glass cleaning data look like?",
+   "a": "One episode covers the full activity from start to finish: wet glass, scrape, squeegee and detail edges. It is recorded as egocentric video and third-person video, with squeegee, applicator and scraper in frame."
+  },
+  {
+   "q": "Where is window and glass cleaning recorded?",
+   "a": "In real facility management company settings in India, typically a windows and partitions."
+  },
+  {
+   "q": "Is window and glass cleaning collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 188,
+ "media": {
+  "hero": "/media/seo/seo-task-janitorial-window-glass-cleaning-hero.jpg",
+  "objects": "/media/seo/seo-task-window-glass-cleaning-objects.jpg",
+  "videos": {
+   "main": "seo-task-janitorial-window-glass-cleaning-video"
+  }
+ }
+}

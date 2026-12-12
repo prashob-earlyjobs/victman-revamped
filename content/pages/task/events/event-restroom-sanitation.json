@@ -1,0 +1,132 @@
+{
+ "kind": "task",
+ "path": "/tasks/events/event-restroom-sanitation",
+ "slug": "events/event-restroom-sanitation",
+ "number": 181,
+ "name": "Event restroom sanitation",
+ "primaryKeyword": "event restroom sanitation video data",
+ "secondaryKeywords": [
+  "event restroom sanitation dataset",
+  "event restroom sanitation training data",
+  "egocentric event restroom sanitation video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Event restroom sanitation Data Collection | Victaman",
+ "metaDescription": "Event restroom sanitation recorded in real event services company settings in India: clean, sanitise, restock. Scoped per project with consent.",
+ "h1": "Event restroom sanitation data collection",
+ "angle": "Step-level protocol for event restroom sanitation: Privacy-sensitive; capture only when unoccupied",
+ "sections": [
+  "Direct answer",
+  "What the event restroom sanitation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "time-lapse video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/tasks/events/av-cable-management",
+   "label": "AV and cable management"
+  },
+  {
+   "href": "/tasks/events/table-chair-arrangement",
+   "label": "Event table and chair arrangement"
+  },
+  {
+   "href": "/tasks/events/stage-setup-teardown",
+   "label": "Stage and equipment setup and teardown"
+  },
+  {
+   "href": "/tasks/events/wedding-decor-setup",
+   "label": "Wedding decor setup"
+  },
+  {
+   "href": "/industries/events-venues",
+   "label": "Events and Venues"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Events and Entertainment",
+ "data": {
+  "name": "Event restroom sanitation",
+  "category": {
+   "slug": "events",
+   "name": "Events and Entertainment"
+  },
+  "businessType": "Event services company",
+  "environment": "temporary restrooms",
+  "objects": [
+   "cleaning chemicals",
+   "consumables"
+  ],
+  "steps": [
+   "clean",
+   "sanitise",
+   "restock",
+   "inspect"
+  ],
+  "captureNote": "Privacy-sensitive; capture only when unoccupied",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "time-lapse cameras"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Events and Entertainment",
+   "task": "Event restroom sanitation"
+  }
+ },
+ "directAnswer": "Victaman records event restroom sanitation in real event services company settings in India (temporary restrooms): clean, sanitise, restock and inspect.",
+ "faqs": [
+  {
+   "q": "What does one episode of event restroom sanitation data look like?",
+   "a": "One episode covers the full activity from start to finish: clean, sanitise, restock and inspect. It is recorded as egocentric video and time-lapse video, with cleaning chemicals and consumables in frame."
+  },
+  {
+   "q": "Where is event restroom sanitation recorded?",
+   "a": "In real event services company settings in India, typically a temporary restrooms."
+  },
+  {
+   "q": "Is event restroom sanitation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 59,
+ "media": {
+  "hero": "/media/seo/seo-task-events-event-restroom-sanitation-hero.jpg",
+  "objects": "/media/seo/seo-task-event-restroom-sanitation-objects.jpg",
+  "videos": {
+   "main": "seo-task-events-event-restroom-sanitation-video"
+  }
+ }
+}

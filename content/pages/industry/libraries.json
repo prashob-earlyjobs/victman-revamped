@@ -1,0 +1,220 @@
+{
+ "kind": "industry",
+ "path": "/industries/libraries",
+ "slug": "libraries",
+ "number": 106,
+ "name": "Libraries and Archives",
+ "primaryKeyword": "libraries and archives AI training data",
+ "secondaryKeywords": [
+  "libraries and archives data collection",
+  "libraries and archives computer vision data",
+  "AI data for libraries and archives"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in libraries and archives",
+ "seoTitle": "AI Training Data for Libraries and Archives | Victaman",
+ "metaDescription": "Real-world AI training data for libraries and archives: shelving robots and digitisation. Collected in India with consent and QA.",
+ "h1": "AI training data for libraries and archives",
+ "angle": "Buyer-industry view: shelving robots and digitisation; India context: public and academic libraries hold multi-script collections",
+ "sections": [
+  "Direct answer",
+  "What Libraries and Archives teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/tasks/education/classroom-activities",
+   "label": "Classroom activities"
+  },
+  {
+   "href": "/tasks/education/training-counters",
+   "label": "Training counters"
+  },
+  {
+   "href": "/tasks/education/library-stacks",
+   "label": "Library stacks"
+  },
+  {
+   "href": "/tasks/education/library-shelving",
+   "label": "Library shelving"
+  },
+  {
+   "href": "/tasks/education/library-circulation",
+   "label": "Library circulation"
+  },
+  {
+   "href": "/tasks/office/document-scanning",
+   "label": "Document scanning and digitisation"
+  },
+  {
+   "href": "/solutions/enterprise-ai-teams",
+   "label": "Data Collection for Enterprise AI Teams"
+  },
+  {
+   "href": "/solutions/multilingual-llm-evaluation",
+   "label": "Multilingual LLM Evaluation Data"
+  },
+  {
+   "href": "/solutions/ocr-indic-scripts",
+   "label": "OCR Data for Indic Scripts"
+  },
+  {
+   "href": "/solutions/handwriting-recognition-data",
+   "label": "Handwriting Recognition Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Libraries and Archives",
+  "buyersBuild": "shelving robots and digitisation",
+  "goals": [
+   "shelving robots",
+   "digitisation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "education",
+    "name": "Education, Training and Libraries"
+   },
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   }
+  ],
+  "indiaContext": "public and academic libraries hold multi-script collections",
+  "modalities": [
+   "third-person video",
+   "egocentric video",
+   "audio",
+   "screen recordings",
+   "document images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   },
+   {
+    "name": "screen recordings",
+    "dataType": "screen-recording-data",
+    "spec": "desktop and mobile screen capture of consented workflows with input events, PII redacted"
+   },
+   {
+    "name": "document images",
+    "dataType": "ocr-document-data",
+    "spec": "synthetic or consented documents, layouts"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "education/classroom-activities",
+    "name": "Classroom activities",
+    "businessType": "College or training institute"
+   },
+   {
+    "key": "education/training-counters",
+    "name": "Training counters",
+    "businessType": "Training institute"
+   },
+   {
+    "key": "education/library-stacks",
+    "name": "Library stacks",
+    "businessType": "Library"
+   },
+   {
+    "key": "education/library-shelving",
+    "name": "Library shelving",
+    "businessType": "Library"
+   },
+   {
+    "key": "education/library-circulation",
+    "name": "Library circulation",
+    "businessType": "Library"
+   },
+   {
+    "key": "office/document-scanning",
+    "name": "Document scanning and digitisation",
+    "businessType": "Back-office or digitisation agency"
+   },
+   {
+    "key": "office/form-filling-handwritten",
+    "name": "Handwritten form filling",
+    "businessType": "Consented contributors"
+   },
+   {
+    "key": "office/mailroom-sorting",
+    "name": "Mailroom sorting",
+    "businessType": "Corporate mailroom"
+   },
+   {
+    "key": "office/desk-computer-workflows",
+    "name": "Desk computer workflows",
+    "businessType": "Office teams (consented)"
+   },
+   {
+    "key": "office/cash-counting-simulated",
+    "name": "Cash handling (simulated)",
+    "businessType": "Training institute"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for libraries and archives teams building shelving robots and digitisation. Public and academic libraries hold multi-script collections.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside libraries and archives workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Public and academic libraries hold multi-script collections."
+  },
+  {
+   "q": "What data do libraries and archives AI teams usually request?",
+   "a": "Projects are scoped around shelving robots and digitisation, usually as third-person video, egocentric video, audio and screen recordings."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 45,
+ "media": {
+  "hero": "/media/seo/seo-ind-libraries-hero.jpg",
+  "image": "/media/seo/seo-ind-libraries-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-libraries-video"
+  }
+ }
+}

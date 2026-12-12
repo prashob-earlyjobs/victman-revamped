@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/household/bed-making-home",
+ "slug": "household/bed-making-home",
+ "number": 223,
+ "name": "Bed making at home",
+ "primaryKeyword": "bed making at home video data",
+ "secondaryKeywords": [
+  "bed making at home dataset",
+  "bed making at home training data",
+  "egocentric bed making at home video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Bed making at home Data Collection | Victaman",
+ "metaDescription": "Bed making at home recorded in real households (consented) settings in India: remove sheet, spread fresh sheet, tuck. Scoped per project with consent.",
+ "h1": "Bed making at home data collection",
+ "angle": "Step-level protocol for bed making at home: Large deformable cloth handling",
+ "sections": [
+  "Direct answer",
+  "What the bed making at home activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  },
+  {
+   "href": "/tasks/household/floor-sweeping-mopping",
+   "label": "Floor sweeping and mopping"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Household Chores and Home Activities",
+ "data": {
+  "name": "Bed making at home",
+  "category": {
+   "slug": "household",
+   "name": "Household Chores and Home Activities"
+  },
+  "businessType": "Households (consented)",
+  "environment": "bedrooms",
+  "objects": [
+   "bedsheets",
+   "pillows",
+   "blankets"
+  ],
+  "steps": [
+   "remove sheet",
+   "spread fresh sheet",
+   "tuck",
+   "arrange pillows"
+  ],
+  "captureNote": "Large deformable cloth handling",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted phone rigs",
+   "chest mounts"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records bed making at home in real households (consented) settings in India (bedrooms): remove sheet, spread fresh sheet, tuck and arrange pillows.",
+ "faqs": [
+  {
+   "q": "What does one episode of bed making at home data look like?",
+   "a": "One episode covers the full activity from start to finish: remove sheet, spread fresh sheet, tuck and arrange pillows. It is recorded as egocentric video and hand pose, with bedsheets, pillows and blankets in frame."
+  },
+  {
+   "q": "Where is bed making at home recorded?",
+   "a": "In real households (consented) settings in India, typically a bedrooms."
+  },
+  {
+   "q": "Is bed making at home collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 178,
+ "media": {
+  "hero": "/media/seo/seo-task-household-bed-making-home-hero.jpg",
+  "objects": "/media/seo/seo-task-bed-making-home-objects.jpg",
+  "videos": {
+   "main": "seo-task-household-bed-making-home-video"
+  }
+ }
+}

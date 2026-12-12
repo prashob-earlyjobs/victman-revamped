@@ -16,6 +16,7 @@ import {
   pilotVolumes,
 } from "@/lib/forms";
 import { mediaPlaceholderStripeStyle } from "@/components/MediaPlaceholder";
+import { mediaUrl } from "@/lib/media";
 
 type Tab = "data" | "partner";
 
@@ -167,6 +168,25 @@ function PilotForm() {
             className={`${inputClass} ${inputH}`}
           />
           <FieldError id={`${baseId}-email-error`} message={errors?.email} />
+        </div>
+
+        <div>
+          <label htmlFor={`${baseId}-phone`} className={labelClass}>
+            Phone / WhatsApp
+          </label>
+          <input
+            id={`${baseId}-phone`}
+            name="phone"
+            type="tel"
+            inputMode="tel"
+            autoComplete="tel"
+            placeholder="98765 43210"
+            defaultValue={fieldValue(fields, "phone")}
+            aria-invalid={errors?.phone ? true : undefined}
+            aria-describedby={errors?.phone ? `${baseId}-phone-error` : undefined}
+            className={`${inputClass} ${inputH}`}
+          />
+          <FieldError id={`${baseId}-phone-error`} message={errors?.phone} />
         </div>
 
         <div>
@@ -592,7 +612,7 @@ export function RequestForms({
         {image ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={image}
+            src={mediaUrl(image)}
             alt=""
             className="media-vivid h-full w-full object-cover"
           />
@@ -607,7 +627,7 @@ export function RequestForms({
           {image ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
-              src={image}
+              src={mediaUrl(image)}
               alt=""
               className="media-vivid h-full w-full object-cover"
             />

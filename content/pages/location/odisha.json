@@ -1,0 +1,100 @@
+{
+ "kind": "location",
+ "path": "/locations/odisha",
+ "slug": "odisha",
+ "number": 419,
+ "name": "Odisha",
+ "primaryKeyword": "data collection odisha",
+ "secondaryKeywords": [
+  "AI data collection odisha",
+  "video data collection odisha",
+  "odia speech data odisha"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Odisha | Victaman",
+ "metaDescription": "Real-world AI data collection in Odisha: steel and aluminium, handloom (Sambalpuri); speech in Odia.",
+ "h1": "AI data collection in Odisha",
+ "angle": "State page anchored on real clusters: steel and aluminium",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Odisha, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/india",
+   "label": "India"
+  },
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/odia-speech-data",
+   "label": "Odia Speech Data"
+  },
+  {
+   "href": "/locations/bhubaneswar",
+   "label": "Bhubaneswar"
+  }
+ ],
+ "parent": "India",
+ "data": {
+  "name": "Odisha",
+  "type": "state",
+  "parent": {
+   "slug": "india",
+   "name": "India"
+  },
+  "clusters": [
+   "steel and aluminium",
+   "handloom (Sambalpuri)",
+   "fisheries"
+  ],
+  "languages": [
+   "Odia"
+  ],
+  "children": [
+   {
+    "slug": "bhubaneswar",
+    "name": "Bhubaneswar"
+   }
+  ]
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Odisha, around steel and aluminium, handloom (Sambalpuri), fisheries; speech projects can cover Odia.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Odisha?",
+   "a": "Partner coverage in Odisha is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Odisha?",
+   "a": "Work linked to steel and aluminium, handloom (Sambalpuri), fisheries, plus speech in Odia."
+  }
+ ],
+ "live": true,
+ "rank": 14,
+ "media": {
+  "hero": "/media/seo/seo-loc-odisha-hero.jpg",
+  "cluster": "/media/seo/seo-loc-odisha-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-odisha-task-0.jpg",
+   "/media/seo/seo-loc-odisha-task-1.jpg"
+  ]
+ }
+}

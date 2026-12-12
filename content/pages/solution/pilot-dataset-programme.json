@@ -1,0 +1,95 @@
+{
+ "kind": "solution",
+ "path": "/solutions/pilot-dataset-programme",
+ "slug": "pilot-dataset-programme",
+ "number": 481,
+ "name": "Pilot Dataset Programme",
+ "primaryKeyword": "pilot dataset programme",
+ "secondaryKeywords": [
+  "matches brief for buyers validating a new vendor",
+  "buyers validating a new vendor data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "buyers validating a new vendor",
+ "seoTitle": "Pilot Dataset Programme | Victaman",
+ "metaDescription": "Pilot Dataset Programme from India for buyers validating a new vendor: matches brief, collected with consent and validated against agreed criteria.",
+ "h1": "Pilot Dataset Programme",
+ "angle": "Problem-first: need a small paid pilot before scale",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "matches brief"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/everyday-life/personal-grooming-routine",
+   "label": "Personal grooming routine"
+  },
+  {
+   "href": "/tasks/everyday-life/cooking-family-meal",
+   "label": "Cooking a family meal"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Pilot Dataset Programme",
+  "buyer": "buyers validating a new vendor",
+  "problem": "need a small paid pilot before scale",
+  "dataMix": [
+   "matches brief"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   }
+  ]
+ },
+ "directAnswer": "For buyers validating a new vendor who need a small paid pilot before scale, Victaman collects matches brief in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help buyers validating a new vendor?",
+   "a": "Buyers validating a new vendor need a small paid pilot before scale. We scope and collect matches brief in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first pilot dataset programme delivery contain?",
+   "a": "A pilot batch of matches brief with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 59,
+ "media": {
+  "hero": "/media/seo/seo-sol-pilot-dataset-programme-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-pilot-dataset-programme-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-pilot-dataset-programme-video",
+   "dataMix": "seo-sol-pilot-dataset-programme-mix"
+  }
+ }
+}

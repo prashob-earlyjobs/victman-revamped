@@ -1,0 +1,186 @@
+{
+ "kind": "category",
+ "path": "/data-collection/dairy",
+ "slug": "dairy",
+ "number": 20,
+ "name": "Animal Husbandry and Dairy Data Collection",
+ "primaryKeyword": "animal husbandry dairy data collection",
+ "secondaryKeywords": [
+  "animal husbandry training data",
+  "animal husbandry video dataset India",
+  "egocentric video animal husbandry"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Animal Husbandry and Dairy Data Collection in India | Victaman",
+ "metaDescription": "Animal Husbandry and Dairy data collection in India: milking, feeding, cleaning and dairy processing. 4 tasks, recorded as egocentric video and more.",
+ "h1": "Animal Husbandry and Dairy data collection",
+ "angle": "Hub for 4 animal husbandry and dairy tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What animal husbandry and dairy data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/dairy/milking-operations",
+   "label": "Milking operations"
+  },
+  {
+   "href": "/tasks/dairy/fodder-preparation",
+   "label": "Fodder chopping and feeding"
+  },
+  {
+   "href": "/tasks/dairy/milk-collection-centre",
+   "label": "Milk collection centre operations"
+  },
+  {
+   "href": "/tasks/dairy/cattle-shed-cleaning",
+   "label": "Cattle shed cleaning"
+  },
+  {
+   "href": "/industries/cold-chain",
+   "label": "Cold Chain and Perishables"
+  },
+  {
+   "href": "/industries/dairy-industry",
+   "label": "Dairy"
+  },
+  {
+   "href": "/industries/poultry-livestock",
+   "label": "Poultry and Livestock"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/solutions/livestock-monitoring-data",
+   "label": "Livestock Monitoring Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Animal Husbandry and Dairy",
+  "recorded": "milking, feeding, cleaning and dairy processing",
+  "environments": [
+   "dairy farms",
+   "cooperatives' collection centres",
+   "goshalas"
+  ],
+  "modalities": [
+   "egocentric video",
+   "images",
+   "audio"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "dairy/milking-operations",
+    "name": "Milking operations",
+    "businessType": "Dairy farm",
+    "environment": "milking shed"
+   },
+   {
+    "key": "dairy/fodder-preparation",
+    "name": "Fodder chopping and feeding",
+    "businessType": "Dairy farm",
+    "environment": "feed area"
+   },
+   {
+    "key": "dairy/milk-collection-centre",
+    "name": "Milk collection centre operations",
+    "businessType": "Dairy cooperative",
+    "environment": "collection centre"
+   },
+   {
+    "key": "dairy/cattle-shed-cleaning",
+    "name": "Cattle shed cleaning",
+    "businessType": "Dairy farm",
+    "environment": "cattle shed"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects animal husbandry and dairy data in India: milking, feeding, cleaning and dairy processing, recorded as egocentric video, images and audio in real dairy farms and cooperatives' collection centres.",
+ "faqs": [
+  {
+   "q": "What kind of animal husbandry and dairy data can Victaman collect?",
+   "a": "Milking, feeding, cleaning and dairy processing, recorded as egocentric video, images and audio."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 39,
+ "media": {
+  "hero": "/media/seo/seo-dc-dairy-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-dairy-env-0.jpg",
+   "/media/seo/seo-dc-dairy-env-1.jpg",
+   "/media/seo/seo-dc-dairy-env-2.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-dairy-video",
+   "taskExplorer": "seo-dc-dairy-task"
+  }
+ }
+}

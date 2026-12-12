@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/education/classroom-activities",
+ "slug": "education/classroom-activities",
+ "number": 165,
+ "name": "Classroom activities",
+ "primaryKeyword": "classroom activities video data",
+ "secondaryKeywords": [
+  "classroom activities dataset",
+  "classroom activities training data",
+  "egocentric classroom activities video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Classroom activities Data Collection | Victaman",
+ "metaDescription": "Classroom activities recorded in real college or training institute settings in India: teach segment, write on board, group activity. Scoped per project…",
+ "h1": "Classroom activities data collection",
+ "angle": "Step-level protocol for classroom activities: Only adult learners or approved settings; no minors without guardian and institu",
+ "sections": [
+  "Direct answer",
+  "What the classroom activities activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/education",
+   "label": "Education, Training and Libraries"
+  },
+  {
+   "href": "/tasks/education/training-counters",
+   "label": "Training counters"
+  },
+  {
+   "href": "/tasks/education/library-stacks",
+   "label": "Library stacks"
+  },
+  {
+   "href": "/tasks/education/library-shelving",
+   "label": "Library shelving"
+  },
+  {
+   "href": "/tasks/education/library-circulation",
+   "label": "Library circulation"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/libraries",
+   "label": "Libraries and Archives"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Education, Training and Libraries",
+ "data": {
+  "name": "Classroom activities",
+  "category": {
+   "slug": "education",
+   "name": "Education, Training and Libraries"
+  },
+  "businessType": "College or training institute",
+  "environment": "classroom",
+  "objects": [
+   "boards",
+   "desks",
+   "projector"
+  ],
+  "steps": [
+   "teach segment",
+   "write on board",
+   "group activity"
+  ],
+  "captureNote": "Only adult learners or approved settings; no minors without guardian and institutional consent",
+  "source": "PDF",
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": {
+   "category": "Education, Training and Libraries",
+   "task": "Classroom activities"
+  }
+ },
+ "directAnswer": "Victaman records classroom activities in real college or training institute settings in India (classroom): teach segment, write on board and group activity.",
+ "faqs": [
+  {
+   "q": "What does one episode of classroom activities data look like?",
+   "a": "One episode covers the full activity from start to finish: teach segment, write on board and group activity. It is recorded as third-person video and egocentric video, with boards, desks and projector in frame."
+  },
+  {
+   "q": "Where is classroom activities recorded?",
+   "a": "In real college or training institute settings in India, typically a classroom."
+  },
+  {
+   "q": "Is classroom activities collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 17,
+ "media": {
+  "hero": "/media/seo/seo-task-education-classroom-activities-hero.jpg",
+  "objects": "/media/seo/seo-task-classroom-activities-objects.jpg",
+  "videos": {
+   "main": "seo-task-education-classroom-activities-video"
+  }
+ }
+}

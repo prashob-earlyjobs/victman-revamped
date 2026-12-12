@@ -1,0 +1,128 @@
+{
+ "kind": "task",
+ "path": "/tasks/sports/sports-ground-maintenance",
+ "slug": "sports/sports-ground-maintenance",
+ "number": 303,
+ "name": "Sports ground maintenance",
+ "primaryKeyword": "sports ground maintenance video data",
+ "secondaryKeywords": [
+  "sports ground maintenance dataset",
+  "sports ground maintenance training data",
+  "sports ground maintenance image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Sports ground maintenance Data Collection | Victaman",
+ "metaDescription": "Sports ground maintenance recorded in real sports academy settings in India: roll surface, mark lines, set nets. Scoped per project with consent.",
+ "h1": "Sports ground maintenance data collection",
+ "angle": "Step-level protocol for sports ground maintenance: Outdoor large-area tasks",
+ "sections": [
+  "Direct answer",
+  "What the sports ground maintenance activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "multi-view video",
+  "pose data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sports",
+   "label": "Sports, Fitness and Recreation"
+  },
+  {
+   "href": "/tasks/sports/gym-equipment-setup",
+   "label": "Gym equipment setup and handling"
+  },
+  {
+   "href": "/tasks/sports/exercise-form-recording",
+   "label": "Exercise form recording"
+  },
+  {
+   "href": "/industries/fitness",
+   "label": "Fitness and Wellness"
+  },
+  {
+   "href": "/industries/sports-goods",
+   "label": "Sports Goods"
+  },
+  {
+   "href": "/industries/gaming-avatars",
+   "label": "Gaming, Animation and Avatars"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  },
+  {
+   "href": "/data-types/pose-data",
+   "label": "2D and 3D Pose Data"
+  }
+ ],
+ "parent": "Sports, Fitness and Recreation",
+ "data": {
+  "name": "Sports ground maintenance",
+  "category": {
+   "slug": "sports",
+   "name": "Sports, Fitness and Recreation"
+  },
+  "businessType": "Sports academy",
+  "environment": "courts and pitches",
+  "objects": [
+   "rollers",
+   "line markers",
+   "nets"
+  ],
+  "steps": [
+   "roll surface",
+   "mark lines",
+   "set nets"
+  ],
+  "captureNote": "Outdoor large-area tasks",
+  "source": "Expansion",
+  "equipment": [
+   "tripod multi-view rigs",
+   "wearable IMU (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records sports ground maintenance in real sports academy settings in India (courts and pitches): roll surface, mark lines and set nets.",
+ "faqs": [
+  {
+   "q": "What does one episode of sports ground maintenance data look like?",
+   "a": "One episode covers the full activity from start to finish: roll surface, mark lines and set nets. It is recorded as multi-view video and pose data, with rollers, line markers and nets in frame."
+  },
+  {
+   "q": "Where is sports ground maintenance recorded?",
+   "a": "In real sports academy settings in India, typically a courts and pitches."
+  },
+  {
+   "q": "Is sports ground maintenance collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 98,
+ "media": {
+  "hero": "/media/seo/seo-task-sports-sports-ground-maintenance-hero.jpg",
+  "objects": "/media/seo/seo-task-sports-ground-maintenance-objects.jpg",
+  "videos": {
+   "main": "seo-task-sports-sports-ground-maintenance-video"
+  }
+ }
+}

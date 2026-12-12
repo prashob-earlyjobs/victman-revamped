@@ -1,0 +1,141 @@
+{
+ "kind": "task",
+ "path": "/tasks/retail/mobile-phone-organising",
+ "slug": "retail/mobile-phone-organising",
+ "number": 284,
+ "name": "Organising mobile phones",
+ "primaryKeyword": "organising mobile phones video data",
+ "secondaryKeywords": [
+  "organising mobile phones dataset",
+  "organising mobile phones training data",
+  "egocentric organising mobile phones video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Organising mobile phones Data Collection | Victaman",
+ "metaDescription": "Organising mobile phones recorded in real mobile phone retailer settings in India: arrange demo units, stock boxes, align tethers. Scoped per project with…",
+ "h1": "Organising mobile phones data collection",
+ "angle": "Step-level protocol for organising mobile phones: Small reflective electronics",
+ "sections": [
+  "Direct answer",
+  "What the organising mobile phones activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "images",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  },
+  {
+   "href": "/tasks/retail/cleaning-supplies-organising",
+   "label": "Organising and cleaning supplies"
+  },
+  {
+   "href": "/tasks/retail/plant-arrangement",
+   "label": "Plant arrangement"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/grocery-retail",
+   "label": "Grocery and Kirana Retail"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Retail and Consumer Goods",
+ "data": {
+  "name": "Organising mobile phones",
+  "category": {
+   "slug": "retail",
+   "name": "Retail and Consumer Goods"
+  },
+  "businessType": "Mobile phone retailer",
+  "environment": "display counters",
+  "objects": [
+   "phones",
+   "boxes",
+   "security tethers"
+  ],
+  "steps": [
+   "arrange demo units",
+   "stock boxes",
+   "align tethers"
+  ],
+  "captureNote": "Small reflective electronics",
+  "source": "PDF",
+  "equipment": [
+   "smartphones",
+   "head-mounted camera",
+   "shelf-scan rigs"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Retail and Consumer Goods",
+   "task": "Organising mobile phones"
+  }
+ },
+ "directAnswer": "Victaman records organising mobile phones in real mobile phone retailer settings in India (display counters): arrange demo units, stock boxes and align tethers.",
+ "faqs": [
+  {
+   "q": "What does one episode of organising mobile phones data look like?",
+   "a": "One episode covers the full activity from start to finish: arrange demo units, stock boxes and align tethers. It is recorded as images and egocentric video, with phones, boxes and security tethers in frame."
+  },
+  {
+   "q": "Where is organising mobile phones recorded?",
+   "a": "In real mobile phone retailer settings in India, typically a display counters."
+  },
+  {
+   "q": "Is organising mobile phones collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 91,
+ "media": {
+  "hero": "/media/seo/seo-task-retail-mobile-phone-organising-hero.jpg",
+  "objects": "/media/seo/seo-task-mobile-phone-organising-objects.jpg",
+  "videos": {
+   "main": "seo-task-retail-mobile-phone-organising-video"
+  }
+ }
+}

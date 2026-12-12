@@ -1,0 +1,134 @@
+{
+ "kind": "task",
+ "path": "/tasks/delivery/field-technician-visit",
+ "slug": "delivery/field-technician-visit",
+ "number": 157,
+ "name": "Field technician installation visit",
+ "primaryKeyword": "field technician installation visit video data",
+ "secondaryKeywords": [
+  "field technician installation visit dataset",
+  "field technician installation visit training data",
+  "egocentric field technician installation visit video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Field technician installation visit Data Collection | Victaman",
+ "metaDescription": "Field technician installation visit recorded in real broadband or dth provider settings in India: route cable, mount device, configure. Scoped per project…",
+ "h1": "Field technician installation visit data collection",
+ "angle": "Step-level protocol for field technician installation visit: End-to-end field service episodes",
+ "sections": [
+  "Direct answer",
+  "What the field technician installation visit activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "helmet video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/delivery",
+   "label": "Delivery, Last-Mile and Field Service"
+  },
+  {
+   "href": "/tasks/delivery/parcel-delivery-handover",
+   "label": "Parcel delivery and handover"
+  },
+  {
+   "href": "/tasks/delivery/food-delivery-pickup",
+   "label": "Food order pickup at restaurant"
+  },
+  {
+   "href": "/tasks/delivery/two-wheeler-delivery-riding",
+   "label": "Two-wheeler delivery riding"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Delivery, Last-Mile and Field Service",
+ "data": {
+  "name": "Field technician installation visit",
+  "category": {
+   "slug": "delivery",
+   "name": "Delivery, Last-Mile and Field Service"
+  },
+  "businessType": "Broadband or DTH provider",
+  "environment": "customer premises",
+  "objects": [
+   "router",
+   "cables",
+   "tools"
+  ],
+  "steps": [
+   "route cable",
+   "mount device",
+   "configure",
+   "test"
+  ],
+  "captureNote": "End-to-end field service episodes",
+  "source": "Expansion",
+  "equipment": [
+   "helmet cameras",
+   "smartphones",
+   "GPS loggers"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records field technician installation visit in real broadband or dth provider settings in India (customer premises): route cable, mount device, configure and test.",
+ "faqs": [
+  {
+   "q": "What does one episode of field technician installation visit data look like?",
+   "a": "One episode covers the full activity from start to finish: route cable, mount device, configure and test. It is recorded as helmet video and egocentric video, with router, cables and tools in frame."
+  },
+  {
+   "q": "Where is field technician installation visit recorded?",
+   "a": "In real broadband or dth provider settings in India, typically a customer premises."
+  },
+  {
+   "q": "Is field technician installation visit collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 153,
+ "media": {
+  "hero": "/media/seo/seo-task-delivery-field-technician-visit-hero.jpg",
+  "objects": "/media/seo/seo-task-field-technician-visit-objects.jpg",
+  "videos": {
+   "main": "seo-task-delivery-field-technician-visit-video"
+  }
+ }
+}

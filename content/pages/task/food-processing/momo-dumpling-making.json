@@ -1,0 +1,143 @@
+{
+ "kind": "task",
+ "path": "/tasks/food-processing/momo-dumpling-making",
+ "slug": "food-processing/momo-dumpling-making",
+ "number": 196,
+ "name": "Dumpling and momo making",
+ "primaryKeyword": "dumpling and momo making video data",
+ "secondaryKeywords": [
+  "dumpling and momo making dataset",
+  "dumpling and momo making training data",
+  "egocentric dumpling and momo making video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Dumpling and momo making Data Collection | Victaman",
+ "metaDescription": "Dumpling and momo making recorded in real momo store or production kitchen settings in India: roll wrappers, fill, pleat. Scoped per project with consent.",
+ "h1": "Dumpling and momo making data collection",
+ "angle": "Step-level protocol for dumpling and momo making: Fast pleating is a dexterous hand-motion benchmark",
+ "sections": [
+  "Direct answer",
+  "What the dumpling and momo making activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/industries/process-manufacturing",
+   "label": "Process Manufacturing"
+  },
+  {
+   "href": "/industries/cloud-kitchens",
+   "label": "Cloud Kitchens"
+  },
+  {
+   "href": "/industries/packaged-foods",
+   "label": "Packaged Foods"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Food Processing and Packaging",
+ "data": {
+  "name": "Dumpling and momo making",
+  "category": {
+   "slug": "food-processing",
+   "name": "Food Processing and Packaging"
+  },
+  "businessType": "Momo store or production kitchen",
+  "environment": "prep table",
+  "objects": [
+   "dough wrappers",
+   "filling",
+   "steamers"
+  ],
+  "steps": [
+   "roll wrappers",
+   "fill",
+   "pleat",
+   "arrange in steamer",
+   "steam"
+  ],
+  "captureNote": "Fast pleating is a dexterous hand-motion benchmark",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "fixed line cameras",
+   "hygienic mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Food Processing and Packaging",
+   "task": "Dumpling / momo store operations"
+  }
+ },
+ "directAnswer": "Victaman records dumpling and momo making in real momo store or production kitchen settings in India (prep table): roll wrappers, fill, pleat, arrange in steamer and steam.",
+ "faqs": [
+  {
+   "q": "What does one episode of dumpling and momo making data look like?",
+   "a": "One episode covers the full activity from start to finish: roll wrappers, fill, pleat, arrange in steamer and steam. It is recorded as egocentric video and fixed line video, with dough wrappers, filling and steamers in frame."
+  },
+  {
+   "q": "Where is dumpling and momo making recorded?",
+   "a": "In real momo store or production kitchen settings in India, typically a prep table."
+  },
+  {
+   "q": "Is dumpling and momo making collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 46,
+ "media": {
+  "hero": "/media/seo/seo-task-food-processing-momo-dumpling-making-hero.jpg",
+  "objects": "/media/seo/seo-task-momo-dumpling-making-objects.jpg",
+  "videos": {
+   "main": "seo-task-food-processing-momo-dumpling-making-video"
+  }
+ }
+}

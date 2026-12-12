@@ -1,0 +1,136 @@
+{
+ "kind": "task",
+ "path": "/tasks/hospitality/luggage-handling",
+ "slug": "hospitality/luggage-handling",
+ "number": 220,
+ "name": "Luggage handling",
+ "primaryKeyword": "luggage handling video data",
+ "secondaryKeywords": [
+  "luggage handling dataset",
+  "luggage handling training data",
+  "egocentric luggage handling video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Luggage handling Data Collection | Victaman",
+ "metaDescription": "Luggage handling recorded in real hotel settings in India: receive luggage, tag, load trolley. Scoped per project with consent.",
+ "h1": "Luggage handling data collection",
+ "angle": "Step-level protocol for luggage handling: Mixed object sizes and pushing tasks",
+ "sections": [
+  "Direct answer",
+  "What the luggage handling activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hospitality",
+   "label": "Hospitality and Housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/room-housekeeping",
+   "label": "Hotel room housekeeping"
+  },
+  {
+   "href": "/tasks/hospitality/amenity-restocking",
+   "label": "Hotel amenity restocking"
+  },
+  {
+   "href": "/tasks/hospitality/bathroom-deep-cleaning",
+   "label": "Hotel bathroom deep cleaning"
+  },
+  {
+   "href": "/tasks/hospitality/pool-spa-maintenance",
+   "label": "Hotel pool and spa maintenance"
+  },
+  {
+   "href": "/industries/facility-management",
+   "label": "Facility Management"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Hospitality and Housekeeping",
+ "data": {
+  "name": "Luggage handling",
+  "category": {
+   "slug": "hospitality",
+   "name": "Hospitality and Housekeeping"
+  },
+  "businessType": "Hotel",
+  "environment": "lobby and corridors",
+  "objects": [
+   "trolleys",
+   "bags"
+  ],
+  "steps": [
+   "receive luggage",
+   "tag",
+   "load trolley",
+   "deliver to room"
+  ],
+  "captureNote": "Mixed object sizes and pushing tasks",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": {
+   "category": "Hospitality and Housekeeping",
+   "task": "Luggage handling"
+  }
+ },
+ "directAnswer": "Victaman records luggage handling in real hotel settings in India (lobby and corridors): receive luggage, tag, load trolley and deliver to room.",
+ "faqs": [
+  {
+   "q": "What does one episode of luggage handling data look like?",
+   "a": "One episode covers the full activity from start to finish: receive luggage, tag, load trolley and deliver to room. It is recorded as egocentric video and third-person video, with trolleys and bags in frame."
+  },
+  {
+   "q": "Where is luggage handling recorded?",
+   "a": "In real hotel settings in India, typically a lobby and corridors."
+  },
+  {
+   "q": "Is luggage handling collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 164,
+ "media": {
+  "hero": "/media/seo/seo-task-hospitality-luggage-handling-hero.jpg",
+  "objects": "/media/seo/seo-task-luggage-handling-objects.jpg",
+  "videos": {
+   "main": "seo-task-hospitality-luggage-handling-video"
+  }
+ }
+}

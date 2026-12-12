@@ -1,0 +1,144 @@
+{
+ "kind": "task",
+ "path": "/tasks/electronics/device-repair",
+ "slug": "electronics/device-repair",
+ "number": 171,
+ "name": "Device repair",
+ "primaryKeyword": "device repair video data",
+ "secondaryKeywords": [
+  "device repair dataset",
+  "device repair training data",
+  "egocentric device repair video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Device repair Data Collection | Victaman",
+ "metaDescription": "Device repair recorded in real repair shop settings in India: diagnose, open device, replace part. Scoped per project with consent.",
+ "h1": "Device repair data collection",
+ "angle": "Step-level protocol for device repair: India's dense repair economy offers large volumes",
+ "sections": [
+  "Direct answer",
+  "What the device repair activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "close-range video",
+  "macro images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/cable-harness-assembly",
+   "label": "Cable harness assembly"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/smartphone-screen-replacement",
+   "label": "Smartphone screen replacement"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/electronics-ems",
+   "label": "Electronics Manufacturing Services"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Electronics Manufacturing and Repair",
+ "data": {
+  "name": "Device repair",
+  "category": {
+   "slug": "electronics",
+   "name": "Electronics Manufacturing and Repair"
+  },
+  "businessType": "Repair shop",
+  "environment": "repair bench",
+  "objects": [
+   "screwdrivers",
+   "spudgers",
+   "replacement parts"
+  ],
+  "steps": [
+   "diagnose",
+   "open device",
+   "replace part",
+   "reassemble",
+   "test"
+  ],
+  "captureNote": "India's dense repair economy offers large volumes",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "top-down macro rig",
+   "ring lighting",
+   "ESD-safe mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Crafting, Repair and Quality Control",
+   "task": "Device repair"
+  }
+ },
+ "directAnswer": "Victaman records device repair in real repair shop settings in India (repair bench): diagnose, open device, replace part, reassemble and test.",
+ "faqs": [
+  {
+   "q": "What does one episode of device repair data look like?",
+   "a": "One episode covers the full activity from start to finish: diagnose, open device, replace part, reassemble and test. It is recorded as close-range video and macro images, with screwdrivers, spudgers and replacement parts in frame."
+  },
+  {
+   "q": "Where is device repair recorded?",
+   "a": "In real repair shop settings in India, typically a repair bench."
+  },
+  {
+   "q": "Is device repair collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 42,
+ "media": {
+  "hero": "/media/seo/seo-task-electronics-device-repair-hero.jpg",
+  "objects": "/media/seo/seo-task-device-repair-objects.jpg",
+  "videos": {
+   "main": "seo-task-electronics-device-repair-video"
+  }
+ }
+}

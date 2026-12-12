@@ -1,0 +1,109 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/bengali-speech-data",
+ "slug": "bengali-speech-data",
+ "number": 330,
+ "name": "Bengali Speech Data",
+ "primaryKeyword": "bengali speech data collection",
+ "secondaryKeywords": [
+  "bengali speech dataset",
+  "bengali speech training data",
+  "bengali speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Bengali Speech Data Collection in India | Victaman",
+ "metaDescription": "Bengali Speech Data collected in India: West Bengal and Tripura varieties. Delivered as WAV plus Bengali-script transcripts.",
+ "h1": "Bengali Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Bengali speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Bengali Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Bengali Speech Data",
+  "group": "language",
+  "spec": [
+   "West Bengal and Tripura varieties"
+  ],
+  "specText": "West Bengal and Tripura varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Bengali-script transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Bengali",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "west-bengal",
+    "name": "West Bengal",
+    "type": "state"
+   },
+   {
+    "slug": "assam",
+    "name": "Assam",
+    "type": "state"
+   },
+   {
+    "slug": "kolkata",
+    "name": "Kolkata",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects bengali speech data in India to your specification: West Bengal and Tripura varieties. Delivered as WAV plus Bengali-script transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for bengali speech data?",
+   "a": "West Bengal and Tripura varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is bengali speech data delivered?",
+   "a": "WAV plus Bengali-script transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 31,
+ "media": {
+  "hero": "/media/seo/seo-dt-bengali-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-bengali-speech-data-video",
+   "rig": "seo-dt-bengali-speech-data-rig"
+  }
+ }
+}

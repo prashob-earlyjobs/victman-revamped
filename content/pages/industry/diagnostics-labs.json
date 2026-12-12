@@ -1,0 +1,130 @@
+{
+ "kind": "industry",
+ "path": "/industries/diagnostics-labs",
+ "slug": "diagnostics-labs",
+ "number": 77,
+ "name": "Diagnostics and Research Labs",
+ "primaryKeyword": "diagnostics and research labs AI training data",
+ "secondaryKeywords": [
+  "diagnostics and research labs data collection",
+  "diagnostics and research labs computer vision data",
+  "AI data for diagnostics and research labs"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in diagnostics and research labs",
+ "seoTitle": "AI Training Data for Diagnostics and Research Labs | Victaman",
+ "metaDescription": "Real-world AI training data for diagnostics and research labs: sample-handling automation. Collected in India with consent and QA.",
+ "h1": "AI training data for diagnostics and research labs",
+ "angle": "Buyer-industry view: sample-handling automation; India context: teaching and partner labs offer permitted settings",
+ "sections": [
+  "Direct answer",
+  "What Diagnostics and Research Labs teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/tasks/lab/pipetting-sample-prep",
+   "label": "Pipetting and sample preparation"
+  },
+  {
+   "href": "/tasks/lab/blister-pack-packing",
+   "label": "Blister pack packing"
+  },
+  {
+   "href": "/tasks/lab/microscope-slide-prep",
+   "label": "Microscope slide preparation"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Diagnostics and Research Labs",
+  "buyersBuild": "sample-handling automation",
+  "goals": [
+   "sample-handling automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "lab",
+    "name": "Laboratory and Pharmaceutical Operations"
+   }
+  ],
+  "indiaContext": "teaching and partner labs offer permitted settings",
+  "modalities": [
+   "video",
+   "images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "lab/pipetting-sample-prep",
+    "name": "Pipetting and sample preparation",
+    "businessType": "Teaching or partner lab"
+   },
+   {
+    "key": "lab/blister-pack-packing",
+    "name": "Blister pack packing",
+    "businessType": "Pharma packing unit (permitted)"
+   },
+   {
+    "key": "lab/microscope-slide-prep",
+    "name": "Microscope slide preparation",
+    "businessType": "Teaching lab"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for diagnostics and research labs teams building sample-handling automation. Teaching and partner labs offer permitted settings.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside diagnostics and research labs workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Teaching and partner labs offer permitted settings."
+  },
+  {
+   "q": "What data do diagnostics and research labs AI teams usually request?",
+   "a": "Projects are scoped around sample-handling automation, usually as video and images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 37,
+ "media": {
+  "hero": "/media/seo/seo-ind-diagnostics-labs-hero.jpg",
+  "image": "/media/seo/seo-ind-diagnostics-labs-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-diagnostics-labs-video"
+  }
+ }
+}

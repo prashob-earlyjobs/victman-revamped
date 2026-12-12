@@ -1,10 +1,12 @@
 import { site } from "@/lib/site";
 
 // Two audiences, two doors: AI buyers and people/organisations who collect.
-// Links into the home-page request forms (#request / #partner).
+// Links to the forms on /request-data and /collection-partners.
 export function CtaPair() {
   return (
-    <section className="border-t border-line bg-accent-tint py-20 text-ink">
+    <section data-page-cta className="border-t border-line bg-accent-tint py-20 text-ink">
+      {/* This page has its own CTA section, so hide the footer's CTA cards (components/Footer.tsx). */}
+      <style>{"[data-footer-ctas]{display:none}"}</style>
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-balance text-center text-4xl font-bold tracking-tight text-ink sm:text-5xl">
           What do you need to train on?

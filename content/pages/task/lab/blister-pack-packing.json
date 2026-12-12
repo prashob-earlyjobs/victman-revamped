@@ -1,0 +1,128 @@
+{
+ "kind": "task",
+ "path": "/tasks/lab/blister-pack-packing",
+ "slug": "lab/blister-pack-packing",
+ "number": 251,
+ "name": "Blister pack packing",
+ "primaryKeyword": "blister pack packing video data",
+ "secondaryKeywords": [
+  "blister pack packing dataset",
+  "blister pack packing training data",
+  "blister pack packing image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Blister pack packing Data Collection | Victaman",
+ "metaDescription": "Blister pack packing recorded in real pharma packing unit (permitted) settings in India: feed strips, carton, insert leaflet. Scoped per project with consent.",
+ "h1": "Blister pack packing data collection",
+ "angle": "Step-level protocol for blister pack packing: Line-side handling under GMP rules",
+ "sections": [
+  "Direct answer",
+  "What the blister pack packing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/tasks/lab/pipetting-sample-prep",
+   "label": "Pipetting and sample preparation"
+  },
+  {
+   "href": "/tasks/lab/microscope-slide-prep",
+   "label": "Microscope slide preparation"
+  },
+  {
+   "href": "/industries/pharmaceuticals",
+   "label": "Pharmaceuticals"
+  },
+  {
+   "href": "/industries/diagnostics-labs",
+   "label": "Diagnostics and Research Labs"
+  },
+  {
+   "href": "/industries/chemicals",
+   "label": "Chemicals and Materials"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Laboratory and Pharmaceutical Operations",
+ "data": {
+  "name": "Blister pack packing",
+  "category": {
+   "slug": "lab",
+   "name": "Laboratory and Pharmaceutical Operations"
+  },
+  "businessType": "Pharma packing unit (permitted)",
+  "environment": "packing line",
+  "objects": [
+   "blister strips",
+   "cartons"
+  ],
+  "steps": [
+   "feed strips",
+   "carton",
+   "insert leaflet",
+   "seal"
+  ],
+  "captureNote": "Line-side handling under GMP rules",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records blister pack packing in real pharma packing unit (permitted) settings in India (packing line): feed strips, carton, insert leaflet and seal.",
+ "faqs": [
+  {
+   "q": "What does one episode of blister pack packing data look like?",
+   "a": "One episode covers the full activity from start to finish: feed strips, carton, insert leaflet and seal. It is recorded as video and images, with blister strips and cartons in frame."
+  },
+  {
+   "q": "Where is blister pack packing recorded?",
+   "a": "In real pharma packing unit (permitted) settings in India, typically a packing line."
+  },
+  {
+   "q": "Is blister pack packing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 75,
+ "media": {
+  "hero": "/media/seo/seo-task-lab-blister-pack-packing-hero.jpg",
+  "objects": "/media/seo/seo-task-blister-pack-packing-objects.jpg",
+  "videos": {
+   "main": "seo-task-lab-blister-pack-packing-video"
+  }
+ }
+}

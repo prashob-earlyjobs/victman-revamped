@@ -1,0 +1,90 @@
+{
+ "kind": "location",
+ "path": "/locations/morbi",
+ "slug": "morbi",
+ "number": 413,
+ "name": "Morbi",
+ "primaryKeyword": "data collection morbi",
+ "secondaryKeywords": [
+  "AI data collection morbi",
+  "video data collection morbi",
+  "gujarati speech data morbi"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Morbi | Victaman",
+ "metaDescription": "Real-world AI data collection in Morbi: ceramic tiles and sanitaryware, clocks; speech in Gujarati.",
+ "h1": "AI data collection in Morbi",
+ "angle": "City page anchored on real clusters: ceramic tiles and sanitaryware",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Morbi, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/gujarat",
+   "label": "Gujarat"
+  },
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/data-collection/office",
+   "label": "Finance, Office and Document Operations"
+  },
+  {
+   "href": "/data-types/gujarati-speech-data",
+   "label": "Gujarati Speech Data"
+  }
+ ],
+ "parent": "Gujarat",
+ "data": {
+  "name": "Morbi",
+  "type": "city",
+  "parent": {
+   "slug": "gujarat",
+   "name": "Gujarat"
+  },
+  "clusters": [
+   "ceramic tiles and sanitaryware",
+   "clocks"
+  ],
+  "languages": [
+   "Gujarati"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Morbi, around ceramic tiles and sanitaryware, clocks; speech projects can cover Gujarati.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Morbi?",
+   "a": "Partner coverage in Morbi is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Morbi?",
+   "a": "Work linked to ceramic tiles and sanitaryware, clocks, plus speech in Gujarati."
+  }
+ ],
+ "live": true,
+ "rank": 53,
+ "media": {
+  "hero": "/media/seo/seo-loc-morbi-hero.jpg",
+  "cluster": "/media/seo/seo-loc-morbi-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-morbi-task-0.jpg",
+   "/media/seo/seo-loc-morbi-task-1.jpg"
+  ]
+ }
+}

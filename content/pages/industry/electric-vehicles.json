@@ -1,0 +1,229 @@
+{
+ "kind": "industry",
+ "path": "/industries/electric-vehicles",
+ "slug": "electric-vehicles",
+ "number": 82,
+ "name": "Electric Vehicles",
+ "primaryKeyword": "electric vehicles AI training data",
+ "secondaryKeywords": [
+  "electric vehicles data collection",
+  "electric vehicles computer vision data",
+  "AI data for electric vehicles"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in electric vehicles",
+ "seoTitle": "AI Training Data for Electric Vehicles | Victaman",
+ "metaDescription": "Real-world AI training data for electric vehicles: battery-swap automation, charging-robot research and EV service models. Collected in India with consent…",
+ "h1": "AI training data for electric vehicles",
+ "angle": "Buyer-industry view: battery-swap automation, charging-robot research and EV service models; India context: EV three-wheelers and battery swapping are distinctive Indian formats",
+ "sections": [
+  "Direct answer",
+  "What Electric Vehicles teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/energy",
+   "label": "Energy, Utilities and EV Infrastructure"
+  },
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/energy/rooftop-solar-installation",
+   "label": "Rooftop solar installation"
+  },
+  {
+   "href": "/tasks/energy/solar-panel-cleaning",
+   "label": "Solar panel cleaning"
+  },
+  {
+   "href": "/tasks/energy/ev-battery-swapping",
+   "label": "EV battery swapping"
+  },
+  {
+   "href": "/tasks/energy/ev-charger-connection",
+   "label": "EV charger connection"
+  },
+  {
+   "href": "/tasks/energy/meter-reading-installation",
+   "label": "Electricity meter installation"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/solutions/thermal-inspection-data",
+   "label": "Thermal Inspection Data"
+  },
+  {
+   "href": "/solutions/procedural-video-datasets",
+   "label": "Procedural and Skill Video Datasets"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Electric Vehicles",
+  "buyersBuild": "battery-swap automation, charging-robot research and EV service models",
+  "goals": [
+   "battery-swap automation",
+   "charging-robot research",
+   "EV service models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "energy",
+    "name": "Energy, Utilities and EV Infrastructure"
+   },
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   }
+  ],
+  "indiaContext": "EV three-wheelers and battery swapping are distinctive Indian formats",
+  "modalities": [
+   "egocentric video",
+   "images",
+   "thermal imagery",
+   "multi-view video",
+   "hand pose",
+   "audio"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   },
+   {
+    "name": "thermal imagery",
+    "dataType": "thermal-infrared-imagery",
+    "spec": "radiometric thermal with emissivity notes"
+   },
+   {
+    "name": "multi-view video",
+    "dataType": "multi-view-video",
+    "spec": "2–8 cameras, hardware or audio-clap sync"
+   },
+   {
+    "name": "hand pose",
+    "dataType": "hand-tracking-data",
+    "spec": "per-frame 21-keypoint hand estimates with confidence"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "automotive/battery-testing-replacement",
+    "name": "Battery testing and replacement",
+    "businessType": "Multi-brand car workshop"
+   },
+   {
+    "key": "automotive/brake-pad-rotor-service",
+    "name": "Brake pad and rotor service",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/car-hand-drying-buffing",
+    "name": "Car hand drying and buffing",
+    "businessType": "Car wash and detailing studio"
+   },
+   {
+    "key": "automotive/car-interior-vacuuming",
+    "name": "Car interior vacuuming",
+    "businessType": "Car detailing studio"
+   },
+   {
+    "key": "automotive/oil-fluid-change",
+    "name": "Oil and fluid change",
+    "businessType": "Quick-service workshop"
+   },
+   {
+    "key": "automotive/tyre-dismount-mount",
+    "name": "Tyre dismount and mount",
+    "businessType": "Tyre shop"
+   },
+   {
+    "key": "automotive/tyre-rotation-pressure-check",
+    "name": "Tyre rotation and pressure check",
+    "businessType": "Car service centre"
+   },
+   {
+    "key": "automotive/wheel-balancing",
+    "name": "Wheel balancing",
+    "businessType": "Tyre and alignment shop"
+   },
+   {
+    "key": "automotive/motorcycle-cleaning",
+    "name": "Motorcycle cleaning",
+    "businessType": "Two-wheeler service centre"
+   },
+   {
+    "key": "automotive/engine-cleaning",
+    "name": "Engine cleaning",
+    "businessType": "Detailing workshop"
+   },
+   {
+    "key": "automotive/car-washing-polishing",
+    "name": "Car washing and polishing",
+    "businessType": "Car wash"
+   },
+   {
+    "key": "automotive/bicycle-repair",
+    "name": "Bicycle repairing",
+    "businessType": "Roadside or shop bicycle mechanic"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for electric vehicles teams building battery-swap automation, charging-robot research and EV service models. EV three-wheelers and battery swapping are distinctive Indian formats.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside electric vehicles workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. EV three-wheelers and battery swapping are distinctive Indian formats."
+  },
+  {
+   "q": "What data do electric vehicles AI teams usually request?",
+   "a": "Projects are scoped around battery-swap automation, charging-robot research and EV service models, usually as egocentric video, images, thermal imagery and multi-view video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 3,
+ "media": {
+  "hero": "/media/seo/seo-ind-electric-vehicles-hero.jpg",
+  "image": "/media/seo/seo-ind-electric-vehicles-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-electric-vehicles-video"
+  }
+ }
+}

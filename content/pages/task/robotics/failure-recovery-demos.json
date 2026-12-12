@@ -1,0 +1,135 @@
+{
+ "kind": "task",
+ "path": "/tasks/robotics/failure-recovery-demos",
+ "slug": "robotics/failure-recovery-demos",
+ "number": 286,
+ "name": "Failure and recovery demonstrations",
+ "primaryKeyword": "failure and recovery demonstrations video data",
+ "secondaryKeywords": [
+  "failure and recovery demonstrations dataset",
+  "failure and recovery demonstrations training data",
+  "egocentric failure and recovery demonstrations video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Failure and recovery demonstrations Data Collection | Victaman",
+ "metaDescription": "Failure and recovery demonstrations recorded in real demonstration studio settings in India: attempt task, induce slip, recover. Scoped per project with…",
+ "h1": "Failure and recovery demonstrations data collection",
+ "angle": "Step-level protocol for failure and recovery demonstrations: Rare in public datasets yet critical for robustness",
+ "sections": [
+  "Direct answer",
+  "What the failure and recovery demonstrations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "teleoperation logs"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/tasks/robotics/tabletop-pick-place-demos",
+   "label": "Tabletop pick-and-place demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/mobile-manipulation-demos",
+   "label": "Mobile manipulation demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/umi-gripper-demonstrations",
+   "label": "Handheld gripper (UMI-style) demonstrations"
+  },
+  {
+   "href": "/tasks/robotics/teleoperation-sessions",
+   "label": "Robot teleoperation sessions"
+  },
+  {
+   "href": "/tasks/robotics/robot-evaluation-runs",
+   "label": "Robot policy evaluation runs"
+  },
+  {
+   "href": "/industries/industrial-robotics",
+   "label": "Industrial Robotics and Automation"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/teleoperation-recordings",
+   "label": "Teleoperation Recordings"
+  }
+ ],
+ "parent": "Robotics and Physical AI",
+ "data": {
+  "name": "Failure and recovery demonstrations",
+  "category": {
+   "slug": "robotics",
+   "name": "Robotics and Physical AI"
+  },
+  "businessType": "Demonstration studio",
+  "environment": "tabletops",
+  "objects": [
+   "objects"
+  ],
+  "steps": [
+   "attempt task",
+   "induce slip",
+   "recover"
+  ],
+  "captureNote": "Rare in public datasets yet critical for robustness",
+  "source": "Expansion",
+  "equipment": [
+   "demonstration rigs",
+   "teleoperation setups (planned)",
+   "RGB-D"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records failure and recovery demonstrations in real demonstration studio settings in India (tabletops): attempt task, induce slip and recover.",
+ "faqs": [
+  {
+   "q": "What does one episode of failure and recovery demonstrations data look like?",
+   "a": "One episode covers the full activity from start to finish: attempt task, induce slip and recover. It is recorded as egocentric video and teleoperation logs, with objects in frame."
+  },
+  {
+   "q": "Where is failure and recovery demonstrations recorded?",
+   "a": "In real demonstration studio settings in India, typically a tabletops."
+  },
+  {
+   "q": "Is failure and recovery demonstrations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 185,
+ "media": {
+  "hero": "/media/seo/seo-task-robotics-failure-recovery-demos-hero.jpg",
+  "objects": "/media/seo/seo-task-failure-recovery-demos-objects.jpg",
+  "videos": {
+   "main": "seo-task-robotics-failure-recovery-demos-video"
+  }
+ }
+}

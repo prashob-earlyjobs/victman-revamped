@@ -1,0 +1,128 @@
+{
+ "kind": "task",
+ "path": "/tasks/hardware/hardware-sorting",
+ "slug": "hardware/hardware-sorting",
+ "number": 205,
+ "name": "Sorting and organising hardware items",
+ "primaryKeyword": "sorting and organising hardware items video data",
+ "secondaryKeywords": [
+  "sorting and organising hardware items dataset",
+  "sorting and organising hardware items training data",
+  "egocentric sorting and organising hardware items video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Sorting and organising hardware items Data Collection | Victaman",
+ "metaDescription": "Sorting and organising hardware items recorded in real hardware store settings in India: identify by size, sort into bins, label. Scoped per project with…",
+ "h1": "Sorting and organising hardware items data collection",
+ "angle": "Step-level protocol for sorting and organising hardware items: Tiny parts classification",
+ "sections": [
+  "Direct answer",
+  "What the sorting and organising hardware items activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/tasks/hardware/tile-packaging",
+   "label": "Tile packaging"
+  },
+  {
+   "href": "/tasks/hardware/paint-tinting",
+   "label": "Paint tinting at dealer counter"
+  },
+  {
+   "href": "/tasks/hardware/cement-bag-handling",
+   "label": "Cement bag handling"
+  },
+  {
+   "href": "/industries/building-materials",
+   "label": "Building Materials and Ceramics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Hardware and Building Materials",
+ "data": {
+  "name": "Sorting and organising hardware items",
+  "category": {
+   "slug": "hardware",
+   "name": "Hardware and Building Materials"
+  },
+  "businessType": "Hardware store",
+  "environment": "stock room",
+  "objects": [
+   "screws",
+   "bolts",
+   "bins"
+  ],
+  "steps": [
+   "identify by size",
+   "sort into bins",
+   "label"
+  ],
+  "captureNote": "Tiny parts classification",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Construction and Hardware",
+   "task": "Sorting and organising hardware items"
+  }
+ },
+ "directAnswer": "Victaman records sorting and organising hardware items in real hardware store settings in India (stock room): identify by size, sort into bins and label.",
+ "faqs": [
+  {
+   "q": "What does one episode of sorting and organising hardware items data look like?",
+   "a": "One episode covers the full activity from start to finish: identify by size, sort into bins and label. It is recorded as egocentric video and images, with screws, bolts and bins in frame."
+  },
+  {
+   "q": "Where is sorting and organising hardware items recorded?",
+   "a": "In real hardware store settings in India, typically a stock room."
+  },
+  {
+   "q": "Is sorting and organising hardware items collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 14,
+ "media": {
+  "hero": "/media/seo/seo-task-hardware-hardware-sorting-hero.jpg",
+  "objects": "/media/seo/seo-task-hardware-sorting-objects.jpg",
+  "videos": {
+   "main": "seo-task-hardware-hardware-sorting-video"
+  }
+ }
+}

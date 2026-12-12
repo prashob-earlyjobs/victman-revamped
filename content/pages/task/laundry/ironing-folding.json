@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/laundry/ironing-folding",
+ "slug": "laundry/ironing-folding",
+ "number": 256,
+ "name": "Ironing and folding",
+ "primaryKeyword": "ironing and folding video data",
+ "secondaryKeywords": [
+  "ironing and folding dataset",
+  "ironing and folding training data",
+  "egocentric ironing and folding video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Ironing and folding Data Collection | Victaman",
+ "metaDescription": "Ironing and folding recorded in real laundry or dry cleaner settings in India: spread garment, iron sections, fold. Scoped per project with consent.",
+ "h1": "Ironing and folding data collection",
+ "angle": "Step-level protocol for ironing and folding: Cloth manipulation remains a hard open problem for robotics",
+ "sections": [
+  "Direct answer",
+  "What the ironing and folding activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "overhead video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/laundry",
+   "label": "Laundry Services"
+  },
+  {
+   "href": "/tasks/laundry/industrial-washer-dryer-operation",
+   "label": "Industrial washer and dryer operation"
+  },
+  {
+   "href": "/tasks/laundry/soiled-linen-sorting",
+   "label": "Soiled linen sorting and loading"
+  },
+  {
+   "href": "/tasks/laundry/dry-cleaning-spotting",
+   "label": "Dry-cleaning stain spotting"
+  },
+  {
+   "href": "/industries/hotels-hospitality",
+   "label": "Hotels and Hospitality"
+  },
+  {
+   "href": "/industries/commercial-laundry",
+   "label": "Commercial Laundry"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Laundry Services",
+ "data": {
+  "name": "Ironing and folding",
+  "category": {
+   "slug": "laundry",
+   "name": "Laundry Services"
+  },
+  "businessType": "Laundry or dry cleaner",
+  "environment": "ironing station",
+  "objects": [
+   "steam iron",
+   "table",
+   "hangers"
+  ],
+  "steps": [
+   "spread garment",
+   "iron sections",
+   "fold",
+   "stack"
+  ],
+  "captureNote": "Cloth manipulation remains a hard open problem for robotics",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead table rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Laundry Services",
+   "task": "Ironing and folding"
+  }
+ },
+ "directAnswer": "Victaman records ironing and folding in real laundry or dry cleaner settings in India (ironing station): spread garment, iron sections, fold and stack.",
+ "faqs": [
+  {
+   "q": "What does one episode of ironing and folding data look like?",
+   "a": "One episode covers the full activity from start to finish: spread garment, iron sections, fold and stack. It is recorded as egocentric video and overhead video, with steam iron, table and hangers in frame."
+  },
+  {
+   "q": "Where is ironing and folding recorded?",
+   "a": "In real laundry or dry cleaner settings in India, typically a ironing station."
+  },
+  {
+   "q": "Is ironing and folding collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 49,
+ "media": {
+  "hero": "/media/seo/seo-task-laundry-ironing-folding-hero.jpg",
+  "objects": "/media/seo/seo-task-ironing-folding-objects.jpg",
+  "videos": {
+   "main": "seo-task-laundry-ironing-folding-video"
+  }
+ }
+}

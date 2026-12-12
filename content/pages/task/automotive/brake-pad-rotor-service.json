@@ -1,0 +1,154 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/brake-pad-rotor-service",
+ "slug": "automotive/brake-pad-rotor-service",
+ "number": 133,
+ "name": "Brake pad and rotor service",
+ "primaryKeyword": "brake pad and rotor service video data",
+ "secondaryKeywords": [
+  "brake pad and rotor service dataset",
+  "brake pad and rotor service training data",
+  "egocentric brake pad and rotor service video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Brake pad and rotor service Data Collection | Victaman",
+ "metaDescription": "Brake pad and rotor service recorded in real car service centre settings in India: remove wheel, unbolt caliper, compress piston. Scoped per project with…",
+ "h1": "Brake pad and rotor service data collection",
+ "angle": "Step-level protocol for brake pad and rotor service: Occluded hand work behind the caliper needs a second fixed angle alongside egoce",
+ "sections": [
+  "Direct answer",
+  "What the brake pad and rotor service activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/battery-testing-replacement",
+   "label": "Battery testing and replacement"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/tasks/automotive/tyre-rotation-pressure-check",
+   "label": "Tyre rotation and pressure check"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Brake pad and rotor service",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Car service centre",
+  "environment": "vehicle on lift with wheel removed",
+  "objects": [
+   "caliper",
+   "brake pads",
+   "rotor",
+   "C-clamp",
+   "torque wrench"
+  ],
+  "steps": [
+   "remove wheel",
+   "unbolt caliper",
+   "compress piston",
+   "swap pads and rotor",
+   "torque to spec"
+  ],
+  "captureNote": "Occluded hand work behind the caliper needs a second fixed angle alongside egocentric footage",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive",
+   "task": "Brake pad and rotor services"
+  }
+ },
+ "directAnswer": "Victaman records brake pad and rotor service in real car service centre settings in India (vehicle on lift with wheel removed): remove wheel, unbolt caliper, compress piston, swap pads and rotor and torque to spec.",
+ "faqs": [
+  {
+   "q": "What does one episode of brake pad and rotor service data look like?",
+   "a": "One episode covers the full activity from start to finish: remove wheel, unbolt caliper, compress piston, swap pads and rotor and torque to spec. It is recorded as egocentric video and multi-view video, with caliper, brake pads and rotor in frame."
+  },
+  {
+   "q": "Where is brake pad and rotor service recorded?",
+   "a": "In real car service centre settings in India, typically a vehicle on lift with wheel removed."
+  },
+  {
+   "q": "Is brake pad and rotor service collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 40,
+ "media": {
+  "hero": "/media/seo/seo-task-automotive-brake-pad-rotor-service-hero.jpg",
+  "objects": "/media/seo/seo-task-brake-pad-rotor-service-objects.jpg",
+  "videos": {
+   "main": "seo-task-automotive-brake-pad-rotor-service-video"
+  }
+ }
+}

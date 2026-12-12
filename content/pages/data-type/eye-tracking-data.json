@@ -1,0 +1,76 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/eye-tracking-data",
+ "slug": "eye-tracking-data",
+ "number": 335,
+ "name": "Eye-Tracking Data",
+ "primaryKeyword": "eye-tracking data collection",
+ "secondaryKeywords": [
+  "eye-tracking dataset",
+  "eye-tracking training data",
+  "eye-tracking India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Eye-Tracking Data Collection in India | Victaman",
+ "metaDescription": "Eye-Tracking Data collected in India: gaze points synchronised with egocentric video. Delivered as CSV gaze plus video.",
+ "h1": "Eye-Tracking Data collection",
+ "angle": "Specialist specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Eye-Tracking Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Eye-Tracking Data",
+  "group": "specialist",
+  "spec": [
+   "gaze points synchronised with egocentric video"
+  ],
+  "specText": "gaze points synchronised with egocentric video",
+  "equipment": [
+   "eye-tracking glasses via partners"
+  ],
+  "delivery": "CSV gaze plus video",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects Eye-Tracking data in India to your specification: gaze points synchronised with egocentric video. Delivered as CSV gaze plus video.",
+ "faqs": [
+  {
+   "q": "What specification do you use for eye-tracking data?",
+   "a": "Gaze points synchronised with egocentric video. Equipment is usually eye-tracking glasses via partners. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is eye-tracking data delivered?",
+   "a": "CSV gaze plus video."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 24,
+ "media": {
+  "hero": "/media/seo/seo-dt-eye-tracking-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-eye-tracking-data-video",
+   "rig": "seo-dt-eye-tracking-data-rig"
+  }
+ }
+}

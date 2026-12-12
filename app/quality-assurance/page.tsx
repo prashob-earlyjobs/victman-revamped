@@ -8,6 +8,7 @@ import { CtaPair } from "@/components/CtaPair";
 import { CompareTable } from "@/components/collection/CompareTable";
 import { QcGate } from "@/components/collection/QcGate";
 import { SplitChecklist } from "@/components/collection/SplitChecklist";
+import { mediaUrl } from "@/lib/media";
 
 export const metadata = coreMetadata("/quality-assurance");
 
@@ -174,8 +175,8 @@ export default function QualityAssurancePage() {
             <SplitChecklist
               items={checklist}
               media={{
-                src: "https://placehold.co/1024x768?text=img",
-                alt: "Image placeholder",
+                src: mediaUrl("/media/quality-assurance-checklist.jpg"),
+                alt: "Reviewer ticking a batch checklist beside SD cards and a camera",
                 kind: "img",
               }}
             />

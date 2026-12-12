@@ -1,0 +1,100 @@
+{
+ "kind": "solution",
+ "path": "/solutions/agriculture-robotics-data",
+ "slug": "agriculture-robotics-data",
+ "number": 439,
+ "name": "Agricultural Robotics Data",
+ "primaryKeyword": "agricultural robotics data",
+ "secondaryKeywords": [
+  "egocentric video for agri-robotics teams",
+  "agri-robotics teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "agri-robotics teams",
+ "seoTitle": "Agricultural Robotics Data | Victaman",
+ "metaDescription": "Agricultural Robotics Data from India for agri-robotics teams: egocentric video; images, collected with consent and validated against agreed criteria.",
+ "h1": "Agricultural Robotics Data",
+ "angle": "Problem-first: need field manipulation and harvesting demos",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/agriculture",
+   "label": "Agriculture and Horticulture"
+  },
+  {
+   "href": "/tasks/agriculture/manual-harvesting",
+   "label": "Manual crop harvesting"
+  },
+  {
+   "href": "/tasks/agriculture/transplanting-seedlings",
+   "label": "Seedling transplanting"
+  },
+  {
+   "href": "/tasks/agriculture/fruit-grading-packhouse",
+   "label": "Fruit grading in pack-house"
+  },
+  {
+   "href": "/tasks/agriculture/crop-disease-imaging",
+   "label": "Crop disease field imaging"
+  },
+  {
+   "href": "/tasks/agriculture/polyhouse-operations",
+   "label": "Polyhouse and greenhouse operations"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Agricultural Robotics Data",
+  "buyer": "agri-robotics teams",
+  "problem": "need field manipulation and harvesting demos",
+  "dataMix": [
+   "egocentric video",
+   "images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "agriculture",
+    "name": "Agriculture and Horticulture"
+   }
+  ]
+ },
+ "directAnswer": "For agri-robotics teams who need field manipulation and harvesting demos, Victaman collects egocentric video and images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help agri-robotics teams?",
+   "a": "Agri-robotics teams need field manipulation and harvesting demos. We scope and collect egocentric video and images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first agricultural robotics data delivery contain?",
+   "a": "A pilot batch of egocentric video and images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 64,
+ "media": {
+  "hero": "/media/seo/seo-sol-agriculture-robotics-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-agriculture-robotics-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-agriculture-robotics-data-video",
+   "dataMix": "seo-sol-agriculture-robotics-data-mix"
+  }
+ }
+}

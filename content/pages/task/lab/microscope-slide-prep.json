@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/lab/microscope-slide-prep",
+ "slug": "lab/microscope-slide-prep",
+ "number": 252,
+ "name": "Microscope slide preparation",
+ "primaryKeyword": "microscope slide preparation video data",
+ "secondaryKeywords": [
+  "microscope slide preparation dataset",
+  "microscope slide preparation training data",
+  "microscope slide preparation image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Microscope slide preparation Data Collection | Victaman",
+ "metaDescription": "Microscope slide preparation recorded in real teaching lab settings in India: place sample, stain, cover. Scoped per project with consent.",
+ "h1": "Microscope slide preparation data collection",
+ "angle": "Step-level protocol for microscope slide preparation: Delicate glass handling",
+ "sections": [
+  "Direct answer",
+  "What the microscope slide preparation activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/lab",
+   "label": "Laboratory and Pharmaceutical Operations"
+  },
+  {
+   "href": "/tasks/lab/pipetting-sample-prep",
+   "label": "Pipetting and sample preparation"
+  },
+  {
+   "href": "/tasks/lab/blister-pack-packing",
+   "label": "Blister pack packing"
+  },
+  {
+   "href": "/industries/pharmaceuticals",
+   "label": "Pharmaceuticals"
+  },
+  {
+   "href": "/industries/diagnostics-labs",
+   "label": "Diagnostics and Research Labs"
+  },
+  {
+   "href": "/industries/chemicals",
+   "label": "Chemicals and Materials"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Laboratory and Pharmaceutical Operations",
+ "data": {
+  "name": "Microscope slide preparation",
+  "category": {
+   "slug": "lab",
+   "name": "Laboratory and Pharmaceutical Operations"
+  },
+  "businessType": "Teaching lab",
+  "environment": "lab bench",
+  "objects": [
+   "slides",
+   "stains",
+   "coverslips"
+  ],
+  "steps": [
+   "place sample",
+   "stain",
+   "cover",
+   "label"
+  ],
+  "captureNote": "Delicate glass handling",
+  "source": "Expansion",
+  "equipment": [
+   "fixed cameras",
+   "head-mounted camera with facility approval"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records microscope slide preparation in real teaching lab settings in India (lab bench): place sample, stain, cover and label.",
+ "faqs": [
+  {
+   "q": "What does one episode of microscope slide preparation data look like?",
+   "a": "One episode covers the full activity from start to finish: place sample, stain, cover and label. It is recorded as video and images, with slides, stains and coverslips in frame."
+  },
+  {
+   "q": "Where is microscope slide preparation recorded?",
+   "a": "In real teaching lab settings in India, typically a lab bench."
+  },
+  {
+   "q": "Is microscope slide preparation collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 115,
+ "media": {
+  "hero": "/media/seo/seo-task-lab-microscope-slide-prep-hero.jpg",
+  "objects": "/media/seo/seo-task-microscope-slide-prep-objects.jpg",
+  "videos": {
+   "main": "seo-task-lab-microscope-slide-prep-video"
+  }
+ }
+}

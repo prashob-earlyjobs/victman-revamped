@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/product-image-datasets",
+ "slug": "product-image-datasets",
+ "number": 483,
+ "name": "Product Image Datasets",
+ "primaryKeyword": "product image datasets",
+ "secondaryKeywords": [
+  "product images for e-commerce and catalogue AI teams",
+  "e-commerce and catalogue AI teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "e-commerce and catalogue AI teams",
+ "seoTitle": "Product Image Datasets | Victaman",
+ "metaDescription": "Product Image Datasets from India for e-commerce and catalogue AI teams: product images, collected with consent and validated against agreed criteria.",
+ "h1": "Product Image Datasets",
+ "angle": "Problem-first: need multi-angle SKU imagery",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "product images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/visual-data/storefront-signage-images",
+   "label": "Storefront and signage imagery"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/tasks/retail/candy-sorting-arranging",
+   "label": "Sorting and arranging candy"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Product Image Datasets",
+  "buyer": "e-commerce and catalogue AI teams",
+  "problem": "need multi-angle SKU imagery",
+  "dataMix": [
+   "product images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   }
+  ]
+ },
+ "directAnswer": "For e-commerce and catalogue AI teams who need multi-angle SKU imagery, Victaman collects product images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help e-commerce and catalogue AI teams?",
+   "a": "E-commerce and catalogue AI teams need multi-angle SKU imagery. We scope and collect product images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first product image datasets delivery contain?",
+   "a": "A pilot batch of product images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 36,
+ "media": {
+  "hero": "/media/seo/seo-sol-product-image-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-product-image-datasets-origin-0.jpg",
+   "/media/seo/seo-sol-product-image-datasets-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-product-image-datasets-video",
+   "dataMix": "seo-sol-product-image-datasets-mix"
+  }
+ }
+}

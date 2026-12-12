@@ -1,0 +1,120 @@
+{
+ "kind": "solution",
+ "path": "/solutions/foundation-model-developers",
+ "slug": "foundation-model-developers",
+ "number": 460,
+ "name": "Data Collection for Foundation Model Developers",
+ "primaryKeyword": "data collection for foundation model developers",
+ "secondaryKeywords": [
+  "video for foundation model teams",
+  "foundation model teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "foundation model teams",
+ "seoTitle": "Data Collection for Foundation Model Developers | Victaman",
+ "metaDescription": "Data Collection for Foundation Model Developers from India for foundation model teams: video; speech; text; images, collected with consent and validated…",
+ "h1": "Data Collection for Foundation Model Developers",
+ "angle": "Problem-first: need diverse non-Western, multilingual and multimodal data at volume",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "video; speech; text; images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/data-collection/visual-data",
+   "label": "Image, Video and Visual Data"
+  },
+  {
+   "href": "/data-collection/everyday-life",
+   "label": "Human Activities and Everyday Life"
+  },
+  {
+   "href": "/tasks/visual-data/food-dish-photography",
+   "label": "Food dish photography"
+  },
+  {
+   "href": "/tasks/visual-data/indoor-scene-capture",
+   "label": "Indoor scene capture"
+  },
+  {
+   "href": "/tasks/visual-data/handwriting-samples",
+   "label": "Handwriting sample collection"
+  },
+  {
+   "href": "/tasks/everyday-life/street-market-shopping",
+   "label": "Street market shopping"
+  },
+  {
+   "href": "/tasks/everyday-life/public-transit-commute",
+   "label": "Public transit commute"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Data Collection for Foundation Model Developers",
+  "buyer": "foundation model teams",
+  "problem": "need diverse non-Western, multilingual and multimodal data at volume",
+  "dataMix": [
+   "video",
+   "speech",
+   "text",
+   "images"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   },
+   {
+    "slug": "visual-data",
+    "name": "Image, Video and Visual Data"
+   },
+   {
+    "slug": "everyday-life",
+    "name": "Human Activities and Everyday Life"
+   }
+  ]
+ },
+ "directAnswer": "For foundation model teams who need diverse non-Western, multilingual and multimodal data at volume, Victaman collects video, speech, text and images in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help foundation model teams?",
+   "a": "Foundation model teams need diverse non-Western, multilingual and multimodal data at volume. We scope and collect video, speech, text and images in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first data collection for foundation model developers delivery contain?",
+   "a": "A pilot batch of video, speech, text and images with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 1,
+ "media": {
+  "hero": "/media/seo/seo-sol-foundation-model-developers-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-foundation-model-developers-origin-0.jpg",
+   "/media/seo/seo-sol-foundation-model-developers-origin-1.jpg",
+   "/media/seo/seo-sol-foundation-model-developers-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-foundation-model-developers-video",
+   "dataMix": "seo-sol-foundation-model-developers-mix"
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/kitchen-robot-data",
+ "slug": "kitchen-robot-data",
+ "number": 473,
+ "name": "Kitchen Robot Training Data",
+ "primaryKeyword": "kitchen robot training data",
+ "secondaryKeywords": [
+  "egocentric and overhead video for cooking and kitchen automation teams",
+  "cooking and kitchen automation teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "cooking and kitchen automation teams",
+ "seoTitle": "Kitchen Robot Training Data | Victaman",
+ "metaDescription": "Kitchen Robot Training Data from India for cooking and kitchen automation teams: egocentric and overhead video, collected with consent and validated against…",
+ "h1": "Kitchen Robot Training Data",
+ "angle": "Problem-first: need diverse cuisines, utensils and workflows",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric and overhead video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/kitchen",
+   "label": "Food Preparation and Kitchen"
+  },
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/kitchen/fruit-peeling-juice",
+   "label": "Fruit peeling and juice preparation"
+  },
+  {
+   "href": "/tasks/kitchen/vegetable-prep-cooking",
+   "label": "Vegetable preparation and cooking"
+  },
+  {
+   "href": "/tasks/kitchen/dough-preparation",
+   "label": "Dough preparation"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Kitchen Robot Training Data",
+  "buyer": "cooking and kitchen automation teams",
+  "problem": "need diverse cuisines, utensils and workflows",
+  "dataMix": [
+   "egocentric and overhead video"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "kitchen",
+    "name": "Food Preparation and Kitchen"
+   },
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   }
+  ]
+ },
+ "directAnswer": "For cooking and kitchen automation teams who need diverse cuisines, utensils and workflows, Victaman collects egocentric and overhead video in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help cooking and kitchen automation teams?",
+   "a": "Cooking and kitchen automation teams need diverse cuisines, utensils and workflows. We scope and collect egocentric and overhead video in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first kitchen robot training data delivery contain?",
+   "a": "A pilot batch of egocentric and overhead video with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 25,
+ "media": {
+  "hero": "/media/seo/seo-sol-kitchen-robot-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-kitchen-robot-data-origin-0.jpg",
+   "/media/seo/seo-sol-kitchen-robot-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-kitchen-robot-data-video",
+   "dataMix": "seo-sol-kitchen-robot-data-mix"
+  }
+ }
+}

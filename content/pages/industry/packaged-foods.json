@@ -1,0 +1,159 @@
+{
+ "kind": "industry",
+ "path": "/industries/packaged-foods",
+ "slug": "packaged-foods",
+ "number": 108,
+ "name": "Packaged Foods",
+ "primaryKeyword": "packaged foods AI training data",
+ "secondaryKeywords": [
+  "packaged foods data collection",
+  "packaged foods computer vision data",
+  "AI data for packaged foods"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in packaged foods",
+ "seoTitle": "AI Training Data for Packaged Foods | Victaman",
+ "metaDescription": "Real-world AI training data for packaged foods: line automation and packaging inspection. Collected in India with consent and QA.",
+ "h1": "AI training data for packaged foods",
+ "angle": "Buyer-industry view: line automation and packaging inspection; India context: regional snack and spice makers add long-tail diversity",
+ "sections": [
+  "Direct answer",
+  "What Packaged Foods teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "fixed line video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/food-processing",
+   "label": "Food Processing and Packaging"
+  },
+  {
+   "href": "/tasks/food-processing/production-line-operation",
+   "label": "Food production line operation"
+  },
+  {
+   "href": "/tasks/food-processing/momo-dumpling-making",
+   "label": "Dumpling and momo making"
+  },
+  {
+   "href": "/tasks/food-processing/food-item-packing",
+   "label": "Packing food items"
+  },
+  {
+   "href": "/tasks/food-processing/snack-frying-packing",
+   "label": "Namkeen frying and packing"
+  },
+  {
+   "href": "/tasks/food-processing/spice-grinding-packing",
+   "label": "Spice grinding and packing"
+  },
+  {
+   "href": "/solutions/kitchen-robot-data",
+   "label": "Kitchen Robot Training Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Packaged Foods",
+  "buyersBuild": "line automation and packaging inspection",
+  "goals": [
+   "line automation",
+   "packaging inspection"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "food-processing",
+    "name": "Food Processing and Packaging"
+   }
+  ],
+  "indiaContext": "regional snack and spice makers add long-tail diversity",
+  "modalities": [
+   "egocentric video",
+   "fixed line video",
+   "image sets"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "fixed line video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "image sets",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "food-processing/production-line-operation",
+    "name": "Food production line operation",
+    "businessType": "Food processing plant"
+   },
+   {
+    "key": "food-processing/momo-dumpling-making",
+    "name": "Dumpling and momo making",
+    "businessType": "Momo store or production kitchen"
+   },
+   {
+    "key": "food-processing/food-item-packing",
+    "name": "Packing food items",
+    "businessType": "Food packing unit"
+   },
+   {
+    "key": "food-processing/snack-frying-packing",
+    "name": "Namkeen frying and packing",
+    "businessType": "Snack manufacturer"
+   },
+   {
+    "key": "food-processing/spice-grinding-packing",
+    "name": "Spice grinding and packing",
+    "businessType": "Spice processing unit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for packaged foods teams building line automation and packaging inspection. Regional snack and spice makers add long-tail diversity.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside packaged foods workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Regional snack and spice makers add long-tail diversity."
+  },
+  {
+   "q": "What data do packaged foods AI teams usually request?",
+   "a": "Projects are scoped around line automation and packaging inspection, usually as egocentric video, fixed line video and image sets."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 19,
+ "media": {
+  "hero": "/media/seo/seo-ind-packaged-foods-hero.jpg",
+  "image": "/media/seo/seo-ind-packaged-foods-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-packaged-foods-video"
+  }
+ }
+}

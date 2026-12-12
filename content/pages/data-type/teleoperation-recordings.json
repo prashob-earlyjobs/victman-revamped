@@ -1,0 +1,96 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/teleoperation-recordings",
+ "slug": "teleoperation-recordings",
+ "number": 367,
+ "name": "Teleoperation Recordings",
+ "primaryKeyword": "teleoperation recordings data collection",
+ "secondaryKeywords": [
+  "teleoperation recordings dataset",
+  "teleoperation recordings training data",
+  "teleoperation recordings India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Teleoperation Recordings Collection in India | Victaman",
+ "metaDescription": "Teleoperation Recordings collected in India: robot joint states, actions and synchronized camera views. Delivered as RLDS/LeRobot/HDF5.",
+ "h1": "Teleoperation Recordings collection",
+ "angle": "Modality specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "Categories that commonly use this data type",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Teleoperation Recordings"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Teleoperation Recordings",
+  "group": "modality",
+  "spec": [
+   "robot joint states",
+   "actions and synchronized camera views"
+  ],
+  "specText": "robot joint states, actions and synchronized camera views",
+  "equipment": [
+   "buyer- or partner-supplied robots and teleop rigs"
+  ],
+  "delivery": "RLDS/LeRobot/HDF5",
+  "usedBy": [
+   {
+    "slug": "office",
+    "name": "Finance, Office and Document Operations"
+   },
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects teleoperation recordings in India to your specification: robot joint states, actions and synchronized camera views. Delivered as RLDS/LeRobot/HDF5.",
+ "faqs": [
+  {
+   "q": "What specification do you use for teleoperation recordings?",
+   "a": "Robot joint states, actions and synchronized camera views. Equipment is usually buyer- or partner-supplied robots and teleop rigs. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is teleoperation recordings delivered?",
+   "a": "RLDS/LeRobot/HDF5."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 17,
+ "media": {
+  "hero": "/media/seo/seo-dt-teleoperation-recordings-hero.jpg",
+  "videos": {
+   "main": "seo-dt-teleoperation-recordings-video",
+   "rig": "seo-dt-teleoperation-recordings-rig"
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "kind": "task",
+ "path": "/tasks/automotive/battery-testing-replacement",
+ "slug": "automotive/battery-testing-replacement",
+ "number": 131,
+ "name": "Battery testing and replacement",
+ "primaryKeyword": "battery testing and replacement video data",
+ "secondaryKeywords": [
+  "battery testing and replacement dataset",
+  "battery testing and replacement training data",
+  "egocentric battery testing and replacement video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Battery testing and replacement Data Collection | Victaman",
+ "metaDescription": "Battery testing and replacement recorded in real multi-brand car workshop settings in India: disconnect negative terminal, run load test, unclamp and lift…",
+ "h1": "Battery testing and replacement data collection",
+ "angle": "Step-level protocol for battery testing and replacement: Heavy two-hand lifts and terminal sequencing give clear action boundaries for ma",
+ "sections": [
+  "Direct answer",
+  "What the battery testing and replacement activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "multi-view video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/automotive",
+   "label": "Automotive and Mobility"
+  },
+  {
+   "href": "/tasks/automotive/brake-pad-rotor-service",
+   "label": "Brake pad and rotor service"
+  },
+  {
+   "href": "/tasks/automotive/car-hand-drying-buffing",
+   "label": "Car hand drying and buffing"
+  },
+  {
+   "href": "/tasks/automotive/car-interior-vacuuming",
+   "label": "Car interior vacuuming"
+  },
+  {
+   "href": "/tasks/automotive/oil-fluid-change",
+   "label": "Oil and fluid change"
+  },
+  {
+   "href": "/tasks/automotive/tyre-dismount-mount",
+   "label": "Tyre dismount and mount"
+  },
+  {
+   "href": "/tasks/automotive/tyre-rotation-pressure-check",
+   "label": "Tyre rotation and pressure check"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/automotive-aftermarket",
+   "label": "Automotive Aftermarket and Workshops"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/multi-view-video",
+   "label": "Synchronised Multi-View Video"
+  }
+ ],
+ "parent": "Automotive and Mobility",
+ "data": {
+  "name": "Battery testing and replacement",
+  "category": {
+   "slug": "automotive",
+   "name": "Automotive and Mobility"
+  },
+  "businessType": "Multi-brand car workshop",
+  "environment": "service bay with open bonnet",
+  "objects": [
+   "12V battery",
+   "load tester",
+   "terminal wrench",
+   "anti-corrosion spray"
+  ],
+  "steps": [
+   "disconnect negative terminal",
+   "run load test",
+   "unclamp and lift battery",
+   "seat new unit",
+   "reconnect and record voltage"
+  ],
+  "captureNote": "Heavy two-hand lifts and terminal sequencing give clear action boundaries for manipulation models",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount",
+   "fixed tripod cameras",
+   "torque and tool-state logging where specified"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Automotive",
+   "task": "Battery test and replacement"
+  }
+ },
+ "directAnswer": "Victaman records battery testing and replacement in real multi-brand car workshop settings in India (service bay with open bonnet): disconnect negative terminal, run load test, unclamp and lift battery, seat new unit and reconnect and record voltage.",
+ "faqs": [
+  {
+   "q": "What does one episode of battery testing and replacement data look like?",
+   "a": "One episode covers the full activity from start to finish: disconnect negative terminal, run load test, unclamp and lift battery, seat new unit and reconnect and record voltage. It is recorded as egocentric video and multi-view video, with 12V battery, load tester and terminal wrench in frame."
+  },
+  {
+   "q": "Where is battery testing and replacement recorded?",
+   "a": "In real multi-brand car workshop settings in India, typically a service bay with open bonnet."
+  },
+  {
+   "q": "Is battery testing and replacement collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 0,
+ "media": {
+  "hero": "/media/seo/seo-task-battery-hero.jpg",
+  "objects": "/media/seo/seo-task-battery-objects.jpg",
+  "videos": {
+   "main": "seo-task-battery-video",
+   "modality": "seo-task-battery-modality"
+  }
+ }
+}

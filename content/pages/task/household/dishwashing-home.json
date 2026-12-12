@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/household/dishwashing-home",
+ "slug": "household/dishwashing-home",
+ "number": 224,
+ "name": "Home dishwashing",
+ "primaryKeyword": "home dishwashing video data",
+ "secondaryKeywords": [
+  "home dishwashing dataset",
+  "home dishwashing training data",
+  "egocentric home dishwashing video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Home dishwashing Data Collection | Victaman",
+ "metaDescription": "Home dishwashing recorded in real households (consented) settings in India: scrape, scrub, rinse. Scoped per project with consent.",
+ "h1": "Home dishwashing data collection",
+ "angle": "Step-level protocol for home dishwashing: Steel utensil diversity typical of Indian homes",
+ "sections": [
+  "Direct answer",
+  "What the home dishwashing activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "hand pose"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/tasks/household/laundry-folding-home",
+   "label": "Home laundry folding"
+  },
+  {
+   "href": "/tasks/household/floor-sweeping-mopping",
+   "label": "Floor sweeping and mopping"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  },
+  {
+   "href": "/tasks/household/bed-making-home",
+   "label": "Bed making at home"
+  },
+  {
+   "href": "/industries/humanoid-robotics-industry",
+   "label": "Humanoid Robotics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/hand-tracking-data",
+   "label": "Hand-Tracking Data"
+  }
+ ],
+ "parent": "Household Chores and Home Activities",
+ "data": {
+  "name": "Home dishwashing",
+  "category": {
+   "slug": "household",
+   "name": "Household Chores and Home Activities"
+  },
+  "businessType": "Households (consented)",
+  "environment": "home kitchen sink",
+  "objects": [
+   "utensils",
+   "scrubbers",
+   "dish rack"
+  ],
+  "steps": [
+   "scrape",
+   "scrub",
+   "rinse",
+   "place in rack"
+  ],
+  "captureNote": "Steel utensil diversity typical of Indian homes",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted phone rigs",
+   "chest mounts"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records home dishwashing in real households (consented) settings in India (home kitchen sink): scrape, scrub, rinse and place in rack.",
+ "faqs": [
+  {
+   "q": "What does one episode of home dishwashing data look like?",
+   "a": "One episode covers the full activity from start to finish: scrape, scrub, rinse and place in rack. It is recorded as egocentric video and hand pose, with utensils, scrubbers and dish rack in frame."
+  },
+  {
+   "q": "Where is home dishwashing recorded?",
+   "a": "In real households (consented) settings in India, typically a home kitchen sink."
+  },
+  {
+   "q": "Is home dishwashing collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 72,
+ "media": {
+  "hero": "/media/seo/seo-task-household-dishwashing-home-hero.jpg",
+  "objects": "/media/seo/seo-task-dishwashing-home-objects.jpg",
+  "videos": {
+   "main": "seo-task-household-dishwashing-home-video"
+  }
+ }
+}

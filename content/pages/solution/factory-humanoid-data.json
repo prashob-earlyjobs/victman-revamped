@@ -1,0 +1,109 @@
+{
+ "kind": "solution",
+ "path": "/solutions/factory-humanoid-data",
+ "slug": "factory-humanoid-data",
+ "number": 458,
+ "name": "Factory Humanoid Task Data",
+ "primaryKeyword": "factory humanoid task data",
+ "secondaryKeywords": [
+  "egocentric video for industrial humanoid programmes",
+  "industrial humanoid programmes data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "industrial humanoid programmes",
+ "seoTitle": "Factory Humanoid Task Data | Victaman",
+ "metaDescription": "Factory Humanoid Task Data from India for industrial humanoid programmes: egocentric video; multi-view, collected with consent and validated against agreed…",
+ "h1": "Factory Humanoid Task Data",
+ "angle": "Problem-first: need line-side tasks from brownfield factories",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; multi-view"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/manufacturing/box-assembly-packing",
+   "label": "Box assembly and packing"
+  },
+  {
+   "href": "/tasks/manufacturing/machine-tending",
+   "label": "CNC machine tending"
+  },
+  {
+   "href": "/tasks/electronics/cable-harness-assembly",
+   "label": "Cable harness assembly"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Factory Humanoid Task Data",
+  "buyer": "industrial humanoid programmes",
+  "problem": "need line-side tasks from brownfield factories",
+  "dataMix": [
+   "egocentric video",
+   "multi-view"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "electronics",
+    "name": "Electronics Manufacturing and Repair"
+   }
+  ]
+ },
+ "directAnswer": "For industrial humanoid programmes who need line-side tasks from brownfield factories, Victaman collects egocentric video and multi-view in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help industrial humanoid programmes?",
+   "a": "Industrial humanoid programmes need line-side tasks from brownfield factories. We scope and collect egocentric video and multi-view in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first factory humanoid task data delivery contain?",
+   "a": "A pilot batch of egocentric video and multi-view with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 24,
+ "media": {
+  "hero": "/media/seo/seo-sol-factory-humanoid-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-factory-humanoid-data-origin-0.jpg",
+   "/media/seo/seo-sol-factory-humanoid-data-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-factory-humanoid-data-video",
+   "dataMix": "seo-sol-factory-humanoid-data-mix"
+  }
+ }
+}

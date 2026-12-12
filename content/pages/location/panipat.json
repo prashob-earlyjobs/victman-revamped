@@ -1,0 +1,91 @@
+{
+ "kind": "location",
+ "path": "/locations/panipat",
+ "slug": "panipat",
+ "number": 420,
+ "name": "Panipat",
+ "primaryKeyword": "data collection panipat",
+ "secondaryKeywords": [
+  "AI data collection panipat",
+  "video data collection panipat",
+  "hindi speech data panipat"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Panipat | Victaman",
+ "metaDescription": "Real-world AI data collection in Panipat: textile recycling, handloom and home furnishings; speech in Hindi, Haryanvi.",
+ "h1": "AI data collection in Panipat",
+ "angle": "City page anchored on real clusters: textile recycling",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Panipat, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/haryana",
+   "label": "Haryana"
+  },
+  {
+   "href": "/data-collection/waste",
+   "label": "Waste Management and Recycling"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/hindi-speech-data",
+   "label": "Hindi Speech Data"
+  }
+ ],
+ "parent": "Haryana",
+ "data": {
+  "name": "Panipat",
+  "type": "city",
+  "parent": {
+   "slug": "haryana",
+   "name": "Haryana"
+  },
+  "clusters": [
+   "textile recycling",
+   "handloom and home furnishings"
+  ],
+  "languages": [
+   "Hindi",
+   "Haryanvi"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Panipat, around textile recycling, handloom and home furnishings; speech projects can cover Hindi and Haryanvi.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Panipat?",
+   "a": "Partner coverage in Panipat is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Panipat?",
+   "a": "Work linked to textile recycling, handloom and home furnishings, plus speech in Hindi and Haryanvi."
+  }
+ ],
+ "live": true,
+ "rank": 54,
+ "media": {
+  "hero": "/media/seo/seo-loc-panipat-hero.jpg",
+  "cluster": "/media/seo/seo-loc-panipat-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-panipat-task-0.jpg",
+   "/media/seo/seo-loc-panipat-task-1.jpg"
+  ]
+ }
+}

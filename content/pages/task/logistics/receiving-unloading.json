@@ -1,0 +1,143 @@
+{
+ "kind": "task",
+ "path": "/tasks/logistics/receiving-unloading",
+ "slug": "logistics/receiving-unloading",
+ "number": 261,
+ "name": "Receiving and unloading",
+ "primaryKeyword": "receiving and unloading video data",
+ "secondaryKeywords": [
+  "receiving and unloading dataset",
+  "receiving and unloading training data",
+  "egocentric receiving and unloading video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Receiving and unloading Data Collection | Victaman",
+ "metaDescription": "Receiving and unloading recorded in real warehouse settings in India: unload truck, count, inspect damage. Scoped per project with consent.",
+ "h1": "Receiving and unloading data collection",
+ "angle": "Step-level protocol for receiving and unloading: Heavy lifting with team coordination",
+ "sections": [
+  "Direct answer",
+  "What the receiving and unloading activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "ceiling-mounted video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/logistics",
+   "label": "Logistics and Warehousing"
+  },
+  {
+   "href": "/tasks/logistics/outbound-truck-loading",
+   "label": "Loading outbound trucks"
+  },
+  {
+   "href": "/tasks/logistics/order-picking",
+   "label": "Order picking"
+  },
+  {
+   "href": "/tasks/logistics/packing-labelling",
+   "label": "Packing and labelling"
+  },
+  {
+   "href": "/tasks/logistics/sorting-organising-items",
+   "label": "Sorting and organising items"
+  },
+  {
+   "href": "/industries/ecommerce-fulfilment",
+   "label": "E-commerce Fulfilment"
+  },
+  {
+   "href": "/industries/quick-commerce",
+   "label": "Quick Commerce"
+  },
+  {
+   "href": "/industries/third-party-logistics",
+   "label": "Third-Party Logistics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Logistics and Warehousing",
+ "data": {
+  "name": "Receiving and unloading",
+  "category": {
+   "slug": "logistics",
+   "name": "Logistics and Warehousing"
+  },
+  "businessType": "Warehouse",
+  "environment": "inbound dock",
+  "objects": [
+   "cartons",
+   "pallets",
+   "scanner"
+  ],
+  "steps": [
+   "unload truck",
+   "count",
+   "inspect damage",
+   "scan",
+   "stage"
+  ],
+  "captureNote": "Heavy lifting with team coordination",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "overhead cameras",
+   "handheld scanners' event export"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Logistics and Warehousing",
+   "task": "Receiving and unloading"
+  }
+ },
+ "directAnswer": "Victaman records receiving and unloading in real warehouse settings in India (inbound dock): unload truck, count, inspect damage, scan and stage.",
+ "faqs": [
+  {
+   "q": "What does one episode of receiving and unloading data look like?",
+   "a": "One episode covers the full activity from start to finish: unload truck, count, inspect damage, scan and stage. It is recorded as egocentric video and ceiling-mounted video, with cartons, pallets and scanner in frame."
+  },
+  {
+   "q": "Where is receiving and unloading recorded?",
+   "a": "In real warehouse settings in India, typically a inbound dock."
+  },
+  {
+   "q": "Is receiving and unloading collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 123,
+ "media": {
+  "hero": "/media/seo/seo-task-logistics-receiving-unloading-hero.jpg",
+  "objects": "/media/seo/seo-task-receiving-unloading-objects.jpg",
+  "videos": {
+   "main": "seo-task-logistics-receiving-unloading-video"
+  }
+ }
+}

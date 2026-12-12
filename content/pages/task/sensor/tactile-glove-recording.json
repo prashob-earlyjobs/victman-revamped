@@ -1,0 +1,129 @@
+{
+ "kind": "task",
+ "path": "/tasks/sensor/tactile-glove-recording",
+ "slug": "sensor/tactile-glove-recording",
+ "number": 294,
+ "name": "Tactile glove recording",
+ "primaryKeyword": "tactile glove recording video data",
+ "secondaryKeywords": [
+  "tactile glove recording dataset",
+  "tactile glove recording training data",
+  "tactile glove recording image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Tactile glove recording Data Collection | Victaman",
+ "metaDescription": "Tactile glove recording recorded in real partner lab settings in India: perform grasps, log pressure maps. Scoped per project with consent.",
+ "h1": "Tactile glove recording data collection",
+ "angle": "Step-level protocol for tactile glove recording: Specialist hardware needed",
+ "sections": [
+  "Direct answer",
+  "What the tactile glove recording activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "IMU",
+  "LiDAR"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/sensor",
+   "label": "Sensor and Teleoperation Data"
+  },
+  {
+   "href": "/tasks/sensor/multisensor-sync-recording",
+   "label": "Time-synchronised multi-sensor recording"
+  },
+  {
+   "href": "/tasks/sensor/imu-wearable-activity",
+   "label": "Wearable IMU activity recording"
+  },
+  {
+   "href": "/tasks/sensor/vehicle-lidar-capture",
+   "label": "Vehicle LiDAR capture"
+  },
+  {
+   "href": "/industries/smart-glasses-wearables",
+   "label": "Smart Glasses and Wearables"
+  },
+  {
+   "href": "/industries/mining",
+   "label": "Mining (Permitted Surface Operations)"
+  },
+  {
+   "href": "/industries/autonomous-vehicles",
+   "label": "Autonomous and Assisted Driving"
+  },
+  {
+   "href": "/data-types/imu-sensor-data",
+   "label": "IMU Sensor Data"
+  },
+  {
+   "href": "/data-types/lidar-data",
+   "label": "LiDAR Data"
+  }
+ ],
+ "parent": "Sensor and Teleoperation Data",
+ "data": {
+  "name": "Tactile glove recording",
+  "category": {
+   "slug": "sensor",
+   "name": "Sensor and Teleoperation Data"
+  },
+  "businessType": "Partner lab",
+  "environment": "tabletop",
+  "objects": [
+   "tactile gloves"
+  ],
+  "steps": [
+   "perform grasps",
+   "log pressure maps"
+  ],
+  "captureNote": "Specialist hardware needed",
+  "source": "Expansion",
+  "equipment": [
+   "sensor kits (planned)",
+   "time-sync hardware (planned)"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records tactile glove recording in real partner lab settings in India (tabletop): perform grasps and log pressure maps.",
+ "faqs": [
+  {
+   "q": "What does one episode of tactile glove recording data look like?",
+   "a": "One episode covers the full activity from start to finish: perform grasps and log pressure maps. It is recorded as IMU and LiDAR, with tactile gloves in frame."
+  },
+  {
+   "q": "Where is tactile glove recording recorded?",
+   "a": "In real partner lab settings in India, typically a tabletop."
+  },
+  {
+   "q": "Is tactile glove recording collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 110,
+ "media": {
+  "hero": "/media/seo/seo-task-sensor-tactile-glove-recording-hero.jpg",
+  "objects": "/media/seo/seo-task-tactile-glove-recording-objects.jpg",
+  "videos": {
+   "main": "seo-task-sensor-tactile-glove-recording-video"
+  }
+ }
+}

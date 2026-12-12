@@ -1,0 +1,146 @@
+{
+ "kind": "task",
+ "path": "/tasks/fashion/fabric-assembly",
+ "slug": "fashion/fabric-assembly",
+ "number": 190,
+ "name": "Fabric assembly",
+ "primaryKeyword": "fabric assembly video data",
+ "secondaryKeywords": [
+  "fabric assembly dataset",
+  "fabric assembly training data",
+  "egocentric fabric assembly video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Fabric assembly Data Collection | Victaman",
+ "metaDescription": "Fabric assembly recorded in real garment factory settings in India: lay panels, align, pin. Scoped per project with consent.",
+ "h1": "Fabric assembly data collection",
+ "angle": "Step-level protocol for fabric assembly: Cloth alignment before sewing",
+ "sections": [
+  "Direct answer",
+  "What the fabric assembly activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "Source catalogue reference",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/fashion",
+   "label": "Fashion and Garment Manufacturing"
+  },
+  {
+   "href": "/tasks/fashion/shoemaking",
+   "label": "Shoemaking"
+  },
+  {
+   "href": "/tasks/fashion/hanging-ironing-clothes",
+   "label": "Hanging and ironing clothes"
+  },
+  {
+   "href": "/tasks/fashion/bridal-dress-jewellery-cleaning",
+   "label": "Cleaning bridal dresses and jewellery"
+  },
+  {
+   "href": "/tasks/fashion/leather-goods-non-stitch",
+   "label": "Leather goods manufacturing without stitching"
+  },
+  {
+   "href": "/tasks/fashion/garment-packing",
+   "label": "Garment packing"
+  },
+  {
+   "href": "/industries/fashion-retail",
+   "label": "Fashion Retail"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/footwear-leather",
+   "label": "Footwear and Leather"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  }
+ ],
+ "parent": "Fashion and Garment Manufacturing",
+ "data": {
+  "name": "Fabric assembly",
+  "category": {
+   "slug": "fashion",
+   "name": "Fashion and Garment Manufacturing"
+  },
+  "businessType": "Garment factory",
+  "environment": "cutting and assembly tables",
+  "objects": [
+   "fabric panels",
+   "pins",
+   "markers"
+  ],
+  "steps": [
+   "lay panels",
+   "align",
+   "pin",
+   "mark",
+   "pass to stitching"
+  ],
+  "captureNote": "Cloth alignment before sewing",
+  "source": "PDF",
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": {
+   "category": "Fashion",
+   "task": "Fabric assembly"
+  }
+ },
+ "directAnswer": "Victaman records fabric assembly in real garment factory settings in India (cutting and assembly tables): lay panels, align, pin, mark and pass to stitching.",
+ "faqs": [
+  {
+   "q": "What does one episode of fabric assembly data look like?",
+   "a": "One episode covers the full activity from start to finish: lay panels, align, pin, mark and pass to stitching. It is recorded as egocentric video and close-range video, with fabric panels, pins and markers in frame."
+  },
+  {
+   "q": "Where is fabric assembly recorded?",
+   "a": "In real garment factory settings in India, typically a cutting and assembly tables."
+  },
+  {
+   "q": "Is fabric assembly collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 167,
+ "media": {
+  "hero": "/media/seo/seo-task-fashion-fabric-assembly-hero.jpg",
+  "objects": "/media/seo/seo-task-fabric-assembly-objects.jpg",
+  "videos": {
+   "main": "seo-task-fashion-fabric-assembly-video"
+  }
+ }
+}

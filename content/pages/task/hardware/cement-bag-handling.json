@@ -1,0 +1,123 @@
+{
+ "kind": "task",
+ "path": "/tasks/hardware/cement-bag-handling",
+ "slug": "hardware/cement-bag-handling",
+ "number": 204,
+ "name": "Cement bag handling",
+ "primaryKeyword": "cement bag handling video data",
+ "secondaryKeywords": [
+  "cement bag handling dataset",
+  "cement bag handling training data",
+  "egocentric cement bag handling video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Cement bag handling Data Collection | Victaman",
+ "metaDescription": "Cement bag handling recorded in real building material depot settings in India: lift bags, stack, load vehicle. Scoped per project with consent.",
+ "h1": "Cement bag handling data collection",
+ "angle": "Step-level protocol for cement bag handling: Heavy-load handling for humanoid locomotion",
+ "sections": [
+  "Direct answer",
+  "What the cement bag handling activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hardware",
+   "label": "Hardware and Building Materials"
+  },
+  {
+   "href": "/tasks/hardware/hardware-sorting",
+   "label": "Sorting and organising hardware items"
+  },
+  {
+   "href": "/tasks/hardware/tile-packaging",
+   "label": "Tile packaging"
+  },
+  {
+   "href": "/tasks/hardware/paint-tinting",
+   "label": "Paint tinting at dealer counter"
+  },
+  {
+   "href": "/industries/building-materials",
+   "label": "Building Materials and Ceramics"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Hardware and Building Materials",
+ "data": {
+  "name": "Cement bag handling",
+  "category": {
+   "slug": "hardware",
+   "name": "Hardware and Building Materials"
+  },
+  "businessType": "Building material depot",
+  "environment": "stockyard",
+  "objects": [
+   "50 kg bags",
+   "trolley"
+  ],
+  "steps": [
+   "lift bags",
+   "stack",
+   "load vehicle"
+  ],
+  "captureNote": "Heavy-load handling for humanoid locomotion",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "smartphones"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records cement bag handling in real building material depot settings in India (stockyard): lift bags, stack and load vehicle.",
+ "faqs": [
+  {
+   "q": "What does one episode of cement bag handling data look like?",
+   "a": "One episode covers the full activity from start to finish: lift bags, stack and load vehicle. It is recorded as egocentric video and images, with 50 kg bags and trolley in frame."
+  },
+  {
+   "q": "Where is cement bag handling recorded?",
+   "a": "In real building material depot settings in India, typically a stockyard."
+  },
+  {
+   "q": "Is cement bag handling collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 134,
+ "media": {
+  "hero": "/media/seo/seo-task-hardware-cement-bag-handling-hero.jpg",
+  "objects": "/media/seo/seo-task-cement-bag-handling-objects.jpg",
+  "videos": {
+   "main": "seo-task-hardware-cement-bag-handling-video"
+  }
+ }
+}

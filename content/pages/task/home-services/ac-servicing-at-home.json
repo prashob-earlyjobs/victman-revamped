@@ -1,0 +1,138 @@
+{
+ "kind": "task",
+ "path": "/tasks/home-services/ac-servicing-at-home",
+ "slug": "home-services/ac-servicing-at-home",
+ "number": 213,
+ "name": "AC servicing at home",
+ "primaryKeyword": "aC servicing at home video data",
+ "secondaryKeywords": [
+  "aC servicing at home dataset",
+  "aC servicing at home training data",
+  "egocentric aC servicing at home video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "AC servicing at home Data Collection | Victaman",
+ "metaDescription": "AC servicing at home recorded in real home services provider settings in India: cover area, open panel, jet-clean coil. Scoped per project with consent.",
+ "h1": "AC servicing at home data collection",
+ "angle": "Step-level protocol for aC servicing at home: Huge seasonal service volumes in India",
+ "sections": [
+  "Direct answer",
+  "What the aC servicing at home activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio narration"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/home-services/ro-purifier-servicing",
+   "label": "Water purifier servicing"
+  },
+  {
+   "href": "/tasks/home-services/pest-control-treatment",
+   "label": "Pest control treatment"
+  },
+  {
+   "href": "/tasks/home-services/home-carpentry-repair",
+   "label": "Home carpentry repair"
+  },
+  {
+   "href": "/tasks/home-services/electrical-fault-repair",
+   "label": "Home electrical fault repair"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/industries/telecom",
+   "label": "Telecom and Broadband"
+  },
+  {
+   "href": "/industries/home-services-platforms",
+   "label": "Home Services Platforms"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Home Services and Repairs",
+ "data": {
+  "name": "AC servicing at home",
+  "category": {
+   "slug": "home-services",
+   "name": "Home Services and Repairs"
+  },
+  "businessType": "Home services provider",
+  "environment": "customer home",
+  "objects": [
+   "jet pump",
+   "covers",
+   "tools"
+  ],
+  "steps": [
+   "cover area",
+   "open panel",
+   "jet-clean coil",
+   "reassemble",
+   "test"
+  ],
+  "captureNote": "Huge seasonal service volumes in India",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records AC servicing at home in real home services provider settings in India (customer home): cover area, open panel, jet-clean coil, reassemble and test.",
+ "faqs": [
+  {
+   "q": "What does one episode of aC servicing at home data look like?",
+   "a": "One episode covers the full activity from start to finish: cover area, open panel, jet-clean coil, reassemble and test. It is recorded as egocentric video and audio narration, with jet pump, covers and tools in frame."
+  },
+  {
+   "q": "Where is aC servicing at home recorded?",
+   "a": "In real home services provider settings in India, typically a customer home."
+  },
+  {
+   "q": "Is aC servicing at home collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 22,
+ "media": {
+  "hero": "/media/seo/seo-task-home-services-ac-servicing-at-home-hero.jpg",
+  "objects": "/media/seo/seo-task-ac-servicing-at-home-objects.jpg",
+  "videos": {
+   "main": "seo-task-home-services-ac-servicing-at-home-video"
+  }
+ }
+}

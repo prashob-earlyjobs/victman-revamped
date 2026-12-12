@@ -1,0 +1,163 @@
+{
+ "kind": "category",
+ "path": "/data-collection/beauty",
+ "slug": "beauty",
+ "number": 18,
+ "name": "Beauty, Salon and Grooming Data Collection",
+ "primaryKeyword": "beauty, salon grooming data collection",
+ "secondaryKeywords": [
+  "beauty, salon training data",
+  "beauty, salon video dataset India",
+  "third-person video beauty, salon"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Beauty, Salon and Grooming Data Collection in India | Victaman",
+ "metaDescription": "Beauty, Salon and Grooming data collection in India: hair, nail and grooming services performed with client consent. 4 tasks, recorded as third-person video…",
+ "h1": "Beauty, Salon and Grooming data collection",
+ "angle": "Hub for 4 beauty, salon and grooming tasks with environments, equipment and consent level (high sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What beauty, salon and grooming data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/tasks/beauty/haircut-barber",
+   "label": "Haircut at barber shop"
+  },
+  {
+   "href": "/tasks/beauty/manicure-pedicure",
+   "label": "Manicure and pedicure"
+  },
+  {
+   "href": "/tasks/beauty/hair-styling-blowdry",
+   "label": "Hair styling and blow-dry"
+  },
+  {
+   "href": "/tasks/beauty/mehendi-application",
+   "label": "Mehendi application"
+  },
+  {
+   "href": "/industries/beauty-wellness",
+   "label": "Beauty and Wellness"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Beauty, Salon and Grooming",
+  "recorded": "hair, nail and grooming services performed with client consent",
+  "environments": [
+   "salons",
+   "barber shops",
+   "training academies"
+  ],
+  "modalities": [
+   "third-person video",
+   "egocentric video"
+  ],
+  "equipment": [
+   "tripod cameras",
+   "head-mounted camera"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "beauty/haircut-barber",
+    "name": "Haircut at barber shop",
+    "businessType": "Barber shop",
+    "environment": "salon chair"
+   },
+   {
+    "key": "beauty/manicure-pedicure",
+    "name": "Manicure and pedicure",
+    "businessType": "Salon",
+    "environment": "nail station"
+   },
+   {
+    "key": "beauty/hair-styling-blowdry",
+    "name": "Hair styling and blow-dry",
+    "businessType": "Salon",
+    "environment": "styling chair"
+   },
+   {
+    "key": "beauty/mehendi-application",
+    "name": "Mehendi application",
+    "businessType": "Mehendi artist",
+    "environment": "client seating"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects beauty, salon and grooming data in India: hair, nail and grooming services performed with client consent, recorded as third-person video and egocentric video in real salons and barber shops.",
+ "faqs": [
+  {
+   "q": "What kind of beauty, salon and grooming data can Victaman collect?",
+   "a": "Hair, nail and grooming services performed with client consent, recorded as third-person video and egocentric video."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture."
+  }
+ ],
+ "live": true,
+ "rank": 36,
+ "media": {
+  "hero": "/media/seo/seo-dc-beauty-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-beauty-env-0.jpg",
+   "/media/seo/seo-dc-beauty-env-1.jpg",
+   "/media/seo/seo-dc-beauty-env-2.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-beauty-video",
+   "taskExplorer": "seo-dc-beauty-task"
+  }
+ }
+}

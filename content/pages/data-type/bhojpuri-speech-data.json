@@ -1,0 +1,109 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/bhojpuri-speech-data",
+ "slug": "bhojpuri-speech-data",
+ "number": 331,
+ "name": "Bhojpuri Speech Data",
+ "primaryKeyword": "bhojpuri speech data collection",
+ "secondaryKeywords": [
+  "bhojpuri speech dataset",
+  "bhojpuri speech training data",
+  "bhojpuri speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Bhojpuri Speech Data Collection in India | Victaman",
+ "metaDescription": "Bhojpuri Speech Data collected in India: eastern Uttar Pradesh and western Bihar. Delivered as WAV plus Devanagari transcripts.",
+ "h1": "Bhojpuri Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Bhojpuri speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Bhojpuri Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Bhojpuri Speech Data",
+  "group": "language",
+  "spec": [
+   "eastern Uttar Pradesh and western Bihar"
+  ],
+  "specText": "eastern Uttar Pradesh and western Bihar",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Devanagari transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Bhojpuri",
+  "recruitedIn": [
+   {
+    "slug": "uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "type": "state"
+   },
+   {
+    "slug": "bihar",
+    "name": "Bihar",
+    "type": "state"
+   },
+   {
+    "slug": "patna",
+    "name": "Patna",
+    "type": "city"
+   },
+   {
+    "slug": "varanasi",
+    "name": "Varanasi",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects bhojpuri speech data in India to your specification: eastern Uttar Pradesh and western Bihar. Delivered as WAV plus Devanagari transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for bhojpuri speech data?",
+   "a": "Eastern Uttar Pradesh and western Bihar. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is bhojpuri speech data delivered?",
+   "a": "WAV plus Devanagari transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 42,
+ "media": {
+  "hero": "/media/seo/seo-dt-bhojpuri-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-bhojpuri-speech-data-video",
+   "rig": "seo-dt-bhojpuri-speech-data-rig"
+  }
+ }
+}

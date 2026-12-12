@@ -1,0 +1,91 @@
+{
+ "kind": "location",
+ "path": "/locations/coimbatore",
+ "slug": "coimbatore",
+ "number": 385,
+ "name": "Coimbatore",
+ "primaryKeyword": "data collection coimbatore",
+ "secondaryKeywords": [
+  "AI data collection coimbatore",
+  "video data collection coimbatore",
+  "tamil speech data coimbatore"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Coimbatore | Victaman",
+ "metaDescription": "Real-world AI data collection in Coimbatore: pumps and motors, textile machinery; speech in Tamil.",
+ "h1": "AI data collection in Coimbatore",
+ "angle": "City page anchored on real clusters: pumps and motors",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Coimbatore, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/tamil-nadu",
+   "label": "Tamil Nadu"
+  },
+  {
+   "href": "/data-collection/manufacturing",
+   "label": "Manufacturing and Industrial Operations"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-types/tamil-speech-data",
+   "label": "Tamil Speech Data"
+  }
+ ],
+ "parent": "Tamil Nadu",
+ "data": {
+  "name": "Coimbatore",
+  "type": "city",
+  "parent": {
+   "slug": "tamil-nadu",
+   "name": "Tamil Nadu"
+  },
+  "clusters": [
+   "pumps and motors",
+   "textile machinery",
+   "foundries"
+  ],
+  "languages": [
+   "Tamil"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Coimbatore, around pumps and motors, textile machinery, foundries; speech projects can cover Tamil.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Coimbatore?",
+   "a": "Partner coverage in Coimbatore is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Coimbatore?",
+   "a": "Work linked to pumps and motors, textile machinery, foundries, plus speech in Tamil."
+  }
+ ],
+ "live": true,
+ "rank": 33,
+ "media": {
+  "hero": "/media/seo/seo-loc-coimbatore-hero.jpg",
+  "cluster": "/media/seo/seo-loc-coimbatore-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-coimbatore-task-0.jpg",
+   "/media/seo/seo-loc-coimbatore-task-1.jpg"
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "kind": "task",
+ "path": "/tasks/home-services/home-carpentry-repair",
+ "slug": "home-services/home-carpentry-repair",
+ "number": 215,
+ "name": "Home carpentry repair",
+ "primaryKeyword": "home carpentry repair video data",
+ "secondaryKeywords": [
+  "home carpentry repair dataset",
+  "home carpentry repair training data",
+  "egocentric home carpentry repair video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Home carpentry repair Data Collection | Victaman",
+ "metaDescription": "Home carpentry repair recorded in real home services provider settings in India: diagnose, remove fittings, repair. Scoped per project with consent.",
+ "h1": "Home carpentry repair data collection",
+ "angle": "Step-level protocol for home carpentry repair: Mobile manipulation in real homes",
+ "sections": [
+  "Direct answer",
+  "What the home carpentry repair activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "audio narration"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": true,
+ "links": [
+  {
+   "href": "/data-collection/home-services",
+   "label": "Home Services and Repairs"
+  },
+  {
+   "href": "/tasks/home-services/ac-servicing-at-home",
+   "label": "AC servicing at home"
+  },
+  {
+   "href": "/tasks/home-services/ro-purifier-servicing",
+   "label": "Water purifier servicing"
+  },
+  {
+   "href": "/tasks/home-services/pest-control-treatment",
+   "label": "Pest control treatment"
+  },
+  {
+   "href": "/tasks/home-services/electrical-fault-repair",
+   "label": "Home electrical fault repair"
+  },
+  {
+   "href": "/industries/hvac-mep",
+   "label": "HVAC and MEP Services"
+  },
+  {
+   "href": "/industries/telecom",
+   "label": "Telecom and Broadband"
+  },
+  {
+   "href": "/industries/home-services-platforms",
+   "label": "Home Services Platforms"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Home Services and Repairs",
+ "data": {
+  "name": "Home carpentry repair",
+  "category": {
+   "slug": "home-services",
+   "name": "Home Services and Repairs"
+  },
+  "businessType": "Home services provider",
+  "environment": "customer home",
+  "objects": [
+   "drill",
+   "hinges",
+   "screws"
+  ],
+  "steps": [
+   "diagnose",
+   "remove fittings",
+   "repair",
+   "refit"
+  ],
+  "captureNote": "Mobile manipulation in real homes",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "chest mount"
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records home carpentry repair in real home services provider settings in India (customer home): diagnose, remove fittings, repair and refit.",
+ "faqs": [
+  {
+   "q": "What does one episode of home carpentry repair data look like?",
+   "a": "One episode covers the full activity from start to finish: diagnose, remove fittings, repair and refit. It is recorded as egocentric video and audio narration, with drill, hinges and screws in frame."
+  },
+  {
+   "q": "Where is home carpentry repair recorded?",
+   "a": "In real home services provider settings in India, typically a customer home."
+  },
+  {
+   "q": "Is home carpentry repair collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 140,
+ "media": {
+  "hero": "/media/seo/seo-task-home-services-home-carpentry-repair-hero.jpg",
+  "objects": "/media/seo/seo-task-home-carpentry-repair-objects.jpg",
+  "videos": {
+   "main": "seo-task-home-services-home-carpentry-repair-video"
+  }
+ }
+}

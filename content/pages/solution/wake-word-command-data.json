@@ -1,0 +1,99 @@
+{
+ "kind": "solution",
+ "path": "/solutions/wake-word-command-data",
+ "slug": "wake-word-command-data",
+ "number": 497,
+ "name": "Wake-Word and Voice Command Data",
+ "primaryKeyword": "wake-word voice command data",
+ "secondaryKeywords": [
+  "speech at distances for device makers",
+  "device makers data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "device makers",
+ "seoTitle": "Wake-Word and Voice Command Data | Victaman",
+ "metaDescription": "Wake-Word and Voice Command Data from India for device makers: speech at distances, collected with consent and validated against agreed criteria.",
+ "h1": "Wake-Word and Voice Command Data",
+ "angle": "Problem-first: need far-field commands across accents",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech at distances"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/conversational-speech",
+   "label": "Two-party conversational speech"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "Wake-Word and Voice Command Data",
+  "buyer": "device makers",
+  "problem": "need far-field commands across accents",
+  "dataMix": [
+   "speech at distances"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ]
+ },
+ "directAnswer": "For device makers who need far-field commands across accents, Victaman collects speech at distances in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help device makers?",
+   "a": "Device makers need far-field commands across accents. We scope and collect speech at distances in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first wake-word and voice command data delivery contain?",
+   "a": "A pilot batch of speech at distances with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 30,
+ "media": {
+  "hero": "/media/seo/seo-sol-wake-word-command-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-wake-word-command-data-origin-0.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-wake-word-command-data-video",
+   "dataMix": "seo-sol-wake-word-command-data-mix"
+  }
+ }
+}

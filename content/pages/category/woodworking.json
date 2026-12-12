@@ -1,0 +1,188 @@
+{
+ "kind": "category",
+ "path": "/data-collection/woodworking",
+ "slug": "woodworking",
+ "number": 55,
+ "name": "Woodworking and Fabrication Data Collection",
+ "primaryKeyword": "woodworking fabrication data collection",
+ "secondaryKeywords": [
+  "woodworking training data",
+  "woodworking video dataset India",
+  "egocentric video woodworking"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Woodworking and Fabrication Data Collection in India | Victaman",
+ "metaDescription": "Woodworking and Fabrication data collection in India: sawing, planing, carving, sanding, painting and metal fabrication. 5 tasks, recorded as egocentric…",
+ "h1": "Woodworking and Fabrication data collection",
+ "angle": "Hub for 5 woodworking and fabrication tasks with environments, equipment and consent level (medium sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What woodworking and fabrication data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "third-person video",
+  "audio"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/woodworking/painting-priming",
+   "label": "Painting and priming"
+  },
+  {
+   "href": "/tasks/woodworking/general-woodworking",
+   "label": "Woodworking"
+  },
+  {
+   "href": "/tasks/woodworking/wood-carving-sawing",
+   "label": "Wood carving and sawing"
+  },
+  {
+   "href": "/tasks/woodworking/wood-planing-shaping",
+   "label": "Wood planing and shaping"
+  },
+  {
+   "href": "/tasks/woodworking/furniture-assembly",
+   "label": "Furniture assembly"
+  },
+  {
+   "href": "/industries/furniture",
+   "label": "Furniture"
+  },
+  {
+   "href": "/industries/steel-metals",
+   "label": "Steel and Metals"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Woodworking and Fabrication",
+  "recorded": "sawing, planing, carving, sanding, painting and metal fabrication",
+  "environments": [
+   "carpentry workshops",
+   "furniture units",
+   "fabrication shops"
+  ],
+  "modalities": [
+   "egocentric video",
+   "third-person video",
+   "audio"
+  ],
+  "equipment": [
+   "head-mounted camera with dust protection",
+   "tripod cameras"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "woodworking/painting-priming",
+    "name": "Painting and priming",
+    "businessType": "Furniture or fabrication workshop",
+    "environment": "finishing booth"
+   },
+   {
+    "key": "woodworking/general-woodworking",
+    "name": "Woodworking",
+    "businessType": "Carpentry workshop",
+    "environment": "workbench"
+   },
+   {
+    "key": "woodworking/wood-carving-sawing",
+    "name": "Wood carving and sawing",
+    "businessType": "Woodcraft workshop",
+    "environment": "carving bench"
+   },
+   {
+    "key": "woodworking/wood-planing-shaping",
+    "name": "Wood planing and shaping",
+    "businessType": "Carpentry workshop",
+    "environment": "workbench"
+   },
+   {
+    "key": "woodworking/furniture-assembly",
+    "name": "Furniture assembly",
+    "businessType": "Furniture maker or installer",
+    "environment": "assembly area"
+   }
+  ],
+  "where": [],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "audio",
+    "dataType": "audio-recordings",
+    "spec": "44.1–48 kHz WAV, 16/24-bit"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects woodworking and fabrication data in India: sawing, planing, carving, sanding, painting and metal fabrication, recorded as egocentric video, third-person video and audio in real carpentry workshops and furniture units.",
+ "faqs": [
+  {
+   "q": "What kind of woodworking and fabrication data can Victaman collect?",
+   "a": "Sawing, planing, carving, sanding, painting and metal fabrication, recorded as egocentric video, third-person video and audio."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture."
+  }
+ ],
+ "live": true,
+ "rank": 15,
+ "media": {
+  "hero": "/media/seo/seo-dc-woodworking-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-woodworking-env-0.jpg",
+   "/media/seo/seo-dc-woodworking-env-1.jpg",
+   "/media/seo/seo-dc-woodworking-env-2.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-woodworking-video",
+   "taskExplorer": "seo-dc-woodworking-task"
+  }
+ }
+}

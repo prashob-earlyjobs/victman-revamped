@@ -1,0 +1,263 @@
+{
+ "kind": "category",
+ "path": "/data-collection/textiles",
+ "slug": "textiles",
+ "number": 51,
+ "name": "Textiles, Handloom and Handicrafts Data Collection",
+ "primaryKeyword": "textiles, handloom handicrafts data collection",
+ "secondaryKeywords": [
+  "textiles, handloom training data",
+  "textiles, handloom video dataset India",
+  "egocentric video textiles, handloom"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI labs, robotics and enterprise AI teams",
+ "seoTitle": "Textiles, Handloom and Handicrafts Data Collection in India |…",
+ "metaDescription": "Textiles, Handloom and Handicrafts data collection in India: weaving, dyeing, embroidery, pottery and craft production. 5 tasks, recorded as egocentric…",
+ "h1": "Textiles, Handloom and Handicrafts data collection",
+ "angle": "Hub for 5 textiles, handloom and handicrafts tasks with environments, equipment and consent level (low sensitivity)",
+ "sections": [
+  "Direct answer",
+  "What textiles, handloom and handicrafts data collection covers",
+  "Tasks in this category",
+  "Data modalities",
+  "Equipment typically used",
+  "Recording environments",
+  "Consent and permissions",
+  "Quality requirements we agree up front",
+  "Where in India this work is concentrated",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "close-range video",
+  "images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/tasks/textiles/handloom-weaving",
+   "label": "Handloom weaving"
+  },
+  {
+   "href": "/tasks/textiles/block-printing",
+   "label": "Hand block printing"
+  },
+  {
+   "href": "/tasks/textiles/embroidery-zari",
+   "label": "Hand embroidery and zari work"
+  },
+  {
+   "href": "/tasks/textiles/pottery-wheel",
+   "label": "Pottery wheel throwing"
+  },
+  {
+   "href": "/tasks/textiles/fabric-dyeing",
+   "label": "Fabric dyeing"
+  },
+  {
+   "href": "/industries/apparel-manufacturing",
+   "label": "Apparel Manufacturing"
+  },
+  {
+   "href": "/industries/home-textiles",
+   "label": "Home Textiles"
+  },
+  {
+   "href": "/data-types/egocentric-video",
+   "label": "Egocentric (First-Person) Video"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Data Collection",
+ "data": {
+  "name": "Textiles, Handloom and Handicrafts",
+  "recorded": "weaving, dyeing, embroidery, pottery and craft production",
+  "environments": [
+   "handloom clusters",
+   "craft villages",
+   "dye houses",
+   "artisan workshops"
+  ],
+  "modalities": [
+   "egocentric video",
+   "close-range video",
+   "images"
+  ],
+  "equipment": [
+   "head-mounted camera",
+   "top-down rig"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "textiles/handloom-weaving",
+    "name": "Handloom weaving",
+    "businessType": "Handloom cluster",
+    "environment": "weaver's home or shed"
+   },
+   {
+    "key": "textiles/block-printing",
+    "name": "Hand block printing",
+    "businessType": "Block-printing workshop",
+    "environment": "printing tables"
+   },
+   {
+    "key": "textiles/embroidery-zari",
+    "name": "Hand embroidery and zari work",
+    "businessType": "Embroidery workshop",
+    "environment": "adda frame"
+   },
+   {
+    "key": "textiles/pottery-wheel",
+    "name": "Pottery wheel throwing",
+    "businessType": "Pottery workshop",
+    "environment": "wheel area"
+   },
+   {
+    "key": "textiles/fabric-dyeing",
+    "name": "Fabric dyeing",
+    "businessType": "Dye house",
+    "environment": "vats"
+   }
+  ],
+  "where": [
+   {
+    "slug": "maharashtra",
+    "name": "Maharashtra",
+    "type": "state",
+    "cluster": "textiles (Bhiwandi)"
+   },
+   {
+    "slug": "tamil-nadu",
+    "name": "Tamil Nadu",
+    "type": "state",
+    "cluster": "pumps and textiles (Coimbatore)"
+   },
+   {
+    "slug": "gujarat",
+    "name": "Gujarat",
+    "type": "state",
+    "cluster": "diamonds and textiles (Surat)"
+   },
+   {
+    "slug": "haryana",
+    "name": "Haryana",
+    "type": "state",
+    "cluster": "textile recycling and handloom (Panipat)"
+   },
+   {
+    "slug": "madhya-pradesh",
+    "name": "Madhya Pradesh",
+    "type": "state",
+    "cluster": "handloom (Chanderi, Maheshwar)"
+   },
+   {
+    "slug": "odisha",
+    "name": "Odisha",
+    "type": "state",
+    "cluster": "handloom (Sambalpuri)"
+   },
+   {
+    "slug": "jammu-kashmir",
+    "name": "Jammu and Kashmir",
+    "type": "union territory",
+    "cluster": "handicrafts (carpets, papier-mâché)"
+   },
+   {
+    "slug": "ahmedabad",
+    "name": "Ahmedabad",
+    "type": "city",
+    "cluster": "textiles"
+   },
+   {
+    "slug": "surat",
+    "name": "Surat",
+    "type": "city",
+    "cluster": "synthetic textiles"
+   },
+   {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "type": "city",
+    "cluster": "handicrafts"
+   },
+   {
+    "slug": "kanpur",
+    "name": "Kanpur",
+    "type": "city",
+    "cluster": "textiles"
+   },
+   {
+    "slug": "moradabad",
+    "name": "Moradabad",
+    "type": "city",
+    "cluster": "brass and metal handicrafts"
+   }
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "close-range video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects textiles, handloom and handicrafts data in India: weaving, dyeing, embroidery, pottery and craft production, recorded as egocentric video, close-range video and images in real handloom clusters and craft villages.",
+ "faqs": [
+  {
+   "q": "What kind of textiles, handloom and handicrafts data can Victaman collect?",
+   "a": "Weaving, dyeing, embroidery, pottery and craft production, recorded as egocentric video, close-range video and images."
+  },
+  {
+   "q": "Is every task in this category available today?",
+   "a": "Not as a standing service. Each task is scoped per project: we agree the protocol, line up partners and run a pilot before full collection."
+  },
+  {
+   "q": "Can I request a task that is not listed?",
+   "a": "Yes. Describe the activity, setting and volume in a data request and we will tell you how it can be collected."
+  },
+  {
+   "q": "What permissions are needed?",
+   "a": "Site-owner permission and informed consent from everyone recorded."
+  }
+ ],
+ "live": true,
+ "rank": 33,
+ "media": {
+  "hero": "/media/seo/seo-dc-textiles-hero.jpg",
+  "environments": [
+   "/media/seo/seo-dc-textiles-env-0.jpg",
+   "/media/seo/seo-dc-textiles-env-1.jpg",
+   "/media/seo/seo-dc-textiles-env-2.jpg",
+   "/media/seo/seo-dc-textiles-env-3.jpg"
+  ],
+  "videos": {
+   "cover": "seo-dc-textiles-video",
+   "taskExplorer": "seo-dc-textiles-task"
+  }
+ }
+}

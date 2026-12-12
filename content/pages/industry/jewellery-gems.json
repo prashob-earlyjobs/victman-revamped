@@ -1,0 +1,135 @@
+{
+ "kind": "industry",
+ "path": "/industries/jewellery-gems",
+ "slug": "jewellery-gems",
+ "number": 105,
+ "name": "Jewellery and Gems",
+ "primaryKeyword": "jewellery and gems AI training data",
+ "secondaryKeywords": [
+  "jewellery and gems data collection",
+  "jewellery and gems computer vision data",
+  "AI data for jewellery and gems"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in jewellery and gems",
+ "seoTitle": "AI Training Data for Jewellery and Gems | Victaman",
+ "metaDescription": "Real-world AI training data for jewellery and gems: gem grading and polishing automation. Collected in India with consent and QA.",
+ "h1": "AI training data for jewellery and gems",
+ "angle": "Buyer-industry view: gem grading and polishing automation; India context: Surat is a global diamond-cutting centre; Jaipur leads in coloured gem",
+ "sections": [
+  "Direct answer",
+  "What Jewellery and Gems teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "macro video",
+  "high-resolution images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/tasks/jewellery/jewellery-polishing",
+   "label": "Jewellery polishing"
+  },
+  {
+   "href": "/tasks/jewellery/gem-sorting",
+   "label": "Gem sorting and grading"
+  },
+  {
+   "href": "/tasks/jewellery/stone-setting",
+   "label": "Stone setting"
+  },
+  {
+   "href": "/solutions/dexterous-manipulation-data",
+   "label": "Dexterous Manipulation Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Jewellery and Gems",
+  "buyersBuild": "gem grading and polishing automation",
+  "goals": [
+   "gem grading",
+   "polishing automation"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "jewellery",
+    "name": "Jewellery, Gems and Precision Handwork"
+   }
+  ],
+  "indiaContext": "Surat is a global diamond-cutting centre; Jaipur leads in coloured gems",
+  "modalities": [
+   "macro video",
+   "high-resolution images"
+  ],
+  "modalityInfo": [
+   {
+    "name": "macro video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "high-resolution images",
+    "dataType": "image-data",
+    "spec": "controlled angles, resolution floors"
+   }
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "tasks": [
+   {
+    "key": "jewellery/jewellery-polishing",
+    "name": "Jewellery polishing",
+    "businessType": "Jewellery workshop"
+   },
+   {
+    "key": "jewellery/gem-sorting",
+    "name": "Gem sorting and grading",
+    "businessType": "Gem sorting unit"
+   },
+   {
+    "key": "jewellery/stone-setting",
+    "name": "Stone setting",
+    "businessType": "Jewellery workshop"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for jewellery and gems teams building gem grading and polishing automation. Surat is a global diamond-cutting centre; Jaipur leads in coloured gems.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside jewellery and gems workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Surat is a global diamond-cutting centre; Jaipur leads in coloured gems."
+  },
+  {
+   "q": "What data do jewellery and gems AI teams usually request?",
+   "a": "Projects are scoped around gem grading and polishing automation, usually as macro video and high-resolution images."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 30,
+ "media": {
+  "hero": "/media/seo/seo-ind-jewellery-gems-hero.jpg",
+  "image": "/media/seo/seo-ind-jewellery-gems-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-jewellery-gems-video"
+  }
+ }
+}

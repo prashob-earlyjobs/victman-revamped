@@ -1,0 +1,130 @@
+{
+ "kind": "task",
+ "path": "/tasks/speech-audio/conversational-speech",
+ "slug": "speech-audio/conversational-speech",
+ "number": 296,
+ "name": "Two-party conversational speech",
+ "primaryKeyword": "two-party conversational speech video data",
+ "secondaryKeywords": [
+  "two-party conversational speech dataset",
+  "two-party conversational speech training data",
+  "two-party conversational speech image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Two-party conversational speech Data Collection | Victaman",
+ "metaDescription": "Two-party conversational speech recorded in real consented speaker pairs settings in India: discuss assigned topic, natural turn-taking. Scoped per project…",
+ "h1": "Two-party conversational speech data collection",
+ "angle": "Step-level protocol for two-party conversational speech: Spontaneous disfluencies and overlaps",
+ "sections": [
+  "Direct answer",
+  "What the two-party conversational speech activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "speech audio",
+  "transcripts"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/speech-audio",
+   "label": "Language, Speech and Audio"
+  },
+  {
+   "href": "/tasks/speech-audio/read-speech-recording",
+   "label": "Scripted read speech recording"
+  },
+  {
+   "href": "/tasks/speech-audio/scripted-call-roleplay",
+   "label": "Scripted customer-service role-play"
+  },
+  {
+   "href": "/tasks/speech-audio/noisy-environment-speech",
+   "label": "Speech in noisy environments"
+  },
+  {
+   "href": "/tasks/speech-audio/wake-word-commands",
+   "label": "Wake-word and command recording"
+  },
+  {
+   "href": "/industries/education-edtech",
+   "label": "Education and EdTech"
+  },
+  {
+   "href": "/industries/government-services",
+   "label": "Government and Public Services"
+  },
+  {
+   "href": "/data-types/audio-recordings",
+   "label": "Audio Recordings"
+  },
+  {
+   "href": "/data-types/transcribed-speech-corpus",
+   "label": "Transcribed Speech Corpora"
+  }
+ ],
+ "parent": "Language, Speech and Audio",
+ "data": {
+  "name": "Two-party conversational speech",
+  "category": {
+   "slug": "speech-audio",
+   "name": "Language, Speech and Audio"
+  },
+  "businessType": "Consented speaker pairs",
+  "environment": "homes and offices",
+  "objects": [
+   "dual-channel recorders"
+  ],
+  "steps": [
+   "discuss assigned topic",
+   "natural turn-taking"
+  ],
+  "captureNote": "Spontaneous disfluencies and overlaps",
+  "source": "Expansion",
+  "equipment": [
+   "smartphones",
+   "USB studio microphones",
+   "lavalier mics"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records two-party conversational speech in real consented speaker pairs settings in India (homes and offices): discuss assigned topic and natural turn-taking.",
+ "faqs": [
+  {
+   "q": "What does one episode of two-party conversational speech data look like?",
+   "a": "One episode covers the full activity from start to finish: discuss assigned topic and natural turn-taking. It is recorded as speech audio and transcripts, with dual-channel recorders in frame."
+  },
+  {
+   "q": "Where is two-party conversational speech recorded?",
+   "a": "In real consented speaker pairs settings in India, typically a homes and offices."
+  },
+  {
+   "q": "Is two-party conversational speech collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 66,
+ "media": {
+  "hero": "/media/seo/seo-task-speech-audio-conversational-speech-hero.jpg",
+  "objects": "/media/seo/seo-task-conversational-speech-objects.jpg",
+  "videos": {
+   "main": "seo-task-speech-audio-conversational-speech-video"
+  }
+ }
+}

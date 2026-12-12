@@ -1,0 +1,93 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/time-synchronised-multisensor",
+ "slug": "time-synchronised-multisensor",
+ "number": 371,
+ "name": "Time-Synchronised Multi-Sensor Datasets",
+ "primaryKeyword": "time-synchronised multi-sensorsets data collection",
+ "secondaryKeywords": [
+  "time-synchronised multi-sensorsets dataset",
+  "time-synchronised multi-sensorsets training data",
+  "time-synchronised multi-sensorsets India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Time-Synchronised Multi-Sensor Datasets Collection in India |…",
+ "metaDescription": "Time-Synchronised Multi-Sensor Datasets collected in India: shared clock across cameras and sensors with drift reports. Delivered as per-stream files plus…",
+ "h1": "Time-Synchronised Multi-Sensor Datasets collection",
+ "angle": "Spec specification page; status planned",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Time-Synchronised Multi-Sensor Datasets"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Planned",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Time-Synchronised Multi-Sensor Datasets",
+  "group": "spec",
+  "spec": [
+   "shared clock across cameras and sensors with drift reports"
+  ],
+  "specText": "shared clock across cameras and sensors with drift reports",
+  "equipment": [
+   "sync hardware via partners"
+  ],
+  "delivery": "per-stream files plus sync manifest",
+  "usedBy": [
+   {
+    "slug": "automotive",
+    "name": "Automotive and Mobility"
+   },
+   {
+    "slug": "manufacturing",
+    "name": "Manufacturing and Industrial Operations"
+   },
+   {
+    "slug": "sports",
+    "name": "Sports, Fitness and Recreation"
+   },
+   {
+    "slug": "events",
+    "name": "Events and Entertainment"
+   }
+  ],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects Time-Synchronised Multi-Sensor datasets in India to your specification: shared clock across cameras and sensors with drift reports. Delivered as per-stream files plus sync manifest.",
+ "faqs": [
+  {
+   "q": "What specification do you use for time-synchronised multi-sensor datasets?",
+   "a": "Shared clock across cameras and sensors with drift reports. Equipment is usually sync hardware via partners. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is time-synchronised multi-sensor datasets delivered?",
+   "a": "Per-stream files plus sync manifest."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 46,
+ "media": {
+  "hero": "/media/seo/seo-dt-time-synchronised-multisensor-hero.jpg",
+  "videos": {
+   "main": "seo-dt-time-synchronised-multisensor-video",
+   "rig": "seo-dt-time-synchronised-multisensor-rig"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "kind": "industry",
+ "path": "/industries/beauty-wellness",
+ "slug": "beauty-wellness",
+ "number": 64,
+ "name": "Beauty and Wellness",
+ "primaryKeyword": "beauty and wellness AI training data",
+ "secondaryKeywords": [
+  "beauty and wellness data collection",
+  "beauty and wellness computer vision data",
+  "AI data for beauty and wellness"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in beauty and wellness",
+ "seoTitle": "AI Training Data for Beauty and Wellness | Victaman",
+ "metaDescription": "Real-world AI training data for beauty and wellness: virtual try-on and service-quality models. Collected in India with consent and QA.",
+ "h1": "AI training data for beauty and wellness",
+ "angle": "Buyer-industry view: virtual try-on and service-quality models; India context: client consent is mandatory",
+ "sections": [
+  "Direct answer",
+  "What Beauty and Wellness teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "third-person video",
+  "egocentric video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/beauty",
+   "label": "Beauty, Salon and Grooming"
+  },
+  {
+   "href": "/tasks/beauty/haircut-barber",
+   "label": "Haircut at barber shop"
+  },
+  {
+   "href": "/tasks/beauty/manicure-pedicure",
+   "label": "Manicure and pedicure"
+  },
+  {
+   "href": "/tasks/beauty/hair-styling-blowdry",
+   "label": "Hair styling and blow-dry"
+  },
+  {
+   "href": "/tasks/beauty/mehendi-application",
+   "label": "Mehendi application"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Beauty and Wellness",
+  "buyersBuild": "virtual try-on and service-quality models",
+  "goals": [
+   "virtual try-on",
+   "service-quality models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "beauty",
+    "name": "Beauty, Salon and Grooming"
+   }
+  ],
+  "indiaContext": "client consent is mandatory",
+  "modalities": [
+   "third-person video",
+   "egocentric video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "third-person video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "beauty/haircut-barber",
+    "name": "Haircut at barber shop",
+    "businessType": "Barber shop"
+   },
+   {
+    "key": "beauty/manicure-pedicure",
+    "name": "Manicure and pedicure",
+    "businessType": "Salon"
+   },
+   {
+    "key": "beauty/hair-styling-blowdry",
+    "name": "Hair styling and blow-dry",
+    "businessType": "Salon"
+   },
+   {
+    "key": "beauty/mehendi-application",
+    "name": "Mehendi application",
+    "businessType": "Mehendi artist"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for beauty and wellness teams building virtual try-on and service-quality models. Client consent is mandatory.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside beauty and wellness workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. Client consent is mandatory."
+  },
+  {
+   "q": "What data do beauty and wellness AI teams usually request?",
+   "a": "Projects are scoped around virtual try-on and service-quality models, usually as third-person video and egocentric video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 61,
+ "media": {
+  "hero": "/media/seo/seo-ind-beauty-wellness-hero.jpg",
+  "image": "/media/seo/seo-ind-beauty-wellness-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-beauty-wellness-video"
+  }
+ }
+}

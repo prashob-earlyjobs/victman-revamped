@@ -1,0 +1,168 @@
+{
+ "kind": "industry",
+ "path": "/industries/drones-uav",
+ "slug": "drones-uav",
+ "number": 79,
+ "name": "Drones and UAV",
+ "primaryKeyword": "drones and uav AI training data",
+ "secondaryKeywords": [
+  "drones and uav data collection",
+  "drones and uav computer vision data",
+  "AI data for drones and uav"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in drones and uav",
+ "seoTitle": "AI Training Data for Drones and UAV | Victaman",
+ "metaDescription": "Real-world AI training data for drones and uav: aerial perception and inspection models. Collected in India with consent and QA.",
+ "h1": "AI training data for drones and uav",
+ "angle": "Buyer-industry view: aerial perception and inspection models; India context: DGCA's Digital Sky framework governs flights",
+ "sections": [
+  "Direct answer",
+  "What Drones and UAV teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "aerial images",
+  "video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/drone",
+   "label": "Drone, Aerial and Geospatial Data"
+  },
+  {
+   "href": "/tasks/drone/agricultural-drone-survey",
+   "label": "Agricultural drone survey"
+  },
+  {
+   "href": "/tasks/drone/construction-progress-capture",
+   "label": "Construction progress aerial capture"
+  },
+  {
+   "href": "/tasks/drone/solar-park-inspection",
+   "label": "Solar park drone inspection"
+  },
+  {
+   "href": "/tasks/drone/infrastructure-corridor-mapping",
+   "label": "Infrastructure corridor mapping"
+  },
+  {
+   "href": "/solutions/autonomous-systems-data",
+   "label": "Data for Autonomous Systems"
+  },
+  {
+   "href": "/solutions/construction-progress-data",
+   "label": "Construction Progress Monitoring Data"
+  },
+  {
+   "href": "/solutions/drone-inspection-imagery",
+   "label": "Drone Inspection Imagery"
+  },
+  {
+   "href": "/solutions/thermal-inspection-data",
+   "label": "Thermal Inspection Data"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Drones and UAV",
+  "buyersBuild": "aerial perception and inspection models",
+  "goals": [
+   "aerial perception",
+   "inspection models"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "drone",
+    "name": "Drone, Aerial and Geospatial Data"
+   }
+  ],
+  "indiaContext": "DGCA's Digital Sky framework governs flights",
+  "modalities": [
+   "aerial images",
+   "video",
+   "orthomosaics",
+   "GPS"
+  ],
+  "modalityInfo": [
+   {
+    "name": "aerial images",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "video",
+    "dataType": "standard-video",
+    "spec": "1080p–4K at 30–60 fps, locked exposure where possible"
+   },
+   {
+    "name": "orthomosaics",
+    "dataType": "drone-aerial-imagery",
+    "spec": "nadir and oblique imagery, GSD targets"
+   },
+   {
+    "name": "GPS",
+    "dataType": "geospatial-data",
+    "spec": "geotagged observations with accuracy metadata"
+   }
+  ],
+  "sensitivity": "high",
+  "consent": "Site-owner permission and informed consent, plus redaction and restricted access agreed in writing before any capture.",
+  "tasks": [
+   {
+    "key": "drone/agricultural-drone-survey",
+    "name": "Agricultural drone survey",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/construction-progress-capture",
+    "name": "Construction progress aerial capture",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/solar-park-inspection",
+    "name": "Solar park drone inspection",
+    "businessType": "Licensed drone operator"
+   },
+   {
+    "key": "drone/infrastructure-corridor-mapping",
+    "name": "Infrastructure corridor mapping",
+    "businessType": "Licensed drone operator"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for drones and UAV teams building aerial perception and inspection models. DGCA's Digital Sky framework governs flights.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside drones and uav workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. DGCA's Digital Sky framework governs flights."
+  },
+  {
+   "q": "What data do drones and uav AI teams usually request?",
+   "a": "Projects are scoped around aerial perception and inspection models, usually as aerial images, video, orthomosaics and GPS."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 65,
+ "media": {
+  "hero": "/media/seo/seo-ind-drones-uav-hero.jpg",
+  "image": "/media/seo/seo-ind-drones-uav-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-drones-uav-video"
+  }
+ }
+}

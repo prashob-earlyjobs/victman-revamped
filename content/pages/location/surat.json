@@ -1,0 +1,90 @@
+{
+ "kind": "location",
+ "path": "/locations/surat",
+ "slug": "surat",
+ "number": 427,
+ "name": "Surat",
+ "primaryKeyword": "data collection surat",
+ "secondaryKeywords": [
+  "AI data collection surat",
+  "video data collection surat",
+  "gujarati speech data surat"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Buyers needing location-specific diversity; local partners",
+ "seoTitle": "AI Data Collection in Surat | Victaman",
+ "metaDescription": "Real-world AI data collection in Surat: diamond cutting and polishing, synthetic textiles; speech in Gujarati.",
+ "h1": "AI data collection in Surat",
+ "angle": "City page anchored on real clusters: diamond cutting and polishing",
+ "sections": [
+  "Direct answer",
+  "Industry clusters relevant to AI data",
+  "Languages for speech projects",
+  "Tasks that suit this location",
+  "Partner coverage",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [],
+ "geo": "Surat, India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/locations/gujarat",
+   "label": "Gujarat"
+  },
+  {
+   "href": "/data-collection/textiles",
+   "label": "Textiles, Handloom and Handicrafts"
+  },
+  {
+   "href": "/data-collection/jewellery",
+   "label": "Jewellery, Gems and Precision Handwork"
+  },
+  {
+   "href": "/data-types/gujarati-speech-data",
+   "label": "Gujarati Speech Data"
+  }
+ ],
+ "parent": "Gujarat",
+ "data": {
+  "name": "Surat",
+  "type": "city",
+  "parent": {
+   "slug": "gujarat",
+   "name": "Gujarat"
+  },
+  "clusters": [
+   "diamond cutting and polishing",
+   "synthetic textiles"
+  ],
+  "languages": [
+   "Gujarati"
+  ],
+  "children": []
+ },
+ "directAnswer": "Victaman scopes real-world AI data collection in Surat, around diamond cutting and polishing, synthetic textiles; speech projects can cover Gujarati.",
+ "faqs": [
+  {
+   "q": "Does Victaman have collection partners in Surat?",
+   "a": "Partner coverage in Surat is being built. Send your requirement and we will confirm what can be collected there and when."
+  },
+  {
+   "q": "What can be collected in Surat?",
+   "a": "Work linked to diamond cutting and polishing, synthetic textiles, plus speech in Gujarati."
+  }
+ ],
+ "live": true,
+ "rank": 31,
+ "media": {
+  "hero": "/media/seo/seo-loc-surat-hero.jpg",
+  "cluster": "/media/seo/seo-loc-surat-cluster.jpg",
+  "tasks": [
+   "/media/seo/seo-loc-surat-task-0.jpg",
+   "/media/seo/seo-loc-surat-task-1.jpg"
+  ]
+ }
+}

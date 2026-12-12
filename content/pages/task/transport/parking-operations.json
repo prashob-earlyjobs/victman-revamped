@@ -1,0 +1,133 @@
+{
+ "kind": "task",
+ "path": "/tasks/transport/parking-operations",
+ "slug": "transport/parking-operations",
+ "number": 312,
+ "name": "Parking facility operations",
+ "primaryKeyword": "parking facility operations video data",
+ "secondaryKeywords": [
+  "parking facility operations dataset",
+  "parking facility operations training data",
+  "parking facility operations image dataset"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Parking facility operations Data Collection | Victaman",
+ "metaDescription": "Parking facility operations recorded in real parking operator settings in India: issue ticket, guide vehicle, collect fee. Scoped per project with consent.",
+ "h1": "Parking facility operations data collection",
+ "angle": "Step-level protocol for parking facility operations: Plate capture must follow project privacy rules",
+ "sections": [
+  "Direct answer",
+  "What the parking facility operations activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "dashcam video",
+  "GPS"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/transport",
+   "label": "Transportation and Public Infrastructure"
+  },
+  {
+   "href": "/tasks/transport/dashcam-urban-driving",
+   "label": "Urban dashcam driving"
+  },
+  {
+   "href": "/tasks/transport/bus-depot-operations",
+   "label": "Bus depot operations"
+  },
+  {
+   "href": "/tasks/transport/auto-rickshaw-operations",
+   "label": "Auto-rickshaw daily operations"
+  },
+  {
+   "href": "/industries/two-wheelers",
+   "label": "Two-Wheeler Makers and Service Networks"
+  },
+  {
+   "href": "/industries/railways-metro",
+   "label": "Railways and Metro"
+  },
+  {
+   "href": "/industries/public-transport",
+   "label": "Public Transport and Mobility"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/geospatial-data",
+   "label": "Geospatial Data"
+  }
+ ],
+ "parent": "Transportation and Public Infrastructure",
+ "data": {
+  "name": "Parking facility operations",
+  "category": {
+   "slug": "transport",
+   "name": "Transportation and Public Infrastructure"
+  },
+  "businessType": "Parking operator",
+  "environment": "parking lots",
+  "objects": [
+   "tickets",
+   "barriers",
+   "vehicles"
+  ],
+  "steps": [
+   "issue ticket",
+   "guide vehicle",
+   "collect fee"
+  ],
+  "captureNote": "Plate capture must follow project privacy rules",
+  "source": "Expansion",
+  "equipment": [
+   "dashcams",
+   "helmet cameras",
+   "GPS loggers"
+  ],
+  "sensitivity": "medium",
+  "consent": "Site-owner permission and informed consent, plus agreed rules on faces, screens, documents and branding before capture.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records parking facility operations in real parking operator settings in India (parking lots): issue ticket, guide vehicle and collect fee.",
+ "faqs": [
+  {
+   "q": "What does one episode of parking facility operations data look like?",
+   "a": "One episode covers the full activity from start to finish: issue ticket, guide vehicle and collect fee. It is recorded as dashcam video and GPS, with tickets, barriers and vehicles in frame."
+  },
+  {
+   "q": "Where is parking facility operations recorded?",
+   "a": "In real parking operator settings in India, typically a parking lots."
+  },
+  {
+   "q": "Is parking facility operations collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 103,
+ "media": {
+  "hero": "/media/seo/seo-task-transport-parking-operations-hero.jpg",
+  "objects": "/media/seo/seo-task-parking-operations-objects.jpg",
+  "videos": {
+   "main": "seo-task-transport-parking-operations-video"
+  }
+ }
+}

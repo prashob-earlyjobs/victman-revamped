@@ -1,0 +1,135 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/urdu-speech-data",
+ "slug": "urdu-speech-data",
+ "number": 373,
+ "name": "Urdu Speech Data",
+ "primaryKeyword": "urdu speech data collection",
+ "secondaryKeywords": [
+  "urdu speech dataset",
+  "urdu speech training data",
+  "urdu speech India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Urdu Speech Data Collection in India | Victaman",
+ "metaDescription": "Urdu Speech Data collected in India: Hyderabad (Dakhini), Lucknow and other varieties. Delivered as WAV plus Nastaliq transcripts.",
+ "h1": "Urdu Speech Data collection",
+ "angle": "Language specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Where Urdu speakers are recruited",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Urdu Speech Data"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-types/indian-language-speech",
+   "label": "Indian language speech"
+  }
+ ],
+ "parent": "Data Types",
+ "data": {
+  "name": "Urdu Speech Data",
+  "group": "language",
+  "spec": [
+   "Hyderabad (Dakhini)",
+   "Lucknow and other varieties"
+  ],
+  "specText": "Hyderabad (Dakhini), Lucknow and other varieties",
+  "equipment": [
+   "smartphones",
+   "USB mics"
+  ],
+  "delivery": "WAV plus Nastaliq transcripts",
+  "usedBy": [
+   {
+    "slug": "speech-audio",
+    "name": "Language, Speech and Audio"
+   }
+  ],
+  "language": "Urdu",
+  "recruitedIn": [
+   {
+    "slug": "india",
+    "name": "India",
+    "type": "country"
+   },
+   {
+    "slug": "telangana",
+    "name": "Telangana",
+    "type": "state"
+   },
+   {
+    "slug": "uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "type": "state"
+   },
+   {
+    "slug": "delhi-ncr",
+    "name": "Delhi NCR",
+    "type": "region"
+   },
+   {
+    "slug": "jammu-kashmir",
+    "name": "Jammu and Kashmir",
+    "type": "union territory"
+   },
+   {
+    "slug": "hyderabad",
+    "name": "Hyderabad",
+    "type": "city"
+   },
+   {
+    "slug": "moradabad",
+    "name": "Moradabad",
+    "type": "city"
+   },
+   {
+    "slug": "lucknow",
+    "name": "Lucknow",
+    "type": "city"
+   },
+   {
+    "slug": "saharanpur",
+    "name": "Saharanpur",
+    "type": "city"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects urdu speech data in India to your specification: Hyderabad (Dakhini), Lucknow and other varieties. Delivered as WAV plus Nastaliq transcripts.",
+ "faqs": [
+  {
+   "q": "What specification do you use for urdu speech data?",
+   "a": "Hyderabad (Dakhini), Lucknow and other varieties. Equipment is usually smartphones or USB mics. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is urdu speech data delivered?",
+   "a": "WAV plus Nastaliq transcripts."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 36,
+ "media": {
+  "hero": "/media/seo/seo-dt-urdu-speech-data-hero.jpg",
+  "videos": {
+   "main": "seo-dt-urdu-speech-data-video",
+   "rig": "seo-dt-urdu-speech-data-rig"
+  }
+ }
+}

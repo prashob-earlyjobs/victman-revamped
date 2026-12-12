@@ -1,0 +1,78 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/robot-learning-formats",
+ "slug": "robot-learning-formats",
+ "number": 359,
+ "name": "Robot Learning Data Formats (RLDS, LeRobot, HDF5)",
+ "primaryKeyword": "robot learning formats rlds, lerobot, hdf5 data collection",
+ "secondaryKeywords": [
+  "robot learning formats rlds, lerobot, hdf5 dataset",
+  "robot learning formats rlds, lerobot, hdf5 training data",
+  "robot learning formats rlds, lerobot, hdf5 India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Robot Learning Data Formats (RLDS, LeRobot, HDF5) Collection in…",
+ "metaDescription": "Robot Learning Data Formats (RLDS, LeRobot, HDF5) collected in India: episode structures compatible with common robot-learning pipelines. Delivered as RLDS…",
+ "h1": "Robot Learning Data Formats (RLDS, LeRobot, HDF5) collection",
+ "angle": "Spec specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Robot Learning Data Formats (RLDS",
+  "LeRobot",
+  "HDF5)"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Robot Learning Data Formats (RLDS, LeRobot, HDF5)",
+  "group": "spec",
+  "spec": [
+   "episode structures compatible with common robot-learning pipelines"
+  ],
+  "specText": "episode structures compatible with common robot-learning pipelines",
+  "equipment": [
+   "n/a (packaging)"
+  ],
+  "delivery": "RLDS, LeRobot or HDF5",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects robot learning data formats (RLDS, LeRobot, HDF5) in India to your specification: episode structures compatible with common robot-learning pipelines. Delivered as RLDS, LeRobot or HDF5.",
+ "faqs": [
+  {
+   "q": "What specification do you use for robot learning data formats (rlds, lerobot, hdf5)?",
+   "a": "Episode structures compatible with common robot-learning pipelines. Equipment is usually n/a (packaging). Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is robot learning data formats (rlds, lerobot, hdf5) delivered?",
+   "a": "RLDS, LeRobot or HDF5."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 49,
+ "media": {
+  "hero": "/media/seo/seo-dt-robot-learning-formats-hero.jpg",
+  "videos": {
+   "main": "seo-dt-robot-learning-formats-video",
+   "rig": "seo-dt-robot-learning-formats-rig"
+  }
+ }
+}

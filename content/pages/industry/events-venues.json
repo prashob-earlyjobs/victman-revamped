@@ -1,0 +1,149 @@
+{
+ "kind": "industry",
+ "path": "/industries/events-venues",
+ "slug": "events-venues",
+ "number": 85,
+ "name": "Events and Venues",
+ "primaryKeyword": "events and venues AI training data",
+ "secondaryKeywords": [
+  "events and venues data collection",
+  "events and venues computer vision data",
+  "AI data for events and venues"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "AI and automation teams in events and venues",
+ "seoTitle": "AI Training Data for Events and Venues | Victaman",
+ "metaDescription": "Real-world AI training data for events and venues: setup automation and crowd-free venue analytics. Collected in India with consent and QA.",
+ "h1": "AI training data for events and venues",
+ "angle": "Buyer-industry view: setup automation and crowd-free venue analytics; India context: the Indian wedding industry provides extremely varied setups",
+ "sections": [
+  "Direct answer",
+  "What Events and Venues teams build with real-world data",
+  "Tasks we can scope for this industry",
+  "Relevant data modalities",
+  "Permissions in this industry",
+  "Example model goals",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video",
+  "time-lapse video"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/events",
+   "label": "Events and Entertainment"
+  },
+  {
+   "href": "/tasks/events/av-cable-management",
+   "label": "AV and cable management"
+  },
+  {
+   "href": "/tasks/events/event-restroom-sanitation",
+   "label": "Event restroom sanitation"
+  },
+  {
+   "href": "/tasks/events/table-chair-arrangement",
+   "label": "Event table and chair arrangement"
+  },
+  {
+   "href": "/tasks/events/stage-setup-teardown",
+   "label": "Stage and equipment setup and teardown"
+  },
+  {
+   "href": "/tasks/events/wedding-decor-setup",
+   "label": "Wedding decor setup"
+  }
+ ],
+ "parent": "Industries",
+ "data": {
+  "name": "Events and Venues",
+  "buyersBuild": "setup automation and crowd-free venue analytics",
+  "goals": [
+   "setup automation",
+   "crowd-free venue analytics"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "events",
+    "name": "Events and Entertainment"
+   }
+  ],
+  "indiaContext": "the Indian wedding industry provides extremely varied setups",
+  "modalities": [
+   "egocentric video",
+   "time-lapse video"
+  ],
+  "modalityInfo": [
+   {
+    "name": "egocentric video",
+    "dataType": "egocentric-video",
+    "spec": "head- or chest-mounted, wide FOV"
+   },
+   {
+    "name": "time-lapse video",
+    "dataType": "long-horizon-task-video",
+    "spec": "continuous 30–120 min episodes with step boundaries"
+   }
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "tasks": [
+   {
+    "key": "events/av-cable-management",
+    "name": "AV and cable management",
+    "businessType": "Event production company"
+   },
+   {
+    "key": "events/event-restroom-sanitation",
+    "name": "Event restroom sanitation",
+    "businessType": "Event services company"
+   },
+   {
+    "key": "events/table-chair-arrangement",
+    "name": "Event table and chair arrangement",
+    "businessType": "Event venue"
+   },
+   {
+    "key": "events/stage-setup-teardown",
+    "name": "Stage and equipment setup and teardown",
+    "businessType": "Event production company"
+   },
+   {
+    "key": "events/wedding-decor-setup",
+    "name": "Wedding decor setup",
+    "businessType": "Decorator"
+   }
+  ]
+ },
+ "directAnswer": "Victaman collects real-world AI training data for events and venues teams building setup automation and crowd-free venue analytics. The Indian wedding industry provides extremely varied setups.",
+ "faqs": [
+  {
+   "q": "Can Victaman collect data inside events and venues workplaces?",
+   "a": "Yes, with the site owner's permission and consent from everyone recorded. The Indian wedding industry provides extremely varied setups."
+  },
+  {
+   "q": "What data do events and venues AI teams usually request?",
+   "a": "Projects are scoped around setup automation and crowd-free venue analytics, usually as egocentric video and time-lapse video."
+  },
+  {
+   "q": "Do you have existing datasets for this industry?",
+   "a": "No. Victaman collects new data to your specification rather than selling ready-made datasets."
+  }
+ ],
+ "live": true,
+ "rank": 48,
+ "media": {
+  "hero": "/media/seo/seo-ind-events-venues-hero.jpg",
+  "image": "/media/seo/seo-ind-events-venues-image.jpg",
+  "videos": {
+   "taskExplorer": "seo-ind-events-venues-video"
+  }
+ }
+}

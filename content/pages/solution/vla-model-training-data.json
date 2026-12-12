@@ -1,0 +1,119 @@
+{
+ "kind": "solution",
+ "path": "/solutions/vla-model-training-data",
+ "slug": "vla-model-training-data",
+ "number": 496,
+ "name": "VLA Model Training Data",
+ "primaryKeyword": "vla model training data",
+ "secondaryKeywords": [
+  "egocentric video for vision-language-action model teams",
+  "vision-language-action model teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "vision-language-action model teams",
+ "seoTitle": "VLA Model Training Data | Victaman",
+ "metaDescription": "VLA Model Training Data from India for vision-language-action model teams: egocentric video; narration; actions, collected with consent and validated…",
+ "h1": "VLA Model Training Data",
+ "angle": "Problem-first: need demonstrations paired with language instructions",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "egocentric video; narration; actions"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/robotics",
+   "label": "Robotics and Physical AI"
+  },
+  {
+   "href": "/data-collection/household",
+   "label": "Household Chores and Home Activities"
+  },
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/tasks/household/dishwashing-home",
+   "label": "Home dishwashing"
+  },
+  {
+   "href": "/tasks/household/floor-sweeping-mopping",
+   "label": "Floor sweeping and mopping"
+  },
+  {
+   "href": "/tasks/household/tidying-decluttering",
+   "label": "Tidying and decluttering"
+  },
+  {
+   "href": "/tasks/household/bed-making-home",
+   "label": "Bed making at home"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "VLA Model Training Data",
+  "buyer": "vision-language-action model teams",
+  "problem": "need demonstrations paired with language instructions",
+  "dataMix": [
+   "egocentric video",
+   "narration",
+   "actions"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "robotics",
+    "name": "Robotics and Physical AI"
+   },
+   {
+    "slug": "household",
+    "name": "Household Chores and Home Activities"
+   },
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   }
+  ]
+ },
+ "directAnswer": "For vision-language-action model teams who need demonstrations paired with language instructions, Victaman collects egocentric video, narration and actions in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help vision-language-action model teams?",
+   "a": "Vision-language-action model teams need demonstrations paired with language instructions. We scope and collect egocentric video, narration and actions in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first vla model training data delivery contain?",
+   "a": "A pilot batch of egocentric video, narration and actions with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 15,
+ "media": {
+  "hero": "/media/seo/seo-sol-vla-model-training-data-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-vla-model-training-data-origin-0.jpg",
+   "/media/seo/seo-sol-vla-model-training-data-origin-1.jpg",
+   "/media/seo/seo-sol-vla-model-training-data-origin-2.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-vla-model-training-data-video",
+   "dataMix": "seo-sol-vla-model-training-data-mix"
+  }
+ }
+}

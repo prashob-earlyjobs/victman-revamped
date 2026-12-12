@@ -1,0 +1,2427 @@
+{
+ "/data-collection/automotive": {
+  "name": "Automotive and Mobility Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/manufacturing": {
+  "name": "Manufacturing and Industrial Operations Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/electronics": {
+  "name": "Electronics Manufacturing and Repair Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/logistics": {
+  "name": "Logistics and Warehousing Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/construction": {
+  "name": "Construction and Skilled Trades Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/kitchen": {
+  "name": "Food Preparation and Kitchen Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/food-processing": {
+  "name": "Food Processing and Packaging Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/agriculture": {
+  "name": "Agriculture and Horticulture Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/hospitality": {
+  "name": "Hospitality and Housekeeping Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/laundry": {
+  "name": "Laundry Services Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/janitorial": {
+  "name": "Janitorial and Sanitation Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/retail": {
+  "name": "Retail and Consumer Goods Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/fashion": {
+  "name": "Fashion and Garment Manufacturing Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/printing": {
+  "name": "Printing and Design Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/hardware": {
+  "name": "Hardware and Building Materials Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/woodworking": {
+  "name": "Woodworking and Fabrication Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/healthcare": {
+  "name": "Healthcare and Life Sciences Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/education": {
+  "name": "Education, Training and Libraries Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/sports": {
+  "name": "Sports, Fitness and Recreation Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/events": {
+  "name": "Events and Entertainment Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/waste": {
+  "name": "Waste Management and Recycling Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/energy": {
+  "name": "Energy, Utilities and EV Infrastructure Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/home-services": {
+  "name": "Home Services and Repairs Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/transport": {
+  "name": "Transportation and Public Infrastructure Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/office": {
+  "name": "Finance, Office and Document Operations Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/everyday-life": {
+  "name": "Human Activities and Everyday Life Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/speech-audio": {
+  "name": "Language, Speech and Audio Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/visual-data": {
+  "name": "Image, Video and Visual Data Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/robotics": {
+  "name": "Robotics and Physical AI Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/motion-capture": {
+  "name": "Motion Capture and Spatial Data Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/sensor": {
+  "name": "Sensor and Teleoperation Data Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/drone": {
+  "name": "Drone, Aerial and Geospatial Data Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/household": {
+  "name": "Household Chores and Home Activities Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/textiles": {
+  "name": "Textiles, Handloom and Handicrafts Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/jewellery": {
+  "name": "Jewellery, Gems and Precision Handwork Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/lab": {
+  "name": "Laboratory and Pharmaceutical Operations Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/beauty": {
+  "name": "Beauty, Salon and Grooming Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/delivery": {
+  "name": "Delivery, Last-Mile and Field Service Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/hand-object": {
+  "name": "Hand-Object Interaction and Dexterous Manipulation Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/data-collection/dairy": {
+  "name": "Animal Husbandry and Dairy Data Collection",
+  "kind": "category",
+  "indexing": "index, follow"
+ },
+ "/industries/automotive-oems": {
+  "name": "Automotive OEMs",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/automotive-aftermarket": {
+  "name": "Automotive Aftermarket and Workshops",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/two-wheelers": {
+  "name": "Two-Wheeler Makers and Service Networks",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/electric-vehicles": {
+  "name": "Electric Vehicles",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/auto-components": {
+  "name": "Auto Component Manufacturing",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/heavy-equipment": {
+  "name": "Construction and Heavy Equipment",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/discrete-manufacturing": {
+  "name": "Discrete Manufacturing",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/process-manufacturing": {
+  "name": "Process Manufacturing",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/electronics-ems": {
+  "name": "Electronics Manufacturing Services",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/consumer-electronics-repair": {
+  "name": "Consumer Electronics Repair",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/ecommerce-fulfilment": {
+  "name": "E-commerce Fulfilment",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/quick-commerce": {
+  "name": "Quick Commerce",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/third-party-logistics": {
+  "name": "Third-Party Logistics",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/cold-chain": {
+  "name": "Cold Chain and Perishables",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/construction-real-estate": {
+  "name": "Construction and Real Estate",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/facility-management": {
+  "name": "Facility Management",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/hvac-mep": {
+  "name": "HVAC and MEP Services",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/restaurants-qsr": {
+  "name": "Restaurants and QSR",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/cloud-kitchens": {
+  "name": "Cloud Kitchens",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/packaged-foods": {
+  "name": "Packaged Foods",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/dairy-industry": {
+  "name": "Dairy",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/bakery-confectionery": {
+  "name": "Bakery and Confectionery",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/beverages": {
+  "name": "Beverages",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/hotels-hospitality": {
+  "name": "Hotels and Hospitality",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/commercial-laundry": {
+  "name": "Commercial Laundry",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/grocery-retail": {
+  "name": "Grocery and Kirana Retail",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/fashion-retail": {
+  "name": "Fashion Retail",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/apparel-manufacturing": {
+  "name": "Apparel Manufacturing",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/home-textiles": {
+  "name": "Home Textiles",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/footwear-leather": {
+  "name": "Footwear and Leather",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/jewellery-gems": {
+  "name": "Jewellery and Gems",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/furniture": {
+  "name": "Furniture",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/printing-packaging": {
+  "name": "Printing and Packaging",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/building-materials": {
+  "name": "Building Materials and Ceramics",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/steel-metals": {
+  "name": "Steel and Metals",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/pharmaceuticals": {
+  "name": "Pharmaceuticals",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/hospitals": {
+  "name": "Hospitals (Non-Clinical Operations)",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/diagnostics-labs": {
+  "name": "Diagnostics and Research Labs",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/care-training": {
+  "name": "Care and Nursing Training",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/agriculture-crops": {
+  "name": "Field Crops Agriculture",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/horticulture": {
+  "name": "Horticulture",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/agritech": {
+  "name": "Agritech",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/fisheries-aquaculture": {
+  "name": "Fisheries and Aquaculture",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/poultry-livestock": {
+  "name": "Poultry and Livestock",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/education-edtech": {
+  "name": "Education and EdTech",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/libraries": {
+  "name": "Libraries and Archives",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/fitness": {
+  "name": "Fitness and Wellness",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/sports-goods": {
+  "name": "Sports Goods",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/events-venues": {
+  "name": "Events and Venues",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/waste-recycling": {
+  "name": "Waste and Recycling",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/solar-renewables": {
+  "name": "Solar and Renewables",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/power-utilities": {
+  "name": "Power and Utilities",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/ev-charging": {
+  "name": "EV Charging and Battery Swapping",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/telecom": {
+  "name": "Telecom and Broadband",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/railways-metro": {
+  "name": "Railways and Metro",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/public-transport": {
+  "name": "Public Transport and Mobility",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/bfsi-documents": {
+  "name": "Banking, Financial Services and Insurance",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/insurance-claims": {
+  "name": "Insurance Claims",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/bpo-back-office": {
+  "name": "BPO and Back Office",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/government-services": {
+  "name": "Government and Public Services",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/home-services-platforms": {
+  "name": "Home Services Platforms",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/beauty-wellness": {
+  "name": "Beauty and Wellness",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/industrial-robotics": {
+  "name": "Industrial Robotics and Automation",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/humanoid-robotics-industry": {
+  "name": "Humanoid Robotics",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/smart-glasses-wearables": {
+  "name": "Smart Glasses and Wearables",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/drones-uav": {
+  "name": "Drones and UAV",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/mining": {
+  "name": "Mining (Permitted Surface Operations)",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/chemicals": {
+  "name": "Chemicals and Materials",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/gaming-avatars": {
+  "name": "Gaming, Animation and Avatars",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/industries/autonomous-vehicles": {
+  "name": "Autonomous and Assisted Driving",
+  "kind": "industry",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/battery-testing-replacement": {
+  "name": "Battery testing and replacement",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/manufacturing/filter-component-replacement": {
+  "name": "Filter and component replacement",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/electronics/cable-harness-assembly": {
+  "name": "Cable harness assembly",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/logistics/outbound-truck-loading": {
+  "name": "Loading outbound trucks",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/construction/drain-clearing-cleanup": {
+  "name": "Drain clearing and cleanup",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/butcher-meat-cutting": {
+  "name": "Butcher meat cutting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/food-processing/production-line-operation": {
+  "name": "Food production line operation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/agriculture/manual-harvesting": {
+  "name": "Manual crop harvesting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hospitality/room-housekeeping": {
+  "name": "Hotel room housekeeping",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/laundry/industrial-washer-dryer-operation": {
+  "name": "Industrial washer and dryer operation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/janitorial/carpet-extraction": {
+  "name": "Carpet extraction",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/retail/candy-sorting-arranging": {
+  "name": "Sorting and arranging candy",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/fashion/shoemaking": {
+  "name": "Shoemaking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/printing/offset-press-operation": {
+  "name": "Offset press operation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hardware/hardware-sorting": {
+  "name": "Sorting and organising hardware items",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/woodworking/painting-priming": {
+  "name": "Painting and priming",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/healthcare/hospital-supply-restocking": {
+  "name": "Hospital supply restocking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/education/classroom-activities": {
+  "name": "Classroom activities",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/sports/gym-equipment-setup": {
+  "name": "Gym equipment setup and handling",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/events/av-cable-management": {
+  "name": "AV and cable management",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/waste/recycling-container-hauling": {
+  "name": "Recycling container hauling",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/energy/rooftop-solar-installation": {
+  "name": "Rooftop solar installation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/home-services/ac-servicing-at-home": {
+  "name": "AC servicing at home",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/transport/dashcam-urban-driving": {
+  "name": "Urban dashcam driving",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/office/document-scanning": {
+  "name": "Document scanning and digitisation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/everyday-life/street-market-shopping": {
+  "name": "Street market shopping",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/speech-audio/read-speech-recording": {
+  "name": "Scripted read speech recording",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/visual-data/product-photography": {
+  "name": "Product image capture",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/robotics/tabletop-pick-place-demos": {
+  "name": "Tabletop pick-and-place demonstrations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/motion-capture/full-body-mocap": {
+  "name": "Full-body motion capture",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/sensor/multisensor-sync-recording": {
+  "name": "Time-synchronised multi-sensor recording",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/drone/agricultural-drone-survey": {
+  "name": "Agricultural drone survey",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/household/laundry-folding-home": {
+  "name": "Home laundry folding",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/textiles/handloom-weaving": {
+  "name": "Handloom weaving",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/jewellery/jewellery-polishing": {
+  "name": "Jewellery polishing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/lab/pipetting-sample-prep": {
+  "name": "Pipetting and sample preparation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/beauty/haircut-barber": {
+  "name": "Haircut at barber shop",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/delivery/parcel-delivery-handover": {
+  "name": "Parcel delivery and handover",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hand-object/tool-use-sequences": {
+  "name": "Everyday tool use sequences",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/dairy/milking-operations": {
+  "name": "Milking operations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/brake-pad-rotor-service": {
+  "name": "Brake pad and rotor service",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/manufacturing/hardware-installation": {
+  "name": "Hardware installation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/electronics/device-repair": {
+  "name": "Device repair",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/logistics/order-picking": {
+  "name": "Order picking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/construction/hvac-equipment-installation": {
+  "name": "HVAC equipment installation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/commercial-line-cooking": {
+  "name": "Commercial cooking and line cooking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/food-processing/momo-dumpling-making": {
+  "name": "Dumpling and momo making",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/agriculture/transplanting-seedlings": {
+  "name": "Seedling transplanting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hospitality/amenity-restocking": {
+  "name": "Hotel amenity restocking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/laundry/ironing-folding": {
+  "name": "Ironing and folding",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/janitorial/commercial-cleaning": {
+  "name": "Commercial cleaning and janitorial work",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/retail/cleaning-supplies-organising": {
+  "name": "Organising and cleaning supplies",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/fashion/hanging-ironing-clothes": {
+  "name": "Hanging and ironing clothes",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/printing/print-finishing-binding": {
+  "name": "Print finishing and binding",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hardware/tile-packaging": {
+  "name": "Tile packaging",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/woodworking/general-woodworking": {
+  "name": "Woodworking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/healthcare/instrument-tray-prep-simulated": {
+  "name": "Surgical instrument tray preparation (simulated)",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/education/training-counters": {
+  "name": "Training counters",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/sports/exercise-form-recording": {
+  "name": "Exercise form recording",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/events/event-restroom-sanitation": {
+  "name": "Event restroom sanitation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/waste/dry-waste-segregation": {
+  "name": "Dry waste segregation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/energy/solar-panel-cleaning": {
+  "name": "Solar panel cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/home-services/ro-purifier-servicing": {
+  "name": "Water purifier servicing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/transport/bus-depot-operations": {
+  "name": "Bus depot operations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/office/form-filling-handwritten": {
+  "name": "Handwritten form filling",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/everyday-life/public-transit-commute": {
+  "name": "Public transit commute",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/speech-audio/conversational-speech": {
+  "name": "Two-party conversational speech",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/visual-data/storefront-signage-images": {
+  "name": "Storefront and signage imagery",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/robotics/mobile-manipulation-demos": {
+  "name": "Mobile manipulation demonstrations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/motion-capture/markerless-multiview": {
+  "name": "Markerless multi-view capture",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/sensor/imu-wearable-activity": {
+  "name": "Wearable IMU activity recording",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/drone/construction-progress-capture": {
+  "name": "Construction progress aerial capture",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/household/dishwashing-home": {
+  "name": "Home dishwashing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/textiles/block-printing": {
+  "name": "Hand block printing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/jewellery/gem-sorting": {
+  "name": "Gem sorting and grading",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/lab/blister-pack-packing": {
+  "name": "Blister pack packing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/beauty/manicure-pedicure": {
+  "name": "Manicure and pedicure",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/delivery/food-delivery-pickup": {
+  "name": "Food order pickup at restaurant",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hand-object/bimanual-assembly-toys": {
+  "name": "Bimanual object assembly",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/dairy/fodder-preparation": {
+  "name": "Fodder chopping and feeding",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/car-hand-drying-buffing": {
+  "name": "Car hand drying and buffing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/manufacturing/packaging-assembly": {
+  "name": "Packaging assembly",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/electronics/laptop-repair": {
+  "name": "Laptop repair",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/logistics/packing-labelling": {
+  "name": "Packing and labelling",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/construction/outlet-fixture-wiring": {
+  "name": "Outlet and fixture wiring",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/mise-en-place-food-prep": {
+  "name": "Food preparation and mise en place",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/food-processing/food-item-packing": {
+  "name": "Packing food items",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/agriculture/fruit-grading-packhouse": {
+  "name": "Fruit grading in pack-house",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hospitality/bathroom-deep-cleaning": {
+  "name": "Hotel bathroom deep cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/laundry/soiled-linen-sorting": {
+  "name": "Soiled linen sorting and loading",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/janitorial/floor-stripping-waxing": {
+  "name": "Floor stripping and waxing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/retail/mobile-phone-organising": {
+  "name": "Organising mobile phones",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/fashion/bridal-dress-jewellery-cleaning": {
+  "name": "Cleaning bridal dresses and jewellery",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/printing/flex-banner-printing": {
+  "name": "Flex banner printing and mounting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hardware/paint-tinting": {
+  "name": "Paint tinting at dealer counter",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/woodworking/wood-carving-sawing": {
+  "name": "Wood carving and sawing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/healthcare/pharmacy-dispensing": {
+  "name": "Pharmacy shelf picking and dispensing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/education/library-stacks": {
+  "name": "Library stacks",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/sports/sports-ground-maintenance": {
+  "name": "Sports ground maintenance",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/events/table-chair-arrangement": {
+  "name": "Event table and chair arrangement",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/waste/scrap-sorting": {
+  "name": "Scrap metal and plastic sorting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/energy/ev-battery-swapping": {
+  "name": "EV battery swapping",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/home-services/pest-control-treatment": {
+  "name": "Pest control treatment",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/transport/parking-operations": {
+  "name": "Parking facility operations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/office/mailroom-sorting": {
+  "name": "Mailroom sorting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/everyday-life/personal-grooming-routine": {
+  "name": "Personal grooming routine",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/speech-audio/scripted-call-roleplay": {
+  "name": "Scripted customer-service role-play",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/visual-data/food-dish-photography": {
+  "name": "Food dish photography",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/robotics/umi-gripper-demonstrations": {
+  "name": "Handheld gripper (UMI-style) demonstrations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/motion-capture/hand-pose-capture": {
+  "name": "Hand pose capture",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/sensor/tactile-glove-recording": {
+  "name": "Tactile glove recording",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/drone/solar-park-inspection": {
+  "name": "Solar park drone inspection",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/household/floor-sweeping-mopping": {
+  "name": "Floor sweeping and mopping",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/textiles/embroidery-zari": {
+  "name": "Hand embroidery and zari work",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/jewellery/stone-setting": {
+  "name": "Stone setting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/lab/microscope-slide-prep": {
+  "name": "Microscope slide preparation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/beauty/hair-styling-blowdry": {
+  "name": "Hair styling and blow-dry",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/delivery/two-wheeler-delivery-riding": {
+  "name": "Two-wheeler delivery riding",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hand-object/opening-containers": {
+  "name": "Opening and closing containers",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/dairy/milk-collection-centre": {
+  "name": "Milk collection centre operations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/car-interior-vacuuming": {
+  "name": "Car interior vacuuming",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/manufacturing/box-assembly-packing": {
+  "name": "Box assembly and packing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/electronics/smartphone-screen-replacement": {
+  "name": "Smartphone screen replacement",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/logistics/receiving-unloading": {
+  "name": "Receiving and unloading",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/construction/plumbing-fixture-installation": {
+  "name": "Plumbing fixture installation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/meal-preparation": {
+  "name": "Meal preparation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/food-processing/snack-frying-packing": {
+  "name": "Namkeen frying and packing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/agriculture/crop-disease-imaging": {
+  "name": "Crop disease field imaging",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hospitality/pool-spa-maintenance": {
+  "name": "Hotel pool and spa maintenance",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/laundry/dry-cleaning-spotting": {
+  "name": "Dry-cleaning stain spotting",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/janitorial/kitchen-trash-recycling": {
+  "name": "Kitchen trash and recycling",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/retail/plant-arrangement": {
+  "name": "Plant arrangement",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/fashion/leather-goods-non-stitch": {
+  "name": "Leather goods manufacturing without stitching",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/printing/screen-printing": {
+  "name": "Screen printing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hardware/cement-bag-handling": {
+  "name": "Cement bag handling",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/woodworking/wood-planing-shaping": {
+  "name": "Wood planing and shaping",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/healthcare/wheelchair-assistance-simulated": {
+  "name": "Mobility assistance (simulated)",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/education/library-shelving": {
+  "name": "Library shelving",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/events/stage-setup-teardown": {
+  "name": "Stage and equipment setup and teardown",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/energy/ev-charger-connection": {
+  "name": "EV charger connection",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/home-services/home-carpentry-repair": {
+  "name": "Home carpentry repair",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/transport/auto-rickshaw-operations": {
+  "name": "Auto-rickshaw daily operations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/office/desk-computer-workflows": {
+  "name": "Desk computer workflows",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/everyday-life/cooking-family-meal": {
+  "name": "Cooking a family meal",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/speech-audio/noisy-environment-speech": {
+  "name": "Speech in noisy environments",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/visual-data/indoor-scene-capture": {
+  "name": "Indoor scene capture",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/robotics/teleoperation-sessions": {
+  "name": "Robot teleoperation sessions",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/motion-capture/object-6dof-tracking": {
+  "name": "Object 6-DoF tracking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/sensor/vehicle-lidar-capture": {
+  "name": "Vehicle LiDAR capture",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/drone/infrastructure-corridor-mapping": {
+  "name": "Infrastructure corridor mapping",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/household/tidying-decluttering": {
+  "name": "Tidying and decluttering",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/textiles/pottery-wheel": {
+  "name": "Pottery wheel throwing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/beauty/mehendi-application": {
+  "name": "Mehendi application",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/delivery/field-technician-visit": {
+  "name": "Field technician installation visit",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hand-object/cloth-manipulation": {
+  "name": "Cloth and fabric manipulation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/dairy/cattle-shed-cleaning": {
+  "name": "Cattle shed cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/oil-fluid-change": {
+  "name": "Oil and fluid change",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/manufacturing/machine-tending": {
+  "name": "CNC machine tending",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/electronics/soldering-rework": {
+  "name": "PCB soldering and rework",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/logistics/sorting-organising-items": {
+  "name": "Sorting and organising items",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/construction/plumbing-inspection-repair": {
+  "name": "Plumbing inspection and repair",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/restaurant-dishwashing": {
+  "name": "Restaurant dishwashing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/food-processing/spice-grinding-packing": {
+  "name": "Spice grinding and packing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/agriculture/polyhouse-operations": {
+  "name": "Polyhouse and greenhouse operations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/hospitality/luggage-handling": {
+  "name": "Luggage handling",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/janitorial/lobby-common-area-cleaning": {
+  "name": "Lobby and common-area cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/retail/bookstore-stationery-operations": {
+  "name": "Bookstore and stationery store operations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/fashion/fabric-assembly": {
+  "name": "Fabric assembly",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/woodworking/furniture-assembly": {
+  "name": "Furniture assembly",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/healthcare/hand-hygiene-ppe-donning": {
+  "name": "Hand hygiene and PPE donning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/education/library-circulation": {
+  "name": "Library circulation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/events/wedding-decor-setup": {
+  "name": "Wedding decor setup",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/energy/meter-reading-installation": {
+  "name": "Electricity meter installation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/home-services/electrical-fault-repair": {
+  "name": "Home electrical fault repair",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/office/cash-counting-simulated": {
+  "name": "Cash handling (simulated)",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/speech-audio/wake-word-commands": {
+  "name": "Wake-word and command recording",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/visual-data/handwriting-samples": {
+  "name": "Handwriting sample collection",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/robotics/robot-evaluation-runs": {
+  "name": "Robot policy evaluation runs",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/household/bed-making-home": {
+  "name": "Bed making at home",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/textiles/fabric-dyeing": {
+  "name": "Fabric dyeing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/tyre-dismount-mount": {
+  "name": "Tyre dismount and mount",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/construction/wall-plastering": {
+  "name": "Wall plastering",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/kitchen-deep-cleaning": {
+  "name": "Restaurant kitchen deep cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/janitorial/site-cleanup": {
+  "name": "Site cleanup",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/fashion/garment-packing": {
+  "name": "Garment packing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/robotics/failure-recovery-demos": {
+  "name": "Failure and recovery demonstrations",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/tyre-rotation-pressure-check": {
+  "name": "Tyre rotation and pressure check",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/line-setup-breakdown": {
+  "name": "Restaurant line setup and breakdown",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/janitorial/window-glass-cleaning": {
+  "name": "Window and glass cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/wheel-balancing": {
+  "name": "Wheel balancing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/cooking-mixing": {
+  "name": "Cooking and mixing food items",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/motorcycle-cleaning": {
+  "name": "Motorcycle cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/cake-decoration": {
+  "name": "Cake decoration",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/engine-cleaning": {
+  "name": "Engine cleaning",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/pastry-making": {
+  "name": "Pastry making",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/car-washing-polishing": {
+  "name": "Car washing and polishing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/fruit-peeling-juice": {
+  "name": "Fruit peeling and juice preparation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/automotive/bicycle-repair": {
+  "name": "Bicycle repairing",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/vegetable-prep-cooking": {
+  "name": "Vegetable preparation and cooking",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/tasks/kitchen/dough-preparation": {
+  "name": "Dough preparation",
+  "kind": "task",
+  "indexing": "index, follow"
+ },
+ "/data-types/standard-video": {
+  "name": "Standard Video",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/egocentric-video": {
+  "name": "Egocentric (First-Person) Video",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/image-data": {
+  "name": "Image Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/audio-recordings": {
+  "name": "Audio Recordings",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/speech-data": {
+  "name": "Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/indian-language-speech": {
+  "name": "Indian Language Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/text-datasets": {
+  "name": "Text Datasets",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/handwriting-data": {
+  "name": "Handwriting Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/ocr-document-data": {
+  "name": "OCR and Document Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/multimodal-data": {
+  "name": "Multimodal Audio-Video Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/motion-capture-data": {
+  "name": "Human Motion Capture Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/pose-data": {
+  "name": "2D and 3D Pose Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/spatial-coordinate-data": {
+  "name": "Spatial Coordinate Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/depth-camera-data": {
+  "name": "Depth Camera (RGB-D) Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/imu-sensor-data": {
+  "name": "IMU Sensor Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/lidar-data": {
+  "name": "LiDAR Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/tactile-force-data": {
+  "name": "Tactile and Force Sensor Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/teleoperation-recordings": {
+  "name": "Teleoperation Recordings",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/robot-demonstration-data": {
+  "name": "Robotics Demonstration Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/geospatial-data": {
+  "name": "Geospatial Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/drone-aerial-imagery": {
+  "name": "Drone and Aerial Imagery",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/thermal-infrared-imagery": {
+  "name": "Thermal and Infrared Imagery",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/stereo-video": {
+  "name": "Stereo Video",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/video-360": {
+  "name": "360-Degree Video",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/eye-tracking-data": {
+  "name": "Eye-Tracking Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/hand-tracking-data": {
+  "name": "Hand-Tracking Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/multi-view-video": {
+  "name": "Synchronised Multi-View Video",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/3d-object-scans": {
+  "name": "3D Object Scans",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/screen-recording-data": {
+  "name": "Screen Recording Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/long-horizon-task-video": {
+  "name": "Long-Horizon Task Video",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/hindi-speech-data": {
+  "name": "Hindi Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/bengali-speech-data": {
+  "name": "Bengali Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/marathi-speech-data": {
+  "name": "Marathi Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/telugu-speech-data": {
+  "name": "Telugu Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/tamil-speech-data": {
+  "name": "Tamil Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/gujarati-speech-data": {
+  "name": "Gujarati Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/urdu-speech-data": {
+  "name": "Urdu Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/kannada-speech-data": {
+  "name": "Kannada Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/odia-speech-data": {
+  "name": "Odia Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/malayalam-speech-data": {
+  "name": "Malayalam Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/punjabi-speech-data": {
+  "name": "Punjabi Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/assamese-speech-data": {
+  "name": "Assamese Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/bhojpuri-speech-data": {
+  "name": "Bhojpuri Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/maithili-speech-data": {
+  "name": "Maithili Speech Data",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/hinglish-code-mixed-speech": {
+  "name": "Hinglish and Code-Mixed Speech",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/video-4k-60fps": {
+  "name": "4K 60 fps Video Capture",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/time-synchronised-multisensor": {
+  "name": "Time-Synchronised Multi-Sensor Datasets",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/action-segmented-video": {
+  "name": "Action-Segmented Video Datasets",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/transcribed-speech-corpus": {
+  "name": "Transcribed Speech Corpora",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/data-types/robot-learning-formats": {
+  "name": "Robot Learning Data Formats (RLDS, LeRobot, HDF5)",
+  "kind": "data-type",
+  "indexing": "index, follow"
+ },
+ "/locations/india": {
+  "name": "India",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/maharashtra": {
+  "name": "Maharashtra",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/karnataka": {
+  "name": "Karnataka",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/tamil-nadu": {
+  "name": "Tamil Nadu",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/gujarat": {
+  "name": "Gujarat",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/telangana": {
+  "name": "Telangana",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/andhra-pradesh": {
+  "name": "Andhra Pradesh",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/kerala": {
+  "name": "Kerala",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/west-bengal": {
+  "name": "West Bengal",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/uttar-pradesh": {
+  "name": "Uttar Pradesh",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/haryana": {
+  "name": "Haryana",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/punjab": {
+  "name": "Punjab",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/rajasthan": {
+  "name": "Rajasthan",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/madhya-pradesh": {
+  "name": "Madhya Pradesh",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/odisha": {
+  "name": "Odisha",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/bihar": {
+  "name": "Bihar",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/jharkhand": {
+  "name": "Jharkhand",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/assam": {
+  "name": "Assam",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/delhi-ncr": {
+  "name": "Delhi NCR",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/uttarakhand": {
+  "name": "Uttarakhand",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/himachal-pradesh": {
+  "name": "Himachal Pradesh",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/goa": {
+  "name": "Goa",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/chhattisgarh": {
+  "name": "Chhattisgarh",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/jammu-kashmir": {
+  "name": "Jammu and Kashmir",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/bengaluru": {
+  "name": "Bengaluru",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/mumbai": {
+  "name": "Mumbai",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/pune": {
+  "name": "Pune",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/chennai": {
+  "name": "Chennai",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/hyderabad": {
+  "name": "Hyderabad",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/kolkata": {
+  "name": "Kolkata",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/ahmedabad": {
+  "name": "Ahmedabad",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/surat": {
+  "name": "Surat",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/jaipur": {
+  "name": "Jaipur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/coimbatore": {
+  "name": "Coimbatore",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/tiruppur": {
+  "name": "Tiruppur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/ludhiana": {
+  "name": "Ludhiana",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/jalandhar": {
+  "name": "Jalandhar",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/kanpur": {
+  "name": "Kanpur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/agra": {
+  "name": "Agra",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/moradabad": {
+  "name": "Moradabad",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/noida": {
+  "name": "Noida",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/gurugram": {
+  "name": "Gurugram",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/indore": {
+  "name": "Indore",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/kochi": {
+  "name": "Kochi",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/visakhapatnam": {
+  "name": "Visakhapatnam",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/nagpur": {
+  "name": "Nagpur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/lucknow": {
+  "name": "Lucknow",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/patna": {
+  "name": "Patna",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/bhubaneswar": {
+  "name": "Bhubaneswar",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/guwahati": {
+  "name": "Guwahati",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/mysuru": {
+  "name": "Mysuru",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/hosur": {
+  "name": "Hosur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/rajkot": {
+  "name": "Rajkot",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/morbi": {
+  "name": "Morbi",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/panipat": {
+  "name": "Panipat",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/varanasi": {
+  "name": "Varanasi",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/jamshedpur": {
+  "name": "Jamshedpur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/nashik": {
+  "name": "Nashik",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/saharanpur": {
+  "name": "Saharanpur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/locations/karur": {
+  "name": "Karur",
+  "kind": "location",
+  "indexing": "index, follow"
+ },
+ "/solutions/ai-research-labs": {
+  "name": "Data Collection for AI Research Labs",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/foundation-model-developers": {
+  "name": "Data Collection for Foundation Model Developers",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/generative-ai-companies": {
+  "name": "Data Collection for Generative AI Companies",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/robotics-data-collection": {
+  "name": "Robotics Data Collection",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/humanoid-robot-training-data": {
+  "name": "Humanoid Robot Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/physical-ai-data-collection": {
+  "name": "Physical AI Data Collection",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/computer-vision-data-collection": {
+  "name": "Computer Vision Data Collection",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/autonomous-systems-data": {
+  "name": "Data for Autonomous Systems",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/machine-learning-teams": {
+  "name": "Custom Datasets for Machine Learning Teams",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/enterprise-ai-teams": {
+  "name": "Data Collection for Enterprise AI Teams",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/university-research-data": {
+  "name": "Data Collection for Universities and Research Institutions",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/data-company-partnerships": {
+  "name": "Collection Capacity for Data Companies",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/ai-service-providers": {
+  "name": "Field Collection for AI Service Providers",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/simulation-reference-data": {
+  "name": "Real-World Reference Data for Simulation Teams",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/wearables-ar-data": {
+  "name": "Data for Smart Glasses and AR Assistants",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/vla-model-training-data": {
+  "name": "VLA Model Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/world-model-training-data": {
+  "name": "World Model Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/egocentric-pretraining-datasets": {
+  "name": "Egocentric Pretraining Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/robot-evaluation-datasets": {
+  "name": "Robot Evaluation Datasets and Test Runs",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/teleoperation-data-services": {
+  "name": "Teleoperation Data Services",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/dexterous-manipulation-data": {
+  "name": "Dexterous Manipulation Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/mobile-manipulation-data": {
+  "name": "Mobile Manipulation and Navigation Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/household-robot-data": {
+  "name": "Household Robot Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/warehouse-robot-data": {
+  "name": "Warehouse Robot Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/factory-humanoid-data": {
+  "name": "Factory Humanoid Task Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/kitchen-robot-data": {
+  "name": "Kitchen Robot Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/indic-asr-training-data": {
+  "name": "Indic ASR Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/indic-tts-voice-data": {
+  "name": "Indic TTS Voice Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/code-mixed-speech-data": {
+  "name": "Code-Mixed Speech Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/conversational-speech-datasets": {
+  "name": "Conversational Speech Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/wake-word-command-data": {
+  "name": "Wake-Word and Voice Command Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/multilingual-llm-evaluation": {
+  "name": "Multilingual LLM Evaluation Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/ocr-indic-scripts": {
+  "name": "OCR Data for Indic Scripts",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/handwriting-recognition-data": {
+  "name": "Handwriting Recognition Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/document-ai-datasets": {
+  "name": "Document AI Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/retail-shelf-recognition": {
+  "name": "Retail Shelf Recognition Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/product-image-datasets": {
+  "name": "Product Image Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/food-recognition-data": {
+  "name": "Food Recognition Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/crop-disease-image-data": {
+  "name": "Crop Disease Image Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/livestock-monitoring-data": {
+  "name": "Livestock Monitoring Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/adas-indian-roads-data": {
+  "name": "ADAS Data for Indian Roads",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/two-wheeler-rider-data": {
+  "name": "Two-Wheeler Rider Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/smart-glasses-assistant-data": {
+  "name": "Smart Glasses Assistant Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/action-recognition-datasets": {
+  "name": "Action Recognition Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/procedural-video-datasets": {
+  "name": "Procedural and Skill Video Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/industrial-safety-ppe-data": {
+  "name": "Industrial Safety and PPE Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/quality-inspection-defect-images": {
+  "name": "Quality Inspection Defect Images",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/assembly-verification-data": {
+  "name": "Assembly Verification Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/construction-progress-data": {
+  "name": "Construction Progress Monitoring Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/drone-inspection-imagery": {
+  "name": "Drone Inspection Imagery",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/thermal-inspection-data": {
+  "name": "Thermal Inspection Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/3d-object-scan-datasets": {
+  "name": "3D Object Scan Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/hand-pose-datasets": {
+  "name": "Hand Pose Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/full-body-motion-datasets": {
+  "name": "Full-Body Motion Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/gesture-recognition-data": {
+  "name": "Gesture Recognition Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/indian-sign-language-data": {
+  "name": "Indian Sign Language Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/sim2real-validation-data": {
+  "name": "Sim-to-Real Validation Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/dataset-diversity-expansion": {
+  "name": "Geographic Diversity Expansion for Existing Datasets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/model-evaluation-test-sets": {
+  "name": "Held-Out Evaluation Test Sets",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/pilot-dataset-programme": {
+  "name": "Pilot Dataset Programme",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/custom-dataset-collection": {
+  "name": "Custom Dataset Collection in India",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/dataset-provenance-licensing": {
+  "name": "Data Provenance and Licensing Support",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/retail-store-operations-data": {
+  "name": "Retail Store Operations Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/hospitality-robot-data": {
+  "name": "Hospitality Robot Training Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ },
+ "/solutions/agriculture-robotics-data": {
+  "name": "Agricultural Robotics Data",
+  "kind": "solution",
+  "indexing": "index, follow"
+ }
+}

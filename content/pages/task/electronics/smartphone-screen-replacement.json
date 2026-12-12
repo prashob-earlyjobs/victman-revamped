@@ -1,0 +1,141 @@
+{
+ "kind": "task",
+ "path": "/tasks/electronics/smartphone-screen-replacement",
+ "slug": "electronics/smartphone-screen-replacement",
+ "number": 173,
+ "name": "Smartphone screen replacement",
+ "primaryKeyword": "smartphone screen replacement video data",
+ "secondaryKeywords": [
+  "smartphone screen replacement dataset",
+  "smartphone screen replacement training data",
+  "egocentric smartphone screen replacement video"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "Robotics, physical AI and video-understanding teams",
+ "seoTitle": "Smartphone screen replacement Data Collection | Victaman",
+ "metaDescription": "Smartphone screen replacement recorded in real mobile repair shop settings in India: heat edges, separate display, disconnect. Scoped per project with…",
+ "h1": "Smartphone screen replacement data collection",
+ "angle": "Step-level protocol for smartphone screen replacement: Extremely common in India's mobile markets",
+ "sections": [
+  "Direct answer",
+  "What the smartphone screen replacement activity involves",
+  "Why buyers want this data",
+  "Data we can capture",
+  "Collection protocol",
+  "Objects and tools in frame",
+  "Variations worth capturing",
+  "Task-specific quality checks",
+  "Consent and permissions",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "close-range video",
+  "macro images"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/electronics",
+   "label": "Electronics Manufacturing and Repair"
+  },
+  {
+   "href": "/tasks/electronics/cable-harness-assembly",
+   "label": "Cable harness assembly"
+  },
+  {
+   "href": "/tasks/electronics/device-repair",
+   "label": "Device repair"
+  },
+  {
+   "href": "/tasks/electronics/laptop-repair",
+   "label": "Laptop repair"
+  },
+  {
+   "href": "/tasks/electronics/soldering-rework",
+   "label": "PCB soldering and rework"
+  },
+  {
+   "href": "/industries/automotive-oems",
+   "label": "Automotive OEMs"
+  },
+  {
+   "href": "/industries/auto-components",
+   "label": "Auto Component Manufacturing"
+  },
+  {
+   "href": "/industries/electronics-ems",
+   "label": "Electronics Manufacturing Services"
+  },
+  {
+   "href": "/data-types/standard-video",
+   "label": "Standard Video"
+  },
+  {
+   "href": "/data-types/image-data",
+   "label": "Image Data"
+  }
+ ],
+ "parent": "Electronics Manufacturing and Repair",
+ "data": {
+  "name": "Smartphone screen replacement",
+  "category": {
+   "slug": "electronics",
+   "name": "Electronics Manufacturing and Repair"
+  },
+  "businessType": "Mobile repair shop",
+  "environment": "repair bench",
+  "objects": [
+   "heat pad",
+   "suction cup",
+   "spudger",
+   "new display"
+  ],
+  "steps": [
+   "heat edges",
+   "separate display",
+   "disconnect",
+   "install new screen",
+   "test touch"
+  ],
+  "captureNote": "Extremely common in India's mobile markets",
+  "source": "Expansion",
+  "equipment": [
+   "head-mounted camera",
+   "top-down macro rig",
+   "ring lighting",
+   "ESD-safe mounts"
+  ],
+  "sensitivity": "low",
+  "consent": "Site-owner permission and informed consent from everyone recorded.",
+  "sourceRef": null
+ },
+ "directAnswer": "Victaman records smartphone screen replacement in real mobile repair shop settings in India (repair bench): heat edges, separate display, disconnect, install new screen and test touch.",
+ "faqs": [
+  {
+   "q": "What does one episode of smartphone screen replacement data look like?",
+   "a": "One episode covers the full activity from start to finish: heat edges, separate display, disconnect, install new screen and test touch. It is recorded as close-range video and macro images, with heat pad, suction cup and spudger in frame."
+  },
+  {
+   "q": "Where is smartphone screen replacement recorded?",
+   "a": "In real mobile repair shop settings in India, typically a repair bench."
+  },
+  {
+   "q": "Is smartphone screen replacement collection available now?",
+   "a": "It is scoped per project. We confirm partners and run a pilot before full collection."
+  }
+ ],
+ "live": true,
+ "rank": 122,
+ "media": {
+  "hero": "/media/seo/seo-task-electronics-smartphone-screen-replacement-hero.jpg",
+  "objects": "/media/seo/seo-task-smartphone-screen-replacement-objects.jpg",
+  "videos": {
+   "main": "seo-task-electronics-smartphone-screen-replacement-video"
+  }
+ }
+}

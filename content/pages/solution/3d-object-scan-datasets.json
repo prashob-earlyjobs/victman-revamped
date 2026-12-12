@@ -1,0 +1,108 @@
+{
+ "kind": "solution",
+ "path": "/solutions/3d-object-scan-datasets",
+ "slug": "3d-object-scan-datasets",
+ "number": 436,
+ "name": "3D Object Scan Datasets",
+ "primaryKeyword": "3d object scan datasets",
+ "secondaryKeywords": [
+  "3D scans for 3D and robotics perception teams",
+  "3D and robotics perception teams data vendor India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "3D and robotics perception teams",
+ "seoTitle": "3D Object Scan Datasets | Victaman",
+ "metaDescription": "3D Object Scan Datasets from India for 3D and robotics perception teams: 3D scans, collected with consent and validated against agreed criteria.",
+ "h1": "3D Object Scan Datasets",
+ "angle": "Problem-first: need textured meshes of everyday objects",
+ "sections": [
+  "Direct answer",
+  "The problem",
+  "Recommended data mix",
+  "Example tasks",
+  "Where the data comes from",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "3D scans"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [
+  {
+   "href": "/data-collection/hand-object",
+   "label": "Hand-Object Interaction and Dexterous Manipulation"
+  },
+  {
+   "href": "/data-collection/retail",
+   "label": "Retail and Consumer Goods"
+  },
+  {
+   "href": "/tasks/retail/bookstore-stationery-operations",
+   "label": "Bookstore and stationery store operations"
+  },
+  {
+   "href": "/tasks/hand-object/tool-use-sequences",
+   "label": "Everyday tool use sequences"
+  },
+  {
+   "href": "/tasks/hand-object/bimanual-assembly-toys",
+   "label": "Bimanual object assembly"
+  },
+  {
+   "href": "/tasks/hand-object/opening-containers",
+   "label": "Opening and closing containers"
+  },
+  {
+   "href": "/tasks/hand-object/cloth-manipulation",
+   "label": "Cloth and fabric manipulation"
+  }
+ ],
+ "parent": "Solutions",
+ "data": {
+  "name": "3D Object Scan Datasets",
+  "buyer": "3D and robotics perception teams",
+  "problem": "need textured meshes of everyday objects",
+  "dataMix": [
+   "3D scans"
+  ],
+  "relatedCategories": [
+   {
+    "slug": "hand-object",
+    "name": "Hand-Object Interaction and Dexterous Manipulation"
+   },
+   {
+    "slug": "retail",
+    "name": "Retail and Consumer Goods"
+   }
+  ]
+ },
+ "directAnswer": "For 3D and robotics perception teams who need textured meshes of everyday objects, Victaman collects 3D scans in India to your specification, with consent and QA.",
+ "faqs": [
+  {
+   "q": "How does Victaman help 3D and robotics perception teams?",
+   "a": "3D and robotics perception teams need textured meshes of everyday objects. We scope and collect 3D scans in India to that spec, with consent and QA."
+  },
+  {
+   "q": "What does a first 3d object scan datasets delivery contain?",
+   "a": "A pilot batch of 3D scans with per-episode metadata, in your format, checked against the acceptance criteria agreed up front."
+  }
+ ],
+ "live": true,
+ "rank": 51,
+ "media": {
+  "hero": "/media/seo/seo-sol-3d-object-scan-datasets-hero.jpg",
+  "origins": [
+   "/media/seo/seo-sol-3d-object-scan-datasets-origin-0.jpg",
+   "/media/seo/seo-sol-3d-object-scan-datasets-origin-1.jpg"
+  ],
+  "videos": {
+   "main": "seo-sol-3d-object-scan-datasets-video",
+   "dataMix": "seo-sol-3d-object-scan-datasets-mix"
+  }
+ }
+}

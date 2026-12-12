@@ -1,3 +1,5 @@
+import { mediaUrl } from "@/lib/media";
+
 // Mock UIs for the four-step process. Decorative only (aria-hidden).
 
 const pilotThumbs = [
@@ -36,7 +38,7 @@ function PilotMock() {
         <div key={src} className="relative overflow-hidden rounded-md bg-accent-tint">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={src}
+            src={mediaUrl(src)}
             alt=""
             className="media-vivid h-full w-full object-cover"
             loading="lazy"

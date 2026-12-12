@@ -1,0 +1,78 @@
+{
+ "kind": "data-type",
+ "path": "/data-types/text-datasets",
+ "slug": "text-datasets",
+ "number": 369,
+ "name": "Text Datasets",
+ "primaryKeyword": "textsets data collection",
+ "secondaryKeywords": [
+  "textsets dataset",
+  "textsets training data",
+  "textsets India"
+ ],
+ "searchIntent": "commercial",
+ "targetBuyer": "ML, speech, vision and robotics teams",
+ "seoTitle": "Text Datasets Collection in India | Victaman",
+ "metaDescription": "Text Datasets collected in India: human-written prompts, translations and instructions in Indian languages. Delivered as JSONL/CSV, UTF-8.",
+ "h1": "Text Datasets collection",
+ "angle": "Modality specification page; status custom",
+ "sections": [
+  "Direct answer",
+  "Specification",
+  "Capability",
+  "Recording methodology",
+  "FAQs",
+  "Related links",
+  "CTAs"
+ ],
+ "modalities": [
+  "Text Datasets"
+ ],
+ "geo": "Global buyers; collection in India",
+ "indexing": "index, follow",
+ "capability": "Custom",
+ "flagged": false,
+ "links": [],
+ "parent": "Data Types",
+ "data": {
+  "name": "Text Datasets",
+  "group": "modality",
+  "spec": [
+   "human-written prompts",
+   "translations and instructions in Indian languages"
+  ],
+  "specText": "human-written prompts, translations and instructions in Indian languages",
+  "equipment": [
+   "web forms",
+   "desktop tools"
+  ],
+  "delivery": "JSONL/CSV, UTF-8",
+  "usedBy": [],
+  "language": null,
+  "recruitedIn": []
+ },
+ "directAnswer": "Victaman collects text datasets in India to your specification: human-written prompts, translations and instructions in Indian languages. Delivered as JSONL/CSV, UTF-8.",
+ "faqs": [
+  {
+   "q": "What specification do you use for text datasets?",
+   "a": "Human-written prompts, translations and instructions in Indian languages. Equipment is usually web forms or desktop tools. Every parameter can be adjusted to your spec."
+  },
+  {
+   "q": "In what format is text datasets delivered?",
+   "a": "JSONL/CSV, UTF-8."
+  },
+  {
+   "q": "Is this available now?",
+   "a": "It is collected per project rather than kept in stock. We scope your specification, run a pilot and then collect at volume."
+  }
+ ],
+ "live": true,
+ "rank": 6,
+ "media": {
+  "hero": "/media/seo/seo-dt-text-datasets-hero.jpg",
+  "videos": {
+   "main": "seo-dt-text-datasets-video",
+   "rig": "seo-dt-text-datasets-rig"
+  }
+ }
+}
